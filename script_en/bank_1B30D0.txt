@@ -1,0 +1,659 @@
+#### 1B30D0:000 @1B1C98 term=FC
+Please connect a GBA link cable.
+Press B to cancel.
+#### 1B30D0:001 @1B1CC1 term=FC
+Please connect a GBA link cable.
+B: Cancel   A: Start link
+#### 1B30D0:002 @1B1CFA term=FF
+<CMD 0A> was moved from
+the graveyard to the shields.
+#### 1B30D0:003 @1B1D15 term=FC
+Link error.
+Turn the power off and on again.
+#### 1B30D0:004 @1B1D30 term=FC
+You won't give anything. OK?
+　　　 Yes　　　  No<CMD 17 03 02 0C 02>
+#### 1B30D0:005 @1B1D55 term=F8
+DMP 10000!!
+For debugging
+#### 1B30D0:006 @1B1D6A term=F8
+All recipes unlocked!
+For debugging
+#### 1B30D0:007 @1B1D81 term=FC
+<CMD 0A>
+#### 1B30D0:008 @1B1D81 term=FC
+<CMD 0A>
+#### 1B30D0:009 @1B1D81 term=FC
+<CMD 0A>
+#### 1B30D0:010 @1B1D81 term=FC
+<CMD 0A>
+#### 1B30D0:011 @1B1D81 term=FC
+<CMD 0A>
+#### 1B30D0:012 @1B1D81 term=FC
+<CMD 0A>
+#### 1B30D0:013 @1B1D81 term=FC
+<CMD 0A>
+#### 1B30D0:014 @1B1D84 term=FC
+<CMD 0B>
+#### 1B30D0:015 @1B1D87 term=FC
+Light & Water Super Defense deck
+Control the board, then grind!
+#### 1B30D0:016 @1B1DAF term=FC
+Water & Darkness Villain deck
+Never let 'em have their way!
+#### 1B30D0:017 @1B1DD6 term=FC
+Darkness & Fire Wrecker deck
+Wipe out every enemy creature!
+#### 1B30D0:018 @1B1DFD term=FC
+Fire & Nature Super Rush deck
+Attack fast and hard!
+#### 1B30D0:019 @1B1E24 term=FC
+Nature & Light Big Guys deck
+Finish 'em with one big blast!
+#### 1B30D0:020 @1B1E4A term=FC
+Want to duel?
+　　　 Yes　  No<CMD 17 03 02 09 02>
+#### 1B30D0:021 @1B1E64 term=FC
+Back to the main menu.
+#### 1B30D0:022 @1B1E72 term=FC
+<CMD 0A>'s house.
+Tune your decks or save here.
+#### 1B30D0:023 @1B1E8E term=FC
+The place to buy packs!
+You can also pick opponents to duel.
+#### 1B30D0:024 @1B1EB3 term=FC
+Battle Arena now open!
+Win 6 rounds to take the title!
+#### 1B30D0:025 @1B1EDC term=FC
+Duel the Temple members
+under 3 special rules!
+#### 1B30D0:026 @1B1EFC term=FC
+Link battles, link trades
+and option settings.
+#### 1B30D0:027 @1B1F21 term=FC
+Build new decks
+or tune your decks.
+#### 1B30D0:028 @1B1F44 term=FC
+See information on
+all kinds of decks.
+#### 1B30D0:029 @1B1F62 term=FC
+<CMD 0A>'s
+battle record so far!
+#### 1B30D0:030 @1B1F77 term=FC
+Overwrite your save
+with the current data.
+#### 1B30D0:031 @1B1F90 term=FC
+Battle Arena now open!
+Enter for 300 DP!
+#### 1B30D0:032 @1B1FB2 term=FC
+Welcome! Booster pack
+Set 1 just came in!
+#### 1B30D0:033 @1B1FD6 term=FC
+Pick any opponent you like
+and duel as often as you want.
+#### 1B30D0:034 @1B1FF4 term=FC
+Use a link cable
+to duel with friends!
+#### 1B30D0:035 @1B2015 term=FC
+Use a link cable
+to trade cards!
+#### 1B30D0:036 @1B2038 term=FC
+Change options or check
+how to play.
+#### 1B30D0:037 @1B2058 term=FC
+Enter passwords
+to get secret cards!
+#### 1B30D0:038 @1B2079 term=FC
+See the basic rules of
+how to play Duel Masters.
+#### 1B30D0:039 @1B209F term=FC
+Read deck-building hints
+and keyword explanations.
+#### 1B30D0:040 @1B20C0 term=FC
+Choose the controls
+used during duels.
+#### 1B30D0:041 @1B20DE term=FC
+Change the player's
+name.
+#### 1B30D0:042 @1B20F4 term=FC
+Every card limited to 1 copy:
+a Highlander rules duel.
+#### 1B30D0:043 @1B211C term=FC
+Only commons allowed in your deck:
+a Full Common Battle.
+#### 1B30D0:044 @1B2141 term=FC
+Only Set 6 cards allowed:
+a limited-format duel.
+#### 1B30D0:045 @1B216A term=FC
+About this Duel Temple.
+#### 1B30D0:046 @1B217F term=FC
+Copy a deck.
+Choose an empty deck case.
+#### 1B30D0:047 @1B219F term=FC
+Copy the deck here?
+　　　 Yes　  No<CMD 17 03 02 09 02>
+#### 1B30D0:048 @1B21C3 term=FC
+Temple <CMD 0A> Battle
+Round <CMD 0B> - Start!
+#### 1B30D0:049 @1B21DE term=FC
+Temple <CMD 0A> Battle
+Round <CMD 0B> - Won!
+#### 1B30D0:050 @1B21F9 term=FC
+Temple <CMD 0A> Battle
+Defeated in round <CMD 0B>!
+#### 1B30D0:051 @1B2216 term=FC
+Temple <CMD 0A> Battle
+Won all 3 duels!
+#### 1B30D0:052 @1B2233 term=FC
+Hmm, beating the Temple members...
+You're quite something, it seems.
+#### 1B30D0:053 @1B225A term=FC
+As a reward, I'll give you this.
+Choose any pack you like.
+#### 1B30D0:054 @1B2281 term=FC
+New duelist: <CMD 0A>!
+Now available in free duels!
+#### 1B30D0:055 @1B22AB term=FC
+Data saved.
+#### 1B30D0:056 @1B22B6 term=FC
+This is the Duel Temple,
+where you polish your dueling.<wait>
+Here you can face 3 Temple
+members in a row.<wait>
+But at the Temple you can't
+use your usual deck.<wait>
+Highlander, Full Common
+and Set 6: each one<wait>
+uses a deck built
+under different rules.
+#### 1B30D0:057 @1B2387 term=FC
+Arena Round <CMD 0A>
+VS <CMD 0B> - Start!
+#### 1B30D0:058 @1B23A8 term=FC
+Knocked out in round <CMD 0A>!
+#### 1B30D0:059 @1B23BB term=FC
+<CMD 0A> got <CMD 0B> DP
+in prize money!
+#### 1B30D0:060 @1B23DB term=FC
+You won all 7 arena rounds!
+<CMD 0A> is the champion!
+#### 1B30D0:061 @1B2402 term=FC
+Taking on the arena?
+　　　 Yes　　　　 No<CMD 17 03 02 0D 02>
+#### 1B30D0:062 @1B2428 term=F8
+Whoops, not enough DP.
+Entry costs 300 DP.
+#### 1B30D0:063 @1B244C term=FC
+Save your current data?
+　　　 Yes　　　　 No<CMD 17 03 02 0D 02>
+#### 1B30D0:064 @1B2473 term=F8
+This is the Duel Temple,
+where you polish your dueling.<wait>
+Here you can face 3 Temple
+members in a row.<wait>
+But at the Temple you can't
+use your usual deck.<wait>
+Highlander, Full Common
+and Set 6: each one<wait>
+uses a deck built
+under different rules.
+#### 1B30D0:065 @1B2516 term=FC
+Arena Semifinal
+VS <CMD 0A> - Start!
+#### 1B30D0:066 @1B2530 term=FC
+Arena Final
+VS <CMD 0A> - Start!
+#### 1B30D0:067 @1B254A term=F8
+That password is wrong.
+#### 1B30D0:068 @1B255F term=FC
+<CMD 0A>
+got <CMD 0B>!
+#### 1B30D0:069 @1B256E term=F8
+Welcome to Duel Masters!
+I'm Sho, the Duel Shaker!<wait>
+Now I'll explain how the game
+goes, so listen up!
+#### 1B30D0:070 @1B25BE term=F8
+First, at the very top is your house.
+There you can tune your decks<wait>
+and check your record.
+You save your data there, too.
+#### 1B30D0:071 @1B2609 term=FC
+When you want to duel,
+head to the shop or the arena.
+#### 1B30D0:072 @1B2631 term=F8
+The shop has free duels:
+1-point matches vs anyone you like.
+#### 1B30D0:073 @1B265F term=F8
+The arena has 2-point matches:
+a 6-round knockout tournament!
+#### 1B30D0:074 @1B268C term=F8
+Win free duels or arena duels
+and you get DP!<wait>
+Save up DP and the card shop
+will trade it for booster packs!<wait>
+Tune up your deck and
+go for the arena title!
+#### 1B30D0:075 @1B26FB term=F8
+Link play and option settings
+are at the DM Center.
+#### 1B30D0:076 @1B271F term=F8
+So, that's about it.
+Got all that?<wait>
+First, let's head
+to the card shop!
+#### 1B30D0:077 @1B2757 term=F8
+Welcome!
+Oh, a new face!<wait>
+Is this your first time
+playing Duel Masters?<wait>
+Alright, first I'll teach you
+the rules of Duel Masters!<wait>
+If you don't want to hear it,
+press START to skip.
+#### 1B30D0:078 @1B27E1 term=F8
+Got it? If you want to see
+the rules again,<wait>
+you can review them in
+the DM Center options.<wait>
+To celebrate you starting
+Duel Masters, take this!<wait>
+Pick 1 of these 5 decks.
+#### 1B30D0:079 @1B285E term=F8
+Just this once, as a special treat,
+I'll throw this in too!
+#### 1B30D0:080 @1B2882 term=F8
+<CMD 0A> got lots
+more cards!<wait>
+Check your decks and cards
+at your house.<wait>
+When you want more cards,
+I'll trade you packs for DP.<wait>
+Well then, go for the arena title.
+Good luck!
+#### 1B30D0:081 @1B2904 term=F8
+Whoa, before you take on
+the arena,<wait>
+you'd better get used to dueling
+in free duels first.
+#### 1B30D0:082 @1B293A term=F8
+New duelist: Sayuki!
+Now available in free duels!
+#### 1B30D0:083 @1B295E term=F8
+New duelist: Teacher!
+Now available in free duels!
+#### 1B30D0:084 @1B2982 term=F8
+New duelist: Gedo!
+Now available in free duels!
+#### 1B30D0:085 @1B29A7 term=FC
+A Button: Confirm
+B Button: Back
+#### 1B30D0:086 @1B29CB term=FC
+Save failed.
+#### 1B30D0:087 @1B29DB term=F8
+Mimi
+#### 1B30D0:088 @1B29DE term=F8
+Gyujiro
+#### 1B30D0:089 @1B29E5 term=F8
+Mikuni
+#### 1B30D0:090 @1B29EA term=F8
+Aizen
+#### 1B30D0:091 @1B29EF term=F8
+Root
+#### 1B30D0:092 @1B29F3 term=F8
+Fuayu
+#### 1B30D0:093 @1B29F8 term=FC
+Waiting for the other player...
+#### 1B30D0:094 @1B2A03 term=FC
+Cancel the trade and go back?
+　　　 Yes　　　　 No<CMD 17 03 02 0D 02>
+#### 1B30D0:095 @1B2A2A term=F8
+Looks like you're short on DP.
+Win duels to earn DP!
+#### 1B30D0:096 @1B2A4C term=F8
+Cancelled.
+Going back somewhere.
+#### 1B30D0:097 @1B2A61 term=F8
+The trade was cancelled.
+Please press the A Button.
+#### 1B30D0:098 @1B2A82 term=F8
+No trade was made!
+#### 1B30D0:099 @1B2A90 term=F8
+Trade complete!
+#### 1B30D0:100 @1B2A9C term=F8
+Trade complete!<wait>
+<CMD 0A>
+got Deck Recipe 99!
+#### 1B30D0:101 @1B2ACB term=F8
+Some decks can't be used anymore
+because cards were removed.<wait>
+Please check the decks
+that can't be used.
+#### 1B30D0:102 @1B2B03 term=FC
+Done checking decks?
+　　　 Yes　　　  No<CMD 17 03 02 0C 02>
+#### 1B30D0:103 @1B2B28 term=F8
+Got every card!
+For debugging
+#### 1B30D0:104 @1B2B41 term=F8
+All characters unlocked!
+For debugging
+#### 1B30D0:105 @1B2B57 term=F8
+Enter after winning 6 titles.
+For debugging
+#### 1B30D0:106 @1B2B74 term=F8
+<CMD 0A>
+got 5000 DP!!
+#### 1B30D0:107 @1B2B89 term=F8
+Congratulations!
+<CMD 0A> wins!<wait>
+<CMD 0A>
+got 1000 DP!<wait>
+And <CMD 0A> also
+got Deck Recipe 98!
+#### 1B30D0:108 @1B2BCC term=F8
+Too bad!
+<CMD 0B> wins!<wait>
+<CMD 0A>
+got 200 DP!<wait>
+And <CMD 0A> also
+got Deck Recipe 98!
+#### 1B30D0:109 @1B2C0D term=F8
+Congratulations!
+<CMD 0A> wins!<wait>
+<CMD 0A>
+got 1000 DP!
+#### 1B30D0:110 @1B2C33 term=F8
+Too bad!
+<CMD 0B> wins!<wait>
+<CMD 0A>
+got 200 DP!
+#### 1B30D0:111 @1B2C57 term=FC
+Duel the same opponent again?
+　　　 Yes　　　  No<CMD 17 03 02 0C 02>
+#### 1B30D0:112 @1B2C83 term=FC
+Angel Command
+#### 1B30D0:113 @1B2C90 term=FC
+Starlight Tree
+#### 1B30D0:114 @1B2C9B term=FC
+Initiate
+#### 1B30D0:115 @1B2CA2 term=FC
+Berserker
+#### 1B30D0:116 @1B2CAA term=FC
+Guardian
+#### 1B30D0:117 @1B2CB2 term=FC
+Light Bringer
+#### 1B30D0:118 @1B2CBC term=FC
+Mecha Thunder
+#### 1B30D0:119 @1B2CC4 term=FC
+Leviathan
+#### 1B30D0:120 @1B2CCD term=FC
+Cyber Virus
+#### 1B30D0:121 @1B2CD8 term=FC
+Liquid People
+#### 1B30D0:122 @1B2CE5 term=FC
+Gel Fish
+#### 1B30D0:123 @1B2CEF term=FC
+Fish
+#### 1B30D0:124 @1B2CF5 term=FC
+Cyber Lord
+#### 1B30D0:125 @1B2CFF term=FC
+Cyber Cluster
+#### 1B30D0:126 @1B2D0B term=FC
+Demon Command
+#### 1B30D0:127 @1B2D17 term=FC
+Living Dead
+#### 1B30D0:128 @1B2D24 term=FC
+Ghost
+#### 1B30D0:129 @1B2D2A term=FC
+Parasite Worm
+#### 1B30D0:130 @1B2D34 term=FC
+Dark Lord
+#### 1B30D0:131 @1B2D3D term=FC
+Chimera
+#### 1B30D0:132 @1B2D42 term=FC
+Brain Jacker
+#### 1B30D0:133 @1B2D4E term=FC
+Hedrian
+#### 1B30D0:134 @1B2D55 term=FC
+Armored Dragon
+#### 1B30D0:135 @1B2D63 term=FC
+Armored Wyvern
+#### 1B30D0:136 @1B2D71 term=FC
+Dragonoid
+#### 1B30D0:137 @1B2D7B term=FC
+Human
+#### 1B30D0:138 @1B2D84 term=FC
+Armorloid
+#### 1B30D0:139 @1B2D8C term=FC
+Rock Beast
+#### 1B30D0:140 @1B2D96 term=FC
+Machine Eater
+#### 1B30D0:141 @1B2D9F term=FC
+Fire Bird
+#### 1B30D0:142 @1B2DAB term=FC
+Horned Beast
+#### 1B30D0:143 @1B2DB5 term=FC
+Giant Insect
+#### 1B30D0:144 @1B2DC3 term=FC
+Beast Folk
+#### 1B30D0:145 @1B2DCD term=FC
+Colony Beetle
+#### 1B30D0:146 @1B2DD8 term=FC
+Balloon Mushroom
+#### 1B30D0:147 @1B2DE6 term=FC
+Tree Folk
+#### 1B30D0:148 @1B2DEE term=FC
+Giant
+#### 1B30D0:149 @1B2DF6 term=FC
+Rainbow Phantom
+#### 1B30D0:150 @1B2E03 term=FC
+Gladiator
+#### 1B30D0:151 @1B2E0E term=FC
+Sea Hacker
+#### 1B30D0:152 @1B2E16 term=FC
+Earth Eater
+#### 1B30D0:153 @1B2E1E term=FC
+Devil Mask
+#### 1B30D0:154 @1B2E27 term=FC
+Death Puppet
+#### 1B30D0:155 @1B2E31 term=FC
+Dune Gecko
+#### 1B30D0:156 @1B2E3C term=FC
+Xenoparts
+#### 1B30D0:157 @1B2E44 term=FC
+Mystery Totem
+#### 1B30D0:158 @1B2E4F term=FC
+Snow Faerie
+#### 1B30D0:159 @1B2E58 term=FC
+Survivor
+#### 1B30D0:160 @1B2E60 term=FC
+Take this!
+#### 1B30D0:161 @1B2E67 term=FC
+Now, to finish it!
+#### 1B30D0:162 @1B2E70 term=FC
+This is my love!
+#### 1B30D0:163 @1B2E7C term=FC
+Too late to say sorry now!
+#### 1B30D0:164 @1B2E8D term=F8
+<CMD 0A>
+got Set 1 cards!!
+#### 1B30D0:165 @1B2E8D term=F8
+<CMD 0A>
+got Set 1 cards!!
+#### 1B30D0:166 @1B2E8D term=F8
+<CMD 0A>
+got Set 1 cards!!
+#### 1B30D0:167 @1B2E8D term=F8
+<CMD 0A>
+got Set 1 cards!!
+#### 1B30D0:168 @1B2E8D term=F8
+<CMD 0A>
+got Set 1 cards!!
+#### 1B30D0:169 @1B2E8D term=F8
+<CMD 0A>
+got Set 1 cards!!
+#### 1B30D0:170 @1B2E8D term=F8
+<CMD 0A>
+got Set 1 cards!!
+#### 1B30D0:171 @1B2E8D term=F8
+<CMD 0A>
+got Set 1 cards!!
+#### 1B30D0:172 @1B2E8D term=F8
+<CMD 0A>
+got Set 1 cards!!
+#### 1B30D0:173 @1B2E8D term=F8
+<CMD 0A>
+got Set 1 cards!!
+#### 1B30D0:174 @1B2E8D term=F8
+<CMD 0A>
+got Set 1 cards!!
+#### 1B30D0:175 @1B2E8D term=F8
+<CMD 0A>
+got Set 1 cards!!
+#### 1B30D0:176 @1B2E8D term=F8
+<CMD 0A> got every
+card from Sets 1-5!!
+#### 1B30D0:177 @1B2EA7 term=F8
+<CMD 0A>
+got Set 2 cards!!
+#### 1B30D0:178 @1B2EC1 term=F8
+<CMD 0A>
+got Set 3 cards!!
+#### 1B30D0:179 @1B2EDB term=F8
+<CMD 0A>
+got Set 4 cards!!
+#### 1B30D0:180 @1B2EF5 term=F8
+<CMD 0A>
+got Set 5 cards!!
+#### 1B30D0:181 @1B2F0F term=F8
+<CMD 0A>
+got Set 6 cards!!
+#### 1B30D0:182 @1B2F29 term=F8
+Password OK!
+Now showing the ending.
+#### 1B30D0:183 @1B2F42 term=FC
+Impressive, making it this far.
+But can you beat me, Mikuni?
+#### 1B30D0:184 @1B2F42 term=FC
+Impressive, making it this far.
+But can you beat me, Mikuni?
+#### 1B30D0:185 @1B2F42 term=FC
+Impressive, making it this far.
+But can you beat me, Mikuni?
+#### 1B30D0:186 @1B2F42 term=FC
+Impressive, making it this far.
+But can you beat me, Mikuni?
+#### 1B30D0:187 @1B2F42 term=FC
+Impressive, making it this far.
+But can you beat me, Mikuni?
+#### 1B30D0:188 @1B2F42 term=FC
+Impressive, making it this far.
+But can you beat me, Mikuni?
+#### 1B30D0:189 @1B2F42 term=FC
+Impressive, making it this far.
+But can you beat me, Mikuni?
+#### 1B30D0:190 @1B2F42 term=FC
+Impressive, making it this far.
+But can you beat me, Mikuni?
+#### 1B30D0:191 @1B2F42 term=FC
+Impressive, making it this far.
+But can you beat me, Mikuni?
+#### 1B30D0:192 @1B2F42 term=FC
+Impressive, making it this far.
+But can you beat me, Mikuni?
+#### 1B30D0:193 @1B2F66 term=FC
+Ngh! To think that I would
+be defeated here...
+#### 1B30D0:194 @1B2F80 term=FC
+With skills like those, you
+think you can beat me, Mikuni?<wait>
+How naive!
+#### 1B30D0:195 @1B2FA2 term=FC
+I'm gonna smash you
+and Mimi's gonna win♡
+#### 1B30D0:196 @1B2FBE term=FC
+Nooo, so frustrating!
+I was soooo close!
+#### 1B30D0:197 @1B2FD8 term=FC
+Lucky! Mimi wins!
+You were pretty strong, too!
+#### 1B30D0:198 @1B2FF8 term=FC
+You can't beat me...
+I'll just have to show you.
+#### 1B30D0:199 @1B301D term=FC
+Impossible... This can't be!
+How could I be defeated!?
+#### 1B30D0:200 @1B303B term=FC
+Now you understand.
+You lack love.
+#### 1B30D0:201 @1B3053 term=FC
+Oh my, is a widdle baby
+like you allowed in here?
+#### 1B30D0:202 @1B3073 term=FC
+Dang it! I hate you!
+Go away! Ptoo, ptoo, ptoo!
+#### 1B30D0:203 @1B3097 term=FC
+Well, that's how it should be.<wait>
+So the great Gyu wins it all?
+Like, totally?
+#### 1B30D0:204 @1B30BD term=F8
+Success! <CMD 0A>
+Titles won: <CMD 07>
+#### 1B30D0:205 @1B30D0 term=FD
+ぃ_♪ずチ_♪ず
+_♪ずぱ‾♪ず0‾♪ずU‾♪ずこ‾♪ずむ‾♪ずむ‾♪ずむ‾♪ずむ‾♪ずむ‾♪ずむ‾♪ずむ‾♪ずや‾♪ずら‾♪ずッ‾♪ずヨ‾♪ず
+#### 1B30D0:206 @1B30D0 term=FD
+ぃ_♪ずチ_♪ず
+_♪ずぱ‾♪ず0‾♪ずU‾♪ずこ‾♪ずむ‾♪ずむ‾♪ずむ‾♪ずむ‾♪ずむ‾♪ずむ‾♪ずむ‾♪ずや‾♪ずら‾♪ずッ‾♪ずヨ‾♪ず
+#### 1B30D0:207 @1B30D0 term=FD
+ぃ_♪ずチ_♪ず
+_♪ずぱ‾♪ず0‾♪ずU‾♪ずこ‾♪ずむ‾♪ずむ‾♪ずむ‾♪ずむ‾♪ずむ‾♪ずむ‾♪ずむ‾♪ずや‾♪ずら‾♪ずッ‾♪ずヨ‾♪ず
+#### 1B30D0:208 @1B30D0 term=FD
+ぃ_♪ずチ_♪ず
+_♪ずぱ‾♪ず0‾♪ずU‾♪ずこ‾♪ずむ‾♪ずむ‾♪ずむ‾♪ずむ‾♪ずむ‾♪ずむ‾♪ずむ‾♪ずや‾♪ずら‾♪ずッ‾♪ずヨ‾♪ず
+#### 1B30D0:209 @1B30D0 term=FD
+ぃ_♪ずチ_♪ず
+_♪ずぱ‾♪ず0‾♪ずU‾♪ずこ‾♪ずむ‾♪ずむ‾♪ずむ‾♪ずむ‾♪ずむ‾♪ずむ‾♪ずむ‾♪ずや‾♪ずら‾♪ずッ‾♪ずヨ‾♪ず
+#### 1B30D0:210 @1B30D0 term=FD
+ぃ_♪ずチ_♪ず
+_♪ずぱ‾♪ず0‾♪ずU‾♪ずこ‾♪ずむ‾♪ずむ‾♪ずむ‾♪ずむ‾♪ずむ‾♪ずむ‾♪ずむ‾♪ずや‾♪ずら‾♪ずッ‾♪ずヨ‾♪ず
+#### 1B30D0:211 @1B30D0 term=FD
+ぃ_♪ずチ_♪ず
+_♪ずぱ‾♪ず0‾♪ずU‾♪ずこ‾♪ずむ‾♪ずむ‾♪ずむ‾♪ずむ‾♪ずむ‾♪ずむ‾♪ずむ‾♪ずや‾♪ずら‾♪ずッ‾♪ずヨ‾♪ず
+#### 1B30D0:212 @1B30D0 term=FD
+ぃ_♪ずチ_♪ず
+_♪ずぱ‾♪ず0‾♪ずU‾♪ずこ‾♪ずむ‾♪ずむ‾♪ずむ‾♪ずむ‾♪ずむ‾♪ずむ‾♪ずむ‾♪ずや‾♪ずら‾♪ずッ‾♪ずヨ‾♪ず
+#### 1B30D0:213 @1B30D0 term=FD
+ぃ_♪ずチ_♪ず
+_♪ずぱ‾♪ず0‾♪ずU‾♪ずこ‾♪ずむ‾♪ずむ‾♪ずむ‾♪ずむ‾♪ずむ‾♪ずむ‾♪ずむ‾♪ずや‾♪ずら‾♪ずッ‾♪ずヨ‾♪ず
+#### 1B30D0:214 @1B30D0 term=FD
+ぃ_♪ずチ_♪ず
+_♪ずぱ‾♪ず0‾♪ずU‾♪ずこ‾♪ずむ‾♪ずむ‾♪ずむ‾♪ずむ‾♪ずむ‾♪ずむ‾♪ずむ‾♪ずや‾♪ずら‾♪ずッ‾♪ずヨ‾♪ず
+#### 1B30D0:215 @1B30D0 term=FD
+ぃ_♪ずチ_♪ず
+_♪ずぱ‾♪ず0‾♪ずU‾♪ずこ‾♪ずむ‾♪ずむ‾♪ずむ‾♪ずむ‾♪ずむ‾♪ずむ‾♪ずむ‾♪ずや‾♪ずら‾♪ずッ‾♪ずヨ‾♪ず
+#### 1B30D0:216 @1B30D0 term=FD
+ぃ_♪ずチ_♪ず
+_♪ずぱ‾♪ず0‾♪ずU‾♪ずこ‾♪ずむ‾♪ずむ‾♪ずむ‾♪ずむ‾♪ずむ‾♪ずむ‾♪ずむ‾♪ずや‾♪ずら‾♪ずッ‾♪ずヨ‾♪ず
+#### 1B30D0:217 @1B30D0 term=FD
+ぃ_♪ずチ_♪ず
+_♪ずぱ‾♪ず0‾♪ずU‾♪ずこ‾♪ずむ‾♪ずむ‾♪ずむ‾♪ずむ‾♪ずむ‾♪ずむ‾♪ずむ‾♪ずや‾♪ずら‾♪ずッ‾♪ずヨ‾♪ず
+#### 1B30D0:218 @1B30D0 term=FD
+ぃ_♪ずチ_♪ず
+_♪ずぱ‾♪ず0‾♪ずU‾♪ずこ‾♪ずむ‾♪ずむ‾♪ずむ‾♪ずむ‾♪ずむ‾♪ずむ‾♪ずむ‾♪ずや‾♪ずら‾♪ずッ‾♪ずヨ‾♪ず
+#### 1B30D0:219 @1B30D0 term=FD
+ぃ_♪ずチ_♪ず
+_♪ずぱ‾♪ず0‾♪ずU‾♪ずこ‾♪ずむ‾♪ずむ‾♪ずむ‾♪ずむ‾♪ずむ‾♪ずむ‾♪ずむ‾♪ずや‾♪ずら‾♪ずッ‾♪ずヨ‾♪ず
+#### 1B30D0:220 @1B30D0 term=FD
+ぃ_♪ずチ_♪ず
+_♪ずぱ‾♪ず0‾♪ずU‾♪ずこ‾♪ずむ‾♪ずむ‾♪ずむ‾♪ずむ‾♪ずむ‾♪ずむ‾♪ずむ‾♪ずや‾♪ずら‾♪ずッ‾♪ずヨ‾♪ず
+#### 1B30D0:221 @1B30D0 term=FD
+ぃ_♪ずチ_♪ず
+_♪ずぱ‾♪ず0‾♪ずU‾♪ずこ‾♪ずむ‾♪ずむ‾♪ずむ‾♪ずむ‾♪ずむ‾♪ずむ‾♪ずむ‾♪ずや‾♪ずら‾♪ずッ‾♪ずヨ‾♪ず
+#### 1B30D0:222 @1B30D0 term=FD
+ぃ_♪ずチ_♪ず
+_♪ずぱ‾♪ず0‾♪ずU‾♪ずこ‾♪ずむ‾♪ずむ‾♪ずむ‾♪ずむ‾♪ずむ‾♪ずむ‾♪ずむ‾♪ずや‾♪ずら‾♪ずッ‾♪ずヨ‾♪ず
+#### 1B30D0:223 @1B30D0 term=FD
+ぃ_♪ずチ_♪ず
+_♪ずぱ‾♪ず0‾♪ずU‾♪ずこ‾♪ずむ‾♪ずむ‾♪ずむ‾♪ずむ‾♪ずむ‾♪ずむ‾♪ずむ‾♪ずや‾♪ずら‾♪ずッ‾♪ずヨ‾♪ず

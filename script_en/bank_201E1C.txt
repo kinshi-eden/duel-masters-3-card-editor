@@ -1,0 +1,630 @@
+#### 201E1C:000 @200B14 term=FC
+<CMD 0D 51 01><CMD 0E 63 07>
+#### 201E1C:001 @200B1D term=F8
+<CMD 0F 02 00>All right!
+I beat Mr. Jamira!<wait>
+<CMD 0F 03 00>N-not bad... Nyoro...<wait>
+Well, I'll let you off
+easy this time!<wait>
+See ya!
+#### 201E1C:002 @200B6B term=FC
+<CMD 0D 51 01><CMD 0E 61 0C>
+#### 201E1C:003 @200B74 term=FC
+<CMD 0F 02 00>Yes!<wait>
+<CMD 0F 03 00>Aww!
+I lost...<wait>
+<CMD 0F 01 00><CMD 0E 30 00>
+#### 201E1C:004 @200B98 term=FC
+<CMD 0E 64 07>
+#### 201E1C:005 @200B9D term=F8
+<CMD 0F 03 00>Looks like <CMD 0A>
+came out on top.<wait>
+The rest of you, work hard
+to catch up with <CMD 0A>!<wait>
+That's it for today!<wait>
+Everybody, get home safe!
+Training lasts till you're home!
+#### 201E1C:006 @200C04 term=FC
+<CMD 0D 51 01><CMD 0E 61 0D>
+#### 201E1C:007 @200C0D term=FC
+<CMD 0F 03 00>Hmm...
+Strong, just as I thought!<wait>
+<CMD 0F 01 00><CMD 0E 30 00>
+#### 201E1C:008 @200C27 term=FC
+<CMD 0E 64 07>
+#### 201E1C:009 @200C2C term=F8
+<CMD 0F 03 00>Looks like <CMD 0A>
+came out on top.<wait>
+The rest of you, work hard
+to catch up with <CMD 0A>!<wait>
+That's it for today!<wait>
+Everybody, get home safe!
+Training lasts till you're home!
+#### 201E1C:010 @200C93 term=FC
+<CMD 0D 51 01><CMD 0E 64 0E>
+#### 201E1C:011 @200C9C term=FC
+<CMD 0F 03 00>You really are strong...<wait>
+<CMD 0F 01 00><CMD 0E 30 00>
+#### 201E1C:012 @200CB6 term=FC
+<CMD 0E 64 07>
+#### 201E1C:013 @200CBB term=F8
+<CMD 0F 03 00>Looks like <CMD 0A>
+came out on top.<wait>
+The rest of you, work hard
+to catch up with <CMD 0A>!<wait>
+That's it for today!<wait>
+Everybody, get home safe!
+Training lasts till you're home!
+#### 201E1C:014 @200D22 term=FC
+<CMD 0D 51 01><CMD 0E 64 07>
+#### 201E1C:015 @200D2B term=F8
+<CMD 0F 02 00>Mr. Jamira, you're so strong!<wait>
+<CMD 0F 03 00>You've got a long way to go!<wait>
+At this rate, you'll never
+surpass me! Nyoro!<wait>
+Back to square one
+with your training!<wait>
+<CMD 0F 02 00>Yes, sir!
+#### 201E1C:016 @200D7E term=FC
+<CMD 0D 51 01><CMD 0E 61 0C>
+#### 201E1C:017 @200D87 term=FC
+<CMD 0F 02 00>Ngh!
+She's gotten stronger!<wait>
+<CMD 0F 03 00>How about that?
+Impressed?<wait>
+<CMD 0F 01 00><CMD 0E 30 00>
+#### 201E1C:018 @200DB1 term=FC
+<CMD 0E 64 07>
+#### 201E1C:019 @200DB6 term=F8
+<CMD 0F 03 00>Nana wins, huh?
+You've gotten better!<wait>
+But you, <CMD 0A>!
+You've been slacking lately!<wait>
+At this rate, you'll never
+surpass me! Nyoro!<wait>
+Back to square one
+with your training!<wait>
+<CMD 0F 02 00>Yes, sir!
+#### 201E1C:020 @200E22 term=FC
+<CMD 0D 51 01><CMD 0E 61 0D>
+#### 201E1C:021 @200E2B term=FC
+<CMD 0F 02 00>Ngh!
+He's gotten stronger!<wait>
+<CMD 0F 03 00>I somehow managed to win...<wait>
+<CMD 0F 01 00><CMD 0E 30 00>
+#### 201E1C:022 @200E57 term=FC
+<CMD 0E 64 07>
+#### 201E1C:023 @200E5C term=F8
+<CMD 0F 03 00>Pokunen wins, huh?
+You've gotten better!<wait>
+But you, <CMD 0A>!
+You've been slacking lately!<wait>
+At this rate, you'll never
+surpass me! Nyoro!<wait>
+Back to square one
+with your training!<wait>
+<CMD 0F 02 00>Yes, sir!
+#### 201E1C:024 @200ECA term=FC
+<CMD 0D 51 01><CMD 0E 61 0E>
+#### 201E1C:025 @200ED3 term=FC
+<CMD 0F 02 00>Ngh!
+I lost...?<wait>
+<CMD 0F 03 00>I... I won!<wait>
+<CMD 0F 01 00><CMD 0E 30 00>
+#### 201E1C:026 @200EFA term=FC
+<CMD 0E 64 07>
+#### 201E1C:027 @200EFF term=F8
+<CMD 0F 03 00>Megakichi wins, huh?
+You've gotten better!<wait>
+But you, <CMD 0A>!
+You've been slacking lately!<wait>
+At this rate, you'll never
+surpass me! Nyoro!<wait>
+Back to square one
+with your training!<wait>
+<CMD 0F 02 00>Yes, sir!
+#### 201E1C:028 @200F6D term=FC
+Let's duel!
+#### 201E1C:029 @200F77 term=FC
+Dang it!
+I lost!
+#### 201E1C:030 @200F88 term=FC
+All right!
+I win!
+#### 201E1C:031 @200F98 term=FC
+I won't hold back!
+#### 201E1C:032 @200FA7 term=FC
+Nice!
+Just what I'd expect from the best!
+#### 201E1C:033 @200FBE term=FC
+I win!
+#### 201E1C:034 @200FC9 term=FC
+There's no turning back now!
+#### 201E1C:035 @200FDA term=FC
+Damn it!
+Just my luck...
+#### 201E1C:036 @200FEA term=FC
+Hyaaah hah hah hah!
+Serves you right!
+#### 201E1C:037 @200FFD term=FC
+I'm going all out!
+#### 201E1C:038 @201008 term=FC
+N-not bad...
+#### 201E1C:039 @201012 term=FC
+Ufufu!
+I won!
+#### 201E1C:040 @201020 term=FC
+It's too late to say
+you're sorry now!
+#### 201E1C:041 @201039 term=FC
+N-no way...
+The great Gyu, beaten...
+#### 201E1C:042 @201053 term=FC
+Ahyahyahyahyahya!
+You're sooo weak!
+#### 201E1C:043 @20106B term=FC
+I'll show you the power
+of the great Jamira! Nyoro!
+#### 201E1C:044 @201084 term=FC
+Go a little easy on me, will ya!
+#### 201E1C:045 @201096 term=FC
+Woo-hoo!
+I win! Nyorororo!
+#### 201E1C:046 @2010A8 term=FC
+If I'm gonna duel, I'm gonna win!
+#### 201E1C:047 @2010BA term=FC
+Ngh!
+I couldn't win...
+#### 201E1C:048 @2010C9 term=FC
+All right!
+A win I can be proud of!
+#### 201E1C:049 @2010DC term=FC
+Okaaay!
+I'll do my best!
+#### 201E1C:050 @2010E8 term=FC
+Waaah!
+I couldn't win after all!
+#### 201E1C:051 @2010FC term=FC
+Yaaay!
+I won!
+#### 201E1C:052 @20110C term=FC
+Take me lightly
+and you'll get hurt!
+#### 201E1C:053 @20111D term=FC
+Not bad at all!
+#### 201E1C:054 @201126 term=FC
+Hey, no hard feelings.
+#### 201E1C:055 @201131 term=FC
+Think you can beat us?
+#### 201E1C:056 @20113F term=FC
+Sadly, we lost.
+#### 201E1C:057 @201151 term=FC
+YAY!
+We win!
+#### 201E1C:058 @201162 term=FC
+I'll win with the technique
+my big sister taught me!
+#### 201E1C:059 @201184 term=FC
+Waaah...
+I couldn't do it...
+#### 201E1C:060 @201192 term=FC
+Yeah!
+I win!
+#### 201E1C:061 @2011A1 term=FC
+If I'm going to duel,
+I'll do it seriously!
+#### 201E1C:062 @2011B0 term=FC
+Ngh!
+Such strength!
+#### 201E1C:063 @2011BF term=FC
+I win!
+I'm so very happy!
+#### 201E1C:064 @2011D3 term=FC
+I'll steal your dueling tricks,
+even just a few!
+#### 201E1C:065 @2011F2 term=FC
+Bwaaah!
+I didn't stand a chance!
+#### 201E1C:066 @20120A term=FC
+Yahoo!
+Lucky me!
+#### 201E1C:067 @201218 term=FC
+Let's have a serious match!
+#### 201E1C:068 @20122B term=FC
+A total defeat...!
+#### 201E1C:069 @201235 term=FC
+So I guess that means I win?
+#### 201E1C:070 @201246 term=FC
+Now then, show me
+thy power!
+#### 201E1C:071 @20125A term=FC
+Impressive!
+#### 201E1C:072 @201260 term=FC
+What's wrong?
+Is that all you've got?
+#### 201E1C:073 @201272 term=FC
+Now, show me
+your love!
+#### 201E1C:074 @201289 term=FC
+To defeat me
+so easily...
+#### 201E1C:075 @2012A4 term=FC
+Did you see?
+That is my love!
+#### 201E1C:076 @2012B8 term=FC
+Well now, let's tidy
+this up real quick.
+#### 201E1C:077 @2012D0 term=FC
+N-no way...
+Is this... a dream?
+#### 201E1C:078 @2012E3 term=FC
+Guess I'll celebrate for now.
+Yay, yay!... There.
+#### 201E1C:079 @2012FF term=FC
+Show me how much
+stronger you've become!
+#### 201E1C:080 @201315 term=FC
+Hmm...
+Impressive...
+#### 201E1C:081 @201322 term=FC
+I'll take the win this time.
+#### 201E1C:082 @201333 term=FC
+Go! Bolmeteus Steel Dragon!
+#### 201E1C:083 @201342 term=FC
+I'm counting on you, Bolmeteus!
+#### 201E1C:084 @201351 term=FC
+This ends now!
+#### 201E1C:085 @20135B term=FC
+Not yet!
+#### 201E1C:086 @201363 term=FC
+Here I go!
+#### 201E1C:087 @20136A term=FC
+I'm counting on you, Bolmeteus!
+#### 201E1C:088 @201379 term=FC
+Go! Bolmeteus Steel Dragon!
+#### 201E1C:089 @201388 term=FC
+I'm counting on you, Bolmeteus!
+#### 201E1C:090 @201397 term=FC
+Come forth, Laveil! Iron defense!
+#### 201E1C:091 @2013AD term=FC
+Laveil! Protect me!
+#### 201E1C:092 @2013C0 term=FC
+Go! Siri!
+#### 201E1C:093 @2013CB term=FC
+Now's the time to show
+Siri's power!
+#### 201E1C:094 @2013E1 term=FC
+Go! Siri!
+#### 201E1C:095 @2013EC term=FC
+Now's the time to show
+Siri's power!
+#### 201E1C:096 @201402 term=FC
+Alcadeias! Sword of light!
+#### 201E1C:097 @201413 term=FC
+I'm counting on you, Alcadeias!
+#### 201E1C:098 @201423 term=FC
+It's a Slayer party!
+#### 201E1C:099 @201431 term=FC
+Come! Frost Specter!
+#### 201E1C:100 @201442 term=FC
+Go, Gigazabal! Stomp 'em flat!
+#### 201E1C:101 @20145A term=FC
+Gigazabal! Take 'em out!
+#### 201E1C:102 @20146D term=FC
+Ora ora ora!
+#### 201E1C:103 @201476 term=FC
+This'll turn the tide!
+#### 201E1C:104 @201485 term=FC
+I'll smash everything!
+#### 201E1C:105 @201495 term=FC
+I'm counting on you, partner!
+#### 201E1C:106 @2014A0 term=FC
+This ends now!
+#### 201E1C:107 @2014AA term=FC
+I'm the one who'll win!
+#### 201E1C:108 @2014B6 term=FC
+Here I go! Charmilia!
+#### 201E1C:109 @2014C4 term=FC
+Charmilia! Lend me your power!
+#### 201E1C:110 @2014D7 term=FC
+Here I go! Charmilia!
+#### 201E1C:111 @2014E5 term=FC
+Charmilia! Lend me your power!
+#### 201E1C:112 @2014F8 term=FC
+Here I go! Charmilia!
+#### 201E1C:113 @201506 term=FC
+Charmilia! Lend me your power!
+#### 201E1C:114 @201519 term=FC
+Ahyahyahya! Take that!
+#### 201E1C:115 @201529 term=FC
+I'll make a dramatic comeback!
+#### 201E1C:116 @20153D term=FC
+Cards! Gimme more cards!
+#### 201E1C:117 @201553 term=FC
+This'll draw me my comeback card!
+#### 201E1C:118 @20156B term=FC
+Cards! Gimme more cards!
+#### 201E1C:119 @201581 term=FC
+This'll draw me my comeback card!
+#### 201E1C:120 @201599 term=FC
+Your attacks ain't getting through!
+#### 201E1C:121 @2015AD term=FC
+Ngh! Time for this one...!
+#### 201E1C:122 @2015BD term=FC
+This one's electrifying!
+#### 201E1C:123 @2015CB term=FC
+Go ahead, try it if you can!
+#### 201E1C:124 @2015DA term=FC
+This one's electrifying!
+#### 201E1C:125 @2015E8 term=FC
+I'm counting on you! Exorious!
+#### 201E1C:126 @2015F8 term=FC
+Nyorororororo! It's mine!
+#### 201E1C:127 @201609 term=FC
+This'll turn it around! Nyoro!
+#### 201E1C:128 @201616 term=FC
+Nyorororororo! It's mine!
+#### 201E1C:129 @201627 term=FC
+I'll show you a real comeback!
+#### 201E1C:130 @20163C term=FC
+Sorry, but I'll be
+taking a look at your deck!
+#### 201E1C:131 @201651 term=FC
+Sorry, but I'll be
+taking a look at your deck!
+#### 201E1C:132 @201666 term=FC
+Now, time for a pocket check!
+#### 201E1C:133 @201678 term=FC
+Now, time for a pocket check!
+#### 201E1C:134 @20168A term=FC
+Show me... everything!
+#### 201E1C:135 @201699 term=FC
+Show me... everything!
+#### 201E1C:136 @2016A8 term=FC
+Now, time for a pocket check!
+#### 201E1C:137 @2016BA term=FC
+Now, time for a pocket check!
+#### 201E1C:138 @2016CC term=FC
+I summon Dava Torey!
+#### 201E1C:139 @2016DE term=FC
+Wawawawa... Th-this should work!
+#### 201E1C:140 @2016F1 term=FC
+Now you can't use
+Shield Triggers.
+#### 201E1C:141 @201705 term=FC
+Th-th-th-this'll turn it around!
+#### 201E1C:142 @201717 term=FC
+And with this, I win!
+#### 201E1C:143 @201726 term=FC
+Please! Bailas Gale!
+#### 201E1C:144 @201738 term=FC
+Gooo! Exorious!
+#### 201E1C:145 @201748 term=FC
+Exorious! Please!
+#### 201E1C:146 @201758 term=FC
+Here goes! Crystal Jouster!
+#### 201E1C:147 @20176C term=FC
+I just can't afford to lose!
+#### 201E1C:148 @20177D term=FC
+Here goes! Crystal Jouster!
+#### 201E1C:149 @201791 term=FC
+I just can't afford to lose!
+#### 201E1C:150 @2017A2 term=FC
+Think you can stop this?
+#### 201E1C:151 @2017B0 term=FC
+Ngh! I've got no choice!
+#### 201E1C:152 @2017BC term=FC
+Nothing in my way now! Charge!
+#### 201E1C:153 @2017D4 term=FC
+Ngh! I've got no choice!
+#### 201E1C:154 @2017E0 term=FC
+I summon Bolmeteus!
+#### 201E1C:155 @2017EF term=FC
+Is it... still not too late?
+#### 201E1C:156 @2017FC term=FC
+Go! Kizar Basiku!
+#### 201E1C:157 @201811 term=FC
+Go! Kizar Basiku!
+#### 201E1C:158 @201826 term=FC
+Go! Kizar Basiku!
+#### 201E1C:159 @20183B term=FC
+Go! Kizar Basiku!
+#### 201E1C:160 @201850 term=FC
+Allow me to finish this!
+#### 201E1C:161 @201860 term=FC
+I'm betting it all on this card!
+#### 201E1C:162 @20186C term=FC
+Here I goooo! Ultra Mantis!
+#### 201E1C:163 @20187E term=FC
+I'm gonna make a big comeback!
+#### 201E1C:164 @20188E term=FC
+Here I goooo! Ultra Mantis!
+#### 201E1C:165 @2018A0 term=FC
+I'm gonna make a big comeback!
+#### 201E1C:166 @2018B0 term=FC
+Here I goooo! Ultra Mantis!
+#### 201E1C:167 @2018C2 term=FC
+I'm gonna make a big comeback!
+#### 201E1C:168 @2018D2 term=FC
+Here I goooo! Dual Fang!
+#### 201E1C:169 @2018E7 term=FC
+I'm gonna make a big comeback!
+#### 201E1C:170 @2018F7 term=FC
+Here I go, Clobber Totem!
+#### 201E1C:171 @20190A term=FC
+I can't lose here!
+#### 201E1C:172 @20191E term=FC
+I won't let you use
+any Shield Triggers!
+#### 201E1C:173 @201932 term=FC
+I can't lose here!
+#### 201E1C:174 @201946 term=FC
+I won't let you use
+any Shield Triggers!
+#### 201E1C:175 @20195A term=FC
+I can't lose here!
+#### 201E1C:176 @20196E term=FC
+I win!
+#### 201E1C:177 @201978 term=FC
+I won't give up!
+#### 201E1C:178 @201986 term=FC
+Time to evolve!
+#### 201E1C:179 @201993 term=FC
+Hang in there, Crystal Jouster!
+#### 201E1C:180 @2019A8 term=FC
+And with this, I win!
+#### 201E1C:181 @2019B6 term=FC
+For now... this one!
+#### 201E1C:182 @2019C2 term=FC
+This is my trump card!
+#### 201E1C:183 @2019D2 term=FC
+Not yet!
+#### 201E1C:184 @2019DA term=FC
+This is my trump card!
+#### 201E1C:185 @2019EA term=FC
+Not yet!
+#### 201E1C:186 @2019F2 term=FC
+I summon Lu Gila!
+#### 201E1C:187 @201A02 term=FC
+Block it! Lu Gila!
+#### 201E1C:188 @201A15 term=FC
+And that's the end!
+#### 201E1C:189 @201A21 term=FC
+Ngh! I'll block with this!
+#### 201E1C:190 @201A31 term=FC
+I summon Lu Gila!
+#### 201E1C:191 @201A41 term=FC
+I summon Lu Gila!
+#### 201E1C:192 @201A51 term=FC
+Now, for the finale!
+#### 201E1C:193 @201A5D term=FC
+I'll finish it with this!
+#### 201E1C:194 @201A6A term=FC
+This is a speed attack!
+#### 201E1C:195 @201A75 term=FC
+Ngh! I must not lose!
+#### 201E1C:196 @201A87 term=FC
+Speed and power!
+#### 201E1C:197 @201A96 term=FC
+I'm counting on you, Valkrowzer!
+#### 201E1C:198 @201AA7 term=FC
+How's this!
+#### 201E1C:199 @201AB0 term=FC
+I won't allow it! I won't!
+#### 201E1C:200 @201AC1 term=FC
+Come forth! Valdios!
+#### 201E1C:201 @201AD1 term=FC
+Ngh! I must not lose!
+#### 201E1C:202 @201AE3 term=FC
+Here I go! Craze Valkyrie!
+#### 201E1C:203 @201AF8 term=FC
+I won't lose!
+#### 201E1C:204 @201B04 term=FC
+This is my love!
+#### 201E1C:205 @201B11 term=FC
+Love never loses!
+#### 201E1C:206 @201B1C term=FC
+Here I go! Craze Valkyrie!
+#### 201E1C:207 @201B31 term=FC
+I won't lose!
+#### 201E1C:208 @201B3D term=FC
+This is my love!
+#### 201E1C:209 @201B4A term=FC
+Love never loses!
+#### 201E1C:210 @201B55 term=FC
+Hoi! Looks cool, eh?
+#### 201E1C:211 @201B62 term=FC
+How about this, then?
+#### 201E1C:212 @201B6C term=FC
+Hyohhyohhyoi!
+#### 201E1C:213 @201B77 term=FC
+I wonder if this'll stop you...
+#### 201E1C:214 @201B88 term=FC
+Hoi! How about this!
+#### 201E1C:215 @201B95 term=FC
+You're still too careless!
+#### 201E1C:216 @201BA4 term=FC
+Hyohhyohhyoi!
+#### 201E1C:217 @201BAF term=FC
+Maybe this'll do the trick?
+#### 201E1C:218 @201BBD term=FC
+This is the end!
+#### 201E1C:219 @201BC8 term=FC
+I will not lose!
+#### 201E1C:220 @201BD2 term=FC
+Come forth! Dark Hydra!
+#### 201E1C:221 @201BE1 term=FC
+I simply cannot lose!
+#### 201E1C:222 @201BF3 term=FC
+One step from victory.
+#### 201E1C:223 @201BFB term=FC
+Not yet! It's not over yet!
+#### 201E1C:224 @201C09 term=FC
+Now, checkmate.
+#### 201E1C:225 @201C15 term=FC
+How's this!
+#### 201E1C:226 @201C1E term=FC
+This finishes you, ota!
+#### 201E1C:227 @201C29 term=FC
+Otatatatatatatatatata!
+#### 201E1C:228 @201C38 term=FC
+Vreemah! Let's go, ota!
+#### 201E1C:229 @201C4D term=FC
+I won't lose so easily, ota!
+#### 201E1C:230 @201C5D term=FC
+Otatatatatatatatatatatatatata!
+#### 201E1C:231 @201C70 term=FC
+This'll stop him cold, ota!
+#### 201E1C:232 @201C83 term=FC
+I'll draw lots of cards, ota!
+#### 201E1C:233 @201C95 term=FC
+This'll draw me good cards, ota!
+#### 201E1C:234 @201CAA term=FC
+That about settles it.
+#### 201E1C:235 @201CB8 term=FC
+Did you really think you could win?
+#### 201E1C:236 @201CCD term=FC
+Your turn will never come again!
+#### 201E1C:237 @201CE0 term=FC
+Your turn will never come again!
+#### 201E1C:238 @201CF3 term=FC
+That about settles it.
+#### 201E1C:239 @201D01 term=FC
+That about settles it.
+#### 201E1C:240 @201D0F term=FC
+Ufufu, and that's the end.
+#### 201E1C:241 @201D1E term=FC
+You're the one who'll lose!
+#### 201E1C:242 @201D2C term=FC
+Sorry! I'm powering up!
+#### 201E1C:243 @201D42 term=FC
+How's this!
+#### 201E1C:244 @201D4B term=FC
+Senia! Go!
+#### 201E1C:245 @201D58 term=FC
+I'm counting on you, Senia!
+#### 201E1C:246 @201D64 term=FC
+Behold! Ultimo's power!
+#### 201E1C:247 @201D74 term=FC
+I'm counting on you, Ultimo!
+#### 201E1C:248 @201D81 term=FC
+And with this, I win!
+#### 201E1C:249 @201D8F term=FC
+I won't lose!
+#### 201E1C:250 @201D9B term=FC
+Hurry up and start already, ota!
+#### 201E1C:251 @201DAB term=FC
+To think I'd lose to someone
+like this...
+#### 201E1C:252 @201DBF term=FC
+Doofufufufu!
+Naturally, I win, ota!
+#### 201E1C:253 @201DD9 term=FC
+As you wish,
+I'll crush you.
+#### 201E1C:254 @201DEF term=FC
+Ngh!
+This can't be...
+#### 201E1C:255 @201DFD term=FC
+So the strongest duelist
+is weaker than I thought.

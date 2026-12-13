@@ -1,0 +1,17 @@
+palette 8 of the classroom (0x63FF40 + 8*32); index 0 is a real colour here (not transparent)
+ 0  #8860B0
+ 1  #303020
+ 2  #485038
+ 3  #606038
+ 4  #706838
+ 5  #887848
+ 6  #608868
+ 7  #909028
+ 8  #909050
+ 9  #989888
+10  #A8A060
+11  #B8B870
+12  #D0D080
+13  #D8D888
+14  #E8E890
+15  #F8F898

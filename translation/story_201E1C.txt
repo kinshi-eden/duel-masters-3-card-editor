@@ -1,0 +1,630 @@
+#### 201E1C:000
+<CMD 0D 51 01><CMD 0E 63 07>
+#### 201E1C:001
+<CMD 0F 02 00>All right!
+I beat Mr. Jamira!<wait>
+<CMD 0F 03 00>N-not bad... Nyoro...<wait>
+Well, I'll let you off
+easy this time!<wait>
+See ya!
+#### 201E1C:002
+<CMD 0D 51 01><CMD 0E 61 0C>
+#### 201E1C:003
+<CMD 0F 02 00>Yes!<wait>
+<CMD 0F 03 00>Aww!
+I lost...<wait>
+<CMD 0F 01 00><CMD 0E 30 00>
+#### 201E1C:004
+<CMD 0E 64 07>
+#### 201E1C:005
+<CMD 0F 03 00>Looks like <CMD 0A>
+came out on top.<wait>
+The rest of you, work hard
+to catch up with <CMD 0A>!<wait>
+That's it for today!<wait>
+Everybody, get home safe!
+Training lasts till you're home!
+#### 201E1C:006
+<CMD 0D 51 01><CMD 0E 61 0D>
+#### 201E1C:007
+<CMD 0F 03 00>Hmm...
+Strong, just as I thought!<wait>
+<CMD 0F 01 00><CMD 0E 30 00>
+#### 201E1C:008
+<CMD 0E 64 07>
+#### 201E1C:009
+<CMD 0F 03 00>Looks like <CMD 0A>
+came out on top.<wait>
+The rest of you, work hard
+to catch up with <CMD 0A>!<wait>
+That's it for today!<wait>
+Everybody, get home safe!
+Training lasts till you're home!
+#### 201E1C:010
+<CMD 0D 51 01><CMD 0E 64 0E>
+#### 201E1C:011
+<CMD 0F 03 00>You really are strong...<wait>
+<CMD 0F 01 00><CMD 0E 30 00>
+#### 201E1C:012
+<CMD 0E 64 07>
+#### 201E1C:013
+<CMD 0F 03 00>Looks like <CMD 0A>
+came out on top.<wait>
+The rest of you, work hard
+to catch up with <CMD 0A>!<wait>
+That's it for today!<wait>
+Everybody, get home safe!
+Training lasts till you're home!
+#### 201E1C:014
+<CMD 0D 51 01><CMD 0E 64 07>
+#### 201E1C:015
+<CMD 0F 02 00>Mr. Jamira, you're so strong!<wait>
+<CMD 0F 03 00>You've got a long way to go!<wait>
+At this rate, you'll never
+surpass me! Nyoro!<wait>
+Back to square one
+with your training!<wait>
+<CMD 0F 02 00>Yes, sir!
+#### 201E1C:016
+<CMD 0D 51 01><CMD 0E 61 0C>
+#### 201E1C:017
+<CMD 0F 02 00>Ngh!
+She's gotten stronger!<wait>
+<CMD 0F 03 00>How about that?
+Impressed?<wait>
+<CMD 0F 01 00><CMD 0E 30 00>
+#### 201E1C:018
+<CMD 0E 64 07>
+#### 201E1C:019
+<CMD 0F 03 00>Nana wins, huh?
+You've gotten better!<wait>
+But you, <CMD 0A>!
+You've been slacking lately!<wait>
+At this rate, you'll never
+surpass me! Nyoro!<wait>
+Back to square one
+with your training!<wait>
+<CMD 0F 02 00>Yes, sir!
+#### 201E1C:020
+<CMD 0D 51 01><CMD 0E 61 0D>
+#### 201E1C:021
+<CMD 0F 02 00>Ngh!
+He's gotten stronger!<wait>
+<CMD 0F 03 00>I somehow managed to win...<wait>
+<CMD 0F 01 00><CMD 0E 30 00>
+#### 201E1C:022
+<CMD 0E 64 07>
+#### 201E1C:023
+<CMD 0F 03 00>Pokunen wins, huh?
+You've gotten better!<wait>
+But you, <CMD 0A>!
+You've been slacking lately!<wait>
+At this rate, you'll never
+surpass me! Nyoro!<wait>
+Back to square one
+with your training!<wait>
+<CMD 0F 02 00>Yes, sir!
+#### 201E1C:024
+<CMD 0D 51 01><CMD 0E 61 0E>
+#### 201E1C:025
+<CMD 0F 02 00>Ngh!
+I lost...?<wait>
+<CMD 0F 03 00>I... I won!<wait>
+<CMD 0F 01 00><CMD 0E 30 00>
+#### 201E1C:026
+<CMD 0E 64 07>
+#### 201E1C:027
+<CMD 0F 03 00>Megakichi wins, huh?
+You've gotten better!<wait>
+But you, <CMD 0A>!
+You've been slacking lately!<wait>
+At this rate, you'll never
+surpass me! Nyoro!<wait>
+Back to square one
+with your training!<wait>
+<CMD 0F 02 00>Yes, sir!
+#### 201E1C:028
+Let's duel!
+#### 201E1C:029
+Dang it!
+I lost!
+#### 201E1C:030
+All right!
+I win!
+#### 201E1C:031
+I won't hold back!
+#### 201E1C:032
+Nice!
+Just what I'd expect from the best!
+#### 201E1C:033
+I win!
+#### 201E1C:034
+There's no turning back now!
+#### 201E1C:035
+Damn it!
+Just my luck...
+#### 201E1C:036
+Hyaaah hah hah hah!
+Serves you right!
+#### 201E1C:037
+I'm going all out!
+#### 201E1C:038
+N-not bad...
+#### 201E1C:039
+Ufufu!
+I won!
+#### 201E1C:040
+It's too late to say
+you're sorry now!
+#### 201E1C:041
+N-no way...
+The great Gyu, beaten...
+#### 201E1C:042
+Ahyahyahyahyahya!
+You're sooo weak!
+#### 201E1C:043
+I'll show you the power
+of the great Jamira! Nyoro!
+#### 201E1C:044
+Go a little easy on me, will ya!
+#### 201E1C:045
+Woo-hoo!
+I win! Nyorororo!
+#### 201E1C:046
+If I'm gonna duel, I'm gonna win!
+#### 201E1C:047
+Ngh!
+I couldn't win...
+#### 201E1C:048
+All right!
+A win I can be proud of!
+#### 201E1C:049
+Okaaay!
+I'll do my best!
+#### 201E1C:050
+Waaah!
+I couldn't win after all!
+#### 201E1C:051
+Yaaay!
+I won!
+#### 201E1C:052
+Take me lightly
+and you'll get hurt!
+#### 201E1C:053
+Not bad at all!
+#### 201E1C:054
+Hey, no hard feelings.
+#### 201E1C:055
+Think you can beat us?
+#### 201E1C:056
+Sadly, we lost.
+#### 201E1C:057
+YAY!
+We win!
+#### 201E1C:058
+I'll win with the technique
+my big sister taught me!
+#### 201E1C:059
+Waaah...
+I couldn't do it...
+#### 201E1C:060
+Yeah!
+I win!
+#### 201E1C:061
+If I'm going to duel,
+I'll do it seriously!
+#### 201E1C:062
+Ngh!
+Such strength!
+#### 201E1C:063
+I win!
+I'm so very happy!
+#### 201E1C:064
+I'll steal your dueling tricks,
+even just a few!
+#### 201E1C:065
+Bwaaah!
+I didn't stand a chance!
+#### 201E1C:066
+Yahoo!
+Lucky me!
+#### 201E1C:067
+Let's have a serious match!
+#### 201E1C:068
+A total defeat...!
+#### 201E1C:069
+So I guess that means I win?
+#### 201E1C:070
+Now then, show me
+thy power!
+#### 201E1C:071
+Impressive!
+#### 201E1C:072
+What's wrong?
+Is that all you've got?
+#### 201E1C:073
+Now, show me
+your love!
+#### 201E1C:074
+To defeat me
+so easily...
+#### 201E1C:075
+Did you see?
+That is my love!
+#### 201E1C:076
+Well now, let's tidy
+this up real quick.
+#### 201E1C:077
+N-no way...
+Is this... a dream?
+#### 201E1C:078
+Guess I'll celebrate for now.
+Yay, yay!... There.
+#### 201E1C:079
+Show me how much
+stronger you've become!
+#### 201E1C:080
+Hmm...
+Impressive...
+#### 201E1C:081
+I'll take the win this time.
+#### 201E1C:082
+Go! Bolmeteus Steel Dragon!
+#### 201E1C:083
+I'm counting on you, Bolmeteus!
+#### 201E1C:084
+This ends now!
+#### 201E1C:085
+Not yet!
+#### 201E1C:086
+Here I go!
+#### 201E1C:087
+I'm counting on you, Bolmeteus!
+#### 201E1C:088
+Go! Bolmeteus Steel Dragon!
+#### 201E1C:089
+I'm counting on you, Bolmeteus!
+#### 201E1C:090
+Come forth, Laveil! Iron defense!
+#### 201E1C:091
+Laveil! Protect me!
+#### 201E1C:092
+Go! Siri!
+#### 201E1C:093
+Now's the time to show
+Siri's power!
+#### 201E1C:094
+Go! Siri!
+#### 201E1C:095
+Now's the time to show
+Siri's power!
+#### 201E1C:096
+Alcadeias! Sword of light!
+#### 201E1C:097
+I'm counting on you, Alcadeias!
+#### 201E1C:098
+It's a Slayer party!
+#### 201E1C:099
+Come! Frost Specter!
+#### 201E1C:100
+Go, Gigazabal! Stomp 'em flat!
+#### 201E1C:101
+Gigazabal! Take 'em out!
+#### 201E1C:102
+Ora ora ora!
+#### 201E1C:103
+This'll turn the tide!
+#### 201E1C:104
+I'll smash everything!
+#### 201E1C:105
+I'm counting on you, partner!
+#### 201E1C:106
+This ends now!
+#### 201E1C:107
+I'm the one who'll win!
+#### 201E1C:108
+Here I go! Charmilia!
+#### 201E1C:109
+Charmilia! Lend me your power!
+#### 201E1C:110
+Here I go! Charmilia!
+#### 201E1C:111
+Charmilia! Lend me your power!
+#### 201E1C:112
+Here I go! Charmilia!
+#### 201E1C:113
+Charmilia! Lend me your power!
+#### 201E1C:114
+Ahyahyahya! Take that!
+#### 201E1C:115
+I'll make a dramatic comeback!
+#### 201E1C:116
+Cards! Gimme more cards!
+#### 201E1C:117
+This'll draw me my comeback card!
+#### 201E1C:118
+Cards! Gimme more cards!
+#### 201E1C:119
+This'll draw me my comeback card!
+#### 201E1C:120
+Your attacks ain't getting through!
+#### 201E1C:121
+Ngh! Time for this one...!
+#### 201E1C:122
+This one's electrifying!
+#### 201E1C:123
+Go ahead, try it if you can!
+#### 201E1C:124
+This one's electrifying!
+#### 201E1C:125
+I'm counting on you! Exorious!
+#### 201E1C:126
+Nyorororororo! It's mine!
+#### 201E1C:127
+This'll turn it around! Nyoro!
+#### 201E1C:128
+Nyorororororo! It's mine!
+#### 201E1C:129
+I'll show you a real comeback!
+#### 201E1C:130
+Sorry, but I'll be
+taking a look at your deck!
+#### 201E1C:131
+Sorry, but I'll be
+taking a look at your deck!
+#### 201E1C:132
+Now, time for a pocket check!
+#### 201E1C:133
+Now, time for a pocket check!
+#### 201E1C:134
+Show me... everything!
+#### 201E1C:135
+Show me... everything!
+#### 201E1C:136
+Now, time for a pocket check!
+#### 201E1C:137
+Now, time for a pocket check!
+#### 201E1C:138
+I summon Dava Torey!
+#### 201E1C:139
+Wawawawa... Th-this should work!
+#### 201E1C:140
+Now you can't use
+Shield Triggers.
+#### 201E1C:141
+Th-th-th-this'll turn it around!
+#### 201E1C:142
+And with this, I win!
+#### 201E1C:143
+Please! Bailas Gale!
+#### 201E1C:144
+Gooo! Exorious!
+#### 201E1C:145
+Exorious! Please!
+#### 201E1C:146
+Here goes! Crystal Jouster!
+#### 201E1C:147
+I just can't afford to lose!
+#### 201E1C:148
+Here goes! Crystal Jouster!
+#### 201E1C:149
+I just can't afford to lose!
+#### 201E1C:150
+Think you can stop this?
+#### 201E1C:151
+Ngh! I've got no choice!
+#### 201E1C:152
+Nothing in my way now! Charge!
+#### 201E1C:153
+Ngh! I've got no choice!
+#### 201E1C:154
+I summon Bolmeteus!
+#### 201E1C:155
+Is it... still not too late?
+#### 201E1C:156
+Go! Kizar Basiku!
+#### 201E1C:157
+Go! Kizar Basiku!
+#### 201E1C:158
+Go! Kizar Basiku!
+#### 201E1C:159
+Go! Kizar Basiku!
+#### 201E1C:160
+Allow me to finish this!
+#### 201E1C:161
+I'm betting it all on this card!
+#### 201E1C:162
+Here I goooo! Ultra Mantis!
+#### 201E1C:163
+I'm gonna make a big comeback!
+#### 201E1C:164
+Here I goooo! Ultra Mantis!
+#### 201E1C:165
+I'm gonna make a big comeback!
+#### 201E1C:166
+Here I goooo! Ultra Mantis!
+#### 201E1C:167
+I'm gonna make a big comeback!
+#### 201E1C:168
+Here I goooo! Dual Fang!
+#### 201E1C:169
+I'm gonna make a big comeback!
+#### 201E1C:170
+Here I go, Clobber Totem!
+#### 201E1C:171
+I can't lose here!
+#### 201E1C:172
+I won't let you use
+any Shield Triggers!
+#### 201E1C:173
+I can't lose here!
+#### 201E1C:174
+I won't let you use
+any Shield Triggers!
+#### 201E1C:175
+I can't lose here!
+#### 201E1C:176
+I win!
+#### 201E1C:177
+I won't give up!
+#### 201E1C:178
+Time to evolve!
+#### 201E1C:179
+Hang in there, Crystal Jouster!
+#### 201E1C:180
+And with this, I win!
+#### 201E1C:181
+For now... this one!
+#### 201E1C:182
+This is my trump card!
+#### 201E1C:183
+Not yet!
+#### 201E1C:184
+This is my trump card!
+#### 201E1C:185
+Not yet!
+#### 201E1C:186
+I summon Lu Gila!
+#### 201E1C:187
+Block it! Lu Gila!
+#### 201E1C:188
+And that's the end!
+#### 201E1C:189
+Ngh! I'll block with this!
+#### 201E1C:190
+I summon Lu Gila!
+#### 201E1C:191
+I summon Lu Gila!
+#### 201E1C:192
+Now, for the finale!
+#### 201E1C:193
+I'll finish it with this!
+#### 201E1C:194
+This is a speed attack!
+#### 201E1C:195
+Ngh! I must not lose!
+#### 201E1C:196
+Speed and power!
+#### 201E1C:197
+I'm counting on you, Valkrowzer!
+#### 201E1C:198
+How's this!
+#### 201E1C:199
+I won't allow it! I won't!
+#### 201E1C:200
+Come forth! Valdios!
+#### 201E1C:201
+Ngh! I must not lose!
+#### 201E1C:202
+Here I go! Craze Valkyrie!
+#### 201E1C:203
+I won't lose!
+#### 201E1C:204
+This is my love!
+#### 201E1C:205
+Love never loses!
+#### 201E1C:206
+Here I go! Craze Valkyrie!
+#### 201E1C:207
+I won't lose!
+#### 201E1C:208
+This is my love!
+#### 201E1C:209
+Love never loses!
+#### 201E1C:210
+Hoi! Looks cool, eh?
+#### 201E1C:211
+How about this, then?
+#### 201E1C:212
+Hyohhyohhyoi!
+#### 201E1C:213
+I wonder if this'll stop you...
+#### 201E1C:214
+Hoi! How about this!
+#### 201E1C:215
+You're still too careless!
+#### 201E1C:216
+Hyohhyohhyoi!
+#### 201E1C:217
+Maybe this'll do the trick?
+#### 201E1C:218
+This is the end!
+#### 201E1C:219
+I will not lose!
+#### 201E1C:220
+Come forth! Dark Hydra!
+#### 201E1C:221
+I simply cannot lose!
+#### 201E1C:222
+One step from victory.
+#### 201E1C:223
+Not yet! It's not over yet!
+#### 201E1C:224
+Now, checkmate.
+#### 201E1C:225
+How's this!
+#### 201E1C:226
+This finishes you, ota!
+#### 201E1C:227
+Otatatatatatatatatata!
+#### 201E1C:228
+Vreemah! Let's go, ota!
+#### 201E1C:229
+I won't lose so easily, ota!
+#### 201E1C:230
+Otatatatatatatatatatatatatata!
+#### 201E1C:231
+This'll stop him cold, ota!
+#### 201E1C:232
+I'll draw lots of cards, ota!
+#### 201E1C:233
+This'll draw me good cards, ota!
+#### 201E1C:234
+That about settles it.
+#### 201E1C:235
+Did you really think you could win?
+#### 201E1C:236
+Your turn will never come again!
+#### 201E1C:237
+Your turn will never come again!
+#### 201E1C:238
+That about settles it.
+#### 201E1C:239
+That about settles it.
+#### 201E1C:240
+Ufufu, and that's the end.
+#### 201E1C:241
+You're the one who'll lose!
+#### 201E1C:242
+Sorry! I'm powering up!
+#### 201E1C:243
+How's this!
+#### 201E1C:244
+Senia! Go!
+#### 201E1C:245
+I'm counting on you, Senia!
+#### 201E1C:246
+Behold! Ultimo's power!
+#### 201E1C:247
+I'm counting on you, Ultimo!
+#### 201E1C:248
+And with this, I win!
+#### 201E1C:249
+I won't lose!
+#### 201E1C:250
+Hurry up and start already, ota!
+#### 201E1C:251
+To think I'd lose to someone
+like this...
+#### 201E1C:252
+Doofufufufu!
+Naturally, I win, ota!
+#### 201E1C:253
+As you wish,
+I'll crush you.
+#### 201E1C:254
+Ngh!
+This can't be...
+#### 201E1C:255
+So the strongest duelist
+is weaker than I thought.

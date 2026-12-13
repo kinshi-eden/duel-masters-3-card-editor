@@ -1,0 +1,320 @@
+# The fifth ("ultimate") deck of each Free Duel rival. Read by tools/gen_ultdecks.py (see there for the format).
+# Rival numbers are the order of the rival grid. Each deck: 40 cards, at most 4 copies.
+# Dec 5: rebuilt from research: tournament and community deck lists for the sets in this game (DM-01 to DM-09
+# and the game's own cards), matched to each character's civilizations, signature cards and deck-name theme.
+# See tools/NOTES.md "Ultimate decks" for the sources and how the decks were measured.
+
+== 1 Shobu | Dragon Heart
+# fire / nature dragon ramp: Cocco Lupia, Galberius Dragon, Velyrika, Bolmeteus; his Bolshack Dragon.
+# After the dragon ramp lists of the GBA community (moonnote "Rendora", the "Dragon Soul" type).
+4 #480  Faerie Life
+4 #116  Bronze-Arm Tribe
+4 #446  Cocco Lupia
+2 #588  Totto Pipicchi
+4 #683  Galberius Dragon
+3 #434  Bolmeteus Steel D.
+3 #666  Velyrika Dragon
+2 #76  Bolshack Dragon
+2 #439  Bazagazeal Drgn
+2 #577  Bajula
+4 #105  Natural Snare
+3 #456  Phantom D. Flame
+3 #236  Mana Nexus
+
+== 2 Hakuoh | Whiteout
+# light / nature: mana boost, Larba Geer, then Angel Commands and Alcadeias, Lord of Spirits (his trump).
+# The finished form of his own deck "Angel Road".
+4 #22  La Ura Giga
+4 #126  Larba Geer
+4 #480  Faerie Life
+4 #116  Bronze-Arm Tribe
+3 #243  Aeris
+4 #2  Urth
+4 #481  Siri
+2 #1  Hanusa
+3 #242  Alcadeias
+4 #9  Holy Awe
+3 #105  Natural Snare
+1 #301  Syrius
+
+== 3 Kokujo | Grim Reaper
+# darkness / nature Ballom control: discard, removal, Demon Commands, Ballom, Master of Death (his trump).
+4 #480  Faerie Life
+4 #116  Bronze-Arm Tribe
+4 #67  Bloody Squito
+4 #154  Horrid Worm
+2 #150  Chaos Worm
+4 #569  Skeleton Vice
+4 #57  Terror Pit
+2 #152  Lost Soul
+2 #425  Zorvaz
+3 #49  Deathliger
+2 #665  Olgate
+2 #410  Daidalos
+3 #266  Ballom
+
+== 4 Mimi | Fairy Reef
+# water / nature Astral Reef deck, after the most common build of the top deck of 2003 ("Trigger Turbo":
+# Reef, Emeral, Cyber Brain, Crow Winger, Barkwhip, Mana Nexus), with her Giants in place of its two Holy Awe.
+4 #257  Astral Reef
+4 #405  Steam Star
+4 #203  Emeral
+4 #264  Marine Flower
+4 #40  Cyber Brain
+3 #408  Spiral Gate
+2 #105  Natural Snare
+4 #116  Bronze-Arm Tribe
+3 #360  Crow Winger
+3 #174  Barkwhip
+3 #236  Mana Nexus
+1 #529  Headlong Giant
+1 #467  Cantanker. Giant
+
+== 5 Gyujiro | Mastermind
+# mono-water Astral Reef, the 2003 national champion list (Open class) card for card: Reef, Emeral, Streaming
+# Shaper, Crystal Paladin and Lancer, with Terror Pit and Holy Awe as shield triggers only.
+4 #46  Aqua Guard
+4 #264  Marine Flower
+3 #405  Steam Star
+4 #203  Emeral
+4 #257  Astral Reef
+4 #42  Aqua Hulcus
+3 #197  Streaming Shaper
+4 #133  Crystal Paladin
+3 #34  Crystal Memory
+2 #138  Crystal Lancer
+3 #57  Terror Pit
+2 #9  Holy Awe
+
+== 6 Jamira | King Cobra
+# darkness / fire rush with discard, the finished form of his decks 3 and 4; Snake Attack as the finisher.
+4 #94  Braid Claw
+4 #515  Propeller Mutant
+3 #431  Lone Tear
+4 #571  Gachack
+4 #452  Magnus
+4 #346  Rikabu
+3 #441  Rikabu's Screwdr.
+4 #569  Skeleton Vice
+3 #156  Critical Blade
+3 #448  Comet Missile
+2 #216  Snake Attack
+2 #429  Grinning Axe
+
+== 7 Toru | Last Slash
+# light / darkness Nariel lock: Nariel stops every creature with 3000 power or more, his own small attackers and
+# discard go on. (Deck destruction, which players rate strongest in this game, is not used: the computer does
+# not cast Slash Charger and rarely Hell Slash.)
+4 #431  Lone Tear
+4 #515  Propeller Mutant
+4 #154  Horrid Worm
+4 #571  Gachack
+3 #19  Miele
+4 #545  Nariel
+4 #67  Bloody Squito
+3 #610  Jil Warka
+4 #569  Skeleton Vice
+3 #57  Terror Pit
+3 #9  Holy Awe
+
+== 8 Rekuta | Rekuta Max
+# nature / fire Earth Dragons around his favourite Terradragon Gamiratar, with Bailas Gale.
+4 #480  Faerie Life
+4 #116  Bronze-Arm Tribe
+4 #595  Dracodance Totem
+4 #591  Gamiratar
+3 #597  Regarion
+3 #589  Bailas Gale
+4 #586  Melgars
+3 #105  Natural Snare
+3 #236  Mana Nexus
+3 #456  Phantom D. Flame
+2 #434  Bolmeteus Steel D.
+3 #465  Charmilia
+
+== 9 George | Aqua Dandy
+# water / darkness Liquid People: Crystal Paladin, Lancer and Jouster, Cyber Brain, discard and removal.
+4 #46  Aqua Guard
+3 #45  Aqua Vehicle
+4 #42  Aqua Hulcus
+3 #263  Aqua Jolter
+4 #133  Crystal Paladin
+4 #138  Crystal Lancer
+2 #386  Crystal Jouster
+4 #318  Aqua Surfer
+3 #40  Cyber Brain
+4 #57  Terror Pit
+4 #569  Skeleton Vice
+1 #26  King Depthcon
+
+== 10 Bucketman | Indra
+# darkness / fire dragons after the "removal dragon" deck that won a 2004 spring tournament: discard and burn,
+# Cocco Lupia, then Bolmeteus and Velyrika; Yu's Abzo Dolba.
+4 #67  Bloody Squito
+4 #569  Skeleton Vice
+4 #57  Terror Pit
+4 #456  Phantom D. Flame
+4 #446  Cocco Lupia
+3 #452  Magnus
+4 #434  Bolmeteus Steel D.
+3 #666  Velyrika Dragon
+2 #439  Bazagazeal Drgn
+2 #577  Bajula
+2 #565  Abzo Dolba
+2 #584  Volcano Charger
+2 #578  Jagalzor
+
+== 11 Nana | Fly Agaric
+# nature / water Beast Folk: Barkwhip, Dual Fang, Vreemah, with her mushroom.
+# After the Beast Folk lists of the 2004-2005 English championships.
+4 #116  Bronze-Arm Tribe
+4 #600  Swine Snout
+4 #300  Torcon
+4 #118  Burning Mane
+4 #174  Barkwhip
+3 #169  Dual Fang
+2 #650  Vreemah
+3 #111  Poison. Mushroom
+4 #42  Aqua Hulcus
+4 #318  Aqua Surfer
+2 #532  Curse Totem
+2 #105  Natural Snare
+
+== 12 Pokunen | Rajgir
+# darkness / nature rush topped by his Mystery Totems.
+4 #600  Swine Snout
+4 #300  Torcon
+4 #118  Burning Mane
+4 #174  Barkwhip
+4 #116  Bronze-Arm Tribe
+4 #515  Propeller Mutant
+4 #571  Gachack
+4 #569  Skeleton Vice
+3 #156  Critical Blade
+2 #57  Terror Pit
+2 #532  Curse Totem
+1 #464  Forbidding Totem
+
+== 13 Megakichi | Martinus
+# light / water Alcadeias control: blockers, Cyber Brain and Aquan, bounce, Aeris into Alcadeias.
+4 #22  La Ura Giga
+3 #379  Kanesill
+4 #42  Aqua Hulcus
+3 #40  Cyber Brain
+4 #259  Aquan
+4 #243  Aeris
+3 #2  Urth
+4 #242  Alcadeias
+4 #9  Holy Awe
+4 #318  Aqua Surfer
+2 #141  Corile
+1 #1  Hanusa
+
+== 14 Yuki | Lightning
+# mono-light Guardians: Larba Geer, Glena Vuele, Petrova, and Diamond Cutter to finish.
+4 #22  La Ura Giga
+4 #676  Pearl Carras
+4 #551  Sol Galla
+4 #610  Jil Warka
+4 #126  Larba Geer
+3 #602  Glena Vuele
+3 #601  Petrova
+2 #123  Phal Eega
+2 #544  Thrumiss
+4 #128  Diamond Cutter
+4 #9  Holy Awe
+2 #121  Ladia Bale
+
+== 15 Mikuni | Red Cliff
+# mono-fire speed attack: Ganzo, Magnus, Rikabu, Valborg on his Humans.
+4 #94  Braid Claw
+4 #682  Ganzo
+4 #455  Choya
+4 #166  Gett
+4 #528  Kooc Pollon
+4 #441  Rikabu's Screwdr.
+4 #452  Magnus
+4 #346  Rikabu
+4 #661  Valborg
+1 #157  Valdios
+3 #448  Comet Missile
+
+== 16 Aizen | Crusader
+# light / fire rush with Initiates: Craze Valkyrie and Kizar Basiku.
+# After the white-red rush that was runner-up of the 2004 national tournament.
+4 #94  Braid Claw
+4 #528  Kooc Pollon
+4 #452  Magnus
+4 #346  Rikabu
+3 #441  Rikabu's Screwdr.
+4 #19  Miele
+3 #611  Kalute
+3 #381  Ballas
+4 #361  Craze Valkyrie
+2 #483  Kizar Basiku
+4 #9  Holy Awe
+1 #448  Comet Missile
+
+== 17 Root | Empedocles
+# Survivors in fire, nature and water (his deck in the anime; a top deck of 2003-2004).
+4 #348  Blazosaur Q
+4 #359  Smash Horn Q
+3 #355  Balloonshroom Q
+3 #443  Rumblesaur Q
+2 #338  Bladerush Skyt. Q
+3 #463  Factory Shell Q
+3 #437  Q-tronic Gargant.
+3 #319  Hydroturtle Q
+4 #116  Bronze-Arm Tribe
+4 #480  Faerie Life
+4 #105  Natural Snare
+3 #236  Mana Nexus
+
+== 18 Sign | Fourier
+# mono-darkness Ghosts with the game's own promo cards (Aioria, Twilight Terror, Hakanage, Dark Hydra).
+2 #626  Azaghast
+4 #277  Shadow Moon
+4 #690  Aioria
+4 #413  Frost Specter
+3 #635  Bat Doctor
+4 #680  Twilight Terror
+3 #67  Bloody Squito
+4 #691  Hakanage
+4 #431  Lone Tear
+4 #155  Marrow Ooze
+2 #671  Dark Hydra
+2 #426  Grim Soul
+
+== 19 Ota Q | (TーT)
+# darkness / fire Armorloids: Grash and Rothus destroy mana; his Fists of Forever and Relentless Blitz.
+4 #640  Grash
+3 #80  Rothus
+3 #647  Kooza
+4 #451  Machai
+4 #94  Braid Claw
+2 #522  Naglu
+2 #671  Dark Hydra
+3 #57  Terror Pit
+4 #569  Skeleton Vice
+3 #441  Rikabu's Screwdr.
+3 #448  Comet Missile
+2 #644  Fists of Forever
+2 #648  Relentless Blitz
+1 #161  Dogarn
+
+== 20 P-chan | Parfait
+# water / darkness "Aquan Black" with his Death Puppets, after the winner of a 2004 spring tournament.
+4 #259  Aquan
+3 #40  Cyber Brain
+4 #154  Horrid Worm
+2 #150  Chaos Worm
+4 #571  Gachack
+3 #634  Trixo
+2 #430  Junkatz
+3 #277  Shadow Moon
+4 #67  Bloody Squito
+3 #515  Propeller Mutant
+3 #57  Terror Pit
+4 #569  Skeleton Vice
+1 #72  Ghost Touch
+

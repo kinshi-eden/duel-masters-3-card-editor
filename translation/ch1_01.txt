@@ -1,0 +1,202 @@
+#### 1EFF7C:001
+<CMD 0F 02 00>My name is <CMD 0A>!<wait>
+Top of my class, and a star
+athlete in every sport!<wait>
+My best sport is definitely
+socc<wait>
+<CMD 0F 01 00><CMD 0E 61 0E>
+#### 1EFF7C:002
+<CMD 0F 06 01>KA-BLAM!!<CMD 0D 20 00>
+#### 1EFF7C:004
+<CMD 0F 02 00>Ow... that really hurt!<wait>
+<CMD 0F 03 00>Ouch, ouch, ouch...
+S-sorry, <CMD 0A>!<wait>
+<CMD 0F 02 00>Megakichi, you clumsy oaf!
+Watch where you're going...<wait>
+<CMD 0D 10 00>
+#### 1EFF7C:005
+<CMD 0F 02 00>What's with that guy?
+Why's he in such a hurry...<wait>
+A card game, huh...
+Sounds kind of fun, actually.<wait>
+Come to think of it, he said
+he was going to Koron-Koron.<wait>
+Maybe I'll go take a look.<wait>
+<CMD 0F 01 00><CMD 0D 30 00>
+#### 1EFF7C:006
+Alright, here we go!
+Full throttle again today!<wait>
+Listen up! A duel is all about...
+Shields go KABOOM, and then...<wait>
+<CMD 0E 64 0E>
+#### 1EFF7C:007
+<CMD 0F 03 00>Wow, Shobu's talks are
+always so educational...<wait>
+<CMD 0D 51 01>
+#### 1EFF7C:008
+<CMD 0F 02 00>Yo.<wait>
+<CMD 0F 03 00>Huh? <CMD 0A>,
+you came!?<wait>
+Don't tell me you're into
+Duel Masters now?<wait>
+<CMD 0F 02 00>Hm? Yeah, kinda.
+Anyway, who's that guy?<wait>
+<CMD 0F 01 00><CMD 0D 20 00><CMD 0E 30 00>
+#### 1EFF7C:009
+That's Shobu Kirifuda!
+The best duelist in Japan!<wait>
+<CMD 0D 51 01><CMD 0E 64 0E>
+#### 1EFF7C:010
+<CMD 0F 03 00>If you're going to duel too,
+<CMD 0A>,<wait>
+you'd better listen closely
+to Shobu's explanation.
+#### 1EFF7C:012
+<CMD 0F 03 00>So? Did you get the gist
+of the rules?<wait>
+If there's anything you don't get,
+you can look them up at the Temple.<wait>
+Then again, it might've been
+a bit hard for a beginner...<wait>
+<CMD 0F 02 00>Nah, I've pretty much got it.<wait>
+<CMD 0E 10 00>
+#### 1EFF7C:014
+<CMD 0F 03 00>That fast!?<wait>
+<CMD 0F 02 00>But even if I know the rules,
+I don't have any cards...<wait>
+<CMD 0E 30 00>
+#### 1EFF7C:016
+<CMD 0F 03 00>Hi there, welcome!
+Oh, you're new here, aren't you?<wait>
+To celebrate your first duel,
+I'll give you a deck.<wait>
+Pick one of these
+five decks.
+#### 1EFF7C:018
+<CMD 0F 03 00>When that deck stops cutting it,
+use the cards you collect<wait>
+to tune it up!<wait>
+You can trade DP for booster packs
+right here in my shop.<wait>
+<CMD 0F 01 00><CMD 0E 30 00>
+#### 1EFF7C:020
+<CMD 0F 03 00>Lucky you, <CMD 0A>!<wait>
+Well, I'd better get going.
+See you!<wait>
+<CMD 0F 01 00><CMD 0D 20 00><CMD 0E 30 00>
+#### 1EFF7C:022
+<CMD 0F 03 00>Hey, I hear you just
+started dueling.<wait>
+Want to have a practice
+duel with me?<wait>
+<CMD 0F 02 00>You look kinda weak...<wait>
+I'd rather fight someone
+who looks tougher...<wait>
+<CMD 0F 03 00>Ngh... Then if you beat me,<wait>
+I'll give you some of my cards.
+How about it?<wait>
+<CMD 0F 02 00>Fine, let's do it.
+#### 1EFF7C:024
+<CMD 0F 03 00>Waaaaah!<wait>
+I lost to someone who
+just started playing!<wait>
+I thought I could at least
+beat a beginner...<wait>
+<CMD 0F 02 00>See? You ARE weak.<wait>
+<CMD 0F 03 00>Ngh, nghhh...
+You sure learn fast.<wait>
+As promised,
+here are your cards.<wait>
+W-well, see you around...
+Waaaaaah!<wait>
+<CMD 0F 01 00><CMD 0E 30 00>
+#### 1EFF7C:026
+<CMD 0F 06 03><CMD 0A> got cards from
+Fighting Spirit Set 1!<wait>
+<CMD 0F 05 02>
+#### 1EFF7C:028
+<CMD 0F 02 00>D-dang it!
+I thought I could win...<wait>
+<CMD 0F 03 00>Heh heh! You're still
+just a beginner after all.<wait>
+Don't let it get you down.<wait>
+I'll play with you again
+whenever I'm free.<wait>
+Bye-bye!
+Ahahahahaha!<wait>
+<CMD 0F 01 00><CMD 0E 30 00>
+#### 1EFF7C:029
+<CMD 0F 02 00>Darn it...<wait>
+<CMD 0F 01 00><CMD 0D 20 00>
+#### 1EFF7C:031
+<CMD 0F 03 00>Gishashasha!
+It's the super-strong Rekuta!<wait>
+Oh, if it isn't <CMD 0A>,
+who lost to me.<wait>
+Gotten any stronger yet?<wait>
+<CMD 0F 02 00>Tch! Don't get cocky
+over one lucky win!<wait>
+I'll show you I'm not
+the same as last time!<wait>
+<CMD 0F 03 00>Then the great Rekuta
+will teach you another lesson.<wait>
+Come at me, if you dare.
+#### 1EFF7C:033
+<CMD 0F 02 00>Yes!
+How do you like that!<wait>
+<CMD 0F 03 00>Waaaaah!
+I thought I'd win again...<wait>
+<CMD 0F 02 00>Last time I just wasn't
+used to dueling yet.<wait>
+Once you get the hang of it,
+it's no big deal!<wait>
+<CMD 0F 03 00>Ngh, nghhh...
+You sure learn fast.<wait>
+As promised,
+here are your cards.<wait>
+W-well, see you around...
+Waaaaaah!<wait>
+<CMD 0F 01 00><CMD 0E 30 00>
+#### 1EFF7C:035
+<CMD 0F 06 03><CMD 0A> got cards from
+Fighting Spirit Set 1!<wait>
+<CMD 0F 05 02>
+#### 1EFF7C:037
+<CMD 0F 03 00>Gishashasha!
+Rekuta is the strongest!<wait>
+<CMD 0F 02 00>Dang it!
+Don't get cocky<wait>
+over one win!
+Next time I'll beat you, just watch!<wait>
+<CMD 0F 03 00>Challenge me as often as you like.<wait>
+I'll play with you again
+whenever I'm free.<wait>
+Bye-bye!
+Ahahahahahahaha!<wait>
+<CMD 0F 01 00><CMD 0D 20 00><CMD 0E 30 00>
+#### 1EFF7C:039
+<CMD 0F 03 00>Oh, looks like you beat Rekuta.
+Not bad at all!<wait>
+<CMD 0F 02 00>Ah! You're Shobu Kirifuda!
+Duel me!<wait>
+<CMD 0F 03 00>Alright! Bring it... is what
+I'd love to say, but...<wait>
+I'm in a hurry right now.
+Sorry!<wait>
+Instead, and I know it's not
+much, take this!<wait>
+<CMD 0F 05 01>
+#### 1EFF7C:040
+<CMD 0F 02 00>Hey! Wait up!<wait>
+<CMD 0E 64 0E>
+#### 1EFF7C:041
+<CMD 0F 03 00>Huh?
+Wasn't that just Shobu Kirifuda?<wait>
+<CMD 0A>,
+were you talking to Shobu!?<wait>
+Lucky, lucky!<wait>
+Someday I want to be the best
+in Japan, just like Shobu!<wait>
+<CMD 0F 02 00>So that guy's the best
+duelist in Japan...<wait>
+<CMD 0F 01 00><CMD 0D 20 00><CMD 0E 30 00>

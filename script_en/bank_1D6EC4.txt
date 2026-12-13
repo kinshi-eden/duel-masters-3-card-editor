@@ -1,0 +1,512 @@
+#### 1D6EC4:000 @1D6470 term=FC
+Venom Charger
+#### 1D6EC4:001 @1D6480 term=FC
+Dream Pirate<nl2>Shadow of Theft
+#### 1D6EC4:002 @1D6496 term=FC
+Gezary<nl2>Undercover Doll
+#### 1D6EC4:003 @1D64A6 term=FC
+Propeller Mutant
+#### 1D6EC4:004 @1D64AD term=FC
+Vacuum Gel
+#### 1D6EC4:005 @1D64B9 term=FC
+Sky Crusher<nl2>the Agitator
+#### 1D6EC4:006 @1D64CD term=FC
+Armored Transport Galiacruse
+#### 1D6EC4:007 @1D64DD term=FC
+Valkrowzer<nl2>Ultra Rock Beast
+#### 1D6EC4:008 @1D64F1 term=FC
+Kipo's Contraption
+#### 1D6EC4:009 @1D64FC term=FC
+Apocalypse Vise
+#### 1D6EC4:010 @1D6505 term=FC
+Otherworldly Warrior Naglu
+#### 1D6EC4:011 @1D6512 term=FC
+Cratersaur
+#### 1D6EC4:012 @1D651D term=FC
+Energy Charger
+#### 1D6EC4:013 @1D652B term=FC
+Gazarias Dragon
+#### 1D6EC4:014 @1D6539 term=FC
+Astronaut Skyterror
+#### 1D6EC4:015 @1D6548 term=FC
+Wild Racer Chief Garan
+#### 1D6EC4:016 @1D6556 term=FC
+Kooc Pollon
+#### 1D6EC4:017 @1D655F term=FC
+Headlong Giant
+#### 1D6EC4:018 @1D6578 term=FC
+Spinning Totem
+#### 1D6EC4:019 @1D658C term=FC
+World Tree<nl2>Root of Life
+#### 1D6EC4:020 @1D659E term=FC
+Curse Totem
+#### 1D6EC4:021 @1D65B1 term=FC
+Tangle Fist<nl2>the Weaver
+#### 1D6EC4:022 @1D65C3 term=FC
+Brood Shell
+#### 1D6EC4:023 @1D65CF term=FC
+Fruit of Eternity
+#### 1D6EC4:024 @1D65DB term=FC
+Mulch Charger
+#### 1D6EC4:025 @1D65E9 term=FC
+Stinger Horn<nl2>the Delver
+#### 1D6EC4:026 @1D65FB term=FC
+Popple<nl2>Flowerpetal Dancer
+#### 1D6EC4:027 @1D660B term=FC
+Launch Locust
+#### 1D6EC4:028 @1D6619 term=FC
+Freezing Icehammer
+#### 1D6EC4:029 @1D6622 term=FC
+Nastasha<nl2>Channeler of Suns
+#### 1D6EC4:030 @1D662E term=FC
+Kuukai<nl2>Finder of Karma
+#### 1D6EC4:031 @1D663A term=FC
+Sasha<nl2>Channeler of Suns
+#### 1D6EC4:032 @1D6644 term=FC
+Thrumiss<nl2>Zephyr Guardian
+#### 1D6EC4:033 @1D6658 term=FC
+Nariel<nl2>the Oracle
+#### 1D6EC4:034 @1D6664 term=FC
+Solar Grass
+#### 1D6EC4:035 @1D6675 term=FC
+Laser Whip
+#### 1D6EC4:036 @1D6681 term=FC
+Dracobarrier
+#### 1D6EC4:037 @1D668C term=FC
+Misha<nl2>Channeler of Suns
+#### 1D6EC4:038 @1D6696 term=FC
+Migalo<nl2>Vizier of Spycraft
+#### 1D6EC4:039 @1D66A4 term=FC
+Sol Galla<nl2>Halo Guardian
+#### 1D6EC4:040 @1D66B7 term=FC
+Lunar Charger
+#### 1D6EC4:041 @1D66C4 term=FC
+Emperor Quazla
+#### 1D6EC4:042 @1D66CF term=FC
+Aqua Ranger
+#### 1D6EC4:043 @1D66DA term=FC
+Aqua Grappler
+#### 1D6EC4:044 @1D66E7 term=FC
+Vikorakys
+#### 1D6EC4:045 @1D66EE term=FC
+Marine Scramble
+#### 1D6EC4:046 @1D66FA term=FC
+Lalicious
+#### 1D6EC4:047 @1D6700 term=FC
+Prowling Elephish
+#### 1D6EC4:048 @1D670F term=FC
+Wave Lance
+#### 1D6EC4:049 @1D6719 term=FC
+Illusion Fish
+#### 1D6EC4:050 @1D6728 term=FC
+Candy Cluster
+#### 1D6EC4:051 @1D6735 term=FC
+Grape Globbo
+#### 1D6EC4:052 @1D6742 term=FC
+Eureka Charger
+#### 1D6EC4:053 @1D6750 term=FC
+Super Necrodragon Abzo Dolba
+#### 1D6EC4:054 @1D6763 term=FC
+Megaria<nl2>Empress of Dread
+#### 1D6EC4:055 @1D6771 term=FC
+Necrodragon Galbazeek
+#### 1D6EC4:056 @1D6781 term=FC
+Scream Slicer<nl2>Shadow of Fear
+#### 1D6EC4:057 @1D6794 term=FC
+Skeleton Vice
+#### 1D6EC4:058 @1D679F term=FC
+Motorcycle Mutant
+#### 1D6EC4:059 @1D67A6 term=FC
+Gachack<nl2>Mechanical Doll
+#### 1D6EC4:060 @1D67B5 term=FC
+Dimension Splitter
+#### 1D6EC4:061 @1D67C5 term=FC
+Gigaclaws
+#### 1D6EC4:062 @1D67CD term=FC
+Necrodragon Giland
+#### 1D6EC4:063 @1D67DA term=FC
+Tyrant Worm
+#### 1D6EC4:064 @1D67EB term=FC
+Corpse Charger
+#### 1D6EC4:065 @1D67F9 term=FC
+Überdragon Bajula
+#### 1D6EC4:066 @1D6805 term=FC
+Magmadragon Jagalzor
+#### 1D6EC4:067 @1D6815 term=FC
+Kyrstron<nl2>Lair Delver
+#### 1D6EC4:068 @1D6827 term=FC
+Slaphappy Soldier Galback
+#### 1D6EC4:069 @1D6835 term=FC
+Furious Onslaught
+#### 1D6EC4:070 @1D6843 term=FC
+Bruiser Dragon
+#### 1D6EC4:071 @1D6852 term=FC
+Rocketdive Skyterror
+#### 1D6EC4:072 @1D6863 term=FC
+Volcano Charger
+#### 1D6EC4:073 @1D6872 term=FC
+Torpedo Skyterror
+#### 1D6EC4:074 @1D6882 term=FC
+Magmadragon Melgars
+#### 1D6EC4:075 @1D688F term=FC
+Missile Soldier Ultimo
+#### 1D6EC4:076 @1D689C term=FC
+Totto Pipicchi
+#### 1D6EC4:077 @1D68A7 term=FC
+Super Terradragon Bailas Gale
+#### 1D6EC4:078 @1D68B9 term=FC
+Kachua<nl2>Keeper of the Icegate
+#### 1D6EC4:079 @1D68C7 term=FC
+Terradragon Gamiratar
+#### 1D6EC4:080 @1D68D5 term=FC
+Carbonite Scarab
+#### 1D6EC4:081 @1D68E3 term=FC
+Root Charger
+#### 1D6EC4:082 @1D68EF term=FC
+Coliseum Shell
+#### 1D6EC4:083 @1D68F9 term=FC
+Dracodance Totem
+#### 1D6EC4:084 @1D6911 term=FC
+Muscle Charger
+#### 1D6EC4:085 @1D691E term=FC
+Terradragon Regarion
+#### 1D6EC4:086 @1D692E term=FC
+Senia<nl2>Orchard Avenger
+#### 1D6EC4:087 @1D6937 term=FC
+Bakkra Horn<nl2>the Silent
+#### 1D6EC4:088 @1D6949 term=FC
+Quixotic Hero Swine Snout
+#### 1D6EC4:089 @1D695C term=FC
+Petrova<nl2>Channeler of Suns
+#### 1D6EC4:090 @1D6969 term=FC
+Glena Vuele<nl2>the Hypnotic
+#### 1D6EC4:091 @1D697D term=FC
+Mihail<nl2>Celestial Elemental
+#### 1D6EC4:092 @1D698C term=FC
+Micute<nl2>the Oracle
+#### 1D6EC4:093 @1D6999 term=FC
+Nexus Charger
+#### 1D6EC4:094 @1D69A6 term=FC
+Tra Rion<nl2>Penumbra Guardian
+#### 1D6EC4:095 @1D69BB term=FC
+Betrale<nl2>the Explorer
+#### 1D6EC4:096 @1D69C9 term=FC
+Unified Resistance
+#### 1D6EC4:097 @1D69D4 term=FC
+Cyclolink<nl2>Spectral Knight
+#### 1D6EC4:098 @1D69E4 term=FC
+Jil Warka<nl2>Time Guardian
+#### 1D6EC4:099 @1D69F8 term=FC
+Kalute<nl2>Vizier of Eternity
+#### 1D6EC4:100 @1D6A08 term=FC
+Cosmic Wing
+#### 1D6EC4:101 @1D6A15 term=FC
+Aqua Master
+#### 1D6EC4:102 @1D6A1E term=FC
+Marching Motherboard
+#### 1D6EC4:103 @1D6A2C term=FC
+Emperor Maroll
+#### 1D6EC4:104 @1D6A37 term=FC
+Zeppelin Crawler
+#### 1D6EC4:105 @1D6A42 term=FC
+Abduction Charger
+#### 1D6EC4:106 @1D6A51 term=FC
+Tekorax
+#### 1D6EC4:107 @1D6A58 term=FC
+Hokira
+#### 1D6EC4:108 @1D6A5D term=FC
+Submarine Project
+#### 1D6EC4:109 @1D6A6D term=FC
+Tentacle Cluster
+#### 1D6EC4:110 @1D6A79 term=FC
+Scout Cluster
+#### 1D6EC4:111 @1D6A84 term=FC
+Kelp Candle
+#### 1D6EC4:112 @1D6A91 term=FC
+Impossible Tunnel
+#### 1D6EC4:113 @1D6A9C term=FC
+Stallob<nl2>the Lifequasher
+#### 1D6EC4:114 @1D6AAC term=FC
+Azaghast<nl2>Tyrant of Shadows
+#### 1D6EC4:115 @1D6ABB term=FC
+Gabzagul<nl2>Warlord of Pain
+#### 1D6EC4:116 @1D6ACB term=FC
+Ice Vapor<nl2>Shadow of Anguish
+#### 1D6EC4:117 @1D6ADB term=FC
+Slash Charger
+#### 1D6EC4:118 @1D6AE7 term=FC
+Necrodragon Izorist Vhal
+#### 1D6EC4:119 @1D6AF9 term=FC
+Venom Worm
+#### 1D6EC4:120 @1D6B09 term=FC
+Grinning Hunger
+#### 1D6EC4:121 @1D6B12 term=FC
+Acid Reflux<nl2>the Fleshboiler
+#### 1D6EC4:122 @1D6B25 term=FC
+Trixo<nl2>Wicked Doll
+#### 1D6EC4:123 @1D6B31 term=FC
+Bat Doctor<nl2>Shadow of Undeath
+#### 1D6EC4:124 @1D6B47 term=FC
+Zombie Carnival
+#### 1D6EC4:125 @1D6B54 term=FC
+Magmadragon Ogrist Vhal
+#### 1D6EC4:126 @1D6B66 term=FC
+Balesk Baj<nl2>the Timeburner
+#### 1D6EC4:127 @1D6B76 term=FC
+Shock Trooper Mykee
+#### 1D6EC4:128 @1D6B84 term=FC
+Simian Warrior Grash
+#### 1D6EC4:129 @1D6B90 term=FC
+Blizzard of Spears
+#### 1D6EC4:130 @1D6B9D term=FC
+Snaptongue Lizard
+#### 1D6EC4:131 @1D6BA9 term=FC
+Gigio's Hammer
+#### 1D6EC4:132 @1D6BB5 term=FC
+Fists of Forever
+#### 1D6EC4:133 @1D6BBC term=FC
+Quakesaur
+#### 1D6EC4:134 @1D6BC6 term=FC
+Steam Rumbler Kain
+#### 1D6EC4:135 @1D6BD1 term=FC
+Aerodactyl Kooza
+#### 1D6EC4:136 @1D6BDD term=FC
+Relentless Blitz
+#### 1D6EC4:137 @1D6BE6 term=FC
+Stratosphere Giant
+#### 1D6EC4:138 @1D6C01 term=FC
+Vreemah<nl2>Freaky Mojo Totem
+#### 1D6EC4:139 @1D6C18 term=FC
+Storm Wrangler<nl2>the Furious
+#### 1D6EC4:140 @1D6C31 term=FC
+Terradragon Anrist Vhal
+#### 1D6EC4:141 @1D6C42 term=FC
+Mana Bonanza
+#### 1D6EC4:142 @1D6C50 term=FC
+Silvermoon Trailblazer
+#### 1D6EC4:143 @1D6C68 term=FC
+Whispering Totem
+#### 1D6EC4:144 @1D6C7C term=FC
+Vine Charger
+#### 1D6EC4:145 @1D6C88 term=FC
+Solid Horn
+#### 1D6EC4:146 @1D6C98 term=FC
+Whip Scorpion
+#### 1D6EC4:147 @1D6CA6 term=FC
+Cavern Raider
+#### 1D6EC4:148 @1D6CB6 term=FC
+Dance of the Sproutlings
+#### 1D6EC4:149 @1D6CC0 term=FC
+Divine Machine Armor Valborg
+#### 1D6EC4:150 @1D6CD3 term=FC
+Überdragon Zaschack
+#### 1D6EC4:151 @1D6CDF term=FC
+Giliam<nl2>the Tormentor
+#### 1D6EC4:152 @1D6CE9 term=FC
+Amnis<nl2>Holy Elemental
+#### 1D6EC4:153 @1D6CF8 term=FC
+Olgate<nl2>Nightmare Samurai
+#### 1D6EC4:154 @1D6D09 term=FC
+Velyrika Dragon
+#### 1D6EC4:155 @1D6D17 term=FC
+Ultimate Dragon
+#### 1D6EC4:156 @1D6D26 term=FC
+Saberfili<nl2>the Paladin
+#### 1D6EC4:157 @1D6D37 term=FC
+Überdragon Baham
+#### 1D6EC4:158 @1D6D41 term=FC
+Dyno Mantis<nl2>the Mightspinner
+#### 1D6EC4:159 @1D6D54 term=FC
+Dark Hydra<nl2>Evil Planet Lord
+#### 1D6EC4:160 @1D6D65 term=FC
+Mirror Force Dragon
+#### 1D6EC4:161 @1D6D73 term=FC
+Astral Warper
+#### 1D6EC4:162 @1D6D80 term=FC
+Magmadragon Balga Geyser
+#### 1D6EC4:163 @1D6D92 term=FC
+Elena<nl2>Channeler of Suns
+#### 1D6EC4:164 @1D6D9C term=FC
+Pearl Carras<nl2>Barrier Guardian
+#### 1D6EC4:165 @1D6DB2 term=FC
+Kazamira<nl2>Vizier of Silence
+#### 1D6EC4:166 @1D6DC2 term=FC
+Aqua Hunter
+#### 1D6EC4:167 @1D6DCB term=FC
+Emperor Aloera
+#### 1D6EC4:168 @1D6DD7 term=FC
+Twilight Terror<nl2>Shadow of Purgatory
+#### 1D6EC4:169 @1D6DEA term=FC
+Millstone Man
+#### 1D6EC4:170 @1D6DF1 term=FC
+Ganzo<nl2>Flame Fisherman
+#### 1D6EC4:171 @1D6DFF term=FC
+Galberius Dragon
+#### 1D6EC4:172 @1D6E0E term=FC
+Verdant Hammer
+#### 1D6EC4:173 @1D6E25 term=FC
+Parthia<nl2>Dancing Faerie
+#### 1D6EC4:174 @1D6E35 term=FC
+Natalia<nl2>Channeler of Suns
+#### 1D6EC4:175 @1D6E40 term=FC
+Nolka Solka<nl2>Vizier of Regeneration
+#### 1D6EC4:176 @1D6E52 term=FC
+Hurricane Fish
+#### 1D6EC4:177 @1D6E5E term=FC
+Cannabis
+#### 1D6EC4:178 @1D6E65 term=FC
+Aioria<nl2>Dark Princess
+#### 1D6EC4:179 @1D6E70 term=FC
+Hakanage<nl2>Shadow of Transience
+#### 1D6EC4:180 @1D6E7E term=FC
+Calamity Dragon
+#### 1D6EC4:181 @1D6E8B term=FC
+Gett's Sling
+#### 1D6EC4:182 @1D6E96 term=FC
+Entropy Giant
+#### 1D6EC4:183 @1D6EB2 term=FC
+Flipull<nl2>Full Bloom Faerie
+#### 1D6EC4:184 @1D6EC2 term=FC
+　　たえ‾ずみえ‾ずをえ‾ずヲえ‾ずュえ‾ずケえ‾ずヘえ‾ずンえ‾ず{K164}‾ず
+#### 1D6EC4:185 @1D6EC2 term=FC
+　　たえ‾ずみえ‾ずをえ‾ずヲえ‾ずュえ‾ずケえ‾ずヘえ‾ずンえ‾ず{K164}‾ず
+#### 1D6EC4:186 @1D6EC2 term=FC
+　　たえ‾ずみえ‾ずをえ‾ずヲえ‾ずュえ‾ずケえ‾ずヘえ‾ずンえ‾ず{K164}‾ず
+#### 1D6EC4:187 @1D6EC2 term=FC
+　　たえ‾ずみえ‾ずをえ‾ずヲえ‾ずュえ‾ずケえ‾ずヘえ‾ずンえ‾ず{K164}‾ず
+#### 1D6EC4:188 @1D6EC2 term=FC
+　　たえ‾ずみえ‾ずをえ‾ずヲえ‾ずュえ‾ずケえ‾ずヘえ‾ずンえ‾ず{K164}‾ず
+#### 1D6EC4:189 @1D6EC2 term=FC
+　　たえ‾ずみえ‾ずをえ‾ずヲえ‾ずュえ‾ずケえ‾ずヘえ‾ずンえ‾ず{K164}‾ず
+#### 1D6EC4:190 @1D6EC2 term=FC
+　　たえ‾ずみえ‾ずをえ‾ずヲえ‾ずュえ‾ずケえ‾ずヘえ‾ずンえ‾ず{K164}‾ず
+#### 1D6EC4:191 @1D6EC2 term=FC
+　　たえ‾ずみえ‾ずをえ‾ずヲえ‾ずュえ‾ずケえ‾ずヘえ‾ずンえ‾ず{K164}‾ず
+#### 1D6EC4:192 @1D6EC2 term=FC
+　　たえ‾ずみえ‾ずをえ‾ずヲえ‾ずュえ‾ずケえ‾ずヘえ‾ずンえ‾ず{K164}‾ず
+#### 1D6EC4:193 @1D6EC2 term=FC
+　　たえ‾ずみえ‾ずをえ‾ずヲえ‾ずュえ‾ずケえ‾ずヘえ‾ずンえ‾ず{K164}‾ず
+#### 1D6EC4:194 @1D6EC2 term=FC
+　　たえ‾ずみえ‾ずをえ‾ずヲえ‾ずュえ‾ずケえ‾ずヘえ‾ずンえ‾ず{K164}‾ず
+#### 1D6EC4:195 @1D6EC2 term=FC
+　　たえ‾ずみえ‾ずをえ‾ずヲえ‾ずュえ‾ずケえ‾ずヘえ‾ずンえ‾ず{K164}‾ず
+#### 1D6EC4:196 @1D6EC2 term=FC
+　　たえ‾ずみえ‾ずをえ‾ずヲえ‾ずュえ‾ずケえ‾ずヘえ‾ずンえ‾ず{K164}‾ず
+#### 1D6EC4:197 @1D6EC2 term=FC
+　　たえ‾ずみえ‾ずをえ‾ずヲえ‾ずュえ‾ずケえ‾ずヘえ‾ずンえ‾ず{K164}‾ず
+#### 1D6EC4:198 @1D6EC2 term=FC
+　　たえ‾ずみえ‾ずをえ‾ずヲえ‾ずュえ‾ずケえ‾ずヘえ‾ずンえ‾ず{K164}‾ず
+#### 1D6EC4:199 @1D6EC2 term=FC
+　　たえ‾ずみえ‾ずをえ‾ずヲえ‾ずュえ‾ずケえ‾ずヘえ‾ずンえ‾ず{K164}‾ず
+#### 1D6EC4:200 @1D6EC2 term=FC
+　　たえ‾ずみえ‾ずをえ‾ずヲえ‾ずュえ‾ずケえ‾ずヘえ‾ずンえ‾ず{K164}‾ず
+#### 1D6EC4:201 @1D6EC2 term=FC
+　　たえ‾ずみえ‾ずをえ‾ずヲえ‾ずュえ‾ずケえ‾ずヘえ‾ずンえ‾ず{K164}‾ず
+#### 1D6EC4:202 @1D6EC2 term=FC
+　　たえ‾ずみえ‾ずをえ‾ずヲえ‾ずュえ‾ずケえ‾ずヘえ‾ずンえ‾ず{K164}‾ず
+#### 1D6EC4:203 @1D6EC2 term=FC
+　　たえ‾ずみえ‾ずをえ‾ずヲえ‾ずュえ‾ずケえ‾ずヘえ‾ずンえ‾ず{K164}‾ず
+#### 1D6EC4:204 @1D6EC2 term=FC
+　　たえ‾ずみえ‾ずをえ‾ずヲえ‾ずュえ‾ずケえ‾ずヘえ‾ずンえ‾ず{K164}‾ず
+#### 1D6EC4:205 @1D6EC2 term=FC
+　　たえ‾ずみえ‾ずをえ‾ずヲえ‾ずュえ‾ずケえ‾ずヘえ‾ずンえ‾ず{K164}‾ず
+#### 1D6EC4:206 @1D6EC2 term=FC
+　　たえ‾ずみえ‾ずをえ‾ずヲえ‾ずュえ‾ずケえ‾ずヘえ‾ずンえ‾ず{K164}‾ず
+#### 1D6EC4:207 @1D6EC2 term=FC
+　　たえ‾ずみえ‾ずをえ‾ずヲえ‾ずュえ‾ずケえ‾ずヘえ‾ずンえ‾ず{K164}‾ず
+#### 1D6EC4:208 @1D6EC2 term=FC
+　　たえ‾ずみえ‾ずをえ‾ずヲえ‾ずュえ‾ずケえ‾ずヘえ‾ずンえ‾ず{K164}‾ず
+#### 1D6EC4:209 @1D6EC2 term=FC
+　　たえ‾ずみえ‾ずをえ‾ずヲえ‾ずュえ‾ずケえ‾ずヘえ‾ずンえ‾ず{K164}‾ず
+#### 1D6EC4:210 @1D6EC2 term=FC
+　　たえ‾ずみえ‾ずをえ‾ずヲえ‾ずュえ‾ずケえ‾ずヘえ‾ずンえ‾ず{K164}‾ず
+#### 1D6EC4:211 @1D6EC2 term=FC
+　　たえ‾ずみえ‾ずをえ‾ずヲえ‾ずュえ‾ずケえ‾ずヘえ‾ずンえ‾ず{K164}‾ず
+#### 1D6EC4:212 @1D6EC2 term=FC
+　　たえ‾ずみえ‾ずをえ‾ずヲえ‾ずュえ‾ずケえ‾ずヘえ‾ずンえ‾ず{K164}‾ず
+#### 1D6EC4:213 @1D6EC2 term=FC
+　　たえ‾ずみえ‾ずをえ‾ずヲえ‾ずュえ‾ずケえ‾ずヘえ‾ずンえ‾ず{K164}‾ず
+#### 1D6EC4:214 @1D6EC2 term=FC
+　　たえ‾ずみえ‾ずをえ‾ずヲえ‾ずュえ‾ずケえ‾ずヘえ‾ずンえ‾ず{K164}‾ず
+#### 1D6EC4:215 @1D6EC2 term=FC
+　　たえ‾ずみえ‾ずをえ‾ずヲえ‾ずュえ‾ずケえ‾ずヘえ‾ずンえ‾ず{K164}‾ず
+#### 1D6EC4:216 @1D6EC2 term=FC
+　　たえ‾ずみえ‾ずをえ‾ずヲえ‾ずュえ‾ずケえ‾ずヘえ‾ずンえ‾ず{K164}‾ず
+#### 1D6EC4:217 @1D6EC2 term=FC
+　　たえ‾ずみえ‾ずをえ‾ずヲえ‾ずュえ‾ずケえ‾ずヘえ‾ずンえ‾ず{K164}‾ず
+#### 1D6EC4:218 @1D6EC2 term=FC
+　　たえ‾ずみえ‾ずをえ‾ずヲえ‾ずュえ‾ずケえ‾ずヘえ‾ずンえ‾ず{K164}‾ず
+#### 1D6EC4:219 @1D6EC2 term=FC
+　　たえ‾ずみえ‾ずをえ‾ずヲえ‾ずュえ‾ずケえ‾ずヘえ‾ずンえ‾ず{K164}‾ず
+#### 1D6EC4:220 @1D6EC2 term=FC
+　　たえ‾ずみえ‾ずをえ‾ずヲえ‾ずュえ‾ずケえ‾ずヘえ‾ずンえ‾ず{K164}‾ず
+#### 1D6EC4:221 @1D6EC2 term=FC
+　　たえ‾ずみえ‾ずをえ‾ずヲえ‾ずュえ‾ずケえ‾ずヘえ‾ずンえ‾ず{K164}‾ず
+#### 1D6EC4:222 @1D6EC2 term=FC
+　　たえ‾ずみえ‾ずをえ‾ずヲえ‾ずュえ‾ずケえ‾ずヘえ‾ずンえ‾ず{K164}‾ず
+#### 1D6EC4:223 @1D6EC2 term=FC
+　　たえ‾ずみえ‾ずをえ‾ずヲえ‾ずュえ‾ずケえ‾ずヘえ‾ずンえ‾ず{K164}‾ず
+#### 1D6EC4:224 @1D6EC2 term=FC
+　　たえ‾ずみえ‾ずをえ‾ずヲえ‾ずュえ‾ずケえ‾ずヘえ‾ずンえ‾ず{K164}‾ず
+#### 1D6EC4:225 @1D6EC2 term=FC
+　　たえ‾ずみえ‾ずをえ‾ずヲえ‾ずュえ‾ずケえ‾ずヘえ‾ずンえ‾ず{K164}‾ず
+#### 1D6EC4:226 @1D6EC2 term=FC
+　　たえ‾ずみえ‾ずをえ‾ずヲえ‾ずュえ‾ずケえ‾ずヘえ‾ずンえ‾ず{K164}‾ず
+#### 1D6EC4:227 @1D6EC2 term=FC
+　　たえ‾ずみえ‾ずをえ‾ずヲえ‾ずュえ‾ずケえ‾ずヘえ‾ずンえ‾ず{K164}‾ず
+#### 1D6EC4:228 @1D6EC2 term=FC
+　　たえ‾ずみえ‾ずをえ‾ずヲえ‾ずュえ‾ずケえ‾ずヘえ‾ずンえ‾ず{K164}‾ず
+#### 1D6EC4:229 @1D6EC2 term=FC
+　　たえ‾ずみえ‾ずをえ‾ずヲえ‾ずュえ‾ずケえ‾ずヘえ‾ずンえ‾ず{K164}‾ず
+#### 1D6EC4:230 @1D6EC2 term=FC
+　　たえ‾ずみえ‾ずをえ‾ずヲえ‾ずュえ‾ずケえ‾ずヘえ‾ずンえ‾ず{K164}‾ず
+#### 1D6EC4:231 @1D6EC2 term=FC
+　　たえ‾ずみえ‾ずをえ‾ずヲえ‾ずュえ‾ずケえ‾ずヘえ‾ずンえ‾ず{K164}‾ず
+#### 1D6EC4:232 @1D6EC2 term=FC
+　　たえ‾ずみえ‾ずをえ‾ずヲえ‾ずュえ‾ずケえ‾ずヘえ‾ずンえ‾ず{K164}‾ず
+#### 1D6EC4:233 @1D6EC2 term=FC
+　　たえ‾ずみえ‾ずをえ‾ずヲえ‾ずュえ‾ずケえ‾ずヘえ‾ずンえ‾ず{K164}‾ず
+#### 1D6EC4:234 @1D6EC2 term=FC
+　　たえ‾ずみえ‾ずをえ‾ずヲえ‾ずュえ‾ずケえ‾ずヘえ‾ずンえ‾ず{K164}‾ず
+#### 1D6EC4:235 @1D6EC2 term=FC
+　　たえ‾ずみえ‾ずをえ‾ずヲえ‾ずュえ‾ずケえ‾ずヘえ‾ずンえ‾ず{K164}‾ず
+#### 1D6EC4:236 @1D6EC2 term=FC
+　　たえ‾ずみえ‾ずをえ‾ずヲえ‾ずュえ‾ずケえ‾ずヘえ‾ずンえ‾ず{K164}‾ず
+#### 1D6EC4:237 @1D6EC2 term=FC
+　　たえ‾ずみえ‾ずをえ‾ずヲえ‾ずュえ‾ずケえ‾ずヘえ‾ずンえ‾ず{K164}‾ず
+#### 1D6EC4:238 @1D6EC2 term=FC
+　　たえ‾ずみえ‾ずをえ‾ずヲえ‾ずュえ‾ずケえ‾ずヘえ‾ずンえ‾ず{K164}‾ず
+#### 1D6EC4:239 @1D6EC2 term=FC
+　　たえ‾ずみえ‾ずをえ‾ずヲえ‾ずュえ‾ずケえ‾ずヘえ‾ずンえ‾ず{K164}‾ず
+#### 1D6EC4:240 @1D6EC2 term=FC
+　　たえ‾ずみえ‾ずをえ‾ずヲえ‾ずュえ‾ずケえ‾ずヘえ‾ずンえ‾ず{K164}‾ず
+#### 1D6EC4:241 @1D6EC2 term=FC
+　　たえ‾ずみえ‾ずをえ‾ずヲえ‾ずュえ‾ずケえ‾ずヘえ‾ずンえ‾ず{K164}‾ず
+#### 1D6EC4:242 @1D6EC2 term=FC
+　　たえ‾ずみえ‾ずをえ‾ずヲえ‾ずュえ‾ずケえ‾ずヘえ‾ずンえ‾ず{K164}‾ず
+#### 1D6EC4:243 @1D6EC2 term=FC
+　　たえ‾ずみえ‾ずをえ‾ずヲえ‾ずュえ‾ずケえ‾ずヘえ‾ずンえ‾ず{K164}‾ず
+#### 1D6EC4:244 @1D6EC2 term=FC
+　　たえ‾ずみえ‾ずをえ‾ずヲえ‾ずュえ‾ずケえ‾ずヘえ‾ずンえ‾ず{K164}‾ず
+#### 1D6EC4:245 @1D6EC2 term=FC
+　　たえ‾ずみえ‾ずをえ‾ずヲえ‾ずュえ‾ずケえ‾ずヘえ‾ずンえ‾ず{K164}‾ず
+#### 1D6EC4:246 @1D6EC2 term=FC
+　　たえ‾ずみえ‾ずをえ‾ずヲえ‾ずュえ‾ずケえ‾ずヘえ‾ずンえ‾ず{K164}‾ず
+#### 1D6EC4:247 @1D6EC2 term=FC
+　　たえ‾ずみえ‾ずをえ‾ずヲえ‾ずュえ‾ずケえ‾ずヘえ‾ずンえ‾ず{K164}‾ず
+#### 1D6EC4:248 @1D6EC2 term=FC
+　　たえ‾ずみえ‾ずをえ‾ずヲえ‾ずュえ‾ずケえ‾ずヘえ‾ずンえ‾ず{K164}‾ず
+#### 1D6EC4:249 @1D6EC2 term=FC
+　　たえ‾ずみえ‾ずをえ‾ずヲえ‾ずュえ‾ずケえ‾ずヘえ‾ずンえ‾ず{K164}‾ず
+#### 1D6EC4:250 @1D6EC2 term=FC
+　　たえ‾ずみえ‾ずをえ‾ずヲえ‾ずュえ‾ずケえ‾ずヘえ‾ずンえ‾ず{K164}‾ず
+#### 1D6EC4:251 @1D6EC2 term=FC
+　　たえ‾ずみえ‾ずをえ‾ずヲえ‾ずュえ‾ずケえ‾ずヘえ‾ずンえ‾ず{K164}‾ず
+#### 1D6EC4:252 @1D6EC2 term=FC
+　　たえ‾ずみえ‾ずをえ‾ずヲえ‾ずュえ‾ずケえ‾ずヘえ‾ずンえ‾ず{K164}‾ず
+#### 1D6EC4:253 @1D6EC2 term=FC
+　　たえ‾ずみえ‾ずをえ‾ずヲえ‾ずュえ‾ずケえ‾ずヘえ‾ずンえ‾ず{K164}‾ず
+#### 1D6EC4:254 @1D6EC2 term=FC
+　　たえ‾ずみえ‾ずをえ‾ずヲえ‾ずュえ‾ずケえ‾ずヘえ‾ずンえ‾ず{K164}‾ず
+#### 1D6EC4:255 @1D6EC2 term=FC
+　　たえ‾ずみえ‾ずをえ‾ずヲえ‾ずュえ‾ずケえ‾ずヘえ‾ずンえ‾ず{K164}‾ず

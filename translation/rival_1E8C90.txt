@@ -1,0 +1,754 @@
+#### 1E8C90:000
+I'm going all out!
+#### 1E8C90:001
+<CMD 0A>,
+you're way too strong!
+#### 1E8C90:002
+Heh heh, how about that!
+Bet you're impressed now, huh?
+#### 1E8C90:003
+Alright!
+Let's have a little match!
+#### 1E8C90:004
+I-I couldn't win...
+You've gotten strong, <CMD 0A>.
+#### 1E8C90:005
+Yes!
+That's my win!
+#### 1E8C90:006
+I'm taking the win today.
+Now, let's begin!
+#### 1E8C90:007
+Hmm, you really are strong...
+But I won't lose next time!
+#### 1E8C90:008
+Phew, that was close!
+But the win is mine!
+#### 1E8C90:009
+Shall we begin?
+I won't hold back!
+#### 1E8C90:010
+I never thought I'd lose...
+You've gotten strong!
+#### 1E8C90:011
+What's wrong? What's wrong?
+Is that all you've got?
+#### 1E8C90:012
+Today's the day I
+crush you flat!
+#### 1E8C90:013
+Tch... couldn't win, huh...
+Remember this! Next time I win!
+#### 1E8C90:014
+Ha ha ha ha! How's that!
+This is my power!
+#### 1E8C90:015
+I'll show you hell!
+#### 1E8C90:016
+Damn! I got careless!
+Losing to a little chick like you!
+#### 1E8C90:017
+Heh! What a total
+pushover!
+#### 1E8C90:018
+Let's get started!
+I'll show you my real power!
+#### 1E8C90:019
+You really are strong.
+I'm so jealous!
+#### 1E8C90:020
+Hee hee!
+This time I win!
+#### 1E8C90:021
+Come on, bring it!
+Think you can beat me?
+#### 1E8C90:022
+Oh my, I lost!
+And I was sure I'd win!
+#### 1E8C90:023
+I win!
+You were pretty strong, too!
+#### 1E8C90:024
+If the great Gyu gets serious,
+you're done in two seconds flat!
+#### 1E8C90:025
+Gr... grrrrgh...
+You'll pay for this!
+#### 1E8C90:026
+Ahyahyahya!
+C'mon, c'mon, say "I'm sorry"!
+#### 1E8C90:027
+What? You think you can beat
+the great Gyu?<wait>
+So naive!
+So naive it makes me sick!
+#### 1E8C90:028
+I-I-I won't f-forgive this!
+Next time I'll tear you apart!
+#### 1E8C90:029
+Nihihi! Well, that's that.
+Scram, little weakling!
+#### 1E8C90:030
+Alright! The great Jamira
+will give you a lesson! Hsss!
+#### 1E8C90:031
+Nyoro...
+Y-you've gotten strong...
+#### 1E8C90:032
+I win!
+Yahoo! Nyororororo!
+#### 1E8C90:033
+Behold the power
+of the great me!
+#### 1E8C90:034
+Fgyah!
+N-not bad...
+#### 1E8C90:035
+See that?
+That's the power of the great me!
+#### 1E8C90:036
+I've lost to you too many times.
+Today the win is mine!
+#### 1E8C90:037
+Tch!
+Strong as ever...
+#### 1E8C90:038
+Phew, I managed it.
+A win by a hair, I'd say.
+#### 1E8C90:039
+Let me test out
+my new deck on you!
+#### 1E8C90:040
+Boo hoo...
+This deck's no good...
+#### 1E8C90:041
+Yes! It's got some punch!
+With this I can aim for the title.
+#### 1E8C90:042
+I'm not very confident,
+but I'll try my best!
+#### 1E8C90:043
+Waaah!
+I lost, just like I thought!
+#### 1E8C90:044
+I-I won!?
+Yaaay! I did it!
+#### 1E8C90:045
+I won't lose!
+#### 1E8C90:046
+Ahh...
+I lost...
+#### 1E8C90:047
+I-I-I win!
+#### 1E8C90:048
+Well, time for a real match.
+Let's get going!
+#### 1E8C90:049
+Impressive...
+I couldn't do a thing.
+#### 1E8C90:050
+What's up?
+Getting rusty, are we?
+#### 1E8C90:051
+Take me lightly and
+you're gonna get hurt!
+#### 1E8C90:052
+Tch! Not bad!
+#### 1E8C90:053
+If this were an OMT Deathmatch...
+you'd be in your undies by now!
+#### 1E8C90:054
+You're not the only one
+who's gotten stronger.<wait>
+It won't go like last time!
+#### 1E8C90:055
+Impressive!
+#### 1E8C90:056
+Phew, I somehow won...
+But you're as strong as ever.
+#### 1E8C90:057
+Shall we begin?
+#### 1E8C90:058
+Whoops, I lost.
+Maybe I was too laid-back?
+#### 1E8C90:059
+Well, that's about it.
+#### 1E8C90:060
+Today Nana's gonna win!
+Get ready!
+#### 1E8C90:061
+Waah, I lost again...
+You're way too strong!
+#### 1E8C90:062
+I actually won!
+I'm so happyyyyyyy!
+#### 1E8C90:063
+Don't go easy on me
+just 'cause I'm a girl!
+#### 1E8C90:064
+Ugh!
+Why can't I win!?
+#### 1E8C90:065
+Hee hee, Nana wins♡
+Nana wins♡ Yay!
+#### 1E8C90:066
+Gaining confidence is fine,
+but beware of carelessness!
+#### 1E8C90:067
+Ngh!
+I am utterly defeated...
+#### 1E8C90:068
+Losing to the likes of me?
+You need more training!
+#### 1E8C90:069
+Behold the power I forged
+in harsh duel training!
+#### 1E8C90:070
+Ngh... It seems my training
+is still lacking...
+#### 1E8C90:071
+KAAAAAAAATSU!
+You need more training!
+#### 1E8C90:072
+Feels like I haven't won in
+forever, but I'll do my best!
+#### 1E8C90:073
+Bwaaaaaaah!
+I lost agaaaaaain!
+#### 1E8C90:074
+Huh!? I won!?
+Really? Really? Hooray!
+#### 1E8C90:075
+I've gotten a little
+stronger too! Let's duel!
+#### 1E8C90:076
+Bweeeeeh!
+Why can't I win!?
+#### 1E8C90:077
+Hooray!
+I finally won again!
+#### 1E8C90:078
+I won't lose today!
+#### 1E8C90:079
+Ngh!
+Strong, as expected!
+#### 1E8C90:080
+Making a mistake like that?
+That's not like you.
+#### 1E8C90:081
+Don't underestimate me
+just because I'm a baby.
+#### 1E8C90:082
+Ngh! Not bad...
+But next time won't go so well!
+#### 1E8C90:083
+Heh...
+You got careless.
+#### 1E8C90:084
+I shall be your opponent!
+#### 1E8C90:085
+Before I knew it, you had
+grown far stronger than I...
+#### 1E8C90:086
+What's wrong? Surely that's
+not all your power?
+#### 1E8C90:087
+The White Knight, Mikuni the
+Swift, here I come!
+#### 1E8C90:088
+Ngh! So small, yet
+so very skilled!
+#### 1E8C90:089
+I, Mikuni, cannot afford
+to lose so easily!
+#### 1E8C90:090
+Come, let me feel it!
+The strength of your love!
+#### 1E8C90:091
+I've truly seen your
+love for dueling.
+#### 1E8C90:092
+What's the matter?
+Is that all your love amounts to?
+#### 1E8C90:093
+Behold!
+My fiercely burning love!
+#### 1E8C90:094
+Ngh!
+Not bad at all!
+#### 1E8C90:095
+Hmph...
+So that's your limit.
+#### 1E8C90:096
+Now then, show this old
+man how strong you've become.
+#### 1E8C90:097
+O-ohh!?
+I was... kinda serious there!
+#### 1E8C90:098
+Hyohhohho!
+Well, you did quite well!
+#### 1E8C90:099
+Hyohhohhooo!
+Think you can beat me?
+#### 1E8C90:100
+Hmm, not bad.
+I look forward to your future.
+#### 1E8C90:101
+Oh dear, still a long way to go...
+#### 1E8C90:102
+Dueling you always
+gets my heart racing!
+#### 1E8C90:103
+Splendid!
+I'm utterly beaten.
+#### 1E8C90:104
+I suppose that means I've
+gotten a little stronger?
+#### 1E8C90:105
+I'll give it everything I've got!
+#### 1E8C90:106
+Heh heh... I lost the duel, yet
+it was fun. What a strange feeling.
+#### 1E8C90:107
+Thank you. I gathered some
+quite good battle data.
+#### 1E8C90:108
+Let's get started, ota!
+#### 1E8C90:109
+Y-you're strong, ota...
+#### 1E8C90:110
+Somehow I won, ota!
+#### 1E8C90:111
+Are you ready, ota?
+#### 1E8C90:112
+I couldn't win, ota...
+#### 1E8C90:113
+That was easy, ota!
+#### 1E8C90:114
+Now, let us begin.
+#### 1E8C90:115
+You're better than I thought...
+#### 1E8C90:116
+Well, that's about it.
+#### 1E8C90:117
+Now, let us begin.
+#### 1E8C90:118
+You're better than I thought...
+#### 1E8C90:119
+Well, that's about it.
+#### 1E8C90:120
+Got <CMD 07> DP and
+<CMD 08> badges!
+#### 1E8C90:121
+Data saved.
+#### 1E8C90:122
+Sorry, but the great Jamira
+is taking the title! Hsss!
+#### 1E8C90:123
+Gyagyagyah!
+To think you'd beat me...
+#### 1E8C90:124
+Beat your master? You're
+a hundred years too early!
+#### 1E8C90:125
+It may be a small tournament,
+but I won't hold back!
+#### 1E8C90:126
+Not bad!
+That was a good duel.
+#### 1E8C90:127
+Heh...
+Well, that's about it.
+#### 1E8C90:128
+Today I'm seriously
+going for the title!
+#### 1E8C90:129
+Boo hoo hoo...
+No good after all...
+#### 1E8C90:130
+Hooray!
+I might just win the whole thing!
+#### 1E8C90:131
+Reaching the final only to face
+me? Tough luck, kid.
+#### 1E8C90:132
+N-not bad at all!
+#### 1E8C90:133
+You're still wet behind the ears.
+#### 1E8C90:134
+I won't let you take the title!
+#### 1E8C90:135
+And I was sure I'd wiiin!
+#### 1E8C90:136
+Hee hee hee!
+The title is mine!
+#### 1E8C90:137
+To warm up for the Arena,
+I'll take the title here first!
+#### 1E8C90:138
+Kuh!
+My training was lacking...
+#### 1E8C90:139
+And now the title is mine!
+#### 1E8C90:140
+I'm feeling confident today!
+I won't lose!
+#### 1E8C90:141
+Huh...?
+But I was so confident...
+#### 1E8C90:142
+N-n-no way!
+I actually won!
+#### 1E8C90:143
+I'll win here... and surpass
+my big bro George!
+#### 1E8C90:144
+Ngh!
+I hate it, but I've lost...
+#### 1E8C90:145
+This time, I win.
+And the title will be mine, too.
+#### 1E8C90:146
+You, in the very first round...?
+This is gonna be rough.
+#### 1E8C90:147
+I lose...
+Limited sure is tough.
+#### 1E8C90:148
+Phew, that was close, close.
+An unfamiliar deck is hard work.
+#### 1E8C90:149
+I'm your next opponent!
+And I won't lose!
+#### 1E8C90:150
+Shoot! I thought I could
+push through and win...
+#### 1E8C90:151
+Yay! At this rate,
+the title is all mine!
+#### 1E8C90:152
+Heh heh heh... Having trouble
+with an unfamiliar deck?
+#### 1E8C90:153
+Hmm! You're quite good!
+#### 1E8C90:154
+Handling any deck at all...
+that is true strength!
+#### 1E8C90:155
+Now let us begin!
+A Limited Battle of love!
+#### 1E8C90:156
+I've truly received
+your love for your deck.
+#### 1E8C90:157
+It seems you still lack
+love for dueling.
+#### 1E8C90:158
+About Attack Trigger
+abilities.
+#### 1E8C90:159
+About Crew Breaker
+abilities.
+#### 1E8C90:160
+About combos.
+#### 1E8C90:161
+About Survivors.
+#### 1E8C90:162
+About shield breaks.
+#### 1E8C90:163
+About summoning sickness.
+#### 1E8C90:164
+About evolution creatures.
+#### 1E8C90:165
+About Stealth abilities.
+#### 1E8C90:166
+About Speed Attacker
+abilities.
+#### 1E8C90:167
+About Slayer abilities.
+#### 1E8C90:168
+About Turbo Rush
+abilities.
+#### 1E8C90:169
+About ↺abilities.
+#### 1E8C90:170
+About Chargers.
+#### 1E8C90:171
+About deck balance.
+#### 1E8C90:172
+About Power Attacker
+abilities.
+#### 1E8C90:173
+About Hunter abilities.
+#### 1E8C90:174
+About Blocker abilities.
+#### 1E8C90:175
+About Shield Triggers.
+#### 1E8C90:176
+About Triple Breaker
+abilities.
+#### 1E8C90:177
+About Double Breaker
+abilities.
+#### 1E8C90:178
+Shobu
+#### 1E8C90:179
+Hakuoh
+#### 1E8C90:180
+Kokujo
+#### 1E8C90:181
+Mimi
+#### 1E8C90:182
+Gyujiro
+#### 1E8C90:183
+Jamira
+#### 1E8C90:184
+Toru
+#### 1E8C90:185
+Rekuta
+#### 1E8C90:186
+George
+#### 1E8C90:187
+Bucketman
+#### 1E8C90:188
+Nana
+#### 1E8C90:189
+Pokunen
+#### 1E8C90:190
+Megakichi
+#### 1E8C90:191
+Yuki
+#### 1E8C90:192
+Mikuni
+#### 1E8C90:193
+Aizen
+#### 1E8C90:194
+Root
+#### 1E8C90:195
+Sign
+#### 1E8C90:196
+Ota Q
+#### 1E8C90:197
+P-chan
+#### 1E8C90:198
+Mecha Shobu
+#### 1E8C90:199
+Mecha Hakuoh
+#### 1E8C90:200
+Mecha Mimi
+#### 1E8C90:201
+Mecha George
+#### 1E8C90:202
+The Battle Arena begins!
+#### 1E8C90:203
+Round 1
+VS <CMD 0A> - Start!
+#### 1E8C90:204
+Round 1
+Beat <CMD 0A>!
+#### 1E8C90:205
+Round 2
+VS <CMD 0A> - Start!
+#### 1E8C90:206
+Round 1
+Lost to <CMD 0A>!<wait>
+<CMD 0B>
+got <CMD 07> DP!
+#### 1E8C90:207
+Round 2
+Beat <CMD 0A>!
+#### 1E8C90:208
+Round 3
+VS <CMD 0A> - Start!
+#### 1E8C90:209
+Round 2
+Lost to <CMD 0A>!<wait>
+<CMD 0B>
+got <CMD 07> DP!
+#### 1E8C90:210
+Round 3
+Beat <CMD 0A>!
+#### 1E8C90:211
+Round 4
+VS <CMD 0A> - Start!
+#### 1E8C90:212
+Round 3
+Lost to <CMD 0A>!<wait>
+<CMD 0B>
+got <CMD 07> DP!
+#### 1E8C90:213
+Round 4
+Beat <CMD 0A>!
+#### 1E8C90:214
+Semifinal
+VS <CMD 0A> - Start!
+#### 1E8C90:215
+Round 4
+Lost to <CMD 0A>!<wait>
+<CMD 0B>
+got <CMD 07> DP!
+#### 1E8C90:216
+Semifinal
+Beat <CMD 0A>!
+#### 1E8C90:217
+Final
+VS <CMD 0A> - Start!
+#### 1E8C90:218
+Semifinal
+Lost to <CMD 0A>!<wait>
+<CMD 0B>
+got <CMD 07> DP!
+#### 1E8C90:219
+Final
+Beat <CMD 0A>!
+#### 1E8C90:220
+The Monthly Cup begins!
+#### 1E8C90:221
+The Spring Challenge begins!
+#### 1E8C90:222
+The Summer Challenge begins!
+#### 1E8C90:223
+The Autumn Challenge begins!
+#### 1E8C90:224
+The Winter Challenge begins!
+#### 1E8C90:225
+The Limited Battle begins!
+#### 1E8C90:226
+Too bad! Lost to <CMD 0A>
+in round 1!
+#### 1E8C90:227
+Too bad! Lost to <CMD 0A>
+in round 2!
+#### 1E8C90:228
+Too bad! Lost to <CMD 0A>
+in round 3!
+#### 1E8C90:229
+Too bad! Lost to <CMD 0A>
+in the final!
+#### 1E8C90:230
+Set 6 cards
+#### 1E8C90:231
+Set 7 cards
+#### 1E8C90:232
+Set 8 cards
+#### 1E8C90:233
+Set 9 cards
+#### 1E8C90:234
+Extra pack cards
+#### 1E8C90:235
+A record of the friends you've
+fought by link cable!
+#### 1E8C90:236
+Final
+Lost to <CMD 0A>!<wait>
+<CMD 0B>
+got <CMD 07> DP!
+#### 1E8C90:237
+Back to the entrance!
+#### 1E8C90:238
+Want to hear about
+the keywords?
+#### 1E8C90:239
+<CMD 0A> got
+Fighting Spirit Set 1 cards!
+#### 1E8C90:240
+<CMD 0A> got Fighting Spirit
+Set 1 cards and a secret card!
+#### 1E8C90:241
+<CMD 0A>
+got a secret card!
+#### 1E8C90:242
+<CMD 0A> got
+Fighting Spirit Set 1 cards!
+#### 1E8C90:243
+<CMD 0A> got
+Fighting Spirit Set 2 cards!
+#### 1E8C90:244
+<CMD 0A> got
+Fighting Spirit Set 3 cards!
+#### 1E8C90:245
+<CMD 0A> got
+Fighting Spirit Set 4 cards!
+#### 1E8C90:246
+<CMD 0A>
+got 5000 DP!
+#### 1E8C90:247
+<CMD 0A>
+got 100 badges!
+#### 1E8C90:248
+Too bad! Lost to <CMD 0A>
+in the semifinal!
+#### 1B30D0:160
+Take this!
+#### 1B30D0:161
+Now, to finish it!
+#### 1B30D0:162
+This is my love!
+#### 1B30D0:163
+Too late to say sorry now!
+#### 1B30D0:183
+Impressive, making it this far.
+But can you beat me, Mikuni?
+#### 1B30D0:184
+Impressive, making it this far.
+But can you beat me, Mikuni?
+#### 1B30D0:185
+Impressive, making it this far.
+But can you beat me, Mikuni?
+#### 1B30D0:186
+Impressive, making it this far.
+But can you beat me, Mikuni?
+#### 1B30D0:187
+Impressive, making it this far.
+But can you beat me, Mikuni?
+#### 1B30D0:188
+Impressive, making it this far.
+But can you beat me, Mikuni?
+#### 1B30D0:189
+Impressive, making it this far.
+But can you beat me, Mikuni?
+#### 1B30D0:190
+Impressive, making it this far.
+But can you beat me, Mikuni?
+#### 1B30D0:191
+Impressive, making it this far.
+But can you beat me, Mikuni?
+#### 1B30D0:192
+Impressive, making it this far.
+But can you beat me, Mikuni?
+#### 1B30D0:193
+Ngh! To think that I would
+be defeated here...
+#### 1B30D0:194
+With skills like those, you
+think you can beat me, Mikuni?<wait>
+How naive!
+#### 1B30D0:195
+I'm gonna smash you
+and Mimi's gonna win♡
+#### 1B30D0:196
+Nooo, so frustrating!
+I was soooo close!
+#### 1B30D0:197
+Lucky! Mimi wins!
+You were pretty strong, too!
+#### 1B30D0:198
+You can't beat me...
+I'll just have to show you.
+#### 1B30D0:199
+Impossible... This can't be!
+How could I be defeated!?
+#### 1B30D0:200
+Now you understand.
+You lack love.
+#### 1B30D0:201
+Oh my, is a widdle baby
+like you allowed in here?
+#### 1B30D0:202
+Dang it! I hate you!
+Go away! Ptoo, ptoo, ptoo!
+#### 1B30D0:203
+Well, that's how it should be.<wait>
+So the great Gyu wins it all?
+Like, totally?

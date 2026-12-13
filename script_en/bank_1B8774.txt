@@ -1,0 +1,512 @@
+#### 1B8774:000 @1B7E48 term=FC
+King Aquakamui
+#### 1B8774:001 @1B7E54 term=FC
+Astral Reef
+#### 1B8774:002 @1B7E5E term=FC
+Smile Angler
+#### 1B8774:003 @1B7E6A term=FC
+Aquan
+#### 1B8774:004 @1B7E6F term=FC
+Hydro Hurricane
+#### 1B8774:005 @1B7E7B term=FC
+Hunter Cluster
+#### 1B8774:006 @1B7E86 term=FC
+Sunlit Keeper
+#### 1B8774:007 @1B7E90 term=FC
+Aqua Jolter
+#### 1B8774:008 @1B7E9C term=FC
+Marine Flower
+#### 1B8774:009 @1B7EA5 term=FC
+Clone Factory
+#### 1B8774:010 @1B7EB0 term=FC
+Ballom
+#### 1B8774:011 @1B7EB5 term=FC
+Trox
+#### 1B8774:012 @1B7EBB term=FC
+Gregoria
+#### 1B8774:013 @1B7EC3 term=FC
+Photocide
+#### 1B8774:014 @1B7ECC term=FC
+Chains of Sacrifice
+#### 1B8774:015 @1B7ED5 term=FC
+Volcano Smog
+#### 1B8774:016 @1B7EDD term=FC
+Mongrel Man
+#### 1B8774:017 @1B7EE3 term=FC
+Locomotiver
+#### 1B8774:018 @1B7EEA term=FC
+Gigabolver
+#### 1B8774:019 @1B7EF2 term=FC
+Soul Gulp
+#### 1B8774:020 @1B7EFB term=FC
+Gregorian Worm
+#### 1B8774:021 @1B7F07 term=FC
+Shadow Moon
+#### 1B8774:022 @1B7F11 term=FC
+Skeleton Thief
+#### 1B8774:023 @1B7F1B term=FC
+Purple Piercer
+#### 1B8774:024 @1B7F27 term=FC
+Darkpact
+#### 1B8774:025 @1B7F30 term=FC
+Galklife Dragon
+#### 1B8774:026 @1B7F3D term=FC
+Doboulgyser
+#### 1B8774:027 @1B7F48 term=FC
+Chaotic Skyterror
+#### 1B8774:028 @1B7F51 term=FC
+Magmarex
+#### 1B8774:029 @1B7F5B term=FC
+Mega Detonator
+#### 1B8774:030 @1B7F65 term=FC
+Missile Boy
+#### 1B8774:031 @1B7F6E term=FC
+Malevolent Sword
+#### 1B8774:032 @1B7F79 term=FC
+Pippie Kuppie
+#### 1B8774:033 @1B7F85 term=FC
+Blasto
+#### 1B8774:034 @1B7F91 term=FC
+Kamikaze
+#### 1B8774:035 @1B7F97 term=FC
+Niofa
+#### 1B8774:036 @1B7F9C term=FC
+Supporting Tulip
+#### 1B8774:037 @1B7FA8 term=FC
+Ancient Giant
+#### 1B8774:038 @1B7FB1 term=FC
+Mystic Inscription
+#### 1B8774:039 @1B7FBC term=FC
+Benevolent Sword
+#### 1B8774:040 @1B7FC6 term=FC
+3-Eyed Dragonfly
+#### 1B8774:041 @1B7FD1 term=FC
+Dew Mushroom
+#### 1B8774:042 @1B7FD8 term=FC
+Cannon Shell
+#### 1B8774:043 @1B7FE1 term=FC
+Exploding Cactus
+#### 1B8774:044 @1B7FEB term=FC
+Torcon
+#### 1B8774:045 @1B7FF6 term=FC
+Syrius
+#### 1B8774:046 @1B7FFB term=FC
+La Byle
+#### 1B8774:047 @1B8002 term=FC
+Syforce
+#### 1B8774:048 @1B8008 term=FC
+Snork La
+#### 1B8774:049 @1B8011 term=FC
+Glory Snow
+#### 1B8774:050 @1B801C term=FC
+La Guile
+#### 1B8774:051 @1B8022 term=FC
+Ballus Q
+#### 1B8774:052 @1B8028 term=FC
+Thunder Net
+#### 1B8774:053 @1B8032 term=FC
+Gallia Zohl Q
+#### 1B8774:054 @1B803C term=FC
+Kulus
+#### 1B8774:055 @1B8040 term=FC
+Calgo
+#### 1B8774:056 @1B8045 term=FC
+Le Quist
+#### 1B8774:057 @1B804A term=FC
+King Tsunami
+#### 1B8774:058 @1B8056 term=FC
+King Mazelan
+#### 1B8774:059 @1B8061 term=FC
+Sea Slug
+#### 1B8774:060 @1B806A term=FC
+Pokolul
+#### 1B8774:061 @1B8070 term=FC
+Divine Riptide
+#### 1B8774:062 @1B807B term=FC
+Aqua Surfer
+#### 1B8774:063 @1B8085 term=FC
+Hydroturtle Q
+#### 1B8774:064 @1B8090 term=FC
+Miracle Quest
+#### 1B8774:065 @1B809B term=FC
+Lurking Eel
+#### 1B8774:066 @1B80A6 term=FC
+Spikestrike Q
+#### 1B8774:067 @1B80B1 term=FC
+Steel-T. Cluster
+#### 1B8774:068 @1B80B9 term=FC
+Solidskin Fish
+#### 1B8774:069 @1B80C2 term=FC
+Death Cruzer
+#### 1B8774:070 @1B80CD term=FC
+Damudo
+#### 1B8774:071 @1B80D3 term=FC
+Vashuna
+#### 1B8774:072 @1B80DA term=FC
+Skullsweeper Q
+#### 1B8774:073 @1B80E5 term=FC
+Slime Veil
+#### 1B8774:074 @1B80F0 term=FC
+Gigakail
+#### 1B8774:075 @1B80F7 term=FC
+Horned Mutant
+#### 1B8774:076 @1B80FD term=FC
+Scheming Hands
+#### 1B8774:077 @1B8105 term=FC
+Gigaling Q
+#### 1B8774:078 @1B810D term=FC
+Gigazoul
+#### 1B8774:079 @1B8114 term=FC
+Wisp Howler
+#### 1B8774:080 @1B811E term=FC
+Jewel Spider
+#### 1B8774:081 @1B812C term=FC
+Billion-Deg. Dragon
+#### 1B8774:082 @1B813A term=FC
+Bladerush Skyt. Q
+#### 1B8774:083 @1B8147 term=FC
+Twin-Cannon Skyt.
+#### 1B8774:084 @1B8151 term=FC
+Bargon
+#### 1B8774:085 @1B8158 term=FC
+Catacl. Eruption
+#### 1B8774:086 @1B8162 term=FC
+Bolgash Dragon
+#### 1B8774:087 @1B8170 term=FC
+Bombat
+#### 1B8774:088 @1B8178 term=FC
+Cyclone Panic
+#### 1B8774:089 @1B8184 term=FC
+Javelin Wyvern
+#### 1B8774:090 @1B8191 term=FC
+Rikabu
+#### 1B8774:091 @1B8198 term=FC
+Kip Chippotto
+#### 1B8774:092 @1B81A5 term=FC
+Blazosaur Q
+#### 1B8774:093 @1B81B2 term=FC
+Avalanche Giant
+#### 1B8774:094 @1B81BC term=FC
+Obsidian Scarab
+#### 1B8774:095 @1B81C8 term=FC
+Nocturnal Giant
+#### 1B8774:096 @1B81D0 term=FC
+Bloodwing Mantis
+#### 1B8774:097 @1B81DC term=FC
+Brutal Charge
+#### 1B8774:098 @1B81E8 term=FC
+Moon Horn
+#### 1B8774:099 @1B81F0 term=FC
+Balloonshroom Q
+#### 1B8774:100 @1B81FB term=FC
+Enchanted Soil
+#### 1B8774:101 @1B8203 term=FC
+Scissor Scarab
+#### 1B8774:102 @1B8210 term=FC
+Ambush Scorpion
+#### 1B8774:103 @1B821A term=FC
+Smash Horn Q
+#### 1B8774:104 @1B8225 term=FC
+Crow Winger
+#### 1B8774:105 @1B822F term=FC
+Craze Valkyrie
+#### 1B8774:106 @1B823C term=FC
+Laveil
+#### 1B8774:107 @1B8243 term=FC
+Lu Gila
+#### 1B8774:108 @1B824D term=FC
+Invincible Aura
+#### 1B8774:109 @1B8253 term=FC
+Arc Bine
+#### 1B8774:110 @1B825C term=FC
+Forbos
+#### 1B8774:111 @1B8268 term=FC
+Gariel
+#### 1B8774:112 @1B826D term=FC
+Cosmogold
+#### 1B8774:113 @1B8277 term=FC
+Telitol
+#### 1B8774:114 @1B827E term=FC
+Bonds of Justice
+#### 1B8774:115 @1B828C term=FC
+Dava Torey
+#### 1B8774:116 @1B8295 term=FC
+Razorpine Tree
+#### 1B8774:117 @1B82A2 term=FC
+Adomis
+#### 1B8774:118 @1B82A8 term=FC
+Moontear
+#### 1B8774:119 @1B82B0 term=FC
+Rain of Arrows
+#### 1B8774:120 @1B82B8 term=FC
+Protective Force
+#### 1B8774:121 @1B82C4 term=FC
+Chen Treg
+#### 1B8774:122 @1B82CE term=FC
+Chekicul
+#### 1B8774:123 @1B82D6 term=FC
+Kanesill
+#### 1B8774:124 @1B82DC term=FC
+Lightning Grass
+#### 1B8774:125 @1B82E3 term=FC
+Ballas
+#### 1B8774:126 @1B82E9 term=FC
+Yuluk
+#### 1B8774:127 @1B82ED term=FC
+Vess
+#### 1B8774:128 @1B82F2 term=FC
+Sphere of Wonder
+#### 1B8774:129 @1B82FE term=FC
+Q-tronic Hypermind
+#### 1B8774:130 @1B8309 term=FC
+Crystal Jouster
+#### 1B8774:131 @1B8316 term=FC
+Aeropica
+#### 1B8774:132 @1B831D term=FC
+Inv. Technology
+#### 1B8774:133 @1B8327 term=FC
+Fort Megacluster
+#### 1B8774:134 @1B8331 term=FC
+King Triumphant
+#### 1B8774:135 @1B833D term=FC
+Midnight Crawler
+#### 1B8774:136 @1B8347 term=FC
+Raptor Fish
+#### 1B8774:137 @1B8353 term=FC
+Kyuroro
+#### 1B8774:138 @1B8358 term=FC
+Ripple Lotus Q
+#### 1B8774:139 @1B8362 term=FC
+Neon Cluster
+#### 1B8774:140 @1B836C term=FC
+Hazard Crawler
+#### 1B8774:141 @1B8379 term=FC
+Overload Cluster
+#### 1B8774:142 @1B8383 term=FC
+Thrash Crawler
+#### 1B8774:143 @1B838E term=FC
+Shock Hurricane
+#### 1B8774:144 @1B8399 term=FC
+Mystic Dreamscape
+#### 1B8774:145 @1B83A3 term=FC
+Sopian
+#### 1B8774:146 @1B83A9 term=FC
+Aqua Rider
+#### 1B8774:147 @1B83B3 term=FC
+Promephius Q
+#### 1B8774:148 @1B83BD term=FC
+Madrillon Fish
+#### 1B8774:149 @1B83C9 term=FC
+Steam Star
+#### 1B8774:150 @1B83D4 term=FC
+Zepimeteus
+#### 1B8774:151 @1B83DD term=FC
+Energy Stream
+#### 1B8774:152 @1B83E7 term=FC
+Spiral Gate
+#### 1B8774:153 @1B83F3 term=FC
+Gigazald
+#### 1B8774:154 @1B83FC term=FC
+Daidalos
+#### 1B8774:155 @1B8404 term=FC
+Tank Mutant
+#### 1B8774:156 @1B840C term=FC
+Invincible Abyss
+#### 1B8774:157 @1B8413 term=FC
+Frost Specter
+#### 1B8774:158 @1B841E term=FC
+Gnarvash
+#### 1B8774:159 @1B8424 term=FC
+Schuka
+#### 1B8774:160 @1B8429 term=FC
+Grave Worm Q
+#### 1B8774:161 @1B8435 term=FC
+Vile Mulder
+#### 1B8774:162 @1B843F term=FC
+Wicked Soul Reinc.
+#### 1B8774:163 @1B8448 term=FC
+Gigagriff
+#### 1B8774:164 @1B844F term=FC
+Bazooka Mutant
+#### 1B8774:165 @1B8456 term=FC
+Skullcutter
+#### 1B8774:166 @1B845E term=FC
+Lupa
+#### 1B8774:167 @1B8463 term=FC
+Hell Slash
+#### 1B8774:168 @1B846C term=FC
+Death Proclaim.
+#### 1B8774:169 @1B8473 term=FC
+Zorvaz
+#### 1B8774:170 @1B847A term=FC
+Grim Soul
+#### 1B8774:171 @1B8484 term=FC
+Tentacle Worm
+#### 1B8774:172 @1B848E term=FC
+Cursed Pincher
+#### 1B8774:173 @1B849A term=FC
+Grinning Axe
+#### 1B8774:174 @1B84A0 term=FC
+Junkatz
+#### 1B8774:175 @1B84A7 term=FC
+Lone Tear
+#### 1B8774:176 @1B84B2 term=FC
+Death Smoke
+#### 1B8774:177 @1B84BB term=FC
+Executo
+#### 1B8774:178 @1B84C6 term=FC
+Bolmeteus Steel D.
+#### 1B8774:179 @1B84D2 term=FC
+Exorious
+#### 1B8774:180 @1B84DB term=FC
+Inv. Cataclysm
+#### 1B8774:181 @1B84E4 term=FC
+Q-tronic Gargant.
+#### 1B8774:182 @1B84EF term=FC
+Valkaizer
+#### 1B8774:183 @1B84F9 term=FC
+Bazagazeal Drgn
+#### 1B8774:184 @1B8509 term=FC
+Badlands Lizard
+#### 1B8774:185 @1B8517 term=FC
+Rikabu's Screwdr.
+#### 1B8774:186 @1B8526 term=FC
+Crisis Boulder
+#### 1B8774:187 @1B8532 term=FC
+Rumblesaur Q
+#### 1B8774:188 @1B853D term=FC
+Cutthroat Skyt.
+#### 1B8774:189 @1B854C term=FC
+Migasa
+#### 1B8774:190 @1B8550 term=FC
+Cocco Lupia
+#### 1B8774:191 @1B8559 term=FC
+Spastic Missile
+#### 1B8774:192 @1B8564 term=FC
+Comet Missile
+#### 1B8774:193 @1B856F term=FC
+Legionnaire Lizard
+#### 1B8774:194 @1B857B term=FC
+Gestuchar
+#### 1B8774:195 @1B8584 term=FC
+Machai
+#### 1B8774:196 @1B858A term=FC
+Magnus
+#### 1B8774:197 @1B8596 term=FC
+Torchclencher
+#### 1B8774:198 @1B85A2 term=FC
+Picora's Wrench
+#### 1B8774:199 @1B85AC term=FC
+Choya
+#### 1B8774:200 @1B85B1 term=FC
+Phantom D. Flame
+#### 1B8774:201 @1B85B9 term=FC
+Ultra Mantis
+#### 1B8774:202 @1B85C2 term=FC
+Cliffcrush Giant
+#### 1B8774:203 @1B85CA term=FC
+Splinterclaw Wasp
+#### 1B8774:204 @1B85D6 term=FC
+Invincible Unity
+#### 1B8774:205 @1B85DD term=FC
+Vosh
+#### 1B8774:206 @1B85E4 term=FC
+Clobber Totem
+#### 1B8774:207 @1B85EF term=FC
+Factory Shell Q
+#### 1B8774:208 @1B85FA term=FC
+Forbidding Totem
+#### 1B8774:209 @1B8604 term=FC
+Charmilia
+#### 1B8774:210 @1B860A term=FC
+Mystic Treasure
+#### 1B8774:211 @1B8614 term=FC
+Cantanker. Giant
+#### 1B8774:212 @1B861D term=FC
+Bliss Totem
+#### 1B8774:213 @1B862A term=FC
+Feather Horn
+#### 1B8774:214 @1B8634 term=FC
+Paradise Horn
+#### 1B8774:215 @1B8640 term=FC
+Innocent Hunter
+#### 1B8774:216 @1B864B term=FC
+Pangaea's Will
+#### 1B8774:217 @1B8654 term=FC
+Trench Scarab
+#### 1B8774:218 @1B8660 term=FC
+Illusory Berry
+#### 1B8774:219 @1B8669 term=FC
+Carrier Shell
+#### 1B8774:220 @1B8673 term=FC
+Mighty Bandit
+#### 1B8774:221 @1B8681 term=FC
+Slumber Shell
+#### 1B8774:222 @1B8689 term=FC
+Garabon
+#### 1B8774:223 @1B868F term=FC
+Dimension Gate
+#### 1B8774:224 @1B869D term=FC
+Faerie Life
+#### 1B8774:225 @1B86A7 term=FC
+Valborg
+#### 1B8774:226 @1B86B1 term=FC
+Zaschack
+#### 1B8774:227 @1B86B8 term=FC
+Giliam
+#### 1B8774:228 @1B86BD term=FC
+Amnis
+#### 1B8774:229 @1B86C2 term=FC
+Olgate
+#### 1B8774:230 @1B86C9 term=FC
+Velyrika Dragon
+#### 1B8774:231 @1B86D7 term=FC
+Brigade Shell Q
+#### 1B8774:232 @1B86E5 term=FC
+Pearl Carras
+#### 1B8774:233 @1B86EF term=FC
+Kazamira
+#### 1B8774:234 @1B86F5 term=FC
+Aqua Hunter
+#### 1B8774:235 @1B86FE term=FC
+Emperor Aloera
+#### 1B8774:236 @1B870A term=FC
+Twilight Terror
+#### 1B8774:237 @1B8715 term=FC
+Millstone Man
+#### 1B8774:238 @1B871D term=FC
+Ganzo
+#### 1B8774:239 @1B8722 term=FC
+Galberius Dragon
+#### 1B8774:240 @1B8730 term=FC
+Verdant Hammer
+#### 1B8774:241 @1B873D term=FC
+Parthia
+#### 1B8774:242 @1B8744 term=FC
+Your shields
+#### 1B8774:243 @1B874E term=FC
+Opponent's shields
+#### 1B8774:244 @1B8758 term=FC
+Opponent's hand
+#### 1B8774:245 @1B8760 term=FC
+You
+#### 1B8774:246 @1B8764 term=FC
+Opponent
+#### 1B8774:247 @1B8768 term=FC
+
+#### 1B8774:248 @1B8769 term=FC
+
+#### 1B8774:249 @1B876A term=FC
+
+#### 1B8774:250 @1B876B term=FC
+
+#### 1B8774:251 @1B876C term=FC
+
+#### 1B8774:252 @1B876D term=FC
+
+#### 1B8774:253 @1B876E term=FC
+
+#### 1B8774:254 @1B876F term=FC
+
+#### 1B8774:255 @1B8770 term=FC
+

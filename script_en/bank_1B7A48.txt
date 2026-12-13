@@ -1,0 +1,512 @@
+#### 1B7A48:000 @1B7110 term=FC
+
+#### 1B7A48:001 @1B7111 term=FC
+Hanusa
+#### 1B7A48:002 @1B7116 term=FC
+Urth
+#### 1B7A48:003 @1B711A term=FC
+Gran Gure
+#### 1B7A48:004 @1B7124 term=FC
+Rayla
+#### 1B7A48:005 @1B7129 term=FC
+Szubs Kin
+#### 1B7A48:006 @1B7133 term=FC
+Lah
+#### 1B7A48:007 @1B7136 term=FC
+Dia Nork
+#### 1B7A48:008 @1B713F term=FC
+Chilias
+#### 1B7A48:009 @1B7144 term=FC
+Holy Awe
+#### 1B7A48:010 @1B714F term=FC
+Laser Wing
+#### 1B7A48:011 @1B715B term=FC
+Toel
+#### 1B7A48:012 @1B715F term=FC
+Lok
+#### 1B7A48:013 @1B7163 term=FC
+Frei
+#### 1B7A48:014 @1B7167 term=FC
+Ruby Grass
+#### 1B7A48:015 @1B7171 term=FC
+Iocant
+#### 1B7A48:016 @1B7176 term=FC
+Moonlight Flash
+#### 1B7A48:017 @1B717E term=FC
+Senatine J. Tree
+#### 1B7A48:018 @1B7189 term=FC
+Iere
+#### 1B7A48:019 @1B718D term=FC
+Miele
+#### 1B7A48:020 @1B7191 term=FC
+Emerald Grass
+#### 1B7A48:021 @1B719D term=FC
+Reusol
+#### 1B7A48:022 @1B71A3 term=FC
+La Ura Giga
+#### 1B7A48:023 @1B71AB term=FC
+Sonic Wing
+#### 1B7A48:024 @1B71B6 term=FC
+Solar Ray
+#### 1B7A48:025 @1B71BE term=FC
+Aqua Sniper
+#### 1B7A48:026 @1B71C9 term=FC
+King Depthcon
+#### 1B7A48:027 @1B71D3 term=FC
+King Ripped-Hide
+#### 1B7A48:028 @1B71E0 term=FC
+Seamine
+#### 1B7A48:029 @1B71E6 term=FC
+Aqua Knight
+#### 1B7A48:030 @1B71EE term=FC
+Saucer-H. Shark
+#### 1B7A48:031 @1B71F9 term=FC
+Tropico
+#### 1B7A48:032 @1B71FF term=FC
+Unicorn Fish
+#### 1B7A48:033 @1B720A term=FC
+Teleportation
+#### 1B7A48:034 @1B7215 term=FC
+Crystal Memory
+#### 1B7A48:035 @1B7220 term=FC
+Illusionary Merfolk
+#### 1B7A48:036 @1B722D term=FC
+Revolver Fish
+#### 1B7A48:037 @1B723A term=FC
+Faerie Child
+#### 1B7A48:038 @1B7246 term=FC
+Aqua Soldier
+#### 1B7A48:039 @1B7251 term=FC
+King Coral
+#### 1B7A48:040 @1B725C term=FC
+Cyber Brain
+#### 1B7A48:041 @1B7268 term=FC
+Phantom Fish
+#### 1B7A48:042 @1B7273 term=FC
+Aqua Hulcus
+#### 1B7A48:043 @1B727C term=FC
+Candy Drop
+#### 1B7A48:044 @1B728A term=FC
+Hunter Fish
+#### 1B7A48:045 @1B7295 term=FC
+Aqua Vehicle
+#### 1B7A48:046 @1B729F term=FC
+Aqua Guard
+#### 1B7A48:047 @1B72A8 term=FC
+Virtual Tripwire
+#### 1B7A48:048 @1B72B4 term=FC
+Spiral Gate
+#### 1B7A48:049 @1B72C0 term=FC
+Deathliger
+#### 1B7A48:050 @1B72C8 term=FC
+Zagaan
+#### 1B7A48:051 @1B72CE term=FC
+Vampire Silphy
+#### 1B7A48:052 @1B72D3 term=FC
+Gigargon
+#### 1B7A48:053 @1B72DA term=FC
+Night Master
+#### 1B7A48:054 @1B72E3 term=FC
+Gigaberos
+#### 1B7A48:055 @1B72EA term=FC
+Gigagiele
+#### 1B7A48:056 @1B72F1 term=FC
+Dark Clown
+#### 1B7A48:057 @1B72FB term=FC
+Terror Pit
+#### 1B7A48:058 @1B7306 term=FC
+Creeping Plague
+#### 1B7A48:059 @1B7312 term=FC
+Swamp Worm
+#### 1B7A48:060 @1B731B term=FC
+Masked Horror
+#### 1B7A48:061 @1B7325 term=FC
+Dark Raven
+#### 1B7A48:062 @1B7330 term=FC
+Bone Spider
+#### 1B7A48:063 @1B733D term=FC
+Stinger Worm
+#### 1B7A48:064 @1B7347 term=FC
+Dark Reversal
+#### 1B7A48:065 @1B7352 term=FC
+Skeleton Soldier
+#### 1B7A48:066 @1B735E term=FC
+Bone Assassin
+#### 1B7A48:067 @1B7368 term=FC
+Bloody Squito
+#### 1B7A48:068 @1B7376 term=FC
+Bone Ghoul
+#### 1B7A48:069 @1B7380 term=FC
+Braineater
+#### 1B7A48:070 @1B738B term=FC
+Black Feather
+#### 1B7A48:071 @1B7397 term=FC
+Death Smoke
+#### 1B7A48:072 @1B73A0 term=FC
+Ghost Touch
+#### 1B7A48:073 @1B73AA term=FC
+Scarlet Skyterror
+#### 1B7A48:074 @1B73B3 term=FC
+Astrocomet Drgn
+#### 1B7A48:075 @1B73BE term=FC
+Gatling Skyterror
+#### 1B7A48:076 @1B73C7 term=FC
+Bolshack Dragon
+#### 1B7A48:077 @1B73D5 term=FC
+Ucarn
+#### 1B7A48:078 @1B73DB term=FC
+Draglide
+#### 1B7A48:079 @1B73E5 term=FC
+Gigio
+#### 1B7A48:080 @1B73EC term=FC
+Rothus
+#### 1B7A48:081 @1B73F5 term=FC
+Magma Gazer
+#### 1B7A48:082 @1B7401 term=FC
+Chaos Strike
+#### 1B7A48:083 @1B740B term=FC
+Stonesaur
+#### 1B7A48:084 @1B7415 term=FC
+Meteosaur
+#### 1B7A48:085 @1B741E term=FC
+Urherion
+#### 1B7A48:086 @1B7425 term=FC
+Volcanodon
+#### 1B7A48:087 @1B742E term=FC
+Onslaught. Triceps
+#### 1B7A48:088 @1B7434 term=FC
+Tornado Flame
+#### 1B7A48:089 @1B7440 term=FC
+Burning Hellion
+#### 1B7A48:090 @1B744B term=FC
+Horvath
+#### 1B7A48:091 @1B7451 term=FC
+Vorg
+#### 1B7A48:092 @1B7457 term=FC
+Zyler
+#### 1B7A48:093 @1B745C term=FC
+Picora
+#### 1B7A48:094 @1B7461 term=FC
+Braid Claw
+#### 1B7A48:095 @1B746C term=FC
+Crimson Hammer
+#### 1B7A48:096 @1B7478 term=FC
+Burning Power
+#### 1B7A48:097 @1B7485 term=FC
+Great-Horn
+#### 1B7A48:098 @1B748F term=FC
+Deathblade Beetle
+#### 1B7A48:099 @1B749E term=FC
+Tower Shell
+#### 1B7A48:100 @1B74A6 term=FC
+Thorny Mandra
+#### 1B7A48:101 @1B74B1 term=FC
+Storm Shell
+#### 1B7A48:102 @1B74BA term=FC
+Tri-horn Shepherd
+#### 1B7A48:103 @1B74C2 term=FC
+Red-Eye Scorpion
+#### 1B7A48:104 @1B74CB term=FC
+Longhorn
+#### 1B7A48:105 @1B74D4 term=FC
+Natural Snare
+#### 1B7A48:106 @1B74E0 term=FC
+Aura Blast
+#### 1B7A48:107 @1B74EB term=FC
+Poisonous Dahlia
+#### 1B7A48:108 @1B74F4 term=FC
+Forest Hornet
+#### 1B7A48:109 @1B74FF term=FC
+Coiling Vines
+#### 1B7A48:110 @1B7507 term=FC
+Dome Shell
+#### 1B7A48:111 @1B7510 term=FC
+Poison. Mushroom
+#### 1B7A48:112 @1B751A term=FC
+Pangaea's Song
+#### 1B7A48:113 @1B7525 term=FC
+Fear Fang
+#### 1B7A48:114 @1B7531 term=FC
+Golden W. Striker
+#### 1B7A48:115 @1B753F term=FC
+Mighty Shouter
+#### 1B7A48:116 @1B754A term=FC
+Bronze-Arm Tribe
+#### 1B7A48:117 @1B7555 term=FC
+Steel Smasher
+#### 1B7A48:118 @1B755F term=FC
+Burning Mane
+#### 1B7A48:119 @1B756B term=FC
+Ultimate Force
+#### 1B7A48:120 @1B7575 term=FC
+Dimension Gate
+#### 1B7A48:121 @1B7583 term=FC
+Ladia Bale
+#### 1B7A48:122 @1B758E term=FC
+Ethel
+#### 1B7A48:123 @1B7593 term=FC
+Phal Eega
+#### 1B7A48:124 @1B759B term=FC
+Laguna
+#### 1B7A48:125 @1B75A0 term=FC
+Spiral Grass
+#### 1B7A48:126 @1B75AC term=FC
+Larba Geer
+#### 1B7A48:127 @1B75B4 term=FC
+Wyn
+#### 1B7A48:128 @1B75B8 term=FC
+Diamond Cutter
+#### 1B7A48:129 @1B75C5 term=FC
+Magris
+#### 1B7A48:130 @1B75CB term=FC
+Fonch
+#### 1B7A48:131 @1B75D0 term=FC
+Reso Pacos
+#### 1B7A48:132 @1B75D9 term=FC
+Logic Cube
+#### 1B7A48:133 @1B75E5 term=FC
+Crystal Paladin
+#### 1B7A48:134 @1B75F2 term=FC
+Plasma Chaser
+#### 1B7A48:135 @1B75FF term=FC
+King Nautilus
+#### 1B7A48:136 @1B760A term=FC
+Aqua Bouncer
+#### 1B7A48:137 @1B7615 term=FC
+Walter
+#### 1B7A48:138 @1B761A term=FC
+Crystal Lancer
+#### 1B7A48:139 @1B7625 term=FC
+Stained Glass
+#### 1B7A48:140 @1B762F term=FC
+Deep Operation
+#### 1B7A48:141 @1B763A term=FC
+Corile
+#### 1B7A48:142 @1B7640 term=FC
+Scissor Eye
+#### 1B7A48:143 @1B7648 term=FC
+Aqua Shooter
+#### 1B7A48:144 @1B7652 term=FC
+Recon Operation
+#### 1B7A48:145 @1B765C term=FC
+Ultracide Worm
+#### 1B7A48:146 @1B7669 term=FC
+Maginn
+#### 1B7A48:147 @1B766D term=FC
+Dark Fiend
+#### 1B7A48:148 @1B7678 term=FC
+Poison Worm
+#### 1B7A48:149 @1B7683 term=FC
+Amber Piercer
+#### 1B7A48:150 @1B768E term=FC
+Chaos Worm
+#### 1B7A48:151 @1B7696 term=FC
+Gray Balloon
+#### 1B7A48:152 @1B76A1 term=FC
+Lost Soul
+#### 1B7A48:153 @1B76A9 term=FC
+Gigastand
+#### 1B7A48:154 @1B76B1 term=FC
+Horrid Worm
+#### 1B7A48:155 @1B76BA term=FC
+Marrow Ooze
+#### 1B7A48:156 @1B76C4 term=FC
+Critical Blade
+#### 1B7A48:157 @1B76D1 term=FC
+Valdios
+#### 1B7A48:158 @1B76DB term=FC
+Bolzard Dragon
+#### 1B7A48:159 @1B76EB term=FC
+Metalwing Skyt.
+#### 1B7A48:160 @1B76F6 term=FC
+Bombersaur
+#### 1B7A48:161 @1B7700 term=FC
+Dogarn
+#### 1B7A48:162 @1B7706 term=FC
+Balbaro
+#### 1B7A48:163 @1B770F term=FC
+Curatops
+#### 1B7A48:164 @1B7717 term=FC
+Burst Shot
+#### 1B7A48:165 @1B7722 term=FC
+Galsaur
+#### 1B7A48:166 @1B772A term=FC
+Gett
+#### 1B7A48:167 @1B772F term=FC
+Kipo
+#### 1B7A48:168 @1B7735 term=FC
+Rumble Gate
+#### 1B7A48:169 @1B773F term=FC
+Dual Fang
+#### 1B7A48:170 @1B774B term=FC
+Xeno Mantis
+#### 1B7A48:171 @1B7755 term=FC
+Fortress Shell
+#### 1B7A48:172 @1B7760 term=FC
+Rumbling Terahorn
+#### 1B7A48:173 @1B7767 term=FC
+Elf-X
+#### 1B7A48:174 @1B7771 term=FC
+Barkwhip
+#### 1B7A48:175 @1B777C term=FC
+Silver Fist
+#### 1B7A48:176 @1B7787 term=FC
+Mana Crisis
+#### 1B7A48:177 @1B7790 term=FC
+Tornado Horn
+#### 1B7A48:178 @1B779B term=FC
+Silver Axe
+#### 1B7A48:179 @1B77A6 term=FC
+Essence Elf
+#### 1B7A48:180 @1B77B0 term=FC
+Rainbow Stone
+#### 1B7A48:181 @1B77BC term=FC
+Miar
+#### 1B7A48:182 @1B77C0 term=FC
+Sieg Balicula
+#### 1B7A48:183 @1B77CD term=FC
+Raza Vega
+#### 1B7A48:184 @1B77D6 term=FC
+Alek
+#### 1B7A48:185 @1B77DB term=FC
+Logic Sphere
+#### 1B7A48:186 @1B77E8 term=FC
+Ra Vu
+#### 1B7A48:187 @1B77EF term=FC
+Sparkle Flower
+#### 1B7A48:188 @1B77FB term=FC
+Boomerang Comet
+#### 1B7A48:189 @1B7806 term=FC
+Aless
+#### 1B7A48:190 @1B780A term=FC
+Ur Pale
+#### 1B7A48:191 @1B7811 term=FC
+Lena
+#### 1B7A48:192 @1B7815 term=FC
+Sundrop Armor
+#### 1B7A48:193 @1B781E term=FC
+Chaos Fish
+#### 1B7A48:194 @1B7828 term=FC
+Legendary Bynor
+#### 1B7A48:195 @1B7830 term=FC
+Aqua Deformer
+#### 1B7A48:196 @1B783C term=FC
+King Neptas
+#### 1B7A48:197 @1B7847 term=FC
+Streaming Shaper
+#### 1B7A48:198 @1B7850 term=FC
+King Ponitas
+#### 1B7A48:199 @1B785C term=FC
+Stinger Ball
+#### 1B7A48:200 @1B7868 term=FC
+Flood Valve
+#### 1B7A48:201 @1B7874 term=FC
+Shtra
+#### 1B7A48:202 @1B7879 term=FC
+Angler Cluster
+#### 1B7A48:203 @1B7885 term=FC
+Emeral
+#### 1B7A48:204 @1B788A term=FC
+Liquid Scope
+#### 1B7A48:205 @1B7896 term=FC
+Giriel
+#### 1B7A48:206 @1B789B term=FC
+Jack Viper
+#### 1B7A48:207 @1B78A7 term=FC
+Gamil
+#### 1B7A48:208 @1B78AB term=FC
+Scratchclaw
+#### 1B7A48:209 @1B78B1 term=FC
+Ghastly Drain
+#### 1B7A48:210 @1B78BD term=FC
+Hang Worm
+#### 1B7A48:211 @1B78C5 term=FC
+Baraga
+#### 1B7A48:212 @1B78CA term=FC
+Eldritch Poison
+#### 1B7A48:213 @1B78D1 term=FC
+Mudman
+#### 1B7A48:214 @1B78D7 term=FC
+Belbetphlo
+#### 1B7A48:215 @1B78E2 term=FC
+Bone Piercer
+#### 1B7A48:216 @1B78ED term=FC
+Snake Attack
+#### 1B7A48:217 @1B78F6 term=FC
+Garkago Dragon
+#### 1B7A48:218 @1B7904 term=FC
+Jabaha
+#### 1B7A48:219 @1B790B term=FC
+Boltail Dragon
+#### 1B7A48:220 @1B7919 term=FC
+Flametropus
+#### 1B7A48:221 @1B7922 term=FC
+Blaze Cannon
+#### 1B7A48:222 @1B792E term=FC
+Muramasa
+#### 1B7A48:223 @1B7933 term=FC
+Quelos
+#### 1B7A48:224 @1B7938 term=FC
+Searing Wave
+#### 1B7A48:225 @1B793F term=FC
+Joe
+#### 1B7A48:226 @1B7944 term=FC
+Baby Zoppe
+#### 1B7A48:227 @1B794E term=FC
+Bullraizer
+#### 1B7A48:228 @1B7957 term=FC
+Volcanic Arrows
+#### 1B7A48:229 @1B7963 term=FC
+Earthstomp Giant
+#### 1B7A48:230 @1B796B term=FC
+Gigamantis
+#### 1B7A48:231 @1B7973 term=FC
+Dawn Giant
+#### 1B7A48:232 @1B797A term=FC
+Psyshroom
+#### 1B7A48:233 @1B7985 term=FC
+Aurora of Reversal
+#### 1B7A48:234 @1B7990 term=FC
+Pomegranate
+#### 1B7A48:235 @1B7997 term=FC
+Pouch Shell
+#### 1B7A48:236 @1B79A0 term=FC
+Mana Nexus
+#### 1B7A48:237 @1B79AA term=FC
+Dash-Horn
+#### 1B7A48:238 @1B79B4 term=FC
+Sword Butterfly
+#### 1B7A48:239 @1B79C0 term=FC
+Sniper Mosquito
+#### 1B7A48:240 @1B79CC term=FC
+Roar of the Earth
+#### 1B7A48:241 @1B79D5 term=FC
+Rimuel
+#### 1B7A48:242 @1B79DA term=FC
+Alcadeias
+#### 1B7A48:243 @1B79E3 term=FC
+Aeris
+#### 1B7A48:244 @1B79E8 term=FC
+Ouks
+#### 1B7A48:245 @1B79ED term=FC
+Full Defensor
+#### 1B7A48:246 @1B79F9 term=FC
+Re Bil
+#### 1B7A48:247 @1B7A00 term=FC
+Fu Reil
+#### 1B7A48:248 @1B7A06 term=FC
+Milieus
+#### 1B7A48:249 @1B7A0B term=FC
+Mist Rias
+#### 1B7A48:250 @1B7A13 term=FC
+Scream. Sunburst
+#### 1B7A48:251 @1B7A1F term=FC
+Amber Grass
+#### 1B7A48:252 @1B7A2A term=FC
+Kolon
+#### 1B7A48:253 @1B7A2E term=FC
+Gulan Rias
+#### 1B7A48:254 @1B7A37 term=FC
+Sarius
+#### 1B7A48:255 @1B7A3C term=FC
+Whisking Whirlwind

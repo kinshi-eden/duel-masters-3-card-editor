@@ -1,0 +1,23 @@
+#### 1C2CEC:251
+Please enter your name.
+#### 1C2CEC:252
+Change your name?
+{@36}Yes{@108}No<CMD 17 03 02 0C 02>
+#### 1AF3B0:115
+Is this OK?
+{@48}Yes{@120}No<CMD 17 03 02 09 02>
+#### 1B1898:089
+Is this OK?
+{@48}Yes{@120}No<CMD 17 03 02 09 02>
+#### 1B1898:090
+Is this OK?
+{@48}Yes{@120}No<CMD 17 03 02 09 02>
+#### 1C2CEC:059
+Is this OK?
+{@36}Yes{@108}No<CMD 17 03 02 0C 02>
+#### 1E73A8:112
+Is this OK?
+{@36}Yes{@108}No<CMD 17 03 02 0C 02>
+#### 1E73A8:178
+Is this OK?
+{@36}Yes{@108}No<CMD 17 03 02 0C 02>

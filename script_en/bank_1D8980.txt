@@ -1,0 +1,512 @@
+#### 1D8980:000 @1D7FFC term=FC
+King Aquakamui
+#### 1D8980:001 @1D8008 term=FC
+Astral Reef
+#### 1D8980:002 @1D800E term=FC
+Smile Angler
+#### 1D8980:003 @1D801A term=FC
+Aquan
+#### 1D8980:004 @1D801F term=FC
+Hydro Hurricane
+#### 1D8980:005 @1D802B term=FC
+Hunter Cluster
+#### 1D8980:006 @1D8036 term=FC
+Sunlit Keeper
+#### 1D8980:007 @1D8040 term=FC
+Aqua Jolter
+#### 1D8980:008 @1D804C term=FC
+Marine Flower
+#### 1D8980:009 @1D8055 term=FC
+Clone Factory
+#### 1D8980:010 @1D8060 term=FC
+Ballom
+#### 1D8980:011 @1D8065 term=FC
+Trox
+#### 1D8980:012 @1D806B term=FC
+Gregoria
+#### 1D8980:013 @1D8073 term=FC
+Photocide
+#### 1D8980:014 @1D807C term=FC
+Chains of Sacrifice
+#### 1D8980:015 @1D8085 term=FC
+Volcano Smog
+#### 1D8980:016 @1D808D term=FC
+Mongrel Man
+#### 1D8980:017 @1D8093 term=FC
+Locomotiver
+#### 1D8980:018 @1D809A term=FC
+Gigabolver
+#### 1D8980:019 @1D80A2 term=FC
+Soul Gulp
+#### 1D8980:020 @1D80AB term=FC
+Gregorian Worm
+#### 1D8980:021 @1D80B7 term=FC
+Shadow Moon
+#### 1D8980:022 @1D80C1 term=FC
+Skeleton Thief
+#### 1D8980:023 @1D80CB term=FC
+Purple Piercer
+#### 1D8980:024 @1D80D7 term=FC
+Darkpact
+#### 1D8980:025 @1D80E0 term=FC
+Galklife Dragon
+#### 1D8980:026 @1D80ED term=FC
+Doboulgyser
+#### 1D8980:027 @1D80F8 term=FC
+Chaotic Skyterror
+#### 1D8980:028 @1D8101 term=FC
+Magmarex
+#### 1D8980:029 @1D810B term=FC
+Mega Detonator
+#### 1D8980:030 @1D8115 term=FC
+Missile Boy
+#### 1D8980:031 @1D811E term=FC
+Malevolent Sword
+#### 1D8980:032 @1D8129 term=FC
+Pippie Kuppie
+#### 1D8980:033 @1D8135 term=FC
+Blasto
+#### 1D8980:034 @1D8141 term=FC
+Kamikaze
+#### 1D8980:035 @1D8147 term=FC
+Niofa
+#### 1D8980:036 @1D814C term=FC
+Supporting Tulip
+#### 1D8980:037 @1D8158 term=FC
+Ancient Giant
+#### 1D8980:038 @1D8161 term=FC
+Mystic Inscription
+#### 1D8980:039 @1D816C term=FC
+Benevolent Sword
+#### 1D8980:040 @1D8176 term=FC
+3-Eyed Dragonfly
+#### 1D8980:041 @1D8181 term=FC
+Dew Mushroom
+#### 1D8980:042 @1D8188 term=FC
+Cannon Shell
+#### 1D8980:043 @1D8191 term=FC
+Exploding Cactus
+#### 1D8980:044 @1D819B term=FC
+Torcon
+#### 1D8980:045 @1D81A6 term=FC
+Syrius
+#### 1D8980:046 @1D81AB term=FC
+La Byle
+#### 1D8980:047 @1D81B2 term=FC
+Syforce
+#### 1D8980:048 @1D81B8 term=FC
+Snork La
+#### 1D8980:049 @1D81C1 term=FC
+Glory Snow
+#### 1D8980:050 @1D81CC term=FC
+La Guile
+#### 1D8980:051 @1D81D2 term=FC
+Ballus Q
+#### 1D8980:052 @1D81D8 term=FC
+Thunder Net
+#### 1D8980:053 @1D81E2 term=FC
+Gallia Zohl Q
+#### 1D8980:054 @1D81EC term=FC
+Kulus
+#### 1D8980:055 @1D81F0 term=FC
+Calgo
+#### 1D8980:056 @1D81F5 term=FC
+Le Quist
+#### 1D8980:057 @1D81FA term=FC
+King Tsunami
+#### 1D8980:058 @1D8206 term=FC
+King Mazelan
+#### 1D8980:059 @1D8211 term=FC
+Sea Slug
+#### 1D8980:060 @1D821A term=FC
+Pokolul
+#### 1D8980:061 @1D8220 term=FC
+Divine Riptide
+#### 1D8980:062 @1D822B term=FC
+Aqua Surfer
+#### 1D8980:063 @1D8235 term=FC
+Hydroturtle Q
+#### 1D8980:064 @1D8240 term=FC
+Miracle Quest
+#### 1D8980:065 @1D824B term=FC
+Lurking Eel
+#### 1D8980:066 @1D8256 term=FC
+Spikestrike Q
+#### 1D8980:067 @1D8261 term=FC
+Steel-T. Cluster
+#### 1D8980:068 @1D8269 term=FC
+Solidskin Fish
+#### 1D8980:069 @1D8272 term=FC
+Death Cruzer
+#### 1D8980:070 @1D827D term=FC
+Damudo
+#### 1D8980:071 @1D8283 term=FC
+Vashuna
+#### 1D8980:072 @1D828A term=FC
+Skullsweeper Q
+#### 1D8980:073 @1D8295 term=FC
+Slime Veil
+#### 1D8980:074 @1D82A0 term=FC
+Gigakail
+#### 1D8980:075 @1D82A7 term=FC
+Horned Mutant
+#### 1D8980:076 @1D82AD term=FC
+Scheming Hands
+#### 1D8980:077 @1D82B5 term=FC
+Gigaling Q
+#### 1D8980:078 @1D82BD term=FC
+Gigazoul
+#### 1D8980:079 @1D82C4 term=FC
+Wisp Howler
+#### 1D8980:080 @1D82CE term=FC
+Jewel Spider
+#### 1D8980:081 @1D82DC term=FC
+Billion-Deg. Dragon
+#### 1D8980:082 @1D82EA term=FC
+Bladerush Skyt. Q
+#### 1D8980:083 @1D82F7 term=FC
+Twin-Cannon Skyt.
+#### 1D8980:084 @1D8301 term=FC
+Bargon
+#### 1D8980:085 @1D8308 term=FC
+Catacl. Eruption
+#### 1D8980:086 @1D8312 term=FC
+Bolgash Dragon
+#### 1D8980:087 @1D8320 term=FC
+Bombat
+#### 1D8980:088 @1D8328 term=FC
+Cyclone Panic
+#### 1D8980:089 @1D8334 term=FC
+Javelin Wyvern
+#### 1D8980:090 @1D8341 term=FC
+Rikabu
+#### 1D8980:091 @1D8348 term=FC
+Kip Chippotto
+#### 1D8980:092 @1D8355 term=FC
+Blazosaur Q
+#### 1D8980:093 @1D8362 term=FC
+Avalanche Giant
+#### 1D8980:094 @1D836C term=FC
+Obsidian Scarab
+#### 1D8980:095 @1D8378 term=FC
+Nocturnal Giant
+#### 1D8980:096 @1D8380 term=FC
+Bloodwing Mantis
+#### 1D8980:097 @1D838C term=FC
+Brutal Charge
+#### 1D8980:098 @1D8398 term=FC
+Moon Horn
+#### 1D8980:099 @1D83A0 term=FC
+Balloonshroom Q
+#### 1D8980:100 @1D83AB term=FC
+Enchanted Soil
+#### 1D8980:101 @1D83B3 term=FC
+Scissor Scarab
+#### 1D8980:102 @1D83C0 term=FC
+Ambush Scorpion
+#### 1D8980:103 @1D83CA term=FC
+Smash Horn Q
+#### 1D8980:104 @1D83D5 term=FC
+Crow Winger
+#### 1D8980:105 @1D83DF term=FC
+Craze Valkyrie
+#### 1D8980:106 @1D83EC term=FC
+Laveil
+#### 1D8980:107 @1D83F3 term=FC
+Lu Gila
+#### 1D8980:108 @1D83FD term=FC
+Invincible Aura
+#### 1D8980:109 @1D8403 term=FC
+Arc Bine
+#### 1D8980:110 @1D840C term=FC
+Forbos
+#### 1D8980:111 @1D8418 term=FC
+Gariel
+#### 1D8980:112 @1D841D term=FC
+Cosmogold
+#### 1D8980:113 @1D8427 term=FC
+Telitol
+#### 1D8980:114 @1D842E term=FC
+Bonds of Justice
+#### 1D8980:115 @1D843C term=FC
+Dava Torey
+#### 1D8980:116 @1D8445 term=FC
+Razorpine Tree
+#### 1D8980:117 @1D8452 term=FC
+Adomis
+#### 1D8980:118 @1D8458 term=FC
+Moontear
+#### 1D8980:119 @1D8460 term=FC
+Rain of Arrows
+#### 1D8980:120 @1D8468 term=FC
+Protective Force
+#### 1D8980:121 @1D8474 term=FC
+Chen Treg
+#### 1D8980:122 @1D847E term=FC
+Chekicul
+#### 1D8980:123 @1D8486 term=FC
+Kanesill
+#### 1D8980:124 @1D848C term=FC
+Lightning Grass
+#### 1D8980:125 @1D8493 term=FC
+Ballas
+#### 1D8980:126 @1D8499 term=FC
+Yuluk
+#### 1D8980:127 @1D849D term=FC
+Vess
+#### 1D8980:128 @1D84A2 term=FC
+Sphere of Wonder
+#### 1D8980:129 @1D84AE term=FC
+Q-tronic Hypermind
+#### 1D8980:130 @1D84B9 term=FC
+Crystal Jouster
+#### 1D8980:131 @1D84C6 term=FC
+Aeropica
+#### 1D8980:132 @1D84CD term=FC
+Inv. Technology
+#### 1D8980:133 @1D84D7 term=FC
+Fort Megacluster
+#### 1D8980:134 @1D84E1 term=FC
+King Triumphant
+#### 1D8980:135 @1D84ED term=FC
+Midnight Crawler
+#### 1D8980:136 @1D84F7 term=FC
+Raptor Fish
+#### 1D8980:137 @1D8503 term=FC
+Kyuroro
+#### 1D8980:138 @1D8508 term=FC
+Ripple Lotus Q
+#### 1D8980:139 @1D8512 term=FC
+Neon Cluster
+#### 1D8980:140 @1D851C term=FC
+Hazard Crawler
+#### 1D8980:141 @1D8529 term=FC
+Overload Cluster
+#### 1D8980:142 @1D8533 term=FC
+Thrash Crawler
+#### 1D8980:143 @1D853E term=FC
+Shock Hurricane
+#### 1D8980:144 @1D8549 term=FC
+Mystic Dreamscape
+#### 1D8980:145 @1D8553 term=FC
+Sopian
+#### 1D8980:146 @1D8559 term=FC
+Aqua Rider
+#### 1D8980:147 @1D8563 term=FC
+Promephius Q
+#### 1D8980:148 @1D856D term=FC
+Madrillon Fish
+#### 1D8980:149 @1D8579 term=FC
+Steam Star
+#### 1D8980:150 @1D8584 term=FC
+Zepimeteus
+#### 1D8980:151 @1D858D term=FC
+Energy Stream
+#### 1D8980:152 @1D8597 term=FC
+Spiral Gate
+#### 1D8980:153 @1D85A3 term=FC
+Gigazald
+#### 1D8980:154 @1D85AC term=FC
+Daidalos
+#### 1D8980:155 @1D85B4 term=FC
+Tank Mutant
+#### 1D8980:156 @1D85BC term=FC
+Invincible Abyss
+#### 1D8980:157 @1D85C3 term=FC
+Frost Specter
+#### 1D8980:158 @1D85CE term=FC
+Gnarvash
+#### 1D8980:159 @1D85D4 term=FC
+Schuka
+#### 1D8980:160 @1D85D9 term=FC
+Grave Worm Q
+#### 1D8980:161 @1D85E5 term=FC
+Vile Mulder
+#### 1D8980:162 @1D85EF term=FC
+Wicked Soul Reinc.
+#### 1D8980:163 @1D85F8 term=FC
+Gigagriff
+#### 1D8980:164 @1D85FF term=FC
+Bazooka Mutant
+#### 1D8980:165 @1D8606 term=FC
+Skullcutter
+#### 1D8980:166 @1D860E term=FC
+Lupa
+#### 1D8980:167 @1D8613 term=FC
+Hell Slash
+#### 1D8980:168 @1D861C term=FC
+Death Proclaim.
+#### 1D8980:169 @1D8623 term=FC
+Zorvaz
+#### 1D8980:170 @1D862A term=FC
+Grim Soul
+#### 1D8980:171 @1D8634 term=FC
+Tentacle Worm
+#### 1D8980:172 @1D863E term=FC
+Cursed Pincher
+#### 1D8980:173 @1D864A term=FC
+Grinning Axe
+#### 1D8980:174 @1D8650 term=FC
+Junkatz
+#### 1D8980:175 @1D8657 term=FC
+Lone Tear
+#### 1D8980:176 @1D8662 term=FC
+Death Smoke
+#### 1D8980:177 @1D866B term=FC
+Executo
+#### 1D8980:178 @1D8676 term=FC
+Bolmeteus Steel D.
+#### 1D8980:179 @1D8682 term=FC
+Exorious
+#### 1D8980:180 @1D868B term=FC
+Inv. Cataclysm
+#### 1D8980:181 @1D8694 term=FC
+Q-tronic Gargant.
+#### 1D8980:182 @1D869F term=FC
+Valkaizer
+#### 1D8980:183 @1D86A9 term=FC
+Bazagazeal Drgn
+#### 1D8980:184 @1D86B9 term=FC
+Badlands Lizard
+#### 1D8980:185 @1D86C7 term=FC
+Rikabu's Screwdr.
+#### 1D8980:186 @1D86D6 term=FC
+Crisis Boulder
+#### 1D8980:187 @1D86E2 term=FC
+Rumblesaur Q
+#### 1D8980:188 @1D86ED term=FC
+Cutthroat Skyt.
+#### 1D8980:189 @1D86FC term=FC
+Migasa
+#### 1D8980:190 @1D8700 term=FC
+Cocco Lupia
+#### 1D8980:191 @1D8709 term=FC
+Spastic Missile
+#### 1D8980:192 @1D8714 term=FC
+Comet Missile
+#### 1D8980:193 @1D871F term=FC
+Legionnaire Lizard
+#### 1D8980:194 @1D872B term=FC
+Gestuchar
+#### 1D8980:195 @1D8734 term=FC
+Machai
+#### 1D8980:196 @1D873A term=FC
+Magnus
+#### 1D8980:197 @1D8746 term=FC
+Torchclencher
+#### 1D8980:198 @1D8752 term=FC
+Picora's Wrench
+#### 1D8980:199 @1D875C term=FC
+Choya
+#### 1D8980:200 @1D8761 term=FC
+Phantom D. Flame
+#### 1D8980:201 @1D8769 term=FC
+Ultra Mantis
+#### 1D8980:202 @1D8772 term=FC
+Cliffcrush Giant
+#### 1D8980:203 @1D877A term=FC
+Splinterclaw Wasp
+#### 1D8980:204 @1D8786 term=FC
+Invincible Unity
+#### 1D8980:205 @1D878D term=FC
+Vosh
+#### 1D8980:206 @1D8794 term=FC
+Clobber Totem
+#### 1D8980:207 @1D879F term=FC
+Factory Shell Q
+#### 1D8980:208 @1D87AA term=FC
+Forbidding Totem
+#### 1D8980:209 @1D87B4 term=FC
+Charmilia
+#### 1D8980:210 @1D87BA term=FC
+Mystic Treasure
+#### 1D8980:211 @1D87C4 term=FC
+Cantanker. Giant
+#### 1D8980:212 @1D87CD term=FC
+Bliss Totem
+#### 1D8980:213 @1D87DA term=FC
+Feather Horn
+#### 1D8980:214 @1D87E4 term=FC
+Paradise Horn
+#### 1D8980:215 @1D87F0 term=FC
+Innocent Hunter
+#### 1D8980:216 @1D87FB term=FC
+Pangaea's Will
+#### 1D8980:217 @1D8804 term=FC
+Trench Scarab
+#### 1D8980:218 @1D8810 term=FC
+Illusory Berry
+#### 1D8980:219 @1D8819 term=FC
+Carrier Shell
+#### 1D8980:220 @1D8823 term=FC
+Mighty Bandit
+#### 1D8980:221 @1D8831 term=FC
+Slumber Shell
+#### 1D8980:222 @1D8839 term=FC
+Garabon
+#### 1D8980:223 @1D883F term=FC
+Dimension Gate
+#### 1D8980:224 @1D884D term=FC
+Faerie Life
+#### 1D8980:225 @1D8857 term=FC
+Siri
+#### 1D8980:226 @1D885C term=FC
+Gandar
+#### 1D8980:227 @1D8866 term=FC
+Kizar Basiku
+#### 1D8980:228 @1D8874 term=FC
+Pulsar Tree
+#### 1D8980:229 @1D887E term=FC
+Justice Jamming
+#### 1D8980:230 @1D8888 term=FC
+Rondobil
+#### 1D8980:231 @1D8890 term=FC
+Geoshine
+#### 1D8980:232 @1D889B term=FC
+Lightning Charger
+#### 1D8980:233 @1D88A5 term=FC
+Rodi Gale
+#### 1D8980:234 @1D88AF term=FC
+Rom
+#### 1D8980:235 @1D88B3 term=FC
+Bex
+#### 1D8980:236 @1D88B8 term=FC
+Miracle Portal
+#### 1D8980:237 @1D88C3 term=FC
+Cosmic Nebula
+#### 1D8980:238 @1D88CC term=FC
+King Benthos
+#### 1D8980:239 @1D88D8 term=FC
+Trenchdive Shark
+#### 1D8980:240 @1D88E4 term=FC
+Aqua Fencer
+#### 1D8980:241 @1D88EE term=FC
+Biancus
+#### 1D8980:242 @1D88F5 term=FC
+Splash Zebrafish
+#### 1D8980:243 @1D8902 term=FC
+Curious Eye
+#### 1D8980:244 @1D890B term=FC
+Riptide Charger
+#### 1D8980:245 @1D8914 term=FC
+Aqua Agent
+#### 1D8980:246 @1D8920 term=FC
+Titanium Cluster
+#### 1D8980:247 @1D892B term=FC
+Garatyano
+#### 1D8980:248 @1D8933 term=FC
+Cetibols
+#### 1D8980:249 @1D893B term=FC
+Crath Lade
+#### 1D8980:250 @1D8942 term=FC
+Battleship Mutant
+#### 1D8980:251 @1D894A term=FC
+Gigazabal
+#### 1D8980:252 @1D8954 term=FC
+Gigabuster
+#### 1D8980:253 @1D895C term=FC
+Hopeless Vortex
+#### 1D8980:254 @1D8967 term=FC
+Ashura Fang
+#### 1D8980:255 @1D8971 term=FC
+Scalpel Spider

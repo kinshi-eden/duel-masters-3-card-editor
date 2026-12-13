@@ -1,0 +1,512 @@
+#### 1D4E84:000 @1D40CC term=FC
+
+#### 1D4E84:001 @1D40CD term=FC
+Hanusa<nl2>Radiance Elemental
+#### 1D4E84:002 @1D40DC term=FC
+Urth<nl2>Purifying Elemental
+#### 1D4E84:003 @1D40EA term=FC
+Gran Gure<nl2>Space Guardian
+#### 1D4E84:004 @1D4100 term=FC
+Rayla<nl2>Truth Enforcer
+#### 1D4E84:005 @1D4111 term=FC
+Szubs Kin<nl2>Twilight Guardian
+#### 1D4E84:006 @1D4127 term=FC
+Lah<nl2>Purification Enforcer
+#### 1D4E84:007 @1D4136 term=FC
+Dia Nork<nl2>Moonlight Guardian
+#### 1D4E84:008 @1D414B term=FC
+Chilias<nl2>the Oracle
+#### 1D4E84:009 @1D4157 term=FC
+Holy Awe
+#### 1D4E84:010 @1D4162 term=FC
+Laser Wing
+#### 1D4E84:011 @1D416E term=FC
+Toel<nl2>Vizier of Hope
+#### 1D4E84:012 @1D417C term=FC
+Lok<nl2>Vizier of Hunting
+#### 1D4E84:013 @1D418A term=FC
+Frei<nl2>Vizier of Air
+#### 1D4E84:014 @1D4198 term=FC
+Ruby Grass
+#### 1D4E84:015 @1D41A9 term=FC
+Iocant<nl2>the Oracle
+#### 1D4E84:016 @1D41B5 term=FC
+Moonlight Flash
+#### 1D4E84:017 @1D41C2 term=FC
+Senatine Jade Tree
+#### 1D4E84:018 @1D41D4 term=FC
+Iere<nl2>Vizier of Bullets
+#### 1D4E84:019 @1D41E2 term=FC
+Miele<nl2>Vizier of Lightning
+#### 1D4E84:020 @1D41F0 term=FC
+Emerald Grass
+#### 1D4E84:021 @1D4203 term=FC
+Reusol<nl2>the Oracle
+#### 1D4E84:022 @1D4210 term=FC
+La Ura Giga<nl2>Sky Guardian
+#### 1D4E84:023 @1D4224 term=FC
+Sonic Wing
+#### 1D4E84:024 @1D422F term=FC
+Solar Ray
+#### 1D4E84:025 @1D4237 term=FC
+Aqua Sniper
+#### 1D4E84:026 @1D4242 term=FC
+King Depthcon
+#### 1D4E84:027 @1D424C term=FC
+King Ripped-Hide
+#### 1D4E84:028 @1D4259 term=FC
+Seamine
+#### 1D4E84:029 @1D425F term=FC
+Aqua Knight
+#### 1D4E84:030 @1D4267 term=FC
+Saucer-Head Shark
+#### 1D4E84:031 @1D4275 term=FC
+Tropico
+#### 1D4E84:032 @1D427B term=FC
+Unicorn Fish
+#### 1D4E84:033 @1D428E term=FC
+Teleportation
+#### 1D4E84:034 @1D4299 term=FC
+Crystal Memory
+#### 1D4E84:035 @1D42A4 term=FC
+Illusionary Merfolk
+#### 1D4E84:036 @1D42B2 term=FC
+Revolver Fish
+#### 1D4E84:037 @1D42C0 term=FC
+Faerie Child
+#### 1D4E84:038 @1D42CD term=FC
+Aqua Soldier
+#### 1D4E84:039 @1D42D8 term=FC
+King Coral
+#### 1D4E84:040 @1D42E3 term=FC
+Cyber Brain
+#### 1D4E84:041 @1D42EF term=FC
+Phantom Fish
+#### 1D4E84:042 @1D42FB term=FC
+Aqua Hulcus
+#### 1D4E84:043 @1D4304 term=FC
+Candy Drop
+#### 1D4E84:044 @1D4312 term=FC
+Hunter Fish
+#### 1D4E84:045 @1D4324 term=FC
+Aqua Vehicle
+#### 1D4E84:046 @1D432E term=FC
+Aqua Guard
+#### 1D4E84:047 @1D4337 term=FC
+Virtual Tripwire
+#### 1D4E84:048 @1D4344 term=FC
+Spiral Gate
+#### 1D4E84:049 @1D4350 term=FC
+Deathliger<nl2>Lion of Chaos
+#### 1D4E84:050 @1D4362 term=FC
+Zagaan<nl2>Knight of Darkness
+#### 1D4E84:051 @1D4372 term=FC
+Vampire Silphy
+#### 1D4E84:052 @1D437C term=FC
+Gigargon
+#### 1D4E84:053 @1D4383 term=FC
+Night Master<nl2>Shadow of Decay
+#### 1D4E84:054 @1D4393 term=FC
+Gigaberos
+#### 1D4E84:055 @1D439A term=FC
+Gigagiele
+#### 1D4E84:056 @1D43A1 term=FC
+Dark Clown
+#### 1D4E84:057 @1D43AB term=FC
+Terror Pit
+#### 1D4E84:058 @1D43B6 term=FC
+Creeping Plague
+#### 1D4E84:059 @1D43C2 term=FC
+Swamp Worm
+#### 1D4E84:060 @1D43D2 term=FC
+Masked Horror<nl2>Shadow of Scorn
+#### 1D4E84:061 @1D43E3 term=FC
+Dark Raven<nl2>Shadow of Grief
+#### 1D4E84:062 @1D43F5 term=FC
+Bone Spider
+#### 1D4E84:063 @1D440A term=FC
+Stinger Worm
+#### 1D4E84:064 @1D441B term=FC
+Dark Reversal
+#### 1D4E84:065 @1D4426 term=FC
+Skeleton Soldier<nl2>the Defiled
+#### 1D4E84:066 @1D4439 term=FC
+Bone Assassin<nl2>the Ripper
+#### 1D4E84:067 @1D444C term=FC
+Bloody Squito
+#### 1D4E84:068 @1D445B term=FC
+Writhing Bone Ghoul
+#### 1D4E84:069 @1D446C term=FC
+Wandering Braineater
+#### 1D4E84:070 @1D447E term=FC
+Black Feather<nl2>Shadow of Rage
+#### 1D4E84:071 @1D4491 term=FC
+Death Smoke
+#### 1D4E84:072 @1D449A term=FC
+Ghost Touch
+#### 1D4E84:073 @1D44A4 term=FC
+Scarlet Skyterror
+#### 1D4E84:074 @1D44B2 term=FC
+Astrocomet Dragon
+#### 1D4E84:075 @1D44BD term=FC
+Gatling Skyterror
+#### 1D4E84:076 @1D44CB term=FC
+Bolshack Dragon
+#### 1D4E84:077 @1D44DA term=FC
+Explosive Fighter Ucarn
+#### 1D4E84:078 @1D44E7 term=FC
+Draglide
+#### 1D4E84:079 @1D44F1 term=FC
+Nomad Hero Gigio
+#### 1D4E84:080 @1D4502 term=FC
+Rothus<nl2>the Traveler
+#### 1D4E84:081 @1D4512 term=FC
+Magma Gazer
+#### 1D4E84:082 @1D451E term=FC
+Chaos Strike
+#### 1D4E84:083 @1D4528 term=FC
+Stonesaur
+#### 1D4E84:084 @1D4532 term=FC
+Meteosaur
+#### 1D4E84:085 @1D453B term=FC
+Armored Walker Urherion
+#### 1D4E84:086 @1D4549 term=FC
+Super Explosive Volcanodon
+#### 1D4E84:087 @1D4559 term=FC
+Onslaughter Triceps
+#### 1D4E84:088 @1D4566 term=FC
+Tornado Flame
+#### 1D4E84:089 @1D4572 term=FC
+Fire Sweeper Burning Hellion
+#### 1D4E84:090 @1D4584 term=FC
+Fatal Attacker Horvath
+#### 1D4E84:091 @1D4594 term=FC
+Immortal Baron<nl2>Vorg
+#### 1D4E84:092 @1D45A5 term=FC
+Brawler Zyler
+#### 1D4E84:093 @1D45B1 term=FC
+Artisan Picora
+#### 1D4E84:094 @1D45BB term=FC
+Deadly Fighter Braid Claw
+#### 1D4E84:095 @1D45CD term=FC
+Crimson Hammer
+#### 1D4E84:096 @1D45D9 term=FC
+Burning Power
+#### 1D4E84:097 @1D45E6 term=FC
+Roaring Great-Horn
+#### 1D4E84:098 @1D45F7 term=FC
+Deathblade Beetle
+#### 1D4E84:099 @1D4607 term=FC
+Tower Shell
+#### 1D4E84:100 @1D460F term=FC
+Thorny Mandra
+#### 1D4E84:101 @1D461B term=FC
+Storm Shell
+#### 1D4E84:102 @1D4624 term=FC
+Tri-horn Shepherd
+#### 1D4E84:103 @1D4634 term=FC
+Red-Eye Scorpion
+#### 1D4E84:104 @1D4643 term=FC
+Stampeding Longhorn
+#### 1D4E84:105 @1D4653 term=FC
+Natural Snare
+#### 1D4E84:106 @1D465F term=FC
+Aura Blast
+#### 1D4E84:107 @1D466A term=FC
+Poisonous Dahlia
+#### 1D4E84:108 @1D4674 term=FC
+Forest Hornet
+#### 1D4E84:109 @1D4680 term=FC
+Coiling Vines
+#### 1D4E84:110 @1D4688 term=FC
+Dome Shell
+#### 1D4E84:111 @1D4691 term=FC
+Poisonous Mushroom
+#### 1D4E84:112 @1D469B term=FC
+Pangaea's Song
+#### 1D4E84:113 @1D46A6 term=FC
+Fear Fang
+#### 1D4E84:114 @1D46BA term=FC
+Golden Wing Striker
+#### 1D4E84:115 @1D46D0 term=FC
+Mighty Shouter
+#### 1D4E84:116 @1D46E5 term=FC
+Bronze-Arm Tribe
+#### 1D4E84:117 @1D46FE term=FC
+Steel Smasher
+#### 1D4E84:118 @1D4710 term=FC
+Burning Mane
+#### 1D4E84:119 @1D4724 term=FC
+Ultimate Force
+#### 1D4E84:120 @1D4731 term=FC
+Dimension Gate
+#### 1D4E84:121 @1D4740 term=FC
+Ladia Bale<nl2>the Inspirational
+#### 1D4E84:122 @1D4754 term=FC
+Ethel<nl2>Star Sea Elemental
+#### 1D4E84:123 @1D4763 term=FC
+Phal Eega<nl2>Dawn Guardian
+#### 1D4E84:124 @1D4775 term=FC
+Laguna<nl2>Lightning Enforcer
+#### 1D4E84:125 @1D4786 term=FC
+Spiral Grass
+#### 1D4E84:126 @1D4799 term=FC
+Larba Geer<nl2>the Immaculate
+#### 1D4E84:127 @1D47AA term=FC
+Wyn<nl2>the Oracle
+#### 1D4E84:128 @1D47B5 term=FC
+Diamond Cutter
+#### 1D4E84:129 @1D47C3 term=FC
+Magris<nl2>Vizier of Magnetism
+#### 1D4E84:130 @1D47D3 term=FC
+Fonch<nl2>the Oracle
+#### 1D4E84:131 @1D47DF term=FC
+Reso Pacos<nl2>Clear Sky Guardian
+#### 1D4E84:132 @1D47F4 term=FC
+Logic Cube
+#### 1D4E84:133 @1D4800 term=FC
+Crystal Paladin
+#### 1D4E84:134 @1D480E term=FC
+Plasma Chaser
+#### 1D4E84:135 @1D481B term=FC
+King Nautilus
+#### 1D4E84:136 @1D4826 term=FC
+Aqua Bouncer
+#### 1D4E84:137 @1D4831 term=FC
+Hypersquid Walter
+#### 1D4E84:138 @1D4836 term=FC
+Crystal Lancer
+#### 1D4E84:139 @1D4841 term=FC
+Stained Glass
+#### 1D4E84:140 @1D484B term=FC
+Deep Operation
+#### 1D4E84:141 @1D485B term=FC
+Corile
+#### 1D4E84:142 @1D4861 term=FC
+Scissor Eye
+#### 1D4E84:143 @1D4869 term=FC
+Aqua Shooter
+#### 1D4E84:144 @1D4873 term=FC
+Recon Operation
+#### 1D4E84:145 @1D487D term=FC
+Ultracide Worm
+#### 1D4E84:146 @1D4891 term=FC
+Dark Titan Maginn
+#### 1D4E84:147 @1D489E term=FC
+General Dark Fiend
+#### 1D4E84:148 @1D48AE term=FC
+Poison Worm
+#### 1D4E84:149 @1D48C0 term=FC
+Amber Piercer
+#### 1D4E84:150 @1D48CB term=FC
+Chaos Worm
+#### 1D4E84:151 @1D48DA term=FC
+Gray Balloon<nl2>Shadow of Greed
+#### 1D4E84:152 @1D48ED term=FC
+Lost Soul
+#### 1D4E84:153 @1D48F5 term=FC
+Gigastand
+#### 1D4E84:154 @1D48FD term=FC
+Horrid Worm
+#### 1D4E84:155 @1D490D term=FC
+Marrow Ooze<nl2>the Twister
+#### 1D4E84:156 @1D491E term=FC
+Critical Blade
+#### 1D4E84:157 @1D492C term=FC
+Armored Blaster Valdios
+#### 1D4E84:158 @1D493F term=FC
+Bolzard Dragon
+#### 1D4E84:159 @1D494F term=FC
+Metalwing Skyterror
+#### 1D4E84:160 @1D495F term=FC
+Bombersaur
+#### 1D4E84:161 @1D4969 term=FC
+Dogarn<nl2>the Marauder
+#### 1D4E84:162 @1D4976 term=FC
+Armored Cannon Balbaro
+#### 1D4E84:163 @1D4988 term=FC
+Cavalry General Curatops
+#### 1D4E84:164 @1D4999 term=FC
+Burst Shot
+#### 1D4E84:165 @1D49A4 term=FC
+Galsaur
+#### 1D4E84:166 @1D49AC term=FC
+Mini Titan Gett
+#### 1D4E84:167 @1D49BA term=FC
+Engineer Kipo
+#### 1D4E84:168 @1D49C5 term=FC
+Rumble Gate
+#### 1D4E84:169 @1D49CF term=FC
+Fighter Dual Fang
+#### 1D4E84:170 @1D49E8 term=FC
+Xeno Mantis
+#### 1D4E84:171 @1D49F2 term=FC
+Fortress Shell
+#### 1D4E84:172 @1D49FD term=FC
+Rumbling Terahorn
+#### 1D4E84:173 @1D4A0B term=FC
+Elf-X
+#### 1D4E84:174 @1D4A15 term=FC
+Barkwhip<nl2>the Smasher
+#### 1D4E84:175 @1D4A31 term=FC
+Silver Fist
+#### 1D4E84:176 @1D4A42 term=FC
+Mana Crisis
+#### 1D4E84:177 @1D4A4B term=FC
+Leaping Tornado Horn
+#### 1D4E84:178 @1D4A5D term=FC
+Silver Axe
+#### 1D4E84:179 @1D4A70 term=FC
+Essence Elf
+#### 1D4E84:180 @1D4A7A term=FC
+Rainbow Stone
+#### 1D4E84:181 @1D4A86 term=FC
+Miar<nl2>Comet Elemental
+#### 1D4E84:182 @1D4A94 term=FC
+Sieg Balicula<nl2>the Intense
+#### 1D4E84:183 @1D4AA8 term=FC
+Raza Vega<nl2>Thunder Guardian
+#### 1D4E84:184 @1D4ABD term=FC
+Alek<nl2>Solidity Enforcer
+#### 1D4E84:185 @1D4ACE term=FC
+Logic Sphere
+#### 1D4E84:186 @1D4ADB term=FC
+Ra Vu<nl2>Seeker of Lightning
+#### 1D4E84:187 @1D4AEE term=FC
+Sparkle Flower
+#### 1D4E84:188 @1D4B01 term=FC
+Boomerang Comet
+#### 1D4E84:189 @1D4B0C term=FC
+Aless<nl2>the Oracle
+#### 1D4E84:190 @1D4B17 term=FC
+Ur Pale<nl2>Seeker of Sunlight
+#### 1D4E84:191 @1D4B2A term=FC
+Lena<nl2>Vizier of Brilliance
+#### 1D4E84:192 @1D4B38 term=FC
+Sundrop Armor
+#### 1D4E84:193 @1D4B41 term=FC
+Chaos Fish
+#### 1D4E84:194 @1D4B52 term=FC
+Legendary Bynor
+#### 1D4E84:195 @1D4B62 term=FC
+Aqua Deformer
+#### 1D4E84:196 @1D4B6E term=FC
+King Neptas
+#### 1D4E84:197 @1D4B79 term=FC
+Streaming Shaper
+#### 1D4E84:198 @1D4B89 term=FC
+King Ponitas
+#### 1D4E84:199 @1D4B95 term=FC
+Stinger Ball
+#### 1D4E84:200 @1D4BA1 term=FC
+Flood Valve
+#### 1D4E84:201 @1D4BAD term=FC
+Shtra
+#### 1D4E84:202 @1D4BB2 term=FC
+Angler Cluster
+#### 1D4E84:203 @1D4BBF term=FC
+Emeral
+#### 1D4E84:204 @1D4BC4 term=FC
+Liquid Scope
+#### 1D4E84:205 @1D4BD0 term=FC
+Giriel<nl2>Ghastly Warrior
+#### 1D4E84:206 @1D4BDF term=FC
+Jack Viper<nl2>Shadow of Doom
+#### 1D4E84:207 @1D4BF5 term=FC
+Gamil<nl2>Knight of Hatred
+#### 1D4E84:208 @1D4C03 term=FC
+Scratchclaw
+#### 1D4E84:209 @1D4C08 term=FC
+Ghastly Drain
+#### 1D4E84:210 @1D4C14 term=FC
+Hang Worm<nl2>Fetid Larva
+#### 1D4E84:211 @1D4C23 term=FC
+Baraga<nl2>Blade of Gloom
+#### 1D4E84:212 @1D4C2D term=FC
+Eldritch Poison
+#### 1D4E84:213 @1D4C34 term=FC
+Mudman
+#### 1D4E84:214 @1D4C39 term=FC
+Wailing Shadow Belbetphlo
+#### 1D4E84:215 @1D4C4B term=FC
+Bone Piercer
+#### 1D4E84:216 @1D4C56 term=FC
+Snake Attack
+#### 1D4E84:217 @1D4C5F term=FC
+Garkago Dragon
+#### 1D4E84:218 @1D4C6D term=FC
+Überdragon Jabaha
+#### 1D4E84:219 @1D4C79 term=FC
+Boltail Dragon
+#### 1D4E84:220 @1D4C87 term=FC
+Flametropus
+#### 1D4E84:221 @1D4C90 term=FC
+Blaze Cannon
+#### 1D4E84:222 @1D4C9C term=FC
+Muramasa<nl2>Duke of Blades
+#### 1D4E84:223 @1D4CAA term=FC
+Armored Warrior Quelos
+#### 1D4E84:224 @1D4CB6 term=FC
+Searing Wave
+#### 1D4E84:225 @1D4CBD term=FC
+Explosive Dude Joe
+#### 1D4E84:226 @1D4CCB term=FC
+Baby Zoppe
+#### 1D4E84:227 @1D4CD5 term=FC
+Snip Striker Bullraizer
+#### 1D4E84:228 @1D4CE5 term=FC
+Volcanic Arrows
+#### 1D4E84:229 @1D4CF1 term=FC
+Earthstomp Giant
+#### 1D4E84:230 @1D4D09 term=FC
+Gigamantis
+#### 1D4E84:231 @1D4D18 term=FC
+Dawn Giant
+#### 1D4E84:232 @1D4D30 term=FC
+Psyshroom
+#### 1D4E84:233 @1D4D3B term=FC
+Aurora of Reversal
+#### 1D4E84:234 @1D4D45 term=FC
+Masked Pomegranate
+#### 1D4E84:235 @1D4D4D term=FC
+Pouch Shell
+#### 1D4E84:236 @1D4D56 term=FC
+Mana Nexus
+#### 1D4E84:237 @1D4D62 term=FC
+Raging Dash-Horn
+#### 1D4E84:238 @1D4D73 term=FC
+Sword Butterfly
+#### 1D4E84:239 @1D4D7F term=FC
+Sniper Mosquito
+#### 1D4E84:240 @1D4D8B term=FC
+Roar of the Earth
+#### 1D4E84:241 @1D4D95 term=FC
+Rimuel<nl2>Cloudbreak Elemental
+#### 1D4E84:242 @1D4DA4 term=FC
+Alcadeias<nl2>Lord of Spirits
+#### 1D4E84:243 @1D4DB4 term=FC
+Aeris<nl2>Flight Elemental
+#### 1D4E84:244 @1D4DC3 term=FC
+Ouks<nl2>Vizier of Restoration
+#### 1D4E84:245 @1D4DD2 term=FC
+Full Defensor
+#### 1D4E84:246 @1D4DDE term=FC
+Re Bil<nl2>Seeker of Archery
+#### 1D4E84:247 @1D4DF1 term=FC
+Fu Reil<nl2>Seeker of Storms
+#### 1D4E84:248 @1D4E03 term=FC
+Milieus<nl2>the Daystretcher
+#### 1D4E84:249 @1D4E14 term=FC
+Mist Rias<nl2>Sonic Guardian
+#### 1D4E84:250 @1D4E28 term=FC
+Screaming Sunburst
+#### 1D4E84:251 @1D4E34 term=FC
+Amber Grass
+#### 1D4E84:252 @1D4E46 term=FC
+Kolon<nl2>the Oracle
+#### 1D4E84:253 @1D4E51 term=FC
+Gulan Rias<nl2>Speed Guardian
+#### 1D4E84:254 @1D4E66 term=FC
+Sarius<nl2>Vizier of Suppression
+#### 1D4E84:255 @1D4E75 term=FC
+Whisking Whirlwind

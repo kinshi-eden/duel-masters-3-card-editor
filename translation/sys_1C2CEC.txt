@@ -1,0 +1,831 @@
+#### 1C2CEC:000
+<CMD 0A>'s house.
+Tune your decks or save here.
+#### 1C2CEC:001
+The place to buy packs!
+You can also pick opponents to duel.
+#### 1C2CEC:002
+Battle Arena now open!
+Win 6 rounds to take the title!
+#### 1C2CEC:003
+Duel the Temple members
+under 3 special rules!
+#### 1C2CEC:004
+Link battles, link trades
+and option settings.
+#### 1C2CEC:005
+Build new decks
+or tune your decks.
+#### 1C2CEC:006
+See information on
+all kinds of decks.
+#### 1C2CEC:007
+<CMD 0A>'s
+battle record so far!
+#### 1C2CEC:008
+Overwrite your save
+with the current data.
+#### 1C2CEC:009
+Back to the main menu.
+#### 1C2CEC:010
+Save your current data?
+{@36}Yes{@108}No<CMD 17 03 02 0C 02>
+#### 1C2CEC:011
+Data saved!
+#### 1C2CEC:012
+Save failed.
+#### 1C2CEC:013
+Battle Arena now open!
+Enter for 300 DP!
+#### 1C2CEC:014
+Taking on the arena?
+{@36}Yes{@108}No<CMD 17 03 02 0C 02>
+#### 1C2CEC:015
+Okay! Then choose the
+deck you'll duel with.
+#### 1C2CEC:016
+Whoops, not enough DP.
+Entry costs 300 DP.
+#### 1C2CEC:017
+Whoops, to enter the arena
+you need a 40-card deck.
+#### 1C2CEC:018
+Welcome! Booster pack
+Set 1 just came in!
+#### 1C2CEC:019
+Welcome! Booster pack
+Set 2 just came in!
+#### 1C2CEC:020
+Welcome! Booster pack
+Set 3 just came in!
+#### 1C2CEC:021
+Welcome! Booster pack
+Set 4 just came in!
+#### 1C2CEC:022
+Welcome! Booster pack
+Set 5 just came in!
+#### 1C2CEC:023
+Welcome! Booster pack
+Set 6 just came in!
+#### 1C2CEC:024
+Pick any opponent you like
+and duel as often as you want.
+#### 1C2CEC:025
+Every card limited to 1 copy:
+a Highlander rules duel.
+#### 1C2CEC:026
+Entering the Highlander Battle?
+{@36}Yes{@108}No<CMD 17 03 02 0C 02>
+#### 1C2CEC:027
+Very well. Choose the
+Highlander deck to duel with.
+#### 1C2CEC:028
+Prepare a Highlander deck,
+then come again.
+#### 1C2CEC:029
+Only commons allowed in your deck:
+a Full Common Battle.
+#### 1C2CEC:030
+Entering the Full Common Battle?
+{@36}Yes{@108}No<CMD 17 03 02 0C 02>
+#### 1C2CEC:031
+Very well. Choose the
+Full Common deck to duel with.
+#### 1C2CEC:032
+Prepare a Full Common deck,
+then come again.
+#### 1C2CEC:033
+Only Set 6 cards allowed:
+a limited-format duel.
+#### 1C2CEC:034
+Entering the Set 6 Limited Battle?
+{@36}Yes{@108}No<CMD 17 03 02 0C 02>
+#### 1C2CEC:035
+Very well. Choose the
+Set 6 deck to duel with.
+#### 1C2CEC:036
+Prepare a Set 6 deck,
+then come again.
+#### 1C2CEC:037
+About this Duel Temple.
+#### 1C2CEC:038
+This is the Duel Temple,
+where you polish your dueling.<wait>
+Here you can face 3 Temple
+members in a row.<wait>
+But at the Temple you can't
+use your usual deck.<wait>
+Highlander, Full Common
+and Set 6: each one<wait>
+uses a deck built
+under different rules.
+#### 1C2CEC:039
+Use a link cable
+to duel with friends!
+#### 1C2CEC:040
+Use a link cable
+to trade cards!
+#### 1C2CEC:041
+Is it OK to save your data?
+{@36}Yes{@108}No<CMD 17 03 02 0C 02>
+#### 1C2CEC:042
+Change options or check
+how to play.
+#### 1C2CEC:043
+Enter passwords
+to get secret cards!
+#### 1C2CEC:044
+See the basic rules of
+how to play Duel Masters.
+#### 1C2CEC:045
+Read deck-building hints
+and keyword explanations.
+#### 1C2CEC:046
+Choose the controls
+used during duels.
+#### 1C2CEC:047
+R Button: show explanation
+START: advance step
+#### 1C2CEC:048
+START: show explanation
+R Button: advance step
+#### 1C2CEC:049
+Duel controls set
+to Type A.
+#### 1C2CEC:050
+Duel controls set
+to Type B.
+#### 1C2CEC:051
+Change the player's
+name.
+#### 1C2CEC:052
+Copy deck <CMD 0A>.
+Choose an empty deck case.
+#### 1C2CEC:053
+Copy deck <CMD 0A> here?
+{@36}Yes{@108}No<CMD 17 03 02 0C 02>
+#### 1C2CEC:054
+Deck <CMD 0A> copied.
+#### 1C2CEC:055
+Warning! A cleared deck
+can't be restored.<wait>
+Clear deck <CMD 0A>?
+{@36}Yes{@108}No<CMD 18 03 02 0C 02>
+#### 1C2CEC:056
+Deck <CMD 0A> cleared.
+#### 1C2CEC:057
+Undo your deck tuning and
+restore the deck as it was.<wait>
+Restore the deck?
+{@36}Yes{@108}No<CMD 17 03 02 0C 02>
+#### 1C2CEC:058
+The deck has been
+restored.
+#### 1C2CEC:059
+Is this OK?
+{@36}Yes{@108}No<CMD 17 03 02 0C 02>
+#### 1C2CEC:060
+Cancel and go back?
+{@36}Yes{@108}No<CMD 17 03 02 0C 02>
+#### 1C2CEC:061
+Duel Masters Set 1.
+Full of the basic cards!
+#### 1C2CEC:062
+Booster pack Set 2.
+Evolution creatures arrive!
+#### 1C2CEC:063
+Booster pack Set 3.
+Mono-color decks power up!
+#### 1C2CEC:064
+Booster pack Set 4.
+Shield Trigger creatures arrive!
+#### 1C2CEC:065
+Booster pack Set 5.
+Survivors arrive!
+#### 1C2CEC:066
+Booster pack Set 6.
+Tap Triggers arrive!
+#### 1C2CEC:067
+Buy this pack?
+{@36}Yes{@108}No<CMD 17 03 02 0C 02>
+#### 1C2CEC:068
+Whoops, not enough DP.
+Save up some DP and come back.
+#### 1C2CEC:069
+Duel with <CMD 0B>?
+{@36}Yes{@108}No<CMD 17 03 02 0C 02>
+#### 1C2CEC:070
+Underestimate me, you'll get hurt!
+#### 1C2CEC:071
+I still can't win...
+#### 1C2CEC:072
+Alright!
+I win!
+#### 1C2CEC:073
+It's just practice,
+but... I won't lose!
+#### 1C2CEC:074
+I'm no match for you after all...
+But next time, I won't lose!
+#### 1C2CEC:075
+Phew... that was close,
+but this time I win.
+#### 1C2CEC:076
+You...
+I hope you're ready for this!
+#### 1C2CEC:077
+You! Don't you forget this!
+Next time I'll win for sure!
+#### 1C2CEC:078
+Way too weak!
+Don't ever show your face again!
+#### 1C2CEC:079
+Nice to meet you, <CMD 0A>♡
+Mimi won't lose!
+#### 1C2CEC:080
+Impressive, <CMD 0A>!
+I won't lose next time!
+#### 1C2CEC:081
+Yaaay!
+Mimi wins this time!
+#### 1C2CEC:082
+You think you can beat lil' me?
+Pfft! What an idiot~
+#### 1C2CEC:083
+I-I let you win on purpose!
+Be grateful! Dummy, dummy!
+#### 1C2CEC:084
+Pfffft! Feewing fwustwated~?
+Gyahahaha! Toot toot!
+#### 1C2CEC:085
+Very well. I, Mikuni,
+will be your opponent!
+#### 1C2CEC:086
+Ngh! To defeat me, Mikuni...
+Impressive.
+#### 1C2CEC:087
+Trying to beat Mikuni with that?
+Don't underestimate me.
+#### 1C2CEC:088
+Now, show me
+your love!
+#### 1C2CEC:089
+Ngh!
+A total defeat...
+#### 1C2CEC:090
+Heh heh. Only Lord Hakuoh
+can defeat me!
+#### 1C2CEC:091
+Nyoro! Some tasty-looking
+prey just showed up!
+#### 1C2CEC:092
+I lost after all...
+#### 1C2CEC:093
+Yahoo! Did you see that?
+The power of the great Jamira!
+#### 1C2CEC:094
+Alright! Let's have a little
+sparring before the arena!
+#### 1C2CEC:095
+This deck's no good...
+Back to square one...
+#### 1C2CEC:096
+Hahaha! With this deck,
+the arena's mine too!
+#### 1C2CEC:097
+Even if it's just practice,
+I'm goin' all out, y'hear!
+#### 1C2CEC:098
+Ugh... my village's deck...
+I... I done lost!
+#### 1C2CEC:099
+This deck the whole village made
+ain't gonna lose, no way!
+#### 1C2CEC:100
+I've been getting
+stronger lately too!
+#### 1C2CEC:101
+Waaah! I thought I could
+finally win today!
+#### 1C2CEC:102
+How about that! Even I
+can do it if I try!
+#### 1C2CEC:103
+Go easy on me
+when we duel, okay?
+#### 1C2CEC:104
+So mean! I told you
+to go easy on me!
+#### 1C2CEC:105
+Hee hee, I won!
+Hey, you went easy on me, right?
+#### 1C2CEC:106
+I'll crush you too...
+#### 1C2CEC:107
+................
+#### 1C2CEC:108
+So this is all you've got...
+#### 1C2CEC:109
+Any last words?
+Not that I'd listen anyway.
+#### 1C2CEC:110
+Not bad at all. Next time
+we meet, I'll show no mercy.
+#### 1C2CEC:111
+Honestly, you people
+are just so weak.
+#### 1C2CEC:112
+Hurry up and start already, ota!
+#### 1C2CEC:113
+Hmph, that time I wasn't
+even trying, ota.
+#### 1C2CEC:114
+Beating you doesn't make me
+happy or anything, ota.
+#### 1C2CEC:115
+Now, let me test
+how far you can go.
+#### 1C2CEC:116
+Wh... You b-beat ME...?
+I was going way too easy on you!
+#### 1C2CEC:117
+I suppose I should celebrate.
+Yay, yay! ...There.
+#### 1C2CEC:118
+Won a free duel vs <CMD 0A>!
+Got 100 DP!
+#### 1C2CEC:119
+Won a free duel vs <CMD 0A>!
+Got 200 DP!
+#### 1C2CEC:120
+Won a free duel vs <CMD 0A>!
+Got 400 DP!
+#### 1C2CEC:121
+Arena Round 1
+VS <CMD 0A> - Start!
+#### 1C2CEC:122
+Arena Round 2
+VS <CMD 0A> - Start!
+#### 1C2CEC:123
+Arena Round 3
+VS <CMD 0A> - Start!
+#### 1C2CEC:124
+Arena Round 4
+VS <CMD 0A> - Start!
+#### 1C2CEC:125
+Arena Semifinal
+VS <CMD 0A> - Start!
+#### 1C2CEC:126
+Arena Final
+VS <CMD 0A> - Start!
+#### 1C2CEC:127
+Knocked out in arena round 1!<wait>
+<CMD 0A> got 200 DP
+in prize money!
+#### 1C2CEC:128
+Knocked out in arena round 2!<wait>
+<CMD 0A> got 500 DP
+in prize money!
+#### 1C2CEC:129
+Knocked out in arena round 3!<wait>
+<CMD 0A> got 700 DP
+in prize money!
+#### 1C2CEC:130
+Knocked out in arena round 4!<wait>
+<CMD 0A> got 1000 DP
+in prize money!
+#### 1C2CEC:131
+Knocked out in the semifinal!<wait>
+<CMD 0A> got 1500 DP
+in prize money!
+#### 1C2CEC:132
+Knocked out in the final!<wait>
+<CMD 0A> got 2000 DP
+in prize money!
+#### 1C2CEC:133
+You won all 6 arena duels!
+You're the champion!
+#### 1C2CEC:134
+You won all 6 arena duels!
+You're the champion!<wait>
+<CMD 0A> got 3500 DP
+in prize money!
+#### 1C2CEC:135
+You won all 6 arena duels!
+You're the champion!<wait>
+<CMD 0A> got 4000 DP
+in prize money!
+#### 1C2CEC:136
+You won all 6 arena duels!
+You're the champion!<wait>
+<CMD 0A> got 4500 DP
+in prize money!
+#### 1C2CEC:137
+You won all 6 arena duels!
+You're the champion!<wait>
+<CMD 0A> got 5000 DP
+in prize money!
+#### 1C2CEC:138
+Today I'm gonna beat you!
+#### 1C2CEC:139
+Ngh! Not yet!
+#### 1C2CEC:140
+No good......
+I still can't win......
+#### 1C2CEC:141
+Alright! First point's mine!
+Let's finish this in one go!
+#### 1C2CEC:142
+Yeaaah!
+I finally did it!
+#### 1C2CEC:143
+I've been waiting.
+Let's begin!
+#### 1C2CEC:144
+I guess you won't let me
+win that easily.
+#### 1C2CEC:145
+I thought I could win...
+Guess I was a little naive.
+#### 1C2CEC:146
+Sorry, but I'll
+finish this now.
+#### 1C2CEC:147
+Phew, that was close,
+but this time I win.
+#### 1C2CEC:148
+Wondered who was next. It's you.
+Let's get this started!
+#### 1C2CEC:149
+Hmph, you've gotten a bit stronger.
+But playtime's over!
+#### 1C2CEC:150
+Damn it!
+If I hadn't messed up there!
+#### 1C2CEC:151
+Heh! What happened to
+all that energy from before?
+#### 1C2CEC:152
+I've got no use for small fry.
+Get lost!
+#### 1C2CEC:153
+Now, I'll squash you flat
+and Mimi will win it all!
+#### 1C2CEC:154
+If you think you can just win,
+honestly, you're naive♡
+#### 1C2CEC:155
+Nooo, how frustrating!
+I was so close!
+#### 1C2CEC:156
+Hee hee...
+You've got nowhere left to go.
+#### 1C2CEC:157
+Yay, Mimi wins!
+#### 1C2CEC:158
+Nihihihi... You think you can
+beat the great Gyujiro?
+#### 1C2CEC:159
+Heh heh heh... I've memorized
+your whole deck...
+#### 1C2CEC:160
+Dang it! I hate
+you! Blehhh!
+#### 1C2CEC:161
+I've memorized your deck,
+so can I just end this now?
+#### 1C2CEC:162
+That was an easy duel.
+You're kinda too weak!
+#### 1C2CEC:163
+Impressive, making it this far.
+But can you beat Mikuni?
+#### 1C2CEC:164
+Don't think the same trick
+will work on Mikuni twice!
+#### 1C2CEC:165
+Ngh!
+This is the end!
+#### 1C2CEC:166
+Now, it's about time
+you got serious!
+#### 1C2CEC:167
+Looks like I win this time.
+No hard feelings.
+#### 1C2CEC:168
+I'd hoped not to face you...
+No choice. I'm going all out.
+#### 1C2CEC:169
+Don't underestimate me.
+The real show starts now!
+#### 1C2CEC:170
+Ngh! Impressive.
+I admit defeat.
+#### 1C2CEC:171
+What's wrong? Your power
+should be greater than this!
+#### 1C2CEC:172
+As expected, I'm the only one
+fit to duel Lord Hakuoh.
+#### 1C2CEC:173
+I'll show you the true power
+of the great Jamira!
+#### 1C2CEC:174
+Calm down... It's only 1 point.
+I can still win... I think!
+#### 1C2CEC:175
+Dang it, I thought today
+I could win the whole thing...
+#### 1C2CEC:176
+Nyorororo!
+I've as good as won!
+#### 1C2CEC:177
+Relax! In your place,
+the great Jamira will win!
+#### 1C2CEC:178
+So you made it this far!
+Let's get started!
+#### 1C2CEC:179
+Not bad at all!
+That's my rival for you!
+#### 1C2CEC:180
+Ngh! Total defeat...
+Win for my sake too!
+#### 1C2CEC:181
+Heh heh... Let your guard down
+and I'll end it right here!
+#### 1C2CEC:182
+Alright, I win.
+And I'll take the title too!
+#### 1C2CEC:183
+With my village's deck
+I'll win this whole thing!
+#### 1C2CEC:184
+Everyone in the village! Give me...
+Give me your strength!
+#### 1C2CEC:185
+Sniff... sniff...
+I... I couldn't win...
+#### 1C2CEC:186
+Heh heh...
+Looks like I'm winnin' this!
+#### 1C2CEC:187
+You were mighty strong too!
+Let's duel again sometime!
+#### 1C2CEC:188
+The arena sure
+makes me nervous!
+#### 1C2CEC:189
+I-I-I-I'm not d-done yet!
+I'm j-just g-getting started!
+#### 1C2CEC:190
+Eeeek!
+I lost after all!
+#### 1C2CEC:191
+Alright! First point's mine!
+If I stay calm and keep this up...
+#### 1C2CEC:192
+How's that!? Did you see!?
+I've gotten stronger, right?
+#### 1C2CEC:193
+Doesn't enter the arena.
+Dummy data, just in case.
+#### 1C2CEC:194
+Hey, listen to this. It doesn't
+really have to do with dueling...
+#### 1C2CEC:195
+I went to the arena the other day,
+and there were so many people
+#### 1C2CEC:196
+I couldn't even duel. Then I
+saw a "Rare Card Giveaway"
+#### 1C2CEC:197
+banner hanging up.
+I mean, seriously, come on.
+#### 1C2CEC:198
+I'll tear you to pieces.
+Right now!
+#### 1C2CEC:199
+Hmm.........
+......Not bad.
+#### 1C2CEC:200
+Ngh.
+#### 1C2CEC:201
+Almost there...
+I'll put you out of your misery soon.
+#### 1C2CEC:202
+So you're no better either.
+#### 1C2CEC:203
+Shall we begin?
+#### 1C2CEC:204
+Not bad at all.
+I'll get a little serious.
+#### 1C2CEC:205
+Oh ho, quite the skill.
+Next time, I won't hold back.
+#### 1C2CEC:206
+First point's mine.
+I'll finish this right here.
+#### 1C2CEC:207
+Ku ku ku ku ku...
+You're not even worth talking to.
+#### 1C2CEC:208
+Dummy data
+#### 1C2CEC:209
+Dummy data
+#### 1C2CEC:210
+Dummy data
+#### 1C2CEC:211
+Dummy data
+#### 1C2CEC:212
+Dummy data
+#### 1C2CEC:213
+Let me see the fruits
+of your training. Come at me!
+#### 1C2CEC:214
+You're pretty good.
+Shall I get a little serious?
+#### 1C2CEC:215
+Wh... You b-beat ME...?
+I was going way too easy on you!
+#### 1C2CEC:216
+What, is this your best?
+How pathetic...
+#### 1C2CEC:217
+Honestly, when you get home,
+redo your training!
+#### 1C2CEC:218
+Fire and Water creatures that
+help you just by being summoned!
+#### 1C2CEC:219
+Fast Light creatures
+backed up by Fire spells!
+#### 1C2CEC:220
+Boost mana with Nature, hand with
+Water, then attack with big guys!
+#### 1C2CEC:221
+Summon like crazy, attack like crazy!
+Wipe out pests with Darkness spells!
+#### 1C2CEC:222
+Tie up your opponent with Light
+and Darkness spells and blockers!
+#### 1C2CEC:223
+First, choose the deck you'll use
+from these 5 types.
+#### 1C2CEC:224
+Is this deck OK?
+{@36}Yes{@108}No<CMD 17 03 02 0C 02>
+#### 1C2CEC:225
+<CMD 0A> got lots
+more cards!<wait>
+Check out your cards
+on the deck tuning screen!
+#### 1C2CEC:226
+<CMD 0A>
+got <CMD 0B>!
+#### 1C2CEC:227
+Too bad,
+<CMD 0A>.<wait>
+When you can't win at the arena,
+save up DP in free duels,<wait>
+buy booster packs
+and tune your deck.<wait>
+Free duels don't
+cost anything to enter,<wait>
+and they're 1-point matches,
+great for getting used to dueling.<wait>
+Good luck!
+#### 1C2CEC:228
+Too bad,
+<CMD 0A>.<wait>
+Evolution creatures are super
+creatures with power and speed.<wait>
+If you can't beat your rival's
+evolution creatures,<wait>
+use evolution creatures too!
+Buy Set 2 booster packs<wait>
+and add evolution creatures!
+Also, it's important to keep<wait>
+taking out the creatures
+they evolve from.<wait>
+Come back to the arena!
+#### 1C2CEC:229
+Too bad,
+<CMD 0A>.<wait>
+Watch your shields
+against Set 3 decks!<wait>
+After Deep Green Magic Circle
+or Emeral,<wait>
+there's a good chance a Shield
+Trigger has been hidden!<wait>
+Early in a duel, it can help
+to break that card on purpose<wait>
+to stop a big comeback
+later on!<wait>
+Good luck!
+#### 1C2CEC:230
+Too bad,
+<CMD 0A>.<wait>
+Set 4 has cards that are
+strong against certain civilizations!<wait>
+When there's a rival
+you just can't beat,<wait>
+put cards that are strong
+against their civilization in your deck!<wait>
+Aries and Genocide have
+high power. I recommend them!<wait>
+Come back to the arena!
+#### 1C2CEC:231
+Too bad,
+<CMD 0A>.<wait>
+In Set 5, watch out for Speed
+Attackers and Triple Breakers!<wait>
+Let your guard down against either,
+and it's game over in an instant!<wait>
+Make good use of blockers and
+spells that destroy creatures!<wait>
+Good luck!
+#### 1C2CEC:232
+Too bad,
+<CMD 0A>.<wait>
+The Tap Trigger creatures
+in Set 6<wait>
+can use spell-like effects
+over and over,<wait>
+so used well, they give you
+a big advantage!<wait>
+But after using an ability
+the creature gets tapped,<wait>
+so be careful not to
+get attacked by your opponent.<wait>
+Good luck!
+#### 1C2CEC:233
+Too bad,
+<CMD 0A>.<wait>
+Sometimes it's important
+to ditch your old deck<wait>
+and try out a
+completely different one!<wait>
+By touching cards
+you don't usually use,<wait>
+you might discover
+new strategies!<wait>
+Come back to the arena!
+#### 1C2CEC:234
+Too bad,
+<CMD 0A>.<wait>
+Just try building
+all kinds of decks!<wait>
+A deck built to the extreme
+is hard to balance,<wait>
+but when it works,
+it's the most fun ever!<wait>
+Try out all sorts
+of decks!<wait>
+Good luck!
+#### 1C2CEC:235
+Sho
+#### 1C2CEC:236
+Hakuoh
+#### 1C2CEC:237
+Kokujo
+#### 1C2CEC:238
+Mimi
+#### 1C2CEC:239
+Gyujiro
+#### 1C2CEC:240
+Mikuni
+#### 1C2CEC:241
+Aizen
+#### 1C2CEC:242
+Jamira
+#### 1C2CEC:243
+Toru
+#### 1C2CEC:244
+Kabutomaru
+#### 1C2CEC:245
+Rekuta
+#### 1C2CEC:246
+Sayuki
+#### 1C2CEC:247
+Fuayu
+#### 1C2CEC:248
+P-chan
+#### 1C2CEC:249
+Ota Q
+#### 1C2CEC:250
+Root
+#### 1C2CEC:251
+Please enter your name.
+#### 1C2CEC:252
+Change your name?
+{@36}Yes{@108}No<CMD 17 03 02 0C 02>
+#### 1C2CEC:253
+Is this pack OK?
+{@36}Yes{@108}No<CMD 17 03 02 0C 02>
+#### 1C2CEC:254
+Won a free duel vs <CMD 0A>!
+Got 600 DP!
+#### 1C2CEC:255
+You've already entered
+that password.

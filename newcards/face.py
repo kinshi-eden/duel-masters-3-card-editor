@@ -1,0 +1,44 @@
+"""Card face helpers: decode a big picture pair to an RGB image (104 x 147 card pixels, layout cardface_layout.json)."""
+import sys, os, struct, json
+P = os.path.dirname(os.path.dirname(os.path.abspath(__file__))); sys.path.insert(0, os.path.join(P, "tools"))
+from lzscan import lz77
+LAY = json.load(open(os.path.join(P, "tools", "cardface_layout.json")))
+W, H = 104, 147
+def raw(rom, j):
+    a, p = struct.unpack_from("<II", rom, 0x6AAA88 + 8 * j)
+    return bytearray(lz77(rom, a - 0x08000000)[0]), rom[p - 0x08000000:p - 0x08000000 + 224]
+def pix(d):
+    """{(x, y): palette index} of the card"""
+    out = {}
+    for t, x, y in LAY:
+        for yy in range(8):
+            for xx in range(8): out[x - 128 + xx, y + yy] = d[t * 32 + yy * 8 + xx]
+    return out
+def rgb(pal, v):
+    c = struct.unpack_from("<H", pal, 2 * v)[0] if v < 112 else 0x7C1F
+    return ((c & 31) * 8, (c >> 5 & 31) * 8, (c >> 10 & 31) * 8)
+
+_PLUS = None
+def plus_face(i):
+    """does DM3 card i show a "+" after its power (variable power or power attacker)? Such a face is a poor frame
+    for a card without one: the "+" lies outside the power digits that get replaced."""
+    global _PLUS
+    if _PLUS is None:
+        sys.path.insert(0, os.path.join(P, "analysis", "abilities"))
+        import io, contextlib, re
+        with contextlib.redirect_stdout(io.StringIO()):
+            from cardtab import TEXT
+        # "this creature gets +N" / power attacker; a card that boosts only others shows no "+" (174 Beast Folk ...);
+        # 506 and 651 show one (checked on their faces)
+        _PLUS = {k for k, t in TEXT.items() if re.search(r"[Pp]ower attacker|[Tt]his creature gets \+\d+ power|While attacking.*gets \+", t)} | {506, 651}
+    return i in _PLUS
+
+def odd_icon(i):
+    """does DM3 card i's face carry one of the special icons (text marks 👁 ☺ ↺ ヽ ☹: survivor-like
+    abilities)? They are not in the icon set the frame choice compares, so such a face is avoided as a frame."""
+    plus_face(0)
+    sys.path.insert(0, os.path.join(P, "analysis", "abilities"))
+    import io, contextlib
+    with contextlib.redirect_stdout(io.StringIO()):
+        from cardtab import TEXT
+    return any(ch in TEXT.get(i, "") for ch in "👁☺↺ヽ☹")

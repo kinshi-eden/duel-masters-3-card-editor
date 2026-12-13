@@ -1,0 +1,364 @@
+#### 1C53C0:130
+Choose a card.
+#### 1C53C0:131
+Choose a creature.
+#### 1C53C0:132
+Choose a spell.
+#### 1C53C0:133
+Choose a Light spell.
+#### 1C53C0:134
+Choose a Water card.
+#### 1C53C0:135
+Choose a Darkness creature.
+#### 1C53C0:136
+Choose a Nature card.
+#### 1C53C0:137
+Choose a Nature creature.
+#### 1C53C0:138
+Choose a Living Dead.
+#### 1C53C0:139
+Choose a spell from your deck
+and put it into your hand.
+#### 1C53C0:140
+Tap opposing creatures
+in the battle zone.
+#### 1C53C0:141
+Choose up to <CMD 07> cards in the
+mana zone; return them to hand.
+#### 1C53C0:142
+You can draw <CMD 07> card(s).
+Cards left in deck: <CMD 08>
+#### 1C53C0:143
+Return all creatures with power
+2000 or less to their hands.
+#### 1C53C0:144
+Choose 1 creature in the battle
+zone and return it to the hand.
+#### 1C53C0:145
+Destroy all creatures with
+power 3000 or less.
+#### 1C53C0:146
+Choose up to <CMD 07> creatures in
+your graveyard; return them to hand.
+#### 1C53C0:147
+Returned the creatures from
+the graveyard to the hand.
+#### 1C53C0:148
+Destroy <CMD 07> of your other
+creatures, or <CMD 0A>.
+#### 1C53C0:149
+Destroy <CMD 0A>.
+{@}Yes{@}No<CMD 17 03 02 0C 02>
+#### 1C53C0:150
+Your opponent chooses 1 of
+their creatures to destroy.
+#### 1C53C0:151
+Choose 1 of your creatures in
+the battle zone to destroy.
+#### 1C53C0:152
+Draw a card with <CMD 0A>?
+{@}Yes{@}No   Deck: <CMD 07><CMD 2C 00 02 06 02>
+#### 1C53C0:153
+Destroy all creatures
+that have Blocker.
+#### 1C53C0:154
+Choose <CMD 07> card(s) in your
+mana zone to put in the graveyard.
+#### 1C53C0:155
+Each player chooses 1 of their
+own creatures to destroy.
+#### 1C53C0:156
+Choose 1 opposing creature with
+power 2000 or less; destroy it.
+#### 1C53C0:157
+Choose 1 creature in your graveyard
+and put it into your mana zone.
+#### 1C53C0:158
+Put <CMD 0A> from the
+graveyard into the mana zone.
+#### 1C53C0:159
+Your opponent puts 1 of their
+creatures into the mana zone.
+#### 1C53C0:160
+Choose 1 of your creatures in the
+battle zone; put it into mana.
+#### 1C53C0:161
+Choose 1 card from your hand
+and put it into your mana zone.
+#### 1C53C0:162
+Put the top card of the deck
+into the mana zone.
+#### 1C53C0:163
+Choose 1 spell in your graveyard
+and return it to your hand.
+#### 1C53C0:164
+Tap all opposing creatures
+that have Blocker.
+#### 1C53C0:165
+Return all creatures that have
+Blocker to their owners' hands.
+#### 1C53C0:166
+Choose 1 opposing creature and put
+it on top of its owner's deck.
+#### 1C53C0:167
+Choose 1 of your creatures with
+power 3000 or less; destroy it.
+#### 1C53C0:168
+Choose 1 opposing creature in the
+battle zone; destroy it.
+#### 1C53C0:169
+Choose up to 2 of your creatures
+to untap at the end of the turn.
+#### 1C53C0:170
+Put up to <CMD 07> cards from your
+opponent's mana in the graveyard.
+#### 1C53C0:171
+Search your deck for 1 creature
+and put it into your hand.
+#### 1C53C0:172
+Choose 1 spell in your mana zone
+and return it to your hand.
+#### 1C53C0:173
+Each player chooses <CMD 07> of their
+mana cards; return them to hand.
+#### 1C53C0:174
+Add 1 card from your hand to your
+shields; put 1 shield into your hand.
+#### 1C53C0:175
+Choose 1 card from your hand
+and add it to your shields.
+#### 1C53C0:176
+Choose 1 of your shields
+and put it into your hand.
+#### 1C53C0:177
+Put the top card of 1 opposing
+evolution creature in the graveyard.
+#### 1C53C0:178
+Put the top <CMD 07> card(s) of the
+deck into the mana zone.
+#### 1C53C0:179
+Return Angel C. and Demon C.
+from your graveyard to your hand.
+#### 1C53C0:180
+Returned Angel C. and Demon C.
+from the graveyard to the hand.
+#### 1C53C0:181
+Reveal the top 5 cards; put the
+Light and Darkness cards into hand.
+#### 1C53C0:182
+Put the Light and Darkness cards
+into the hand.
+#### 1C53C0:183
+Destroy all creatures
+except Darkness creatures.
+#### 1C53C0:184
+Choose <CMD 07> card(s) face down from
+your opponent's hand; discard them.
+#### 1C53C0:185
+Choose 1 Living Dead in your
+graveyard; return it to your hand.
+#### 1C53C0:186
+Destroy all Light creatures
+with power 4000 or less.
+#### 1C53C0:187
+Choose 1 opposing creature with
+power 3000 or less; destroy it.
+#### 1C53C0:188
+Destroy all creatures
+with power 1000.
+#### 1C53C0:189
+Search your deck for 1 Nature
+creature; put it into your hand.
+#### 1C53C0:190
+No card was chosen.
+#### 1C53C0:191
+<CMD 0A> conceded.
+<CMD 0B> wins!
+#### 1C53C0:192
+Look at <CMD 07> of your opponent's shields.
+#### 1C53C0:193
+Return 1 Fire or Nature creature
+in the battle zone to the hand.
+#### 1C53C0:194
+Choose 1 of your shields
+and put it into the graveyard.
+#### 1C53C0:195
+Put <CMD 0A> from the
+shields into the graveyard.
+#### 1C53C0:196
+Choose 1 creature in your graveyard
+and return it to your hand.
+#### 1C53C0:197
+Put 1 opposing Darkness or Water
+creature into the mana zone.
+#### 1C53C0:198
+Choose 1 Light spell in your
+graveyard; return it to your hand.
+#### 1C53C0:199
+Draw up to <CMD 07> card(s).
+Cards left in deck: <CMD 08>
+#### 1C53C0:200
+Choose 1 creature with power 2000
+or less; return it to the hand.
+#### 1C53C0:201
+Search your deck for 1 Water
+card and put it into your hand.
+#### 1C53C0:202
+Choose 1 Darkness creature in your
+graveyard; return it to your hand.
+#### 1C53C0:203
+Put 1 of your mana cards in the
+graveyard to power up.
+#### 1C53C0:204
+Flametropus gained Double Breaker
+and Power Attacker +3000.
+#### 1C53C0:205
+Choose 1 non-Fire card in your
+mana zone; put it in the graveyard.
+#### 1C53C0:206
+Return all creatures in your
+mana zone to your hand.
+#### 1C53C0:207
+Put 1 Nature card from your
+graveyard into your mana zone.
+#### 1C53C0:208
+Put <CMD 0A> from the
+graveyard into the mana zone.
+#### 1C53C0:209
+Choose 1 card in your opponent's
+mana zone; return it to their hand.
+#### 1C53C0:210
+Destroy 1 of your creatures
+to power up.
+#### 1C53C0:211
+Three-Eyed DF gained Double
+Breaker and power +2000.
+#### 1C53C0:212
+No card was drawn.
+#### 1C53C0:213
+Draw a card with <CMD 0A>?
+{@}Yes{@}No   Deck: <CMD 07><CMD 2C 00 02 06 02>
+#### 1C53C0:214
+Check the cards in the graveyard.
+#### 1C53C0:215
+Check the evolution creatures.
+#### 1C53C0:216
+Check the cards that
+were turned face up.
+#### 1C53C0:217
+Decide the order in which the
+creatures go to the graveyard.
+#### 1C53C0:218
+Decide the order in which the
+creatures go on top of the deck.
+#### 1C53C0:219
+Attack the player.
+{@}Yes{@}No<CMD 17 03 02 0C 02>
+#### 1C53C0:220
+Nothing is chosen. Is that OK?
+{@}Yes{@}No<CMD 17 03 02 0C 02>
+#### 1C53C0:221
+<CMD 0A> attacked the player.
+Choose a blocker.
+#### 1C53C0:222
+The destroyed Daba Torre
+came into the battle zone.
+#### 1C53C0:223
+Choose 1 Obsidian B. in your mana
+zone to put into the battle zone.
+#### 1C53C0:224
+Put Obsidian B. from the mana
+zone into the battle zone.
+#### 1C53C0:225
+Choose the creature with the lowest
+power in the battle zone; destroy it.
+#### 1C53C0:226
+Choose up to <CMD 07> <CMD 0A> in your
+graveyard; return them to hand.
+#### 1C53C0:227
+Choose 1 Ambush S. in your mana
+zone to put into the battle zone.
+#### 1C53C0:228
+Put Ambush S. from the mana
+zone into the battle zone.
+#### 1C53C0:229
+Damned's ability destroys all
+creatures with power 3000 or less.
+#### 1C53C0:230
+Damned's ability destroyed all
+creatures with power 3000 or less.
+#### 1C53C0:231
+Hauks's ability discards
+both players' hands.
+#### 1C53C0:232
+Choose a Poppo Chappy
+to destroy instead.
+#### 1C53C0:233
+Save <CMD 0A>?
+{@}Yes{@}No<CMD 2C 03 02 0C 02>
+#### 1C53C0:234
+Destroyed Poppo Chappy
+instead of <CMD 0A>.
+#### 1C53C0:235
+Choose the shield
+for <CMD 0A> to attack.
+#### 1C53C0:236
+Choose the player
+for <CMD 0A> to attack.
+#### 1C53C0:237
+<CMD 0A>'s ability breaks
+<CMD 07> shield(s).
+#### 1C53C0:238
+Put a creature from the
+deck into the hand.
+#### 1C53C0:239
+Choose the Survivor ability
+you want to use.
+#### 1C53C0:240
+Is this ability OK?
+{@}Yes{@}No<CMD 17 03 02 0C 02>
+#### 1C53C0:241
+Please choose a Survivor
+ability in red text.
+#### 1C53C0:242
+End Survivor abilities?
+{@}Yes{@}No<CMD 17 03 02 0C 02>
+#### 1C53C0:243
+Put a spell from the
+deck into the hand.
+#### 1C53C0:244
+Returned a Survivor creature
+from the graveyard to the hand.
+#### 1C53C0:245
+Put a Survivor creature
+from the deck into the hand.
+#### 1C53C0:246
+Choose a Survivor creature to
+return from graveyard to hand.
+#### 1C53C0:247
+Choose a Survivor creature to
+put from your deck into your hand.
+#### 1C53C0:248
+Reveal the top card of the deck; if
+it's a Survivor, put it into hand.
+#### 1C53C0:249
+Put <CMD 0A> from the
+mana zone into the graveyard.
+#### 1C53C0:250
+Put <CMD 0A> from the
+deck into the graveyard.
+#### 1C53C0:251
+Choose 1 Darkness or Fire creature
+in the battle zone and tap it.
+#### 1C53C0:252
+Return all other creatures
+to their owners' hands.
+#### 1C53C0:253
+Destroy all of your creatures
+in the battle zone.
+#### 1C53C0:254
+Look at your opponent's hand,
+choose 1 card and discard it.
+#### 1C53C0:255
+Both players shuffled their hands
+into their decks and drew that many.

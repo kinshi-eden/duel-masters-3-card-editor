@@ -1,0 +1,190 @@
+#### 1EFF7C:182
+<CMD 0F 02 00>Hmph!
+You only barely won!<wait>
+<CMD 0F 03 00>Urk!<wait>
+<CMD 0F 02 00>Alright, just you wait!<wait>
+I'll duel like crazy and
+catch up with you in no time!<wait>
+<CMD 0F 03 00>Haha, can't wait to see it!<wait>
+See you at the arena.
+Later!
+#### 1EFF7C:184
+<CMD 0F 03 00>This time's champion
+is <CMD 0A>!<wait>
+<CMD 0A>,
+congratulations!<wait>
+First, as prize money, the
+champion receives 3500 DP!
+#### 1EFF7C:185
+<CMD 0F 03 00>Plus a prize pack with rare cards!
+Pick whichever pack you like!
+#### 1EFF7C:187
+<CMD 0F 03 00><CMD 0A>,
+congratulations on winning!<wait>
+I'd heard about you
+from Shobu and the others,<wait>
+but I never imagined you'd be
+this strong... I lose.<wait>
+I'll hand my Puzzle Card
+over to you. Please take it.
+#### 1EFF7C:188
+<CMD 0F 02 00>Huh? Really?
+Alright! That's number three!<wait>
+At this rate, I'll grab
+the other six too!<wait>
+<CMD 0F 01 00><CMD 0D 20 00><CMD 0E 30 00>
+#### 1EFF7C:190
+<CMD 0F 03 00>Well? Is the duelist data
+coming along nicely?<wait>
+<CMD 0F 02 00>YES. CURRENTLY AT 60%.<wait>
+<CMD 0F 03 00>Excellent.
+Heh heh heh...<wait>
+The duelists in this town
+are so full of spirit,<wait>
+they make for such fine data...<wait>
+<CMD 0D 20 00>
+#### 1EFF7C:192
+<CMD 0F 02 00>ISN'T IT ABOUT TIME
+WE GOT TO FIGHT TOO!?<wait>
+<CMD 0F 01 00><CMD 0D 20 00>
+#### 1EFF7C:194
+<CMD 0F 02 00>I'M SICK OF WAITING.
+LET ME LOOSE! NOW!<wait>
+<CMD 0F 03 00>Yes, I suppose it's time
+you got moving as well.<wait>
+Do as you please.<wait>
+<CMD 0F 02 00>WE'LL SHOW THEM WE'RE
+NOT THE SAME AS WHEN WE<wait>
+WERE AT ROOT'S PLACE!<wait>
+<CMD 0F 01 00><CMD 0D 20 00>
+#### 1EFF7C:198
+<CMD 0F 01 00><CMD 0A>
+got <CMD 07> DP!<wait>
+<CMD 0F 05 04>
+#### 1EFF7C:201
+<CMD 0F 01 00><CMD 0A>
+got <CMD 0B>!<wait>
+<CMD 0F 05 02>
+#### 1EFF7C:204
+<CMD 0F 01 00><CMD 0A>
+got a Puzzle Card!<wait>
+<CMD 0F 05 06>
+#### 1EFF7C:206
+<CMD 0F 02 00>Yes!<wait>
+<CMD 0F 03 00>This time's champion
+is <CMD 0A>!<wait>
+Congratulations on your victory!<wait>
+As prize money, the
+champion receives <CMD 07> DP!
+#### 1EFF7C:207
+<CMD 0F 03 00>Plus a prize pack with rare cards!
+Pick whichever pack you like!
+#### 1EFF7C:209
+<CMD 0F 03 00>Everyone else,
+follow <CMD 0A>'s lead!<wait>
+See you all at the next arena!
+The goodbye!
+#### 1EFF7C:210
+Sorry, the Battle Arena
+isn't ready yet.<wait>
+Have some free duels at the shop
+and polish your skills!
+#### 1EFF7C:211
+<CMD 0F 03 00>Get a lot stronger
+before you fight me!<wait>
+Good luck!<wait>
+<CMD 0F 01 00><CMD 0E 30 00>
+#### 1EFF7C:213
+<CMD 0F 02 00>Yes!<wait>
+<CMD 0F 03 00>This time's champion
+is <CMD 0A>!<wait>
+Congratulations! As your prize,
+I'll give you one card.<wait>
+Choose the pack and civilization
+of the card you want.
+#### 1EFF7C:215
+<CMD 0F 03 00>Keep it up and do your
+best at the Battle Arena too!<wait>
+<CMD 0F 01 00><CMD 0D 20 00><CMD 0E 30 00>
+#### 1EFF7C:217
+<CMD 0F 03 00>Congratulations! To our
+splendid champion, <CMD 0A>,<wait>
+I present 100 badges!<wait>
+<CMD 0F 01 00>
+#### 1EFF7C:218
+<CMD 0F 06 02><CMD 0A>
+got 100 badges!<wait>
+<CMD 0F 02 00>Yes!<wait>
+<CMD 0F 03 00>Dr. Root said that if you
+collect badges, he'll trade them<wait>
+for something nice.<wait>
+Look forward to the next
+Seasonal Challenge!
+#### 1EFF7C:220
+<CMD 0F 02 00>Alright!<wait>
+<CMD 0F 03 00>This Limited Battle's champion
+is <CMD 0A>!<wait>
+Congratulations on your victory!<wait>
+First, as prize money, the
+champion receives <CMD 07> DP!
+#### 1EFF7C:221
+<CMD 0F 03 00>And as a prize,
+you also get a special card!
+#### 1EFF7C:222
+<CMD 0F 03 00>Everyone else, keep aiming
+for the championship!<wait>
+Look forward to the next
+Limited Battle!
+#### 1EFF7C:223
+<CMD 0F 03 00>And this time, as a special bonus,
+you also get a Puzzle Card!
+#### 1EFF7C:225
+<CMD 0F 02 00>I couldn't win!<wait>
+<CMD 0F 03 00>Too bad.
+Every deck has a weakness!<wait>
+Study the weaknesses of the
+decks you couldn't beat.<wait>
+You're sure to find a way to beat
+the opponents that trouble you!<wait>
+And of course, don't forget
+to look at your own deck's<wait>
+weaknesses and cover them, too!<wait>
+<CMD 0F 01 00><CMD 0D 20 00><CMD 0E 30 00>
+#### 1EFF7C:227
+<CMD 0F 02 00>Dang it!
+I thought I could win!<wait>
+<CMD 0F 03 00>Too bad.<wait>
+If you keep losing duels,
+take another look at your deck!<wait>
+Is your mana curve balanced?
+Are your civilizations balanced?<wait>
+Are there cards in your deck
+you hardly got to use?<wait>
+Sometimes it helps to use
+your rivals' decks for ideas.<wait>
+<CMD 0F 01 00><CMD 0D 20 00><CMD 0E 30 00>
+#### 1EFF7C:229
+<CMD 0F 02 00>I lost!<wait>
+<CMD 0F 03 00>Too bad. If your deck
+has no problems but<wait>
+you still can't win,
+look at how you play.<wait>
+When you play a card from your
+hand or attack with a creature,<wait>
+take one last look
+at the table first!<wait>
+You might be missing
+some small detail.<wait>
+<CMD 0F 01 00><CMD 0D 20 00><CMD 0E 30 00>
+#### 1EFF7C:231
+<CMD 0F 02 00>Dang it! I'd never lose
+with my usual deck!<wait>
+<CMD 0F 03 00>Too bad. But the conditions
+are the same for everyone.<wait>
+Under special rules like
+the Limited Battle,<wait>
+cards you don't usually play
+can turn out surprisingly useful.<wait>
+Check your Card File for
+cards you might have overlooked!<wait>
+<CMD 0F 01 00><CMD 0D 20 00><CMD 0E 30 00>

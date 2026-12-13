@@ -1,0 +1,1177 @@
+#### 1CB870:000 @1C93DC term=FC
+Duel Masters is a trading card game
+where two players each bring<wait>
+their own deck
+and battle it out!<wait>
+#### 1CB870:001 @1C9425 term=FC
+A deck is 40 cards you pick
+from all the cards you own.<wait>
+During a duel, it becomes
+your draw pile.<wait>
+There are 2 rules
+for building a deck!<wait>
+A deck must have exactly 40 cards.
+No more, no less!<wait>
+And you can't put more than 4 cards
+with the same name in your deck.<wait>
+Follow these 2 rules and build
+any deck you like!<wait>
+#### 1CB870:002 @1C94F6 term=FC
+In a duel, you and your opponent
+take turns playing.<wait>
+Each of those is called a turn.<wait>
+Basically, you can only use
+cards during your own turn.<wait>
+Use creatures and spells
+to attack your opponent,<wait>
+#### 1CB870:003 @1C956D term=F8
+break all their shields, then
+hit them with an attack to win!
+#### 1CB870:004 @1C959A term=FC
+Let me explain how to read
+Duel Masters cards.<wait>
+There are 2 kinds of cards:
+creatures and spells.<wait>
+#### 1CB870:005 @1C95E1 term=FC
+The stars of any duel are,
+of course, the creatures!<wait>
+Once summoned they stay in the
+battle zone and fight for you!<wait>
+#### 1CB870:006 @1C962B term=FC
+Their art frame is square, and
+their power is in the lower left.<wait>
+In a battle between creatures,
+the one with more power wins.<wait>
+If both have the same power,
+both go to the graveyard.<wait>
+#### 1CB870:007 @1C969C term=FC
+These spell cards
+support you in a duel.<wait>
+Every spell has a
+powerful effect,<wait>
+but after its effect, it goes to
+the graveyard. One use only.<wait>
+#### 1CB870:008 @1C96F8 term=FC
+Spell cards have an art frame
+with a rounded top.<wait>
+#### 1CB870:009 @1C9720 term=FC
+You pay a cost to use both
+creatures and spells.<wait>
+#### 1CB870:010 @1C9740 term=FC
+The cost is written here,
+in the card's upper left.<wait>
+To use a card, tap as much mana
+as this number<wait>
+to pay its mana cost.<wait>
+At least 1 of the mana you pay must
+be the same civilization as the card<wait>
+you're using.
+Use your mana wisely!<wait>
+#### 1CB870:011 @1C97D0 term=FC
+Some special abilities
+are shown as icons.<wait>
+You can check the details in
+the keyword explanations.<wait>
+#### 1CB870:012 @1C9815 term=FC
+In a game, put the cursor
+on a card<wait>
+and press L to see
+the card's information.<wait>
+#### 1CB870:013 @1C9850 term=FC
+Check a card's detailed
+abilities on this screen.<wait>
+#### 1CB870:014 @1C9871 term=FC
+First, at the very top
+is the card's name.<wait>
+#### 1CB870:015 @1C988A term=FC
+For creature cards,
+their power is shown here.<wait>
+#### 1CB870:016 @1C98B0 term=FC
+The mana cost
+is shown here.<wait>
+#### 1CB870:017 @1C98C7 term=FC
+For creature cards,
+their race is shown here.<wait>
+#### 1CB870:018 @1C98ED term=FC
+This shows the
+card's rarity.<wait>
+It tells you how rare
+the card is.<wait>
+#### 1CB870:019 @1C9928 term=FC
+Which set the card is from and its
+number in that set are shown here.<wait>
+#### 1CB870:020 @1C9954 term=F8
+The card's detailed abilities
+are shown here.<wait>
+Read the explanation carefully
+before you use a card.
+#### 1CB870:021 @1C998D term=FC
+Cards have 2 states:
+tapped and untapped.<wait>
+#### 1CB870:022 @1C99B2 term=FC
+When a card is upright,
+it's untapped.<wait>
+That means the card
+can be used this turn.<wait>
+#### 1CB870:023 @1C99F0 term=FC
+When a card is turned sideways,
+it's tapped.<wait>
+Mana cards tapped to pay a cost,
+and creatures that attacked<wait>
+or blocked, end up
+in this state.<wait>
+A card that's already tapped
+can't be used again that turn<wait>
+for mana, attacking
+or blocking.<wait>
+#### 1CB870:024 @1C9A9D term=F8
+At the start of your turn,
+all your tapped cards<wait>
+get untapped and can
+be used again.
+#### 1CB870:025 @1C9ADF term=FC
+When your turn begins,
+first comes the untap step.<F6>
+#### 1CB870:026 @1C9B01 term=FC
+Untap all of your
+tapped cards.<F6>
+#### 1CB870:027 @1C9B27 term=FC
+Next comes the draw step.
+"Draw" means take a card.<wait>
+Draw 1 card from
+the top of your deck.<F6>
+#### 1CB870:028 @1C9B74 term=FC
+A player whose deck runs
+out loses the game.<wait>
+Be careful not to
+draw too many cards.<wait>
+Also, the player who goes first
+can't draw on their first turn.<wait>
+It's a penalty for having
+the advantage of going first.<wait>
+The second player can draw
+from their first turn.<F6>
+#### 1CB870:029 @1C9C15 term=FC
+In the mana charge step,
+you can put 1 card from your hand<wait>
+into the mana zone.
+This is called charging mana.<F6>
+#### 1CB870:030 @1C9C5E term=FC
+To play a card from your hand,
+tap cards in your mana zone<wait>
+to play creatures
+and spells.<wait>
+Without mana, you can't summon
+powerful creatures!<F6>
+#### 1CB870:031 @1C9CC7 term=FC
+Once a card is in the mana zone,
+it's treated as mana.<wait>
+You can't battle with it
+or cast it as a spell anymore.<wait>
+Think carefully about which
+card you charge.<wait>
+If you don't want to charge,
+just pass this step.<F6>
+#### 1CB870:032 @1C9D4B term=FC
+In the main step, you can play
+as many cards from hand as you like.<F6>
+#### 1CB870:033 @1C9D76 term=FC
+The number in the card's
+upper left is its cost.<wait>
+Tap that much mana
+to play the card.<wait>
+The mana you tap must include
+at least 1 mana of the same<wait>
+civilization as the
+card you're playing.<F6>
+#### 1CB870:034 @1C9E00 term=FC
+For example, to play this card,
+out of the 4 mana,<wait>
+at least 1 must be
+Nature mana.<F6>
+#### 1CB870:035 @1C9E42 term=FC
+With cards and mana, you can play
+as many cards a turn as you like.<wait>
+Of course, you can also pass
+without playing any.<wait>
+When you have nothing left to play,
+go on to the next step.<F6>
+#### 1CB870:036 @1C9EB1 term=FC
+This is the step where your
+creatures attack your opponent.<wait>
+Creatures attack one at
+a time, in turn.<wait>
+First, choose 1 creature in your
+battle zone to attack with.<F6>
+#### 1CB870:037 @1C9F1B term=FC
+Only creatures without summoning
+sickness can attack,<wait>
+and they must also
+be untapped.<F6>
+#### 1CB870:038 @1C9F5A term=FC
+Next, choose the
+target of the attack.<F6>
+#### 1CB870:039 @1C9F77 term=FC
+You can attack your
+opponent (their shields)<F6>
+#### 1CB870:040 @1C9F99 term=FC
+or 1 of their tapped creatures
+in the battle zone.<F6>
+#### 1CB870:041 @1C9FC2 term=FC
+First, let's try attacking
+this opposing creature.<F6>
+#### 1CB870:042 @1C9FE2 term=FC
+A creature that attacked is
+tapped to show it attacked.<F6>
+#### 1CB870:043 @1CA00D term=FC
+When an opposing creature attacks,<wait>
+if you have a creature with Blocker
+in the battle zone,<F6>
+#### 1CB870:044 @1CA04D term=FC
+
+#### 1CB870:045 @1CA04E term=FC
+<CMD 0A>
+#### 1CB870:046 @1CA051 term=FC
+you can use that blocker
+to block the attack.<wait>
+When you block,
+the attacking creature<wait>
+and the blocking creature
+battle each other.<F6>
+#### 1CB870:047 @1CA051 term=FC
+you can use that blocker
+to block the attack.<wait>
+When you block,
+the attacking creature<wait>
+and the blocking creature
+battle each other.<F6>
+#### 1CB870:048 @1CA051 term=FC
+you can use that blocker
+to block the attack.<wait>
+When you block,
+the attacking creature<wait>
+and the blocking creature
+battle each other.<F6>
+#### 1CB870:049 @1CA051 term=FC
+you can use that blocker
+to block the attack.<wait>
+When you block,
+the attacking creature<wait>
+and the blocking creature
+battle each other.<F6>
+#### 1CB870:050 @1CA051 term=FC
+you can use that blocker
+to block the attack.<wait>
+When you block,
+the attacking creature<wait>
+and the blocking creature
+battle each other.<F6>
+#### 1CB870:051 @1CA051 term=FC
+you can use that blocker
+to block the attack.<wait>
+When you block,
+the attacking creature<wait>
+and the blocking creature
+battle each other.<F6>
+#### 1CB870:052 @1CA051 term=FC
+you can use that blocker
+to block the attack.<wait>
+When you block,
+the attacking creature<wait>
+and the blocking creature
+battle each other.<F6>
+#### 1CB870:053 @1CA051 term=FC
+you can use that blocker
+to block the attack.<wait>
+When you block,
+the attacking creature<wait>
+and the blocking creature
+battle each other.<F6>
+#### 1CB870:054 @1CA051 term=FC
+you can use that blocker
+to block the attack.<wait>
+When you block,
+the attacking creature<wait>
+and the blocking creature
+battle each other.<F6>
+#### 1CB870:055 @1CA051 term=FC
+you can use that blocker
+to block the attack.<wait>
+When you block,
+the attacking creature<wait>
+and the blocking creature
+battle each other.<F6>
+#### 1CB870:056 @1CA051 term=FC
+you can use that blocker
+to block the attack.<wait>
+When you block,
+the attacking creature<wait>
+and the blocking creature
+battle each other.<F6>
+#### 1CB870:057 @1CA051 term=FC
+you can use that blocker
+to block the attack.<wait>
+When you block,
+the attacking creature<wait>
+and the blocking creature
+battle each other.<F6>
+#### 1CB870:058 @1CA051 term=FC
+you can use that blocker
+to block the attack.<wait>
+When you block,
+the attacking creature<wait>
+and the blocking creature
+battle each other.<F6>
+#### 1CB870:059 @1CA051 term=FC
+you can use that blocker
+to block the attack.<wait>
+When you block,
+the attacking creature<wait>
+and the blocking creature
+battle each other.<F6>
+#### 1CB870:060 @1CA051 term=FC
+you can use that blocker
+to block the attack.<wait>
+When you block,
+the attacking creature<wait>
+and the blocking creature
+battle each other.<F6>
+#### 1CB870:061 @1CA051 term=FC
+you can use that blocker
+to block the attack.<wait>
+When you block,
+the attacking creature<wait>
+and the blocking creature
+battle each other.<F6>
+#### 1CB870:062 @1CA051 term=FC
+you can use that blocker
+to block the attack.<wait>
+When you block,
+the attacking creature<wait>
+and the blocking creature
+battle each other.<F6>
+#### 1CB870:063 @1CA051 term=FC
+you can use that blocker
+to block the attack.<wait>
+When you block,
+the attacking creature<wait>
+and the blocking creature
+battle each other.<F6>
+#### 1CB870:064 @1CA051 term=FC
+you can use that blocker
+to block the attack.<wait>
+When you block,
+the attacking creature<wait>
+and the blocking creature
+battle each other.<F6>
+#### 1CB870:065 @1CA051 term=FC
+you can use that blocker
+to block the attack.<wait>
+When you block,
+the attacking creature<wait>
+and the blocking creature
+battle each other.<F6>
+#### 1CB870:066 @1CA051 term=FC
+you can use that blocker
+to block the attack.<wait>
+When you block,
+the attacking creature<wait>
+and the blocking creature
+battle each other.<F6>
+#### 1CB870:067 @1CA051 term=FC
+you can use that blocker
+to block the attack.<wait>
+When you block,
+the attacking creature<wait>
+and the blocking creature
+battle each other.<F6>
+#### 1CB870:068 @1CA051 term=FC
+you can use that blocker
+to block the attack.<wait>
+When you block,
+the attacking creature<wait>
+and the blocking creature
+battle each other.<F6>
+#### 1CB870:069 @1CA051 term=FC
+you can use that blocker
+to block the attack.<wait>
+When you block,
+the attacking creature<wait>
+and the blocking creature
+battle each other.<F6>
+#### 1CB870:070 @1CA051 term=FC
+you can use that blocker
+to block the attack.<wait>
+When you block,
+the attacking creature<wait>
+and the blocking creature
+battle each other.<F6>
+#### 1CB870:071 @1CA051 term=FC
+you can use that blocker
+to block the attack.<wait>
+When you block,
+the attacking creature<wait>
+and the blocking creature
+battle each other.<F6>
+#### 1CB870:072 @1CA051 term=FC
+you can use that blocker
+to block the attack.<wait>
+When you block,
+the attacking creature<wait>
+and the blocking creature
+battle each other.<F6>
+#### 1CB870:073 @1CA051 term=FC
+you can use that blocker
+to block the attack.<wait>
+When you block,
+the attacking creature<wait>
+and the blocking creature
+battle each other.<F6>
+#### 1CB870:074 @1CA051 term=FC
+you can use that blocker
+to block the attack.<wait>
+When you block,
+the attacking creature<wait>
+and the blocking creature
+battle each other.<F6>
+#### 1CB870:075 @1CA051 term=FC
+you can use that blocker
+to block the attack.<wait>
+When you block,
+the attacking creature<wait>
+and the blocking creature
+battle each other.<F6>
+#### 1CB870:076 @1CA051 term=FC
+you can use that blocker
+to block the attack.<wait>
+When you block,
+the attacking creature<wait>
+and the blocking creature
+battle each other.<F6>
+#### 1CB870:077 @1CA0B0 term=FC
+The blocking creature is also
+tapped as a sign it blocked.<wait>
+Now, it's a battle
+between creatures!<F6>
+#### 1CB870:078 @1CA0EA term=FC
+On the battle screen, the attacking
+creature is at the upper left,<F6>
+#### 1CB870:079 @1CA112 term=FC
+and the creature being attacked
+is at the lower right.<F6>
+#### 1CB870:080 @1CA136 term=FF
+A battle between creatures
+is a contest of power!<wait>
+The bigger power wins.
+Same power: both are destroyed.
+#### 1CB870:081 @1CA17A term=FC
+The creature that loses
+goes to the graveyard.<wait>
+If they tie, both creatures
+go to the graveyard.<F6>
+#### 1CB870:082 @1CA1C2 term=FC
+As long as you have creatures that
+can attack, you can keep attacking.<F6>
+#### 1CB870:083 @1CA1EC term=FC
+Now let's try attacking
+your opponent's shields.<F6>
+#### 1CB870:084 @1CA208 term=FC
+First, declare an attack on
+your opponent's shields.<wait>
+After your opponent decides
+not to block,<wait>
+choose which shield
+to break.<F6>
+#### 1CB870:085 @1CA26A term=FF
+A broken shield goes into
+its owner's hand.<wait>
+So being attacked gives you more
+cards: a chance to strike back!<wait>
+And if a broken shield
+that goes to the hand<wait>
+is a Shield Trigger card,
+without paying its mana cost<wait>
+you can use it
+right then and there.
+#### 1CB870:086 @1CA2FC term=FC
+Cards you'd normally only use
+in your main step<wait>
+can be used for free. Shield
+Triggers can turn the duel around!<wait>
+Think carefully about which
+shield to break!<F6>
+#### 1CB870:087 @1CA364 term=FC
+After breaking all
+of their shields,<F6>
+#### 1CB870:088 @1CA37F term=FC
+
+#### 1CB870:089 @1CA380 term=FC
+the player who hits the opponent
+directly wins!<F6>
+#### 1CB870:090 @1CA3A2 term=FD
+If you start a new game, when
+your data is saved,<wait>
+your old save data
+will be erased.<wait>
+Start a new game?
+　　　 Yes　　　  No<CMD 18 03 02 0C 02>
+#### 1CB870:091 @1CA402 term=FC
+<CMD 0D 54 01><CMD 0E 61 14>
+#### 1CB870:092 @1CA40B term=FC
+<CMD 0F 03 00>So you're the strongest duelist
+in this town, <CMD 0A>, ota?<wait>
+<CMD 0F 02 00>Ugh... another weirdo...
+Wh-who are you?<wait>
+<CMD 0F 03 00>How rude
+of you, ota.<wait>
+Well, that doesn't
+matter, ota!<wait>
+Just hand over that
+legendary card, ota!<wait>
+<CMD 0F 02 00>Ngh! A bad guy!<wait>
+<CMD 0F 03 00>Even if you say no,
+I'll take it by force, ota!<wait>
+Now set your deck, ota!
+　　　 Yes　　　  No<CMD 05 03 02 0C 02>
+#### 1CB870:093 @1CA4E8 term=F8
+<CMD 0F 02 00>No idea what's going on,
+but I won't lose!
+#### 1CB870:094 @1CA501 term=F8
+<CMD 0F 02 00>Y-you're kinda scary, so I'll pass!
+#### 1CB870:095 @1CA518 term=FC
+<CMD 0F 01 00><CMD 0D 20 00>
+#### 1CB870:096 @1CA521 term=FC
+<CMD 0F 03 00>Ah! Hey!
+Wait, ota!<wait>
+<CMD 0F 01 00><CMD 0E 30 00>
+#### 1CB870:097 @1CA53C term=FC
+<CMD 0D 54 01><CMD 0E 61 14>
+#### 1CB870:098 @1CA545 term=FC
+<CMD 0F 02 00>How's that!<wait>
+<CMD 0F 03 00>You live up to your
+"strongest" title, ota.<wait>
+Well, that was just
+a greeting, ota.<wait>
+Next time I'm serious, ota!<wait>
+<CMD 0D 10 00>
+#### 1CB870:099 @1CA594 term=FC
+<CMD 0D 54 02>
+#### 1CB870:100 @1CA599 term=FC
+<CMD 0F 02 00>That's enough!<wait>
+<CMD 0F 03 00>Drat!
+A troublesome guy showed up, ota!<wait>
+That's it for
+today, ota!<wait>
+<CMD 0F 01 00><CMD 0E 30 00>
+#### 1CB870:101 @1CA5DC term=FC
+<CMD 0F 02 00>Ah!
+Get back here!<wait>
+He got away...<wait>
+<CMD 0E 61 01>
+#### 1CB870:102 @1CA5F9 term=F8
+<CMD 0F 03 00>Big Bro Shobu!<wait>
+<CMD 0F 02 00>Are you alright,
+<CMD 0A>?<wait>
+<CMD 0F 03 00>Heh heh!
+I wiped the floor with him!<wait>
+<CMD 0F 02 00>That's <CMD 0A> for you.<wait>
+<CMD 0F 03 00>Big Bro Shobu, do you
+know that guy?<wait>
+<CMD 0F 02 00>"Know" him? He's an enemy.
+You be careful too, <CMD 0A>!<wait>
+<CMD 0F 03 00>Yeah!
+#### 1CB870:103 @1CA689 term=FC
+<CMD 0D 54 01><CMD 0E 61 14>
+#### 1CB870:104 @1CA692 term=FC
+<CMD 0F 02 00>Ngh!
+This guy's strong!<wait>
+<CMD 0F 03 00>Gufufufufufufu!<wait>
+Strongest duelist or not,
+you're still just a kid, ota!<wait>
+Now hand over that
+legendary card, ota!<wait>
+<CMD 0F 01 00><CMD 0D 10 00>
+#### 1CB870:105 @1CA6F4 term=FC
+<CMD 0D 54 02>
+#### 1CB870:106 @1CA6F9 term=FC
+<CMD 0F 02 00>That's enough!<wait>
+<CMD 0F 03 00>Ngh!
+A troublesome guy showed up, ota!<wait>
+That's it for
+today, ota!<wait>
+<CMD 0F 01 00><CMD 0E 30 00>
+#### 1CB870:107 @1CA73B term=FC
+<CMD 0F 02 00>Ah!
+Get back here!<wait>
+He got away...<wait>
+<CMD 0E 61 01>
+#### 1CB870:108 @1CA758 term=F8
+<CMD 0F 03 00>Big Bro Shobu!<wait>
+<CMD 0F 02 00>Are you alright,
+<CMD 0A>?<wait>
+<CMD 0F 03 00>Thanks, you saved me!<wait>
+Big Bro Shobu, do you
+know that guy?<wait>
+<CMD 0F 02 00>"Know" him? He's an enemy.
+You be careful too, <CMD 0A>!<wait>
+<CMD 0F 03 00>Yeah!
+#### 1CB870:109 @1CA7CD term=FC
+<CMD 0D 54 01><CMD 0E 61 14>
+#### 1CB870:110 @1CA7D6 term=FC
+<CMD 0F 03 00>Gufufufufu,
+found you, ota♡<wait>
+<CMD 0F 02 00>Ah! It's you!<wait>
+<CMD 0F 03 00>Today you'll hand over
+the legendary card, ota!<wait>
+Now, prepare yourself, ota!
+　　　 Yes　　　  No<CMD 05 03 02 0C 02>
+#### 1CB870:111 @1CA839 term=F8
+<CMD 0F 02 00>Bring it on!
+#### 1CB870:112 @1CA845 term=FC
+<CMD 0F 02 00>Best not to mess
+with dangerous types!<wait>
+<CMD 0F 01 00><CMD 0D 20 00>
+#### 1CB870:113 @1CA867 term=FC
+<CMD 0F 03 00>Ah! Hey!
+Wait, ota!<wait>
+<CMD 0F 01 00><CMD 0E 30 00>
+#### 1CB870:114 @1CA882 term=FC
+<CMD 0D 54 01><CMD 0E 61 14>
+#### 1CB870:115 @1CA88B term=F8
+<CMD 0F 02 00>How's that!<wait>
+<CMD 0F 03 00>Ngh!
+You've gotten better, ota.<wait>
+<CMD 0F 02 00>I won't lose
+to bad guys!<wait>
+<CMD 0F 03 00>I'll pay you back for this, ota!
+Remember that, otaaa!
+#### 1CB870:116 @1CA8DF term=FC
+<CMD 0D 54 01><CMD 0E 61 14>
+#### 1CB870:117 @1CA8E8 term=FC
+<CMD 0F 02 00>Dang it!
+I let my guard down!<wait>
+<CMD 0F 03 00>Doofufufufu!
+That was easy, ota!<wait>
+Now hand over the legend card, ota!<wait>
+<CMD 0F 01 00><CMD 0D 10 00>
+#### 1CB870:118 @1CA932 term=FC
+<CMD 0D 54 02>
+#### 1CB870:119 @1CA937 term=FC
+<CMD 0F 02 00>That's enough!<wait>
+<CMD 0F 03 00>Another troublesome guy, ota!<wait>
+I'll come back for the
+legendary card another time, ota!<wait>
+<CMD 0F 01 00><CMD 0E 30 00>
+#### 1CB870:120 @1CA97B term=FC
+<CMD 0F 02 00>Get back here!<wait>
+<CMD 0F 01 00><CMD 0D 30 00>
+#### 1CB870:121 @1CA98F term=FC
+<CMD 0D 54 01>
+#### 1CB870:122 @1CA994 term=FC
+<CMD 0F 02 00>He's gone...<wait>
+<CMD 0F 01 00><CMD 0D 20 00>
+#### 1CB870:123 @1CA9AB term=FC
+<CMD 0D 54 01><CMD 0E 61 14>
+#### 1CB870:124 @1CA9B4 term=FC
+<CMD 0F 03 00>Doofufufufu!
+You're alone today, ota!<wait>
+<CMD 0F 02 00>You again!<wait>
+<CMD 0F 03 00>If I don't bring back the
+legendary card today,<wait>
+Lord Zakira will be furious, ota!<wait>
+<CMD 0F 02 00>Like I care!
+I'm not handing this card over!<wait>
+<CMD 0F 03 00>Then we settle it in a duel, ota!
+　　　 Yes　　　  No<CMD 05 03 02 0C 02>
+#### 1CB870:125 @1CAA55 term=F8
+<CMD 0F 02 00>I won't lose to anyone!
+#### 1CB870:126 @1CAA68 term=FC
+<CMD 0F 02 00>Hah!
+I'm not messing with weirdos!<wait>
+<CMD 0F 01 00><CMD 0D 20 00>
+#### 1CB870:127 @1CAA8D term=FC
+<CMD 0F 03 00>Ah! Hey!
+Wait, ota!<wait>
+<CMD 0F 01 00><CMD 0E 30 00>
+#### 1CB870:128 @1CAAA8 term=FC
+<CMD 0D 51 01><CMD 0E 61 14>
+#### 1CB870:129 @1CAAB1 term=F8
+<CMD 0F 02 00>How's that!<wait>
+<CMD 0F 03 00>Ngh!
+I couldn't win, ota...<wait>
+<CMD 0F 02 00>I won't lose
+to bad guys!<wait>
+<CMD 0F 03 00>If I go back like this,
+Lord Zakira will be furious, ota...
+#### 1CB870:130 @1CAB0C term=FC
+<CMD 0D 54 01><CMD 0E 61 14>
+#### 1CB870:131 @1CAB15 term=FC
+<CMD 0F 02 00>Dang it!<wait>
+<CMD 0F 03 00>Doofufufufu!
+That was easy, ota!<wait>
+Now hand over the legend card, ota!<wait>
+<CMD 0F 01 00><CMD 0D 10 00>
+#### 1CB870:132 @1CAB56 term=FC
+<CMD 0D 54 02>
+#### 1CB870:133 @1CAB5B term=FC
+<CMD 0F 02 00>That's enough!<wait>
+<CMD 0F 03 00>Another troublesome guy, ota!<wait>
+I'll come back for the
+legendary card another time, ota!<wait>
+<CMD 0F 01 00><CMD 0E 30 00>
+#### 1CB870:134 @1CAB9F term=FC
+<CMD 0F 02 00>Get back here!<wait>
+<CMD 0F 01 00><CMD 0D 20 00>
+#### 1CB870:135 @1CABB3 term=FC
+<CMD 0D 51 01>
+#### 1CB870:136 @1CABB8 term=FC
+<CMD 0F 02 00>He's gone...<wait>
+<CMD 0F 01 00><CMD 0D 20 00>
+#### 1CB870:137 @1CABCF term=FC
+<CMD 0D 51 01><CMD 0E 61 15>
+#### 1CB870:138 @1CABD8 term=FC
+<CMD 0F 03 00>Hello there!<wait>
+<CMD 0F 02 00>Oh!
+Hel... lo?<wait>
+<CMD 0F 03 00>Nice to meet you. You must
+be <CMD 0A>, right?<wait>
+<CMD 0F 02 00>Yeah...
+Who are you?<wait>
+<CMD 0F 03 00>I'm P-chan!<wait>
+<CMD 0A>, you're
+the strongest duelist, right?<wait>
+<CMD 0F 02 00>Heh heh... I guess!<wait>
+<CMD 0F 03 00>Wow, that's amazing!<wait>
+<CMD 0A>,
+will you duel with me?<wait>
+<CMD 0F 02 00>Sure!
+I'll take on any duel!<wait>
+<CMD 0F 03 00>But... I have
+one little request...<wait>
+<CMD 0F 02 00>What?<wait>
+<CMD 0F 03 00>If I win...<wait>
+<CMD 0F 02 00>Uh-huh, uh-huh.<wait>
+<CMD 0F 03 00>Please give me the legendary card♪<wait>
+<CMD 0D 10 00>
+#### 1CB870:139 @1CACFB term=FC
+<CMD 0D 44 01>
+#### 1CB870:140 @1CAD00 term=FC
+<CMD 0F 02 00>Wh-WHAT!?<wait>
+<CMD 0F 03 00>Now, I'll beat you up fast
+and take the legendary card home!<wait>
+Now, please set your deck.
+　　　 Yes　　　  No<CMD 05 03 02 0C 02>
+#### 1CB870:141 @1CAD5C term=F8
+<CMD 0F 02 00>You're with that
+Q guy, aren't you!<wait>
+I'll take you down!
+#### 1CB870:142 @1CAD81 term=FC
+<CMD 0F 02 00>You're with that
+Q guy, aren't you!<wait>
+<CMD 0F 03 00>And what if I am?<wait>
+You slowpoke, hurry up
+and set your deck!<wait>
+<CMD 0F 02 00>Hah! No way!<wait>
+I'm not doing what
+you people want!<wait>
+<CMD 0F 01 00><CMD 0D 20 00>
+#### 1CB870:143 @1CAE01 term=FC
+<CMD 0F 03 00>Ah! Hey!
+Wait right there!<wait>
+<CMD 0F 01 00><CMD 0E 30 00>
+#### 1CB870:144 @1CAE1E term=FC
+<CMD 0D 54 01><CMD 0E 61 15>
+#### 1CB870:145 @1CAE27 term=FC
+<CMD 0F 02 00>How's that!<wait>
+<CMD 0F 03 00>Ngh!
+You're quite good.<wait>
+<CMD 0F 02 00>Things won't go
+the way you people want!<wait>
+<CMD 0F 03 00>No choice, then.
+I'll just take it by force...<wait>
+<CMD 0F 01 00><CMD 0D 20 00>
+#### 1CB870:146 @1CAE83 term=FC
+<CMD 0D 54 02>
+#### 1CB870:147 @1CAE88 term=FC
+<CMD 0F 02 00>That's enough!<wait>
+<CMD 0F 03 00>Tch!
+A troublesome one showed up.<wait>
+Well, I suppose that's
+enough for today.<wait>
+But next time, I will take
+that legendary card!<wait>
+<CMD 0F 01 00><CMD 0E 30 00>
+#### 1CB870:148 @1CAEEC term=FC
+<CMD 0F 02 00>Ah!
+Get back here!<wait>
+...He got away.<wait>
+<CMD 0F 01 00><CMD 0E 61 01>
+#### 1CB870:149 @1CAF0D term=F8
+<CMD 0F 03 00>Big Bro Shobu!<wait>
+<CMD 0F 02 00>Are you alright,
+<CMD 0A>?<wait>
+<CMD 0F 03 00>Heh heh!
+I scattered 'em easily!<wait>
+<CMD 0F 02 00>Nice one!
+But be careful.<wait>
+They may not look it, but
+they're very skilled.<wait>
+<CMD 0F 03 00>Those guys can come all they want.
+They're no match for me!
+#### 1CB870:150 @1CAF90 term=FC
+<CMD 0D 54 01><CMD 0E 61 15>
+#### 1CB870:151 @1CAF99 term=FC
+<CMD 0F 02 00>I lost...<wait>
+<CMD 0F 03 00>My my, so that's all the
+"strongest duelist" has?<wait>
+Not much at all.
+Frankly, you're small fry.<wait>
+<CMD 0F 02 00>Dang it!<wait>
+<CMD 0F 03 00>Now, I'll have you hand
+over the legendary card.<wait>
+<CMD 0F 01 00><CMD 0D 10 00>
+#### 1CB870:152 @1CB01B term=FC
+<CMD 0D 54 02>
+#### 1CB870:153 @1CB020 term=FC
+<CMD 0F 02 00>That's enough!<wait>
+<CMD 0F 03 00>Tch!
+A troublesome one showed up.<wait>
+Well, I suppose that's
+enough for today.<wait>
+But next time, I will take
+that legendary card!<wait>
+<CMD 0F 01 00><CMD 0E 30 00>
+#### 1CB870:154 @1CB084 term=FC
+<CMD 0F 02 00>Ah!
+Get back here!<wait>
+...He got away.<wait>
+<CMD 0F 01 00><CMD 0E 61 01>
+#### 1CB870:155 @1CB0A5 term=F8
+<CMD 0F 03 00>Big Bro Shobu!<wait>
+<CMD 0F 02 00>Are you alright,
+<CMD 0A>?<wait>
+<CMD 0F 03 00>Thanks, you saved me!<wait>
+Was that one with that
+Ota Q guy too?<wait>
+<CMD 0F 02 00>Yeah... They may not look it,
+but they're very skilled.<wait>
+You be careful too, <CMD 0A>!<wait>
+<CMD 0F 03 00>Got it!
+#### 1CB870:156 @1CB12B term=FC
+<CMD 0D 54 01><CMD 0E 61 15>
+#### 1CB870:157 @1CB134 term=FC
+<CMD 0F 03 00>Hello there!
+We meet again.<wait>
+<CMD 0F 02 00>Ngh!
+You!<wait>
+<CMD 0F 03 00>You got away last time,<wait>
+but today you'll hand over
+the legendary card.<wait>
+If you give me that card,<wait>
+I'll give you lots of rare cards
+you've never even seen.<wait>
+How about it?
+Not a bad deal, I think.<wait>
+<CMD 0F 02 00>Rare cards I've never seen!?
+Whoa... I want 'em...<wait>
+But no way!<wait>
+<CMD 0F 03 00>Oh dear. If words won't work,
+I'll just have to take it by force.<wait>
+Hurry up and set your deck.
+　　　 Yes　　　  No<CMD 05 03 02 0C 02>
+#### 1CB870:158 @1CB24C term=F8
+<CMD 0F 02 00>You people aren't
+getting this card!
+#### 1CB870:159 @1CB267 term=FC
+<CMD 0F 02 00>No way!<wait>
+<CMD 0F 03 00>No confidence you can win?
+What a chicken.<wait>
+Some "strongest duelist"
+you are.<wait>
+<CMD 0F 02 00>I'm not falling for that!
+See ya!<wait>
+<CMD 0F 01 00><CMD 0D 20 00>
+#### 1CB870:160 @1CB2D4 term=FC
+<CMD 0F 03 00>Ah!
+Wait!<wait>
+<CMD 0F 01 00><CMD 0E 30 00>
+#### 1CB870:161 @1CB2EB term=FC
+<CMD 0D 51 01><CMD 0E 61 15>
+#### 1CB870:162 @1CB2F4 term=F8
+<CMD 0F 02 00>How's that!
+I win!<wait>
+<CMD 0F 03 00>As expected of the
+"strongest duelist," I suppose.<wait>
+<CMD 0F 02 00>Things won't go
+the way you people want!<wait>
+<CMD 0F 03 00>Well, I suppose that's
+enough for today.<wait>
+But next time we meet,
+it won't go like this!<wait>
+<CMD 0F 02 00>Come as often as you like!
+I'll beat you every time!
+#### 1CB870:163 @1CB396 term=FC
+<CMD 0D 54 01><CMD 0E 61 15>
+#### 1CB870:164 @1CB39F term=FC
+<CMD 0F 02 00>I lost...<wait>
+<CMD 0F 03 00>My my, so that's all the
+"strongest duelist" has?<wait>
+Not much at all.
+Frankly, you're small fry.<wait>
+<CMD 0F 02 00>Dang it!<wait>
+<CMD 0F 03 00>That card is far too good
+for small fry like you.<wait>
+Now, I'll have you hand
+over the legendary card.<wait>
+<CMD 0F 01 00><CMD 0D 10 00>
+#### 1CB870:165 @1CB43F term=FC
+<CMD 0D 54 05>
+#### 1CB870:166 @1CB444 term=FC
+<CMD 0F 02 00>That's enough!<wait>
+<CMD 0F 03 00>Tch!
+Interrupted at the best part...<wait>
+No choice. That's all for today.<wait>
+But next time, I will take
+that legendary card!<wait>
+<CMD 0F 01 00><CMD 0E 30 00>
+#### 1CB870:167 @1CB4A0 term=FC
+<CMD 0F 02 00>Wait!<wait>
+<CMD 0F 01 00><CMD 0D 30 00>
+#### 1CB870:168 @1CB4B4 term=FC
+<CMD 0D 54 01><CMD 0E 61 15>
+#### 1CB870:169 @1CB4BD term=FC
+<CMD 0F 03 00>I found you.<wait>
+<CMD 0F 02 00>You again!<wait>
+<CMD 0F 03 00>Would you please hand
+that card over...<wait>
+If I don't bring that card
+back today,<wait>
+Lord Zakira will
+scold me...<wait>
+<CMD 0F 02 00>Like I care!<wait>
+Either way, you people
+aren't getting this card!<wait>
+<CMD 0F 03 00>No choice, then.
+If asking this nicely fails,<wait>
+I'll just have to crush
+you in a duel...<wait>
+Now, let's duel!
+　　　 Yes　　　  No<CMD 05 03 02 0C 02>
+#### 1CB870:170 @1CB5A5 term=F8
+<CMD 0F 02 00>You people aren't
+getting this card!
+#### 1CB870:171 @1CB5C0 term=FC
+<CMD 0F 02 00>No way!<wait>
+<CMD 0F 03 00>No confidence you can win?
+What a chicken.<wait>
+Some "strongest duelist"
+you are.<wait>
+<CMD 0F 02 00>I'm not falling for that!
+See ya!<wait>
+<CMD 0F 01 00><CMD 0D 20 00>
+#### 1CB870:172 @1CB62D term=FC
+<CMD 0F 03 00>Ah!
+Wait!<wait>
+<CMD 0F 01 00><CMD 0E 30 00>
+#### 1CB870:173 @1CB644 term=FC
+<CMD 0D 51 01><CMD 0E 61 15>
+#### 1CB870:174 @1CB64D term=F8
+<CMD 0F 02 00>How's that!
+Coming back is pointless!<wait>
+<CMD 0F 03 00>Lord Zakira...
+Lord Zakira will scold me...<wait>
+<CMD 0F 02 00>I won't lose to anyone!
+#### 1CB870:175 @1CB698 term=FC
+<CMD 0D 54 01><CMD 0E 61 15>
+#### 1CB870:176 @1CB6A1 term=FC
+<CMD 0F 02 00>Ngh!<wait>
+<CMD 0F 03 00>Phew, you do live up
+to the "strongest" name.<wait>
+Even so, you're no
+match for us.<wait>
+<CMD 0F 02 00>I can't believe I lost...<wait>
+<CMD 0F 03 00>Now, as promised, I'll
+take the legendary card.<wait>
+<CMD 0F 02 00>S-stop it!<wait>
+<CMD 0F 01 00><CMD 0D 10 00>
+#### 1CB870:177 @1CB728 term=FC
+<CMD 0D 54 04>
+#### 1CB870:178 @1CB72D term=FC
+<CMD 0F 02 00>Hold it right there!<wait>
+<CMD 0F 03 00>You're Kyoshiro Kokujo!<wait>
+<CMD 0F 02 00>You...
+who the hell are you!<wait>
+<CMD 0F 03 00>No choice. I'll leave
+it at that for today.<wait>
+<CMD 0F 02 00>Get back here!<wait>
+<CMD 0F 01 00><CMD 0E 30 00>
+#### 1CB870:179 @1CB791 term=FC
+<CMD 0F 02 00>Tch!
+He got away...<wait>
+<CMD 0F 01 00><CMD 0E 64 01>
+#### 1CB870:180 @1CB7AC term=F8
+<CMD 0F 03 00>Th... thanks...<wait>
+<CMD 0F 02 00>What the hell were you
+doing, losing to a guy like that!<wait>
+Back to being a weak,
+small-fry duelist?<wait>
+<CMD 0F 03 00>Ngh!<wait>
+<CMD 0F 02 00>You're the one who beat
+this Grim Reaper before.<wait>
+Someone like that shouldn't be
+making a pathetic show of himself!<wait>
+<CMD 0F 03 00>I-I hate it, but
+I can't argue...<wait>
+<CMD 0F 02 00>Hmph. If it bugs you,
+get a lot better!<wait>
+See ya!
+#### 1CB870:181 @1CB86D term=F8
+　　　ワ[93]_ず%[94]_ず<F6>[94]_ずす[95]_ずぇ[95]_ず[E1][95]_ず+を_ずゃを_ず
+#### 1CB870:182 @1CB86D term=F8
+　　　ワ[93]_ず%[94]_ず<F6>[94]_ずす[95]_ずぇ[95]_ず[E1][95]_ず+を_ずゃを_ず
+#### 1CB870:183 @1CB86D term=F8
+　　　ワ[93]_ず%[94]_ず<F6>[94]_ずす[95]_ずぇ[95]_ず[E1][95]_ず+を_ずゃを_ず
+#### 1CB870:184 @1CB86D term=F8
+　　　ワ[93]_ず%[94]_ず<F6>[94]_ずす[95]_ずぇ[95]_ず[E1][95]_ず+を_ずゃを_ず
+#### 1CB870:185 @1CB86D term=F8
+　　　ワ[93]_ず%[94]_ず<F6>[94]_ずす[95]_ずぇ[95]_ず[E1][95]_ず+を_ずゃを_ず
+#### 1CB870:186 @1CB86D term=F8
+　　　ワ[93]_ず%[94]_ず<F6>[94]_ずす[95]_ずぇ[95]_ず[E1][95]_ず+を_ずゃを_ず
+#### 1CB870:187 @1CB86D term=F8
+　　　ワ[93]_ず%[94]_ず<F6>[94]_ずす[95]_ずぇ[95]_ず[E1][95]_ず+を_ずゃを_ず
+#### 1CB870:188 @1CB86D term=F8
+　　　ワ[93]_ず%[94]_ず<F6>[94]_ずす[95]_ずぇ[95]_ず[E1][95]_ず+を_ずゃを_ず
+#### 1CB870:189 @1CB86D term=F8
+　　　ワ[93]_ず%[94]_ず<F6>[94]_ずす[95]_ずぇ[95]_ず[E1][95]_ず+を_ずゃを_ず
+#### 1CB870:190 @1CB86D term=F8
+　　　ワ[93]_ず%[94]_ず<F6>[94]_ずす[95]_ずぇ[95]_ず[E1][95]_ず+を_ずゃを_ず
+#### 1CB870:191 @1CB86D term=F8
+　　　ワ[93]_ず%[94]_ず<F6>[94]_ずす[95]_ずぇ[95]_ず[E1][95]_ず+を_ずゃを_ず
+#### 1CB870:192 @1CB86D term=F8
+　　　ワ[93]_ず%[94]_ず<F6>[94]_ずす[95]_ずぇ[95]_ず[E1][95]_ず+を_ずゃを_ず
+#### 1CB870:193 @1CB86D term=F8
+　　　ワ[93]_ず%[94]_ず<F6>[94]_ずす[95]_ずぇ[95]_ず[E1][95]_ず+を_ずゃを_ず
+#### 1CB870:194 @1CB86D term=F8
+　　　ワ[93]_ず%[94]_ず<F6>[94]_ずす[95]_ずぇ[95]_ず[E1][95]_ず+を_ずゃを_ず
+#### 1CB870:195 @1CB86D term=F8
+　　　ワ[93]_ず%[94]_ず<F6>[94]_ずす[95]_ずぇ[95]_ず[E1][95]_ず+を_ずゃを_ず
+#### 1CB870:196 @1CB86D term=F8
+　　　ワ[93]_ず%[94]_ず<F6>[94]_ずす[95]_ずぇ[95]_ず[E1][95]_ず+を_ずゃを_ず
+#### 1CB870:197 @1CB86D term=F8
+　　　ワ[93]_ず%[94]_ず<F6>[94]_ずす[95]_ずぇ[95]_ず[E1][95]_ず+を_ずゃを_ず
+#### 1CB870:198 @1CB86D term=F8
+　　　ワ[93]_ず%[94]_ず<F6>[94]_ずす[95]_ずぇ[95]_ず[E1][95]_ず+を_ずゃを_ず
+#### 1CB870:199 @1CB86D term=F8
+　　　ワ[93]_ず%[94]_ず<F6>[94]_ずす[95]_ずぇ[95]_ず[E1][95]_ず+を_ずゃを_ず
+#### 1CB870:200 @1CB86D term=F8
+　　　ワ[93]_ず%[94]_ず<F6>[94]_ずす[95]_ずぇ[95]_ず[E1][95]_ず+を_ずゃを_ず
+#### 1CB870:201 @1CB86D term=F8
+　　　ワ[93]_ず%[94]_ず<F6>[94]_ずす[95]_ずぇ[95]_ず[E1][95]_ず+を_ずゃを_ず
+#### 1CB870:202 @1CB86D term=F8
+　　　ワ[93]_ず%[94]_ず<F6>[94]_ずす[95]_ずぇ[95]_ず[E1][95]_ず+を_ずゃを_ず
+#### 1CB870:203 @1CB86D term=F8
+　　　ワ[93]_ず%[94]_ず<F6>[94]_ずす[95]_ずぇ[95]_ず[E1][95]_ず+を_ずゃを_ず
+#### 1CB870:204 @1CB86D term=F8
+　　　ワ[93]_ず%[94]_ず<F6>[94]_ずす[95]_ずぇ[95]_ず[E1][95]_ず+を_ずゃを_ず
+#### 1CB870:205 @1CB86D term=F8
+　　　ワ[93]_ず%[94]_ず<F6>[94]_ずす[95]_ずぇ[95]_ず[E1][95]_ず+を_ずゃを_ず
+#### 1CB870:206 @1CB86D term=F8
+　　　ワ[93]_ず%[94]_ず<F6>[94]_ずす[95]_ずぇ[95]_ず[E1][95]_ず+を_ずゃを_ず
+#### 1CB870:207 @1CB86D term=F8
+　　　ワ[93]_ず%[94]_ず<F6>[94]_ずす[95]_ずぇ[95]_ず[E1][95]_ず+を_ずゃを_ず
+#### 1CB870:208 @1CB86D term=F8
+　　　ワ[93]_ず%[94]_ず<F6>[94]_ずす[95]_ずぇ[95]_ず[E1][95]_ず+を_ずゃを_ず
+#### 1CB870:209 @1CB86D term=F8
+　　　ワ[93]_ず%[94]_ず<F6>[94]_ずす[95]_ずぇ[95]_ず[E1][95]_ず+を_ずゃを_ず
+#### 1CB870:210 @1CB86D term=F8
+　　　ワ[93]_ず%[94]_ず<F6>[94]_ずす[95]_ずぇ[95]_ず[E1][95]_ず+を_ずゃを_ず
+#### 1CB870:211 @1CB86D term=F8
+　　　ワ[93]_ず%[94]_ず<F6>[94]_ずす[95]_ずぇ[95]_ず[E1][95]_ず+を_ずゃを_ず
+#### 1CB870:212 @1CB86D term=F8
+　　　ワ[93]_ず%[94]_ず<F6>[94]_ずす[95]_ずぇ[95]_ず[E1][95]_ず+を_ずゃを_ず
+#### 1CB870:213 @1CB86D term=F8
+　　　ワ[93]_ず%[94]_ず<F6>[94]_ずす[95]_ずぇ[95]_ず[E1][95]_ず+を_ずゃを_ず
+#### 1CB870:214 @1CB86D term=F8
+　　　ワ[93]_ず%[94]_ず<F6>[94]_ずす[95]_ずぇ[95]_ず[E1][95]_ず+を_ずゃを_ず
+#### 1CB870:215 @1CB86D term=F8
+　　　ワ[93]_ず%[94]_ず<F6>[94]_ずす[95]_ずぇ[95]_ず[E1][95]_ず+を_ずゃを_ず
+#### 1CB870:216 @1CB86D term=F8
+　　　ワ[93]_ず%[94]_ず<F6>[94]_ずす[95]_ずぇ[95]_ず[E1][95]_ず+を_ずゃを_ず
+#### 1CB870:217 @1CB86D term=F8
+　　　ワ[93]_ず%[94]_ず<F6>[94]_ずす[95]_ずぇ[95]_ず[E1][95]_ず+を_ずゃを_ず
+#### 1CB870:218 @1CB86D term=F8
+　　　ワ[93]_ず%[94]_ず<F6>[94]_ずす[95]_ずぇ[95]_ず[E1][95]_ず+を_ずゃを_ず
+#### 1CB870:219 @1CB86D term=F8
+　　　ワ[93]_ず%[94]_ず<F6>[94]_ずす[95]_ずぇ[95]_ず[E1][95]_ず+を_ずゃを_ず
+#### 1CB870:220 @1CB86D term=F8
+　　　ワ[93]_ず%[94]_ず<F6>[94]_ずす[95]_ずぇ[95]_ず[E1][95]_ず+を_ずゃを_ず
+#### 1CB870:221 @1CB86D term=F8
+　　　ワ[93]_ず%[94]_ず<F6>[94]_ずす[95]_ずぇ[95]_ず[E1][95]_ず+を_ずゃを_ず
+#### 1CB870:222 @1CB86D term=F8
+　　　ワ[93]_ず%[94]_ず<F6>[94]_ずす[95]_ずぇ[95]_ず[E1][95]_ず+を_ずゃを_ず
+#### 1CB870:223 @1CB86D term=F8
+　　　ワ[93]_ず%[94]_ず<F6>[94]_ずす[95]_ずぇ[95]_ず[E1][95]_ず+を_ずゃを_ず
+#### 1CB870:224 @1CB86D term=F8
+　　　ワ[93]_ず%[94]_ず<F6>[94]_ずす[95]_ずぇ[95]_ず[E1][95]_ず+を_ずゃを_ず
+#### 1CB870:225 @1CB86D term=F8
+　　　ワ[93]_ず%[94]_ず<F6>[94]_ずす[95]_ずぇ[95]_ず[E1][95]_ず+を_ずゃを_ず
+#### 1CB870:226 @1CB86D term=F8
+　　　ワ[93]_ず%[94]_ず<F6>[94]_ずす[95]_ずぇ[95]_ず[E1][95]_ず+を_ずゃを_ず
+#### 1CB870:227 @1CB86D term=F8
+　　　ワ[93]_ず%[94]_ず<F6>[94]_ずす[95]_ずぇ[95]_ず[E1][95]_ず+を_ずゃを_ず
+#### 1CB870:228 @1CB86D term=F8
+　　　ワ[93]_ず%[94]_ず<F6>[94]_ずす[95]_ずぇ[95]_ず[E1][95]_ず+を_ずゃを_ず
+#### 1CB870:229 @1CB86D term=F8
+　　　ワ[93]_ず%[94]_ず<F6>[94]_ずす[95]_ずぇ[95]_ず[E1][95]_ず+を_ずゃを_ず
+#### 1CB870:230 @1CB86D term=F8
+　　　ワ[93]_ず%[94]_ず<F6>[94]_ずす[95]_ずぇ[95]_ず[E1][95]_ず+を_ずゃを_ず
+#### 1CB870:231 @1CB86D term=F8
+　　　ワ[93]_ず%[94]_ず<F6>[94]_ずす[95]_ずぇ[95]_ず[E1][95]_ず+を_ずゃを_ず
+#### 1CB870:232 @1CB86D term=F8
+　　　ワ[93]_ず%[94]_ず<F6>[94]_ずす[95]_ずぇ[95]_ず[E1][95]_ず+を_ずゃを_ず
+#### 1CB870:233 @1CB86D term=F8
+　　　ワ[93]_ず%[94]_ず<F6>[94]_ずす[95]_ずぇ[95]_ず[E1][95]_ず+を_ずゃを_ず
+#### 1CB870:234 @1CB86D term=F8
+　　　ワ[93]_ず%[94]_ず<F6>[94]_ずす[95]_ずぇ[95]_ず[E1][95]_ず+を_ずゃを_ず
+#### 1CB870:235 @1CB86D term=F8
+　　　ワ[93]_ず%[94]_ず<F6>[94]_ずす[95]_ずぇ[95]_ず[E1][95]_ず+を_ずゃを_ず
+#### 1CB870:236 @1CB86D term=F8
+　　　ワ[93]_ず%[94]_ず<F6>[94]_ずす[95]_ずぇ[95]_ず[E1][95]_ず+を_ずゃを_ず
+#### 1CB870:237 @1CB86D term=F8
+　　　ワ[93]_ず%[94]_ず<F6>[94]_ずす[95]_ずぇ[95]_ず[E1][95]_ず+を_ずゃを_ず
+#### 1CB870:238 @1CB86D term=F8
+　　　ワ[93]_ず%[94]_ず<F6>[94]_ずす[95]_ずぇ[95]_ず[E1][95]_ず+を_ずゃを_ず
+#### 1CB870:239 @1CB86D term=F8
+　　　ワ[93]_ず%[94]_ず<F6>[94]_ずす[95]_ずぇ[95]_ず[E1][95]_ず+を_ずゃを_ず
+#### 1CB870:240 @1CB86D term=F8
+　　　ワ[93]_ず%[94]_ず<F6>[94]_ずす[95]_ずぇ[95]_ず[E1][95]_ず+を_ずゃを_ず
+#### 1CB870:241 @1CB86D term=F8
+　　　ワ[93]_ず%[94]_ず<F6>[94]_ずす[95]_ずぇ[95]_ず[E1][95]_ず+を_ずゃを_ず
+#### 1CB870:242 @1CB86D term=F8
+　　　ワ[93]_ず%[94]_ず<F6>[94]_ずす[95]_ずぇ[95]_ず[E1][95]_ず+を_ずゃを_ず
+#### 1CB870:243 @1CB86D term=F8
+　　　ワ[93]_ず%[94]_ず<F6>[94]_ずす[95]_ずぇ[95]_ず[E1][95]_ず+を_ずゃを_ず
+#### 1CB870:244 @1CB86D term=F8
+　　　ワ[93]_ず%[94]_ず<F6>[94]_ずす[95]_ずぇ[95]_ず[E1][95]_ず+を_ずゃを_ず
+#### 1CB870:245 @1CB86D term=F8
+　　　ワ[93]_ず%[94]_ず<F6>[94]_ずす[95]_ずぇ[95]_ず[E1][95]_ず+を_ずゃを_ず
+#### 1CB870:246 @1CB86D term=F8
+　　　ワ[93]_ず%[94]_ず<F6>[94]_ずす[95]_ずぇ[95]_ず[E1][95]_ず+を_ずゃを_ず
+#### 1CB870:247 @1CB86D term=F8
+　　　ワ[93]_ず%[94]_ず<F6>[94]_ずす[95]_ずぇ[95]_ず[E1][95]_ず+を_ずゃを_ず
+#### 1CB870:248 @1CB86D term=F8
+　　　ワ[93]_ず%[94]_ず<F6>[94]_ずす[95]_ずぇ[95]_ず[E1][95]_ず+を_ずゃを_ず
+#### 1CB870:249 @1CB86D term=F8
+　　　ワ[93]_ず%[94]_ず<F6>[94]_ずす[95]_ずぇ[95]_ず[E1][95]_ず+を_ずゃを_ず
+#### 1CB870:250 @1CB86D term=F8
+　　　ワ[93]_ず%[94]_ず<F6>[94]_ずす[95]_ずぇ[95]_ず[E1][95]_ず+を_ずゃを_ず
+#### 1CB870:251 @1CB86D term=F8
+　　　ワ[93]_ず%[94]_ず<F6>[94]_ずす[95]_ずぇ[95]_ず[E1][95]_ず+を_ずゃを_ず
+#### 1CB870:252 @1CB86D term=F8
+　　　ワ[93]_ず%[94]_ず<F6>[94]_ずす[95]_ずぇ[95]_ず[E1][95]_ず+を_ずゃを_ず
+#### 1CB870:253 @1CB86D term=F8
+　　　ワ[93]_ず%[94]_ず<F6>[94]_ずす[95]_ずぇ[95]_ず[E1][95]_ず+を_ずゃを_ず
+#### 1CB870:254 @1CB86D term=F8
+　　　ワ[93]_ず%[94]_ず<F6>[94]_ずす[95]_ずぇ[95]_ず[E1][95]_ず+を_ずゃを_ず
+#### 1CB870:255 @1CB86D term=F8
+　　　ワ[93]_ず%[94]_ず<F6>[94]_ずす[95]_ずぇ[95]_ず[E1][95]_ず+を_ずゃを_ず

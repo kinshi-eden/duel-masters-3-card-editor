@@ -1,0 +1,512 @@
+#### 1D6070:000 @1D5284 term=FC
+King Aquakamui
+#### 1D6070:001 @1D5290 term=FC
+Astral Reef
+#### 1D6070:002 @1D529A term=FC
+Smile Angler
+#### 1D6070:003 @1D52A6 term=FC
+Aquan
+#### 1D6070:004 @1D52AB term=FC
+Hydro Hurricane
+#### 1D6070:005 @1D52B7 term=FC
+Hunter Cluster
+#### 1D6070:006 @1D52C2 term=FC
+Keeper of the Sunlit Abyss
+#### 1D6070:007 @1D52CC term=FC
+Aqua Jolter
+#### 1D6070:008 @1D52D8 term=FC
+Marine Flower
+#### 1D6070:009 @1D52E1 term=FC
+Clone Factory
+#### 1D6070:010 @1D52ED term=FC
+Ballom<nl2>Master of Death
+#### 1D6070:011 @1D52F9 term=FC
+Trox<nl2>General of Destruction
+#### 1D6070:012 @1D5309 term=FC
+Gregoria<nl2>Princess of War
+#### 1D6070:013 @1D5316 term=FC
+Photocide<nl2>Lord of the Wastes
+#### 1D6070:014 @1D5329 term=FC
+Chains of Sacrifice
+#### 1D6070:015 @1D5331 term=FC
+Volcano Smog<nl2>Deceptive Shade
+#### 1D6070:016 @1D5340 term=FC
+Mongrel Man
+#### 1D6070:017 @1D5345 term=FC
+Locomotiver
+#### 1D6070:018 @1D534C term=FC
+Gigabolver
+#### 1D6070:019 @1D5354 term=FC
+Soul Gulp
+#### 1D6070:020 @1D535D term=FC
+Gregorian Worm
+#### 1D6070:021 @1D5370 term=FC
+Shadow Moon<nl2>Cursed Shade
+#### 1D6070:022 @1D5381 term=FC
+Skeleton Thief<nl2>the Revealer
+#### 1D6070:023 @1D5394 term=FC
+Purple Piercer
+#### 1D6070:024 @1D53A0 term=FC
+Darkpact
+#### 1D6070:025 @1D53AA term=FC
+Galklife Dragon
+#### 1D6070:026 @1D53B8 term=FC
+Doboulgyser<nl2>Giant Rock Beast
+#### 1D6070:027 @1D53CC term=FC
+Chaotic Skyterror
+#### 1D6070:028 @1D53DA term=FC
+Magmarex
+#### 1D6070:029 @1D53E4 term=FC
+Mega Detonator
+#### 1D6070:030 @1D53EE term=FC
+Missile Boy
+#### 1D6070:031 @1D5400 term=FC
+Sword of Malevolent Death
+#### 1D6070:032 @1D540B term=FC
+Pippie Kuppie
+#### 1D6070:033 @1D5417 term=FC
+Blasto<nl2>Explosive Soldier
+#### 1D6070:034 @1D542A term=FC
+Kamikaze<nl2>Chainsaw Warrior
+#### 1D6070:035 @1D5437 term=FC
+Niofa<nl2>Horned Protector
+#### 1D6070:036 @1D5443 term=FC
+Supporting Tulip
+#### 1D6070:037 @1D544F term=FC
+Ancient Giant
+#### 1D6070:038 @1D5468 term=FC
+Mystic Inscription
+#### 1D6070:039 @1D5473 term=FC
+Sword of Benevolent Life
+#### 1D6070:040 @1D547D term=FC
+Three-Eyed Dragonfly
+#### 1D6070:041 @1D548F term=FC
+Dew Mushroom
+#### 1D6070:042 @1D5496 term=FC
+Cannon Shell
+#### 1D6070:043 @1D549F term=FC
+Exploding Cactus
+#### 1D6070:044 @1D54A9 term=FC
+Torcon
+#### 1D6070:045 @1D54BC term=FC
+Syrius<nl2>Firmament Elemental
+#### 1D6070:046 @1D54CB term=FC
+La Byle<nl2>Seeker of the Winds
+#### 1D6070:047 @1D54DE term=FC
+Syforce<nl2>Aurora Elemental
+#### 1D6070:048 @1D54EE term=FC
+Snork La<nl2>Shrine Guardian
+#### 1D6070:049 @1D5503 term=FC
+Glory Snow
+#### 1D6070:050 @1D550E term=FC
+La Guile<nl2>Seeker of Skyfire
+#### 1D6070:051 @1D5520 term=FC
+Ballus<nl2>Dogfight Enforcer Q
+#### 1D6070:052 @1D5532 term=FC
+Thunder Net
+#### 1D6070:053 @1D553C term=FC
+Gallia Zohl<nl2>Iron Guardian Q
+#### 1D6070:054 @1D5552 term=FC
+Kulus<nl2>Soulshine Enforcer
+#### 1D6070:055 @1D5562 term=FC
+Calgo<nl2>Vizier of Rainclouds
+#### 1D6070:056 @1D5571 term=FC
+Le Quist<nl2>the Oracle
+#### 1D6070:057 @1D557D term=FC
+King Tsunami
+#### 1D6070:058 @1D558A term=FC
+King Mazelan
+#### 1D6070:059 @1D5595 term=FC
+Sea Slug
+#### 1D6070:060 @1D559E term=FC
+Pokolul
+#### 1D6070:061 @1D55A4 term=FC
+Divine Riptide
+#### 1D6070:062 @1D55AE term=FC
+Aqua Surfer
+#### 1D6070:063 @1D55B8 term=FC
+Split-Head Hydroturtle Q
+#### 1D6070:064 @1D55C6 term=FC
+Miracle Quest
+#### 1D6070:065 @1D55D1 term=FC
+Lurking Eel
+#### 1D6070:066 @1D55DC term=FC
+Spikestrike Ichthys Q
+#### 1D6070:067 @1D55F2 term=FC
+Steel-Turret Cluster
+#### 1D6070:068 @1D5600 term=FC
+Solidskin Fish
+#### 1D6070:069 @1D5616 term=FC
+Death Cruzer<nl2>the Annihilator
+#### 1D6070:070 @1D562B term=FC
+Sinister General Damudo
+#### 1D6070:071 @1D5636 term=FC
+Vashuna<nl2>Sword Dancer
+#### 1D6070:072 @1D5647 term=FC
+Skullsweeper Q
+#### 1D6070:073 @1D5652 term=FC
+Slime Veil
+#### 1D6070:074 @1D565D term=FC
+Gigakail
+#### 1D6070:075 @1D5664 term=FC
+Horned Mutant
+#### 1D6070:076 @1D5669 term=FC
+Scheming Hands
+#### 1D6070:077 @1D5671 term=FC
+Gigaling Q
+#### 1D6070:078 @1D5679 term=FC
+Gigazoul
+#### 1D6070:079 @1D5680 term=FC
+Wisp Howler<nl2>Shadow of Tears
+#### 1D6070:080 @1D5692 term=FC
+Jewel Spider
+#### 1D6070:081 @1D56A0 term=FC
+Billion-Degree Dragon
+#### 1D6070:082 @1D56B5 term=FC
+Bladerush Skyterror Q
+#### 1D6070:083 @1D56C8 term=FC
+Twin-Cannon Skyterror
+#### 1D6070:084 @1D56D7 term=FC
+Cannoneer Bargon
+#### 1D6070:085 @1D56E5 term=FC
+Cataclysmic Eruption
+#### 1D6070:086 @1D56EE term=FC
+Bolgash Dragon
+#### 1D6070:087 @1D56FD term=FC
+Bombat<nl2>General of Speed
+#### 1D6070:088 @1D570E term=FC
+Cyclone Panic
+#### 1D6070:089 @1D571A term=FC
+Storm Javelin Wyvern
+#### 1D6070:090 @1D572D term=FC
+Rikabu<nl2>the Dismantler
+#### 1D6070:091 @1D573B term=FC
+Kip Chippotto
+#### 1D6070:092 @1D5748 term=FC
+Blazosaur Q
+#### 1D6070:093 @1D5755 term=FC
+Avalanche Giant
+#### 1D6070:094 @1D576F term=FC
+Obsidian Scarab
+#### 1D6070:095 @1D577F term=FC
+Nocturnal Giant
+#### 1D6070:096 @1D5797 term=FC
+Bloodwing Mantis
+#### 1D6070:097 @1D57A9 term=FC
+Brutal Charge
+#### 1D6070:098 @1D57B5 term=FC
+Moon Horn
+#### 1D6070:099 @1D57C4 term=FC
+Balloonshroom Q
+#### 1D6070:100 @1D57CF term=FC
+Enchanted Soil
+#### 1D6070:101 @1D57D7 term=FC
+Scissor Scarab
+#### 1D6070:102 @1D57E4 term=FC
+Ambush Scorpion
+#### 1D6070:103 @1D57F4 term=FC
+Smash Horn Q
+#### 1D6070:104 @1D5806 term=FC
+Crow Winger
+#### 1D6070:105 @1D5818 term=FC
+Craze Valkyrie<nl2>the Drastic
+#### 1D6070:106 @1D582D term=FC
+Laveil<nl2>Seeker of Catastrophe
+#### 1D6070:107 @1D5840 term=FC
+Lu Gila<nl2>Silver Rift Guardian
+#### 1D6070:108 @1D5856 term=FC
+Invincible Aura
+#### 1D6070:109 @1D5864 term=FC
+Arc Bine<nl2>the Astounding
+#### 1D6070:110 @1D5876 term=FC
+Forbos<nl2>Sanctum Guardian Q
+#### 1D6070:111 @1D588E term=FC
+Gariel<nl2>Elemental of Sunbeams
+#### 1D6070:112 @1D589F term=FC
+Cosmogold<nl2>Spectral Knight
+#### 1D6070:113 @1D58B0 term=FC
+Telitol<nl2>the Explorer
+#### 1D6070:114 @1D58BE term=FC
+Bonds of Justice
+#### 1D6070:115 @1D58CD term=FC
+Dava Torey<nl2>Seeker of Clouds
+#### 1D6070:116 @1D58E2 term=FC
+Razorpine Tree
+#### 1D6070:117 @1D58F6 term=FC
+Adomis<nl2>the Oracle
+#### 1D6070:118 @1D5903 term=FC
+Moontear<nl2>Spectral Knight
+#### 1D6070:119 @1D5912 term=FC
+Rain of Arrows
+#### 1D6070:120 @1D591A term=FC
+Protective Force
+#### 1D6070:121 @1D5926 term=FC
+Chen Treg<nl2>Vizier of Blades
+#### 1D6070:122 @1D593A term=FC
+Chekicul<nl2>Vizier of Endurance
+#### 1D6070:123 @1D594C term=FC
+Kanesill<nl2>the Explorer
+#### 1D6070:124 @1D5959 term=FC
+Lightning Grass
+#### 1D6070:125 @1D5960 term=FC
+Ballas<nl2>Vizier of Electrons
+#### 1D6070:126 @1D5970 term=FC
+Yuluk<nl2>the Oracle
+#### 1D6070:127 @1D597B term=FC
+Vess<nl2>the Oracle
+#### 1D6070:128 @1D5987 term=FC
+Sphere of Wonder
+#### 1D6070:129 @1D5994 term=FC
+Q-tronic Hypermind
+#### 1D6070:130 @1D599F term=FC
+Crystal Jouster
+#### 1D6070:131 @1D59AD term=FC
+Aeropica
+#### 1D6070:132 @1D59B4 term=FC
+Invincible Technology
+#### 1D6070:133 @1D59C6 term=FC
+Fort Megacluster
+#### 1D6070:134 @1D59D3 term=FC
+King Triumphant
+#### 1D6070:135 @1D59E0 term=FC
+Midnight Crawler
+#### 1D6070:136 @1D59EA term=FC
+Raptor Fish
+#### 1D6070:137 @1D59F6 term=FC
+Kyuroro
+#### 1D6070:138 @1D59FB term=FC
+Ripple Lotus Q
+#### 1D6070:139 @1D5A05 term=FC
+Neon Cluster
+#### 1D6070:140 @1D5A13 term=FC
+Hazard Crawler
+#### 1D6070:141 @1D5A20 term=FC
+Overload Cluster
+#### 1D6070:142 @1D5A2A term=FC
+Thrash Crawler
+#### 1D6070:143 @1D5A35 term=FC
+Shock Hurricane
+#### 1D6070:144 @1D5A40 term=FC
+Mystic Dreamscape
+#### 1D6070:145 @1D5A4F term=FC
+Sopian
+#### 1D6070:146 @1D5A55 term=FC
+Aqua Rider
+#### 1D6070:147 @1D5A5F term=FC
+Promephius Q
+#### 1D6070:148 @1D5A69 term=FC
+Madrillon Fish
+#### 1D6070:149 @1D5A76 term=FC
+Steam Star
+#### 1D6070:150 @1D5A81 term=FC
+Zepimeteus
+#### 1D6070:151 @1D5A8A term=FC
+Energy Stream
+#### 1D6070:152 @1D5A94 term=FC
+Spiral Gate
+#### 1D6070:153 @1D5AA0 term=FC
+Phantasmal Horror Gigazald
+#### 1D6070:154 @1D5AB0 term=FC
+Daidalos<nl2>General of Fury
+#### 1D6070:155 @1D5AC2 term=FC
+Tank Mutant
+#### 1D6070:156 @1D5AC9 term=FC
+Invincible Abyss
+#### 1D6070:157 @1D5AD8 term=FC
+Frost Specter<nl2>Shadow of Age
+#### 1D6070:158 @1D5AED term=FC
+Gnarvash<nl2>Merchant of Blood
+#### 1D6070:159 @1D5AFD term=FC
+Schuka<nl2>Duke of Amnesia
+#### 1D6070:160 @1D5B09 term=FC
+Grave Worm Q
+#### 1D6070:161 @1D5B1C term=FC
+Vile Mulder<nl2>Wing of the Void
+#### 1D6070:162 @1D5B2E term=FC
+Wicked Soul Reincarnation
+#### 1D6070:163 @1D5B37 term=FC
+Gigagriff
+#### 1D6070:164 @1D5B3E term=FC
+Bazooka Mutant
+#### 1D6070:165 @1D5B43 term=FC
+Skullcutter<nl2>Swarm Leader
+#### 1D6070:166 @1D5B54 term=FC
+Lupa<nl2>Poison-Tipped Doll
+#### 1D6070:167 @1D5B62 term=FC
+Hell Slash
+#### 1D6070:168 @1D5B6B term=FC
+Proclamation of Death
+#### 1D6070:169 @1D5B73 term=FC
+Zorvaz<nl2>the Bonecrusher
+#### 1D6070:170 @1D5B84 term=FC
+Grim Soul<nl2>Shadow of Reversal
+#### 1D6070:171 @1D5B96 term=FC
+Tentacle Worm
+#### 1D6070:172 @1D5BA7 term=FC
+Cursed Pincher
+#### 1D6070:173 @1D5BB3 term=FC
+Grinning Axe<nl2>the Monstrosity
+#### 1D6070:174 @1D5BC2 term=FC
+Junkatz<nl2>Rabid Doll
+#### 1D6070:175 @1D5BD2 term=FC
+Lone Tear<nl2>Shadow of Solitude
+#### 1D6070:176 @1D5BE5 term=FC
+Death Smoke
+#### 1D6070:177 @1D5BEE term=FC
+Lava Walker Executo
+#### 1D6070:178 @1D5C02 term=FC
+Bolmeteus Steel Dragon
+#### 1D6070:179 @1D5C17 term=FC
+Valiant Warrior Exorious
+#### 1D6070:180 @1D5C27 term=FC
+Invincible Cataclysm
+#### 1D6070:181 @1D5C38 term=FC
+Q-tronic Gargantua
+#### 1D6070:182 @1D5C43 term=FC
+Armored Decimator Valkaizer
+#### 1D6070:183 @1D5C56 term=FC
+Bazagazeal Dragon
+#### 1D6070:184 @1D5C67 term=FC
+Badlands Lizard
+#### 1D6070:185 @1D5C75 term=FC
+Rikabu's Screwdriver
+#### 1D6070:186 @1D5C84 term=FC
+Crisis Boulder
+#### 1D6070:187 @1D5C90 term=FC
+Rumblesaur Q
+#### 1D6070:188 @1D5C9B term=FC
+Cutthroat Skyterror
+#### 1D6070:189 @1D5CAA term=FC
+Migasa<nl2>Adept of Chaos
+#### 1D6070:190 @1D5CB5 term=FC
+Cocco Lupia
+#### 1D6070:191 @1D5CBE term=FC
+Spastic Missile
+#### 1D6070:192 @1D5CC9 term=FC
+Comet Missile
+#### 1D6070:193 @1D5CD4 term=FC
+Legionnaire Lizard
+#### 1D6070:194 @1D5CE0 term=FC
+Armored Scout Gestuchar
+#### 1D6070:195 @1D5CF0 term=FC
+Automated Weaponmaster Machai
+#### 1D6070:196 @1D5CFD term=FC
+Pyrofighter Magnus
+#### 1D6070:197 @1D5D10 term=FC
+Torchclencher
+#### 1D6070:198 @1D5D23 term=FC
+Picora's Wrench
+#### 1D6070:199 @1D5D2D term=FC
+Choya<nl2>the Unheeding
+#### 1D6070:200 @1D5D3B term=FC
+Phantom Dragon's Flame
+#### 1D6070:201 @1D5D42 term=FC
+Ultra Mantis<nl2>Scourge of Fate
+#### 1D6070:202 @1D5D52 term=FC
+Cliffcrush Giant
+#### 1D6070:203 @1D5D6A term=FC
+Splinterclaw Wasp
+#### 1D6070:204 @1D5D76 term=FC
+Invincible Unity
+#### 1D6070:205 @1D5D85 term=FC
+Living Citadel Vosh
+#### 1D6070:206 @1D5D95 term=FC
+Clobber Totem
+#### 1D6070:207 @1D5DAA term=FC
+Factory Shell Q
+#### 1D6070:208 @1D5DB6 term=FC
+Forbidding Totem
+#### 1D6070:209 @1D5DC9 term=FC
+Charmilia<nl2>the Enticer
+#### 1D6070:210 @1D5DD8 term=FC
+Mystic Treasure Chest
+#### 1D6070:211 @1D5DE2 term=FC
+Cantankerous Giant
+#### 1D6070:212 @1D5DFB term=FC
+Bliss Totem<nl2>Avatar of Luck
+#### 1D6070:213 @1D5E12 term=FC
+Feather Horn<nl2>the Tracker
+#### 1D6070:214 @1D5E23 term=FC
+Paradise Horn
+#### 1D6070:215 @1D5E38 term=FC
+Innocent Hunter<nl2>Blade of All
+#### 1D6070:216 @1D5E4D term=FC
+Pangaea's Will
+#### 1D6070:217 @1D5E59 term=FC
+Trench Scarab
+#### 1D6070:218 @1D5E69 term=FC
+Illusory Berry
+#### 1D6070:219 @1D5E72 term=FC
+Carrier Shell
+#### 1D6070:220 @1D5E7C term=FC
+Mighty Bandit<nl2>Ace of Thieves
+#### 1D6070:221 @1D5E93 term=FC
+Slumber Shell
+#### 1D6070:222 @1D5E9B term=FC
+Garabon<nl2>the Glider
+#### 1D6070:223 @1D5EAA term=FC
+Dimension Gate
+#### 1D6070:224 @1D5EB9 term=FC
+Faerie Life
+#### 1D6070:225 @1D5EC3 term=FC
+Siri<nl2>Glory Elemental
+#### 1D6070:226 @1D5ED2 term=FC
+Gandar<nl2>Seeker of Explosions
+#### 1D6070:227 @1D5EE8 term=FC
+Kizar Basiku<nl2>the Outrageous
+#### 1D6070:228 @1D5EFE term=FC
+Pulsar Tree
+#### 1D6070:229 @1D5F0F term=FC
+Justice Jamming
+#### 1D6070:230 @1D5F1F term=FC
+Rondobil<nl2>the Explorer
+#### 1D6070:231 @1D5F2E term=FC
+Geoshine<nl2>Spectral Knight
+#### 1D6070:232 @1D5F40 term=FC
+Lightning Charger
+#### 1D6070:233 @1D5F50 term=FC
+Rodi Gale<nl2>Night Guardian
+#### 1D6070:234 @1D5F66 term=FC
+Rom<nl2>Vizier of Tendrils
+#### 1D6070:235 @1D5F74 term=FC
+Bex<nl2>the Oracle
+#### 1D6070:236 @1D5F80 term=FC
+Miracle Portal
+#### 1D6070:237 @1D5F8B term=FC
+Cosmic Nebula
+#### 1D6070:238 @1D5F98 term=FC
+King Benthos
+#### 1D6070:239 @1D5FA4 term=FC
+Trenchdive Shark
+#### 1D6070:240 @1D5FB0 term=FC
+Aqua Fencer
+#### 1D6070:241 @1D5FBA term=FC
+Biancus
+#### 1D6070:242 @1D5FC1 term=FC
+Splash Zebrafish
+#### 1D6070:243 @1D5FD4 term=FC
+Curious Eye
+#### 1D6070:244 @1D5FDD term=FC
+Riptide Charger
+#### 1D6070:245 @1D5FEC term=FC
+Aqua Agent
+#### 1D6070:246 @1D5FF8 term=FC
+Titanium Cluster
+#### 1D6070:247 @1D6003 term=FC
+Garatyano
+#### 1D6070:248 @1D600B term=FC
+Cetibols
+#### 1D6070:249 @1D6013 term=FC
+Crath Lade<nl2>Merciless King
+#### 1D6070:250 @1D6023 term=FC
+Battleship Mutant
+#### 1D6070:251 @1D602A term=FC
+Phantasmal Horror Gigazabal
+#### 1D6070:252 @1D603B term=FC
+Gigabuster
+#### 1D6070:253 @1D6043 term=FC
+Hopeless Vortex
+#### 1D6070:254 @1D604E term=FC
+Three-Faced Ashura Fang
+#### 1D6070:255 @1D6061 term=FC
+Scalpel Spider

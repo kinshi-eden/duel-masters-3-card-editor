@@ -1,0 +1,229 @@
+#### 1AD484:000 @1AC6EC term=FC
+・When you put this creature into
+　the battle zone, you may return
+　all Angel Commands and all
+　Demon Commands from your
+　graveyard to your hand.
+・Angel Commands and Demon
+　Commands in the battle zone
+　each get +2000 power.
+#### 1AD484:001 @1AC79D term=FC
+・Evolution: Put on one of your
+　Cyber Virus creatures.
+・When you put this creature into
+　the battle zone, you may draw 3
+　cards.
+#### 1AD484:002 @1AC7D8 term=FC
+・Whenever this creature attacks,
+　you may choose a card in your
+　opponent's mana zone and return
+　it to his hand.
+#### 1AD484:003 @1AC81D term=FC
+・When you put this creature into
+　the battle zone, you may reveal
+　the top 5 cards of your deck.
+　Put all light and darkness cards
+　from among them into your hand,
+　and put the rest into your
+　graveyard.
+#### 1AD484:004 @1AC895 term=FC
+・For each darkness creature you
+　have in the battle zone, you may
+　choose one of your opponent's
+　creatures and return it to his
+　hand.
+・For each light creature you have
+　in the battle zone, you may
+　choose a card in your opponent's
+　mana zone and return it to his
+　hand.
+#### 1AD484:005 @1AC93E term=FC
+・Shield trigger
+・Blocker
+#### 1AD484:006 @1AC94D term=FC
+・Light and darkness creatures in
+　the battle zone each get +1000
+　power.
+#### 1AD484:007 @1AC99A term=FC
+・Shield trigger
+#### 1AD484:008 @1AC9A1 term=FC
+・Blocker
+・This creature can't attack.
+#### 1AD484:009 @1AC9BD term=FC
+・Return up to 2 cards from your
+　mana zone to your hand.
+#### 1AD484:010 @1AC9EB term=FC
+・Evolution: Put on one of your
+　Demon Commands.
+・Double breaker
+・When you put this creature into
+　the battle zone, destroy all
+　creatures except darkness
+　creatures.
+#### 1AD484:011 @1ACA4C term=FC
+・Double breaker
+・When you put this creature into
+　the battle zone, your opponent
+　discards a card at random from
+　his hand for each other darkness
+　creature you have in the battle
+　zone.
+#### 1AD484:012 @1ACAAF term=FC
+・Each Demon Command in the
+　battle zone gets +2000 power
+　and has "blocker".
+#### 1AD484:013 @1ACB04 term=FC
+・This creature can attack
+　untapped light creatures.
+・This creature can't attack
+　players.
+#### 1AD484:014 @1ACB4C term=FC
+・Destroy up to 2 of your
+　opponent's creatures.
+・Destroy one of your creatures.
+#### 1AD484:015 @1ACBBE term=FC
+・Each light creature costs 2
+　more to summon and each light
+　spell costs 2 more to cast.
+#### 1AD484:016 @1ACC08 term=FC
+・Whenever another creature is
+　destroyed, you may draw a card.
+#### 1AD484:017 @1ACC55 term=FC
+・Shield trigger
+・When you put this creature into
+　the battle zone, your opponent
+　discards a card at random from
+　his hand.
+#### 1AD484:018 @1ACC9D term=FC
+・Players can't use the "shield
+　trigger" abilities of light cards.
+#### 1AD484:019 @1ACCCE term=FC
+・Your opponent chooses and
+　discards a card from his hand for
+　each light creature he has in the
+　battle zone.
+#### 1AD484:020 @1ACD1A term=FC
+・Shield trigger
+#### 1AD484:021 @1ACD21 term=FC
+・Each other darkness creature in
+　the battle zone gets +2000
+　power.
+#### 1AD484:022 @1ACD6A term=FC
+・When you put this creature into
+　the battle zone, you may return a
+　Living Dead from your graveyard
+　to your hand.
+#### 1AD484:023 @1ACDB7 term=FC
+・This creature can't be attacked
+　or blocked by light creatures.
+#### 1AD484:024 @1ACDDF term=FC
+・Put any number of cards from
+　your mana zone into your
+　graveyard. Then draw that many
+　cards.
+#### 1AD484:025 @1ACE29 term=FC
+・Double breaker
+・When you put this creature into
+　the battle zone, destroy all light
+　creatures that have power
+　4000 or less.
+#### 1AD484:026 @1ACE80 term=FC
+・Evolution: Put on one of your
+　Rock Beasts.
+・Double breaker
+・When you put this creature into
+　the battle zone, you may destroy
+　one of your opponent's creatures
+　that has power 3000 or less.
+#### 1AD484:027 @1ACEEB term=FC
+・Each Demon Command in the
+　battle zone has "power attacker
+　+4000" and "double breaker."
+#### 1AD484:028 @1ACF48 term=FC
+・Shield trigger
+・When you put this creature into
+　the battle zone, destroy all
+　creatures that have power
+　1000.
+#### 1AD484:029 @1ACF9A term=FC
+・Discard any number of cards
+　from your hand. Then choose the
+　same number of your creatures in
+　the battle zone. Each of those
+　creatures gets "double breaker"
+　until the end of the turn.
+#### 1AD484:030 @1AD010 term=FC
+・Each light creature costs 1 more
+　to summon and each light spell
+　costs 1 more to cast.
+#### 1AD484:031 @1AD05B term=FC
+・Until the end of the turn, each of
+　your creatures in the battle zone
+　gets "While attacking, this
+　creature gets +1000 power for
+　each darkness card in your mana
+　zone."
+#### 1AD484:032 @1AD0B6 term=FC
+・Each Armored Dragon in the
+　battle zone gets +1000 power.
+#### 1AD484:033 @1AD102 term=FC
+・While you have a darkness
+　creature in the battle zone, this
+　creature gets +2000 power.
+#### 1AD484:034 @1AD13C term=FC
+・Shield trigger
+#### 1AD484:035 @1AD143 term=FC
+・しんか　ホーン・ビースト
+・Wブレイカー
+・このクリーチャーが　バトルゾーンに　でたとき
+　じぶんの　やまふだを　みる　そのなかから
+　[1E][1F]クリーチャーを　1たい　えらび　あいてに
+　みせてから　じぶんの　てふだに　くわえてよい
+　そのあと　やまふだを　シャッフルする
+#### 1AD484:036 @1AD1CF term=FC
+・Each Angel Command in the
+　battle zone gets "power attacker
+　+4000."
+#### 1AD484:037 @1AD221 term=FC
+・Double breaker
+・This creature can't be blocked by
+　darkness creatures.
+#### 1AD484:038 @1AD249 term=FC
+・Add the top card of your deck to
+　your shields face down.
+#### 1AD484:039 @1AD27D term=FC
+・Each of your creatures in the
+　battle zone gets +1000 power
+　until the end of the turn for each
+　light creature you have in the
+　battle zone.
+#### 1AD484:040 @1AD2D3 term=FC
+・Whenever this creature attacks,
+　you may destroy one of your
+　other creatures. If you do, this
+　creature gets +2000 power and
+　"double breaker" until the end of
+　the turn.
+#### 1AD484:041 @1AD34C term=FC
+・Each darkness creature costs 1
+　more to summon and each
+　darkness spell costs 1 more to
+　cast.
+#### 1AD484:042 @1AD397 term=FC
+・Shield trigger
+・This creature gets +1000 power
+　for each shield you have.
+#### 1AD484:043 @1AD3E6 term=FC
+・While you have a light creature in
+　the battle zone, this creature
+　gets +2000 power.
+#### 1AD484:044 @1AD420 term=FC
+・Shield trigger
+#### 1AD484:045 @1AD427 term=FC
+・Evolution: Put on one of your
+　Humans.
+・Double breaker
+・While attacking, this creature
+　gets +1000 power for each
+　other fire creature in the battle
+　zone.

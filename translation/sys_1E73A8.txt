@@ -1,0 +1,758 @@
+#### 1E73A8:000
+{^144}Angel Command
+#### 1E73A8:001
+{^144}Starlight Tree
+#### 1E73A8:002
+{^144}Initiate
+#### 1E73A8:003
+{^144}Berserker
+#### 1E73A8:004
+{^144}Guardian
+#### 1E73A8:005
+{^144}Light Bringer
+#### 1E73A8:006
+{^144}Mecha Thunder
+#### 1E73A8:007
+{^144}Leviathan
+#### 1E73A8:008
+{^144}Cyber Virus
+#### 1E73A8:009
+{^144}Liquid People
+#### 1E73A8:010
+{^144}Gel Fish
+#### 1E73A8:011
+{^144}Fish
+#### 1E73A8:012
+{^144}Cyber Lord
+#### 1E73A8:013
+{^144}Cyber Cluster
+#### 1E73A8:014
+{^144}Demon Command
+#### 1E73A8:015
+{^144}Living Dead
+#### 1E73A8:016
+{^144}Ghost
+#### 1E73A8:017
+{^144}Parasite Worm
+#### 1E73A8:018
+{^144}Dark Lord
+#### 1E73A8:019
+{^144}Chimera
+#### 1E73A8:020
+{^144}Brain Jacker
+#### 1E73A8:021
+{^144}Hedrian
+#### 1E73A8:022
+{^144}Armored Dragon
+#### 1E73A8:023
+{^144}Armored Wyvern
+#### 1E73A8:024
+{^144}Dragonoid
+#### 1E73A8:025
+{^144}Human
+#### 1E73A8:026
+{^144}Armorloid
+#### 1E73A8:027
+{^144}Rock Beast
+#### 1E73A8:028
+{^144}Machine Eater
+#### 1E73A8:029
+{^144}Fire Bird
+#### 1E73A8:030
+{^144}Horned Beast
+#### 1E73A8:031
+{^144}Giant Insect
+#### 1E73A8:032
+{^144}Beast Folk
+#### 1E73A8:033
+{^144}Colony Beetle
+#### 1E73A8:034
+{^144}Balloon Mushroom
+#### 1E73A8:035
+{^144}Tree Folk
+#### 1E73A8:036
+{^144}Giant
+#### 1E73A8:037
+{^144}Rainbow Phantom
+#### 1E73A8:038
+{^144}Gladiator
+#### 1E73A8:039
+{^144}Sea Hacker
+#### 1E73A8:040
+{^144}Earth Eater
+#### 1E73A8:041
+{^144}Devil Mask
+#### 1E73A8:042
+{^144}Death Puppet
+#### 1E73A8:043
+{^144}Dune Gecko
+#### 1E73A8:044
+{^144}Xenoparts
+#### 1E73A8:045
+{^144}Mystery Totem
+#### 1E73A8:046
+{^144}Snow Faerie
+#### 1E73A8:047
+{^144}Survivor
+#### 1E73A8:048
+{^144}Mecha del Sol
+#### 1E73A8:049
+{^144}Zombie Dragon
+#### 1E73A8:050
+{^144}Volcano Dragon
+#### 1E73A8:051
+{^144}Earth Dragon
+#### 1E73A8:052
+Shobu
+#### 1E73A8:053
+Hakuoh
+#### 1E73A8:054
+Kokujo
+#### 1E73A8:055
+Mimi
+#### 1E73A8:056
+Gyujiro
+#### 1E73A8:057
+Jamira
+#### 1E73A8:058
+Toru
+#### 1E73A8:059
+Rekuta
+#### 1E73A8:060
+George
+#### 1E73A8:061
+Bucketman
+#### 1E73A8:062
+Nana
+#### 1E73A8:063
+Pokunen
+#### 1E73A8:064
+Megakichi
+#### 1E73A8:065
+Yuki
+#### 1E73A8:066
+Mikuni
+#### 1E73A8:067
+Aizen
+#### 1E73A8:068
+Root
+#### 1E73A8:069
+Sign
+#### 1E73A8:070
+Ota Q
+#### 1E73A8:071
+P-chan
+#### 1E73A8:072
+Mecha Shobu
+#### 1E73A8:073
+Mecha Hakuoh
+#### 1E73A8:074
+Mecha Mimi
+#### 1E73A8:075
+Mecha George
+#### 1E73A8:076
+{^96}Shobu
+#### 1E73A8:077
+{^96}Hakuoh
+#### 1E73A8:078
+{^96}Kokujo
+#### 1E73A8:079
+{^96}Mimi
+#### 1E73A8:080
+{^96}Gyujiro
+#### 1E73A8:081
+{^96}Jamira
+#### 1E73A8:082
+{^96}Toru
+#### 1E73A8:083
+{^96}Rekuta
+#### 1E73A8:084
+{^96}George
+#### 1E73A8:085
+{^96}Bucketman
+#### 1E73A8:086
+{^96}Nana
+#### 1E73A8:087
+{^96}Pokunen
+#### 1E73A8:088
+{^96}Megakichi
+#### 1E73A8:089
+{^96}Yuki
+#### 1E73A8:090
+{^96}Mikuni
+#### 1E73A8:091
+{^96}Aizen
+#### 1E73A8:092
+{^96}Root
+#### 1E73A8:093
+{^96}Sign
+#### 1E73A8:094
+{^96}Ota Q
+#### 1E73A8:095
+{^96}P-chan
+#### 1E73A8:096
+{^96}Mecha Shobu
+#### 1E73A8:097
+{^96}Mecha Hakuoh
+#### 1E73A8:098
+{^96}Mecha Mimi
+#### 1E73A8:099
+{^96}Mecha George
+#### 1E73A8:100
+Fire & Nature: super-aggro deck!
+Crush them before they can react!
+#### 1E73A8:101
+Darkness & Fire: wrecking deck!
+No creature is safe from me!
+#### 1E73A8:102
+Water & Darkness: trickery deck!
+I'm the one in control here!
+#### 1E73A8:103
+Light & Water: super-defense deck!
+Slow, but sure to finish the job!
+#### 1E73A8:104
+Nature & Light: heavyweight deck!
+Overwhelm them with raw power!
+#### 1E73A8:105
+Is this deck OK?
+{@36}Yes{@108}No<CMD 17 03 02 0C 02>
+#### 1E73A8:106
+An official DM deck case.
+Lets you carry more decks at once.
+#### 1E73A8:107
+Sorry, the deck cases
+are sold out.
+#### 1E73A8:108
+Fighting Spirit Set 1 booster pack.
+Full of the basic cards.
+#### 1E73A8:109
+Fighting Spirit Set 2 booster pack.
+New ability: Stealth!
+#### 1E73A8:110
+Fighting Spirit Set 3 booster pack.
+New ability: Turbo Rush!
+#### 1E73A8:111
+Fighting Spirit Set 4 booster pack.
+This time's theme: races!
+#### 1E73A8:112
+Is this OK?
+{@36}Yes{@108}No<CMD 17 03 02 0C 02>
+#### 1E73A8:113
+You bought a deck case!
+You can now carry one more deck!
+#### 1E73A8:114
+Cancel and go back?
+{@36}Yes{@108}No<CMD 17 03 02 0C 02>
+#### 1E73A8:115
+That password is wrong.
+#### 1E73A8:116
+You've already entered
+that password.
+#### 1E73A8:117
+<CMD 0A>
+got <CMD 0B>!
+#### 1E73A8:118
+Build new decks
+or tune your decks.
+#### 1E73A8:119
+<CMD 0A>'s
+current status.
+#### 1E73A8:120
+Overwrite your save
+with the current data.
+#### 1E73A8:121
+Advance time by 1 week.
+You might get some allowance.
+#### 1E73A8:122
+Back to the main map.
+#### 1E73A8:123
+You can't tune your deck yet.
+#### 1E73A8:124
+Save your current data?
+{@36}Yes{@108}No<CMD 17 03 02 0C 02>
+#### 1E73A8:125
+Data saved.
+#### 1E73A8:126
+Save failed.
+#### 1E73A8:127
+Advance time by 1 week?
+{@36}Yes{@108}No<CMD 17 03 02 0C 02>
+#### 1E73A8:128
+<CMD 0A> got <CMD 07> DP
+as allowance!
+#### 1E73A8:129
+This is the Battle Arena.
+Entry costs 300 DP.
+#### 1E73A8:130
+There's no Battle Arena this week.
+Come back again!
+#### 1E73A8:131
+This month's Limited: Highlander.
+Entry costs 300 DP.
+#### 1E73A8:132
+This month's Limited: Full Common.
+Entry costs 300 DP.
+#### 1E73A8:133
+This month's Limited: No Foils.
+Entry costs 300 DP.
+#### 1E73A8:134
+This month's Limited: No Spells.
+Entry costs 300 DP.
+#### 1E73A8:135
+Want to hear the rules?
+#### 1E73A8:136
+Back to the main map.
+#### 1E73A8:137
+Enter the Battle Arena?
+{@36}Yes{@108}No<CMD 17 03 02 0C 02>
+#### 1E73A8:138
+Whoops, no 40-card deck found.
+Get a 40-card deck ready first.
+#### 1E73A8:139
+Whoops, you don't have enough DP.
+Entry costs 300 DP.
+#### 1E73A8:140
+Enter the Limited Battle?
+{@36}Yes{@108}No<CMD 17 03 02 0C 02>
+#### 1E73A8:141
+Whoops, looks like you don't
+have a Highlander deck.<wait>
+Get a Highlander deck ready
+and come back!
+#### 1E73A8:142
+Whoops, looks like you don't
+have a Full Common deck.<wait>
+Get a Full Common deck ready
+and come back!
+#### 1E73A8:143
+Whoops, looks like you don't
+have a No Foils deck.<wait>
+Get a No Foils deck ready
+and come back!
+#### 1E73A8:144
+Whoops, looks like you don't
+have a No Spells deck.<wait>
+Get a No Spells deck ready
+and come back!
+#### 1E73A8:145
+A 6-duel elimination tournament
+using normal decks!<wait>
+You can't change decks
+partway, so be careful!
+#### 1E73A8:146
+A 4-duel elimination tournament
+using Highlander decks!<wait>
+You can't change decks
+partway, so be careful!<wait>
+In Highlander, your deck may
+contain only one copy<wait>
+of each card.
+On the deck tuning screen,<wait>
+decks marked HL
+are Highlander decks.
+#### 1E73A8:147
+A 4-duel elimination tournament
+using Full Common decks!<wait>
+You can't change decks
+partway, so be careful!<wait>
+In Full Common, your deck
+may contain only<wait>
+common cards.
+On the deck tuning screen,<wait>
+decks marked FC
+are Full Common decks.
+#### 1E73A8:148
+A 4-duel elimination tournament
+using No Foils decks!<wait>
+You can't change decks
+partway, so be careful!<wait>
+A No Foils deck<wait>
+can't contain Super Rare
+or Very Rare cards!<wait>
+On the deck tuning screen,
+decks marked NF<wait>
+are No Foils decks.
+#### 1E73A8:149
+A 4-duel elimination tournament
+using No Spells decks!<wait>
+You can't change decks
+partway, so be careful!<wait>
+A No Spells deck
+can't contain spell cards!<wait>
+On the deck tuning screen,<wait>
+decks with the creature mark
+are No Spells decks.
+#### 1E73A8:150
+Welcome!
+Want to trade DP for packs?
+#### 1E73A8:151
+Pick any opponent you like
+and have a duel.
+#### 1E73A8:152
+A mini tournament once a month.
+Win 3 in a row to take the title.
+#### 1E73A8:153
+A mini tournament for badges.
+Entry requires 3 badges.
+#### 1E73A8:154
+Back to the main map.
+#### 1E73A8:155
+Enter the Monthly Cup?
+{@36}Yes{@108}No<CMD 17 03 02 0C 02>
+#### 1E73A8:156
+Entering the Spring Challenge?
+{@36}Yes{@108}No<CMD 17 03 02 0C 02>
+#### 1E73A8:157
+Entering the Summer Challenge?
+{@36}Yes{@108}No<CMD 17 03 02 0C 02>
+#### 1E73A8:158
+Entering the Autumn Challenge?
+{@36}Yes{@108}No<CMD 17 03 02 0C 02>
+#### 1E73A8:159
+Entering the Winter Challenge?
+{@36}Yes{@108}No<CMD 17 03 02 0C 02>
+#### 1E73A8:160
+You need 3 badges to enter
+this mini tournament.<wait>
+Collect badges in free duels,
+then come back again.
+#### 1E73A8:161
+Talk with <CMD 0A>.
+Maybe you'll hear a hint?
+#### 1E73A8:162
+Nobody seems to be here today...
+#### 1E73A8:163
+Back to the main map.
+#### 1E73A8:164
+I'll fuse 4 cards together
+to create a different card!
+#### 1E73A8:165
+I'll trade my treasures for
+the badges you've collected!
+#### 1E73A8:166
+What, leaving already?
+#### 1E73A8:167
+You can look at all kinds
+of deck recipes here!
+#### 1E73A8:168
+You want to study
+the rules?
+#### 1E73A8:169
+Take care out there.
+#### 1E73A8:170
+Use a link cable to
+duel with a friend.
+#### 1E73A8:171
+Use a link cable to
+trade cards.
+#### 1E73A8:172
+Enter a password and
+something might happen!?
+#### 1E73A8:173
+Change how strong your rivals are.
+Current strength: <CMD 0A>
+#### 1E73A8:174
+Normal
+#### 1E73A8:175
+Weak
+#### 1E73A8:176
+Back to the main map!
+#### 1E73A8:177
+Choose your rivals' strength!
+{@36}Normal{@108}Weak<CMD 05 03 02 0C 02>
+#### 1E73A8:178
+Is this OK?
+{@36}Yes{@108}No<CMD 17 03 02 0C 02>
+#### 1E73A8:179
+Finish checking?
+{@36}Yes{@108}No<CMD 17 03 02 0C 02>
+#### 1E73A8:180
+Copy deck <CMD 07>.
+Choose an empty deck case.
+#### 1E73A8:181
+Copy deck <CMD 07> here?
+{@36}Yes{@108}No<CMD 17 03 02 0C 02>
+#### 1E73A8:182
+Warning! A cleared deck
+can't be restored.<wait>
+Clear deck <CMD 07>?
+{@36}Yes{@108}No<CMD 18 03 02 0C 02>
+#### 1E73A8:183
+Deck <CMD 07> cleared.
+#### 1E73A8:184
+You got a deck case!
+You can now carry one more deck!
+#### 1E73A8:185
+A cool, official DM deck case!
+Lets you carry more decks!
+#### 1E73A8:186
+Sorry, the deck cases
+are sold out.
+#### 1E73A8:187
+Fighting Spirit Set 1
+Full of the basic cards!
+#### 1E73A8:188
+Fighting Spirit Set 2
+New ability: Stealth!
+#### 1E73A8:189
+Fighting Spirit Set 3
+New ability: Turbo Rush!
+#### 1E73A8:190
+Fighting Spirit Set 4
+Packed with super creatures!
+#### 1E73A8:191
+Your deck can contain
+any card.
+#### 1E73A8:192
+Decks with GBA original cards
+can't be used.
+#### 1E73A8:193
+Use a link cable
+to trade cards.
+#### 1E73A8:194
+Use a link cable to
+trade entire decks.
+#### 1E73A8:195
+The basics of
+Duel Masters.
+#### 1E73A8:196
+What the information
+on a card means.
+#### 1E73A8:197
+Start of turn:
+untapping and drawing.
+#### 1E73A8:198
+How mana charging works.
+#### 1E73A8:199
+Summoning creatures and spells:
+the main step.
+#### 1E73A8:200
+Attack with your creatures!
+Attacking and blocking.
+#### 1E73A8:201
+☹Attack Trigger{K29D}
+#### 1E73A8:202
+☹Crew Breaker{K29D}
+#### 1E73A8:203
+☹Combo{K29D}
+#### 1E73A8:204
+☹Survivor{K29D}
+#### 1E73A8:205
+☹Shield Break{K29D}
+#### 1E73A8:206
+☹Summoning Sickness{K29D}
+#### 1E73A8:207
+☹Evolution Creature{K29D}
+#### 1E73A8:208
+☹Stealth{K29D}
+#### 1E73A8:209
+☹Speed Attacker{K29D}
+#### 1E73A8:210
+☹Slayer{K29D}
+#### 1E73A8:211
+☹Turbo Rush{K29D}
+#### 1E73A8:212
+☹Tap Ability{K29D}
+#### 1E73A8:213
+☹Charger{K29D}
+#### 1E73A8:214
+☹Deck Balance{K29D}
+#### 1E73A8:215
+☹Power Attacker{K29D}
+#### 1E73A8:216
+☹Hunter{K29D}
+#### 1E73A8:217
+☹Blocker{K29D}
+#### 1E73A8:218
+☹Shield Trigger{K29D}
+#### 1E73A8:219
+☹Triple Breaker{K29D}
+#### 1E73A8:220
+☹Double Breaker{K29D}
+#### 1E73A8:221
+An ability that activates
+when a creature attacks,
+after the target is chosen.
+It lets you attack and use
+a special ability at once.
+#### 1E73A8:222
+{K27B} icon
+When this creature breaks
+a shield, for each of your
+other creatures of the given
+race in the battle zone,
+break one more shield.
+#### 1E73A8:223
+Cards that affect each other
+and become stronger
+when combined.
+Charger spells + Yuuk,
+Phenomenon + Full Command...
+The combos are endless!
+Find your own combos!
+#### 1E73A8:224
+☺ icon
+Your Survivors in the
+battle zone share each
+other's ☺ icon abilities.
+#### 1E73A8:225
+When a creature's attack
+destroys a shield, that's
+called a shield break.
+If a spell or creature ability
+destroys a shield, that's not
+a break, so you can't use
+its Shield Trigger!
+#### 1E73A8:226
+A summoned creature has
+summoning sickness that turn,
+so it can't attack or
+use ↺ abilities.
+But even with summoning
+sickness, it can still block!
+#### 1E73A8:227
+A creature summoned on top
+of a creature of the given race.
+Without a creature to evolve
+from, you can't summon it.
+In return, evolution creatures
+don't get summoning sickness,
+so they can attack right away!
+#### 1E73A8:228
+A creature with this ability
+can't be blocked if your opponent
+has even one card of the given
+civilization in their mana zone!
+#### 1E73A8:229
+ヽ icon
+A creature with this ability
+doesn't get summoning sickness,
+so it can attack or use ↺
+abilities the turn it's summoned.
+#### 1E73A8:230
+{K27C} icon
+An opponent's creature that
+battles this creature goes to
+the graveyard after the battle,
+win or lose.
+#### 1E73A8:231
+👁 icon
+When another of your creatures
+breaks an opponent's shield,
+abilities with the 👁 icon
+activate for that turn.
+#### 1E73A8:232
+↺ icon
+An ability you use by tapping
+the creature instead of attacking.
+If the creature can't attack
+due to summoning sickness or
+being tapped, you can't
+use its ↺ ability.
+#### 1E73A8:233
+A spell with Charger goes to
+your mana zone after use,
+not to your graveyard.
+#### 1E73A8:234
+Put a good balance of cheap
+and expensive cards in your deck.
+With only expensive cards,
+you'll be overrun early
+before you can do anything.
+With only cheap cards,
+you'll run out of steam late.
+#### 1E73A8:235
+This creature gets stronger
+by the given amount
+while it's attacking.
+After the attack, its power
+returns to normal.
+#### 1E73A8:236
+GBA original ability
+If this creature loses a battle
+to a creature of the given race,
+it doesn't go to the graveyard,
+and the creature of that race
+that battled it goes to
+the graveyard after the battle.
+#### 1E73A8:237
+{K278} icon
+When an opponent's creature
+attacks, tap this creature to
+make the attacker battle
+this blocker instead.
+Only blockers can stop
+your opponent's attacks!
+#### 1E73A8:238
+{K27F} icon
+If a broken shield is a card
+with Shield Trigger, you can
+play it at once without
+paying its mana cost.
+Shield Triggers are your
+chance for a big comeback!
+#### 1E73A8:239
+{K27A} icon
+An ability that breaks 3 shields
+with a single attack!
+But just like Double Breaker,
+when the opponent has 2 or fewer
+shields, you can't break them
+and finish them in one attack.
+#### 1E73A8:240
+{K279} icon
+An ability that breaks 2 shields
+with a single attack!
+But when the opponent has only
+1 shield, you can't break it
+and finish them in one attack.
+#### 1E73A8:241
+An Innocent Hunter deck!
+Buy time with blockers,
+and once you have enough mana,
+evolve Innocent Hunter into
+any creature you like!
+#### 1E73A8:242
+A Crystal Fusion deck.
+Charge mana, no matter what!
+Boost your mana big-time
+with Crystal Fusion,
+then use M. Creation to bring
+back Wyvern and Burlesque
+from your mana zone to evolve!
+#### 1E73A8:243
+An extra pack!
+#### 1E73A8:244
+My treasure card:
+Gilliam!
+#### 1E73A8:245
+My treasure card:
+Amnis!
+#### 1E73A8:246
+My treasure card:
+A. Nebula!
+#### 1E73A8:247
+My treasure card:
+A. Nebula!
+#### 1E73A8:248
+You want to trade for this?
+{@36}Yes{@108}No<CMD 17 03 02 0C 02>
+#### 1E73A8:249
+Looks like you already
+have 9 of that card.
+#### 1E73A8:250
+Choose the pack and civilization
+of your prize card.
+#### 1E73A8:251
+You can't pick this card: you don't
+have enough, or it's in a deck.
+#### 1E73A8:252
+You got the deck recipe
+for <CMD 0B>!
+#### 1E73A8:253
+<CMD 0A>
+got <CMD 07> DP!
+#### 1E73A8:254
+You can't duel yet.
+#### 1E73A8:255
+You can't trade yet.

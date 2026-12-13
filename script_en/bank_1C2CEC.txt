@@ -1,0 +1,831 @@
+#### 1C2CEC:000 @1C0BD0 term=FC
+<CMD 0A>'s house.
+Tune your decks or save here.
+#### 1C2CEC:001 @1C0BEC term=FC
+The place to buy packs!
+You can also pick opponents to duel.
+#### 1C2CEC:002 @1C0C0F term=FC
+Battle Arena now open!
+Win 6 rounds to take the title!
+#### 1C2CEC:003 @1C0C37 term=FC
+Duel the Temple members
+under 3 special rules!
+#### 1C2CEC:004 @1C0C57 term=FC
+Link battles, link trades
+and option settings.
+#### 1C2CEC:005 @1C0C7C term=FC
+Build new decks
+or tune your decks.
+#### 1C2CEC:006 @1C0C9D term=FC
+See information on
+all kinds of decks.
+#### 1C2CEC:007 @1C0CBA term=FC
+<CMD 0A>'s
+battle record so far!
+#### 1C2CEC:008 @1C0CCF term=FC
+Overwrite your save
+with the current data.
+#### 1C2CEC:009 @1C0CE7 term=FC
+Back to the main menu.
+#### 1C2CEC:010 @1C0CF5 term=FC
+Save your current data?
+　　　 Yes　　　  No<CMD 17 03 02 0C 02>
+#### 1C2CEC:011 @1C0D1B term=F8
+Data saved!
+#### 1C2CEC:012 @1C0D2B term=F8
+Save failed.
+#### 1C2CEC:013 @1C0D3A term=FC
+Battle Arena now open!
+Enter for 300 DP!
+#### 1C2CEC:014 @1C0D5B term=FC
+Taking on the arena?
+　　　 Yes　　　  No<CMD 17 03 02 0C 02>
+#### 1C2CEC:015 @1C0D81 term=F8
+Okay! Then choose the
+deck you'll duel with.
+#### 1C2CEC:016 @1C0DA2 term=F8
+Whoops, not enough DP.
+Entry costs 300 DP.
+#### 1C2CEC:017 @1C0DC6 term=F8
+Whoops, to enter the arena
+you need a 40-card deck.
+#### 1C2CEC:018 @1C0DE7 term=FC
+Welcome! Booster pack
+Set 1 just came in!
+#### 1C2CEC:019 @1C0E0B term=FC
+Welcome! Booster pack
+Set 2 just came in!
+#### 1C2CEC:020 @1C0E2F term=FC
+Welcome! Booster pack
+Set 3 just came in!
+#### 1C2CEC:021 @1C0E53 term=FC
+Welcome! Booster pack
+Set 4 just came in!
+#### 1C2CEC:022 @1C0E77 term=FC
+Welcome! Booster pack
+Set 5 just came in!
+#### 1C2CEC:023 @1C0E9B term=FC
+Welcome! Booster pack
+Set 6 just came in!
+#### 1C2CEC:024 @1C0EBF term=FC
+Pick any opponent you like
+and duel as often as you want.
+#### 1C2CEC:025 @1C0EDC term=FC
+Every card limited to 1 copy:
+a Highlander rules duel.
+#### 1C2CEC:026 @1C0F03 term=FC
+Entering the Highlander Battle?
+　　　 Yes　　　  No<CMD 17 03 02 0C 02>
+#### 1C2CEC:027 @1C0F2A term=FC
+Very well. Choose the
+Highlander deck to duel with.
+#### 1C2CEC:028 @1C0F4E term=F8
+Prepare a Highlander deck,
+then come again.
+#### 1C2CEC:029 @1C0F6C term=FC
+Only commons allowed in your deck:
+a Full Common Battle.
+#### 1C2CEC:030 @1C0F91 term=FC
+Entering the Full Common Battle?
+　　　 Yes　　　  No<CMD 17 03 02 0C 02>
+#### 1C2CEC:031 @1C0FB7 term=FC
+Very well. Choose the
+Full Common deck to duel with.
+#### 1C2CEC:032 @1C0FD9 term=F8
+Prepare a Full Common deck,
+then come again.
+#### 1C2CEC:033 @1C0FF5 term=FC
+Only Set 6 cards allowed:
+a limited-format duel.
+#### 1C2CEC:034 @1C101E term=FC
+Entering the Set 6 Limited Battle?
+　　　 Yes　　　  No<CMD 17 03 02 0C 02>
+#### 1C2CEC:035 @1C1046 term=FC
+Very well. Choose the
+Set 6 deck to duel with.
+#### 1C2CEC:036 @1C1068 term=F8
+Prepare a Set 6 deck,
+then come again.
+#### 1C2CEC:037 @1C1084 term=FC
+About this Duel Temple.
+#### 1C2CEC:038 @1C1099 term=F8
+This is the Duel Temple,
+where you polish your dueling.<wait>
+Here you can face 3 Temple
+members in a row.<wait>
+But at the Temple you can't
+use your usual deck.<wait>
+Highlander, Full Common
+and Set 6: each one<wait>
+uses a deck built
+under different rules.
+#### 1C2CEC:039 @1C1138 term=FC
+Use a link cable
+to duel with friends!
+#### 1C2CEC:040 @1C1159 term=FC
+Use a link cable
+to trade cards!
+#### 1C2CEC:041 @1C117C term=FC
+Is it OK to save your data?
+　　　 Yes　　　  No<CMD 17 03 02 0C 02>
+#### 1C2CEC:042 @1C11A3 term=FC
+Change options or check
+how to play.
+#### 1C2CEC:043 @1C11C3 term=FC
+Enter passwords
+to get secret cards!
+#### 1C2CEC:044 @1C11E4 term=FC
+See the basic rules of
+how to play Duel Masters.
+#### 1C2CEC:045 @1C120B term=FC
+Read deck-building hints
+and keyword explanations.
+#### 1C2CEC:046 @1C122C term=FC
+Choose the controls
+used during duels.
+#### 1C2CEC:047 @1C124A term=FC
+R Button: show explanation
+START: advance step
+#### 1C2CEC:048 @1C126E term=FC
+START: show explanation
+R Button: advance step
+#### 1C2CEC:049 @1C1292 term=F8
+Duel controls set
+to Type A.
+#### 1C2CEC:050 @1C12B0 term=F8
+Duel controls set
+to Type B.
+#### 1C2CEC:051 @1C12CE term=FC
+Change the player's
+name.
+#### 1C2CEC:052 @1C12E4 term=FC
+Copy deck <CMD 0A>.
+Choose an empty deck case.
+#### 1C2CEC:053 @1C1306 term=FC
+Copy deck <CMD 0A> here?
+　　　 Yes　　　  No<CMD 17 03 02 0C 02>
+#### 1C2CEC:054 @1C132E term=F8
+Deck <CMD 0A> copied.
+#### 1C2CEC:055 @1C133F term=FC
+Warning! A cleared deck
+can't be restored.<wait>
+Clear deck <CMD 0A>?
+　　　 Yes　　　  No<CMD 18 03 02 0C 02>
+#### 1C2CEC:056 @1C1384 term=F8
+Deck <CMD 0A> cleared.
+#### 1C2CEC:057 @1C1394 term=FC
+Undo your deck tuning and
+restore the deck as it was.<wait>
+Restore the deck?
+　　　 Yes　　　  No<CMD 17 03 02 0C 02>
+#### 1C2CEC:058 @1C13DC term=F8
+The deck has been
+restored.
+#### 1C2CEC:059 @1C13F3 term=FC
+Is this OK?
+　　　 Yes　　　  No<CMD 17 03 02 0C 02>
+#### 1C2CEC:060 @1C1411 term=FC
+Cancel and go back?
+　　　 Yes　　　  No<CMD 17 03 02 0C 02>
+#### 1C2CEC:061 @1C1434 term=FC
+Duel Masters Set 1.
+Full of the basic cards!
+#### 1C2CEC:062 @1C145A term=FC
+Booster pack Set 2.
+Evolution creatures arrive!
+#### 1C2CEC:063 @1C147E term=FC
+Booster pack Set 3.
+Mono-color decks power up!
+#### 1C2CEC:064 @1C14A3 term=FC
+Booster pack Set 4.
+Shield Trigger creatures arrive!
+#### 1C2CEC:065 @1C14C8 term=FC
+Booster pack Set 5.
+Survivors arrive!
+#### 1C2CEC:066 @1C14E6 term=FC
+Booster pack Set 6.
+Tap Triggers arrive!
+#### 1C2CEC:067 @1C1506 term=FC
+Buy this pack?
+　　　 Yes　　　  No<CMD 17 03 02 0C 02>
+#### 1C2CEC:068 @1C1527 term=F8
+Whoops, not enough DP.
+Save up some DP and come back.
+#### 1C2CEC:069 @1C1543 term=FC
+Duel with <CMD 0B>?
+　　　 Yes　　　  No<CMD 17 03 02 0C 02>
+#### 1C2CEC:070 @1C1565 term=FC
+Underestimate me, you'll get hurt!
+#### 1C2CEC:071 @1C1575 term=FC
+I still can't win...
+#### 1C2CEC:072 @1C1582 term=FC
+Alright!
+I win!
+#### 1C2CEC:073 @1C1593 term=FC
+It's just practice,
+but... I won't lose!
+#### 1C2CEC:074 @1C15A9 term=FC
+I'm no match for you after all...
+But next time, I won't lose!
+#### 1C2CEC:075 @1C15CB term=FC
+Phew... that was close,
+but this time I win.
+#### 1C2CEC:076 @1C15E9 term=FC
+You...
+I hope you're ready for this!
+#### 1C2CEC:077 @1C1600 term=FC
+You! Don't you forget this!
+Next time I'll win for sure!
+#### 1C2CEC:078 @1C1621 term=FC
+Way too weak!
+Don't ever show your face again!
+#### 1C2CEC:079 @1C1638 term=FC
+Nice to meet you, <CMD 0A>♡
+Mimi won't lose!
+#### 1C2CEC:080 @1C1650 term=FC
+Impressive, <CMD 0A>!
+I won't lose next time!
+#### 1C2CEC:081 @1C1669 term=FC
+Yaaay!
+Mimi wins this time!
+#### 1C2CEC:082 @1C167E term=FC
+You think you can beat lil' me?
+Pfft! What an idiot~
+#### 1C2CEC:083 @1C16A0 term=FC
+I-I let you win on purpose!
+Be grateful! Dummy, dummy!
+#### 1C2CEC:084 @1C16C5 term=FC
+Pfffft! Feewing fwustwated~?
+Gyahahaha! Toot toot!
+#### 1C2CEC:085 @1C16ED term=FC
+Very well. I, Mikuni,
+will be your opponent!
+#### 1C2CEC:086 @1C1706 term=FC
+Ngh! To defeat me, Mikuni...
+Impressive.
+#### 1C2CEC:087 @1C1720 term=FC
+Trying to beat Mikuni with that?
+Don't underestimate me.
+#### 1C2CEC:088 @1C1743 term=FC
+Now, show me
+your love!
+#### 1C2CEC:089 @1C1758 term=FC
+Ngh!
+A total defeat...
+#### 1C2CEC:090 @1C1764 term=FC
+Heh heh. Only Lord Hakuoh
+can defeat me!
+#### 1C2CEC:091 @1C1781 term=FC
+Nyoro! Some tasty-looking
+prey just showed up!
+#### 1C2CEC:092 @1C179A term=FC
+I lost after all...
+#### 1C2CEC:093 @1C17A8 term=FC
+Yahoo! Did you see that?
+The power of the great Jamira!
+#### 1C2CEC:094 @1C17CA term=FC
+Alright! Let's have a little
+sparring before the arena!
+#### 1C2CEC:095 @1C17EA term=FC
+This deck's no good...
+Back to square one...
+#### 1C2CEC:096 @1C1809 term=FC
+Hahaha! With this deck,
+the arena's mine too!
+#### 1C2CEC:097 @1C1825 term=FC
+Even if it's just practice,
+I'm goin' all out, y'hear!
+#### 1C2CEC:098 @1C1840 term=FC
+Ugh... my village's deck...
+I... I done lost!
+#### 1C2CEC:099 @1C1862 term=FC
+This deck the whole village made
+ain't gonna lose, no way!
+#### 1C2CEC:100 @1C1885 term=FC
+I've been getting
+stronger lately too!
+#### 1C2CEC:101 @1C189D term=FC
+Waaah! I thought I could
+finally win today!
+#### 1C2CEC:102 @1C18BB term=FC
+How about that! Even I
+can do it if I try!
+#### 1C2CEC:103 @1C18D3 term=FC
+Go easy on me
+when we duel, okay?
+#### 1C2CEC:104 @1C18E9 term=FC
+So mean! I told you
+to go easy on me!
+#### 1C2CEC:105 @1C1901 term=FC
+Hee hee, I won!
+Hey, you went easy on me, right?
+#### 1C2CEC:106 @1C1921 term=FC
+I'll crush you too...
+#### 1C2CEC:107 @1C1938 term=FC
+................
+#### 1C2CEC:108 @1C1941 term=FC
+So this is all you've got...
+#### 1C2CEC:109 @1C1950 term=FC
+Any last words?
+Not that I'd listen anyway.
+#### 1C2CEC:110 @1C1971 term=FC
+Not bad at all. Next time
+we meet, I'll show no mercy.
+#### 1C2CEC:111 @1C1993 term=FC
+Honestly, you people
+are just so weak.
+#### 1C2CEC:112 @1C19AD term=FC
+Hurry up and start already, ota!
+#### 1C2CEC:113 @1C19BD term=FC
+Hmph, that time I wasn't
+even trying, ota.
+#### 1C2CEC:114 @1C19D6 term=FC
+Beating you doesn't make me
+happy or anything, ota.
+#### 1C2CEC:115 @1C19F7 term=FC
+Now, let me test
+how far you can go.
+#### 1C2CEC:116 @1C1A11 term=FC
+Wh... You b-beat ME...?
+I was going way too easy on you!
+#### 1C2CEC:117 @1C1A37 term=FC
+I suppose I should celebrate.
+Yay, yay! ...There.
+#### 1C2CEC:118 @1C1A53 term=F8
+Won a free duel vs <CMD 0A>!
+Got 100 DP!
+#### 1C2CEC:119 @1C1A73 term=F8
+Won a free duel vs <CMD 0A>!
+Got 200 DP!
+#### 1C2CEC:120 @1C1A93 term=F8
+Won a free duel vs <CMD 0A>!
+Got 400 DP!
+#### 1C2CEC:121 @1C1AB3 term=FC
+Arena Round 1
+VS <CMD 0A> - Start!
+#### 1C2CEC:122 @1C1ACC term=FC
+Arena Round 2
+VS <CMD 0A> - Start!
+#### 1C2CEC:123 @1C1AE5 term=FC
+Arena Round 3
+VS <CMD 0A> - Start!
+#### 1C2CEC:124 @1C1AFE term=FC
+Arena Round 4
+VS <CMD 0A> - Start!
+#### 1C2CEC:125 @1C1B17 term=FC
+Arena Semifinal
+VS <CMD 0A> - Start!
+#### 1C2CEC:126 @1C1B2F term=FC
+Arena Final
+VS <CMD 0A> - Start!
+#### 1C2CEC:127 @1C1B47 term=FC
+Knocked out in arena round 1!<wait>
+<CMD 0A> got 200 DP
+in prize money!
+#### 1C2CEC:128 @1C1B75 term=FC
+Knocked out in arena round 2!<wait>
+<CMD 0A> got 500 DP
+in prize money!
+#### 1C2CEC:129 @1C1BA3 term=FC
+Knocked out in arena round 3!<wait>
+<CMD 0A> got 700 DP
+in prize money!
+#### 1C2CEC:130 @1C1BD1 term=FC
+Knocked out in arena round 4!<wait>
+<CMD 0A> got 1000 DP
+in prize money!
+#### 1C2CEC:131 @1C1C00 term=FC
+Knocked out in the semifinal!<wait>
+<CMD 0A> got 1500 DP
+in prize money!
+#### 1C2CEC:132 @1C1C30 term=FC
+Knocked out in the final!<wait>
+<CMD 0A> got 2000 DP
+in prize money!
+#### 1C2CEC:133 @1C1C60 term=FC
+You won all 6 arena duels!
+You're the champion!
+#### 1C2CEC:134 @1C1C82 term=FC
+You won all 6 arena duels!
+You're the champion!<wait>
+<CMD 0A> got 3500 DP
+in prize money!
+#### 1C2CEC:135 @1C1CC1 term=FC
+You won all 6 arena duels!
+You're the champion!<wait>
+<CMD 0A> got 4000 DP
+in prize money!
+#### 1C2CEC:136 @1C1D00 term=FC
+You won all 6 arena duels!
+You're the champion!<wait>
+<CMD 0A> got 4500 DP
+in prize money!
+#### 1C2CEC:137 @1C1D3F term=FC
+You won all 6 arena duels!
+You're the champion!<wait>
+<CMD 0A> got 5000 DP
+in prize money!
+#### 1C2CEC:138 @1C1D7E term=FC
+Today I'm gonna beat you!
+#### 1C2CEC:139 @1C1D91 term=FC
+Ngh! Not yet!
+#### 1C2CEC:140 @1C1D9C term=FC
+No good......
+I still can't win......
+#### 1C2CEC:141 @1C1DB3 term=FC
+Alright! First point's mine!
+Let's finish this in one go!
+#### 1C2CEC:142 @1C1DD0 term=FC
+Yeaaah!
+I finally did it!
+#### 1C2CEC:143 @1C1DE1 term=FC
+I've been waiting.
+Let's begin!
+#### 1C2CEC:144 @1C1DF3 term=FC
+I guess you won't let me
+win that easily.
+#### 1C2CEC:145 @1C1E0D term=FC
+I thought I could win...
+Guess I was a little naive.
+#### 1C2CEC:146 @1C1E2B term=FC
+Sorry, but I'll
+finish this now.
+#### 1C2CEC:147 @1C1E40 term=FC
+Phew, that was close,
+but this time I win.
+#### 1C2CEC:148 @1C1E5C term=FC
+Wondered who was next. It's you.
+Let's get this started!
+#### 1C2CEC:149 @1C1E79 term=FC
+Hmph, you've gotten a bit stronger.
+But playtime's over!
+#### 1C2CEC:150 @1C1E9A term=FC
+Damn it!
+If I hadn't messed up there!
+#### 1C2CEC:151 @1C1EAE term=FC
+Heh! What happened to
+all that energy from before?
+#### 1C2CEC:152 @1C1EC7 term=FC
+I've got no use for small fry.
+Get lost!
+#### 1C2CEC:153 @1C1EDC term=FC
+Now, I'll squash you flat
+and Mimi will win it all!
+#### 1C2CEC:154 @1C1EFD term=FC
+If you think you can just win,
+honestly, you're naive♡
+#### 1C2CEC:155 @1C1F1F term=FC
+Nooo, how frustrating!
+I was so close!
+#### 1C2CEC:156 @1C1F39 term=FC
+Hee hee...
+You've got nowhere left to go.
+#### 1C2CEC:157 @1C1F4A term=FC
+Yay, Mimi wins!
+#### 1C2CEC:158 @1C1F57 term=FC
+Nihihihi... You think you can
+beat the great Gyujiro?
+#### 1C2CEC:159 @1C1F79 term=FC
+Heh heh heh... I've memorized
+your whole deck...
+#### 1C2CEC:160 @1C1F9B term=FC
+Dang it! I hate
+you! Blehhh!
+#### 1C2CEC:161 @1C1FB5 term=FC
+I've memorized your deck,
+so can I just end this now?
+#### 1C2CEC:162 @1C1FD6 term=FC
+That was an easy duel.
+You're kinda too weak!
+#### 1C2CEC:163 @1C1FF9 term=FC
+Impressive, making it this far.
+But can you beat Mikuni?
+#### 1C2CEC:164 @1C201B term=FC
+Don't think the same trick
+will work on Mikuni twice!
+#### 1C2CEC:165 @1C203D term=FC
+Ngh!
+This is the end!
+#### 1C2CEC:166 @1C204C term=FC
+Now, it's about time
+you got serious!
+#### 1C2CEC:167 @1C2063 term=FC
+Looks like I win this time.
+No hard feelings.
+#### 1C2CEC:168 @1C2080 term=FC
+I'd hoped not to face you...
+No choice. I'm going all out.
+#### 1C2CEC:169 @1C20A5 term=FC
+Don't underestimate me.
+The real show starts now!
+#### 1C2CEC:170 @1C20C3 term=FC
+Ngh! Impressive.
+I admit defeat.
+#### 1C2CEC:171 @1C20D7 term=FC
+What's wrong? Your power
+should be greater than this!
+#### 1C2CEC:172 @1C20F3 term=FC
+As expected, I'm the only one
+fit to duel Lord Hakuoh.
+#### 1C2CEC:173 @1C2116 term=FC
+I'll show you the true power
+of the great Jamira!
+#### 1C2CEC:174 @1C2136 term=FC
+Calm down... It's only 1 point.
+I can still win... I think!
+#### 1C2CEC:175 @1C2158 term=FC
+Dang it, I thought today
+I could win the whole thing...
+#### 1C2CEC:176 @1C2176 term=FC
+Nyorororo!
+I've as good as won!
+#### 1C2CEC:177 @1C218E term=FC
+Relax! In your place,
+the great Jamira will win!
+#### 1C2CEC:178 @1C21B7 term=FC
+So you made it this far!
+Let's get started!
+#### 1C2CEC:179 @1C21CF term=FC
+Not bad at all!
+That's my rival for you!
+#### 1C2CEC:180 @1C21EE term=FC
+Ngh! Total defeat...
+Win for my sake too!
+#### 1C2CEC:181 @1C220B term=FC
+Heh heh... Let your guard down
+and I'll end it right here!
+#### 1C2CEC:182 @1C222A term=FC
+Alright, I win.
+And I'll take the title too!
+#### 1C2CEC:183 @1C2247 term=FC
+With my village's deck
+I'll win this whole thing!
+#### 1C2CEC:184 @1C2266 term=FC
+Everyone in the village! Give me...
+Give me your strength!
+#### 1C2CEC:185 @1C2283 term=FC
+Sniff... sniff...
+I... I couldn't win...
+#### 1C2CEC:186 @1C229F term=FC
+Heh heh...
+Looks like I'm winnin' this!
+#### 1C2CEC:187 @1C22B4 term=FC
+You were mighty strong too!
+Let's duel again sometime!
+#### 1C2CEC:188 @1C22D4 term=FC
+The arena sure
+makes me nervous!
+#### 1C2CEC:189 @1C22EB term=FC
+I-I-I-I'm not d-done yet!
+I'm j-just g-getting started!
+#### 1C2CEC:190 @1C2305 term=FC
+Eeeek!
+I lost after all!
+#### 1C2CEC:191 @1C2315 term=FC
+Alright! First point's mine!
+If I stay calm and keep this up...
+#### 1C2CEC:192 @1C2336 term=FC
+How's that!? Did you see!?
+I've gotten stronger, right?
+#### 1C2CEC:193 @1C234C term=FC
+Doesn't enter the arena.
+Dummy data, just in case.
+#### 1C2CEC:194 @1C2366 term=FC
+Hey, listen to this. It doesn't
+really have to do with dueling...
+#### 1C2CEC:195 @1C238B term=FC
+I went to the arena the other day,
+and there were so many people
+#### 1C2CEC:196 @1C23AB term=FC
+I couldn't even duel. Then I
+saw a "Rare Card Giveaway"
+#### 1C2CEC:197 @1C23D4 term=FC
+banner hanging up.
+I mean, seriously, come on.
+#### 1C2CEC:198 @1C23F4 term=FC
+I'll tear you to pieces.
+Right now!
+#### 1C2CEC:199 @1C2407 term=FC
+Hmm.........
+......Not bad.
+#### 1C2CEC:200 @1C241A term=FC
+Ngh.
+#### 1C2CEC:201 @1C241D term=FC
+Almost there...
+I'll put you out of your misery soon.
+#### 1C2CEC:202 @1C2433 term=FC
+So you're no better either.
+#### 1C2CEC:203 @1C2441 term=FC
+Shall we begin?
+#### 1C2CEC:204 @1C244D term=FC
+Not bad at all.
+I'll get a little serious.
+#### 1C2CEC:205 @1C246B term=FC
+Oh ho, quite the skill.
+Next time, I won't hold back.
+#### 1C2CEC:206 @1C248D term=FC
+First point's mine.
+I'll finish this right here.
+#### 1C2CEC:207 @1C24A7 term=FC
+Ku ku ku ku ku...
+You're not even worth talking to.
+#### 1C2CEC:208 @1C24C1 term=FC
+Dummy data
+#### 1C2CEC:209 @1C24CA term=FC
+Dummy data
+#### 1C2CEC:210 @1C24D3 term=FC
+Dummy data
+#### 1C2CEC:211 @1C24DC term=FC
+Dummy data
+#### 1C2CEC:212 @1C24E5 term=FC
+Dummy data
+#### 1C2CEC:213 @1C24EE term=FC
+Let me see the fruits
+of your training. Come at me!
+#### 1C2CEC:214 @1C250B term=FC
+You're pretty good.
+Shall I get a little serious?
+#### 1C2CEC:215 @1C2527 term=FC
+Wh... You b-beat ME...?
+I was going way too easy on you!
+#### 1C2CEC:216 @1C254D term=FC
+What, is this your best?
+How pathetic...
+#### 1C2CEC:217 @1C2569 term=FC
+Honestly, when you get home,
+redo your training!
+#### 1C2CEC:218 @1C2584 term=FC
+Fire and Water creatures that
+help you just by being summoned!
+#### 1C2CEC:219 @1C25AD term=FC
+Fast Light creatures
+backed up by Fire spells!
+#### 1C2CEC:220 @1C25D3 term=FC
+Boost mana with Nature, hand with
+Water, then attack with big guys!
+#### 1C2CEC:221 @1C2603 term=FC
+Summon like crazy, attack like crazy!
+Wipe out pests with Darkness spells!
+#### 1C2CEC:222 @1C262F term=FC
+Tie up your opponent with Light
+and Darkness spells and blockers!
+#### 1C2CEC:223 @1C2655 term=F8
+First, choose the deck you'll use
+from these 5 types.
+#### 1C2CEC:224 @1C2676 term=FC
+Is this deck OK?
+　　　 Yes　　　  No<CMD 17 03 02 0C 02>
+#### 1C2CEC:225 @1C2698 term=FC
+<CMD 0A> got lots
+more cards!<wait>
+Check out your cards
+on the deck tuning screen!
+#### 1C2CEC:226 @1C26D3 term=F8
+<CMD 0A>
+got <CMD 0B>!
+#### 1C2CEC:227 @1C26E2 term=F8
+Too bad,
+<CMD 0A>.<wait>
+When you can't win at the arena,
+save up DP in free duels,<wait>
+buy booster packs
+and tune your deck.<wait>
+Free duels don't
+cost anything to enter,<wait>
+and they're 1-point matches,
+great for getting used to dueling.<wait>
+Good luck!
+#### 1C2CEC:228 @1C2779 term=F8
+Too bad,
+<CMD 0A>.<wait>
+Evolution creatures are super
+creatures with power and speed.<wait>
+If you can't beat your rival's
+evolution creatures,<wait>
+use evolution creatures too!
+Buy Set 2 booster packs<wait>
+and add evolution creatures!
+Also, it's important to keep<wait>
+taking out the creatures
+they evolve from.<wait>
+Come back to the arena!
+#### 1C2CEC:229 @1C2859 term=F8
+Too bad,
+<CMD 0A>.<wait>
+Watch your shields
+against Set 3 decks!<wait>
+After Deep Green Magic Circle
+or Emeral,<wait>
+there's a good chance a Shield
+Trigger has been hidden!<wait>
+Early in a duel, it can help
+to break that card on purpose<wait>
+to stop a big comeback
+later on!<wait>
+Good luck!
+#### 1C2CEC:230 @1C2907 term=F8
+Too bad,
+<CMD 0A>.<wait>
+Set 4 has cards that are
+strong against certain civilizations!<wait>
+When there's a rival
+you just can't beat,<wait>
+put cards that are strong
+against their civilization in your deck!<wait>
+Aries and Genocide have
+high power. I recommend them!<wait>
+Come back to the arena!
+#### 1C2CEC:231 @1C29AF term=F8
+Too bad,
+<CMD 0A>.<wait>
+In Set 5, watch out for Speed
+Attackers and Triple Breakers!<wait>
+Let your guard down against either,
+and it's game over in an instant!<wait>
+Make good use of blockers and
+spells that destroy creatures!<wait>
+Good luck!
+#### 1C2CEC:232 @1C2A3C term=F8
+Too bad,
+<CMD 0A>.<wait>
+The Tap Trigger creatures
+in Set 6<wait>
+can use spell-like effects
+over and over,<wait>
+so used well, they give you
+a big advantage!<wait>
+But after using an ability
+the creature gets tapped,<wait>
+so be careful not to
+get attacked by your opponent.<wait>
+Good luck!
+#### 1C2CEC:233 @1C2AF3 term=F8
+Too bad,
+<CMD 0A>.<wait>
+Sometimes it's important
+to ditch your old deck<wait>
+and try out a
+completely different one!<wait>
+By touching cards
+you don't usually use,<wait>
+you might discover
+new strategies!<wait>
+Come back to the arena!
+#### 1C2CEC:234 @1C2B7B term=F8
+Too bad,
+<CMD 0A>.<wait>
+Just try building
+all kinds of decks!<wait>
+A deck built to the extreme
+is hard to balance,<wait>
+but when it works,
+it's the most fun ever!<wait>
+Try out all sorts
+of decks!<wait>
+Good luck!
+#### 1C2CEC:235 @1C2C03 term=FC
+Sho
+#### 1C2CEC:236 @1C2C06 term=FC
+Hakuoh
+#### 1C2CEC:237 @1C2C0B term=FC
+Kokujo
+#### 1C2CEC:238 @1C2C10 term=FC
+Mimi
+#### 1C2CEC:239 @1C2C13 term=FC
+Gyujiro
+#### 1C2CEC:240 @1C2C1A term=FC
+Mikuni
+#### 1C2CEC:241 @1C2C1F term=FC
+Aizen
+#### 1C2CEC:242 @1C2C24 term=FC
+Jamira
+#### 1C2CEC:243 @1C2C2B term=FC
+Toru
+#### 1C2CEC:244 @1C2C2E term=FC
+Kabutomaru
+#### 1C2CEC:245 @1C2C35 term=FC
+Rekuta
+#### 1C2CEC:246 @1C2C3A term=FC
+Sayuki
+#### 1C2CEC:247 @1C2C3F term=FC
+Fuayu
+#### 1C2CEC:248 @1C2C46 term=FC
+P-chan
+#### 1C2CEC:249 @1C2C4B term=FC
+Ota Q
+#### 1C2CEC:250 @1C2C51 term=FC
+Root
+#### 1C2CEC:251 @1C2C55 term=F8
+Please enter your name.
+#### 1C2CEC:252 @1C2C67 term=FC
+Change your name?
+　　　 Yes　　　  No<CMD 17 03 02 0C 02>
+#### 1C2CEC:253 @1C2C8E term=FC
+Is this pack OK?
+　　　 Yes　　　  No<CMD 17 03 02 0C 02>
+#### 1C2CEC:254 @1C2CB0 term=F8
+Won a free duel vs <CMD 0A>!
+Got 600 DP!
+#### 1C2CEC:255 @1C2CD0 term=F8
+You've already entered
+that password.

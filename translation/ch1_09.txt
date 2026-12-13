@@ -1,0 +1,46 @@
+#### 1EFF7C:233
+<CMD 0F 02 00>I thought I had it!<wait>
+<CMD 0F 03 00>Oh, too bad.<wait>
+Do your best to win
+the next tournament.<wait>
+<CMD 0F 01 00><CMD 0D 20 00><CMD 0E 30 00>
+#### 1EFF7C:236
+...Hm?
+What's that card in your hand?<wait>
+<CMD 0F 03 00>Oh, this is
+Duel Masters!<wait>
+It's a super fun card game
+that's really big with us right now!<wait>
+It's dramatic and thrilling,
+and so exciting that...<wait>
+...Ah! Oh no!<wait>
+The Full-Throttle Bolshack Class
+is about to start!<wait>
+I've gotta hurry to Koron-Koron!
+See you!<wait>
+<CMD 0F 01 00><CMD 0E 30 00>
+#### 1EFF7C:239
+<CMD 0F 02 00>For real!?<wait>
+Yes! Big Bro Shobu, the best
+in Japan, praised me!<wait>
+Alright! By next time,
+I'm gonna be way, way stronger!<wait>
+<CMD 0F 03 00>Haha, I'm looking forward to it.
+See ya!<wait>
+<CMD 0F 01 00><CMD 0D 20 00><CMD 0E 30 00>
+#### 1EFF7C:240
+I'm Toru, the duelist they call
+the Theorist. Think you can win?
+#### 1EFF7C:241
+Ngh! Not bad...
+I lost...
+#### 1EFF7C:242
+Hahaha! Sorry!
+This round goes to me!
+#### 1EFF7C:243
+<CMD 0F 01 00><CMD 0A>
+got 3000 DP!<wait>
+<CMD 0F 05 04>
+#### 1EFF7C:245
+<CMD 0A>
+got <CMD 0B>!

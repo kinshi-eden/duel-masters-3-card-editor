@@ -1,0 +1,1220 @@
+#### 1F9A50:000
+So you made it this far after all.
+But can you beat me?
+#### 1F9A50:001
+You really are strong!
+I lost, fair and square.
+#### 1F9A50:002
+Well, that's how it goes.
+That was a pretty good duel.
+#### 1F9A50:003
+Of all people, I get you?
+Talk about bad luck!
+#### 1F9A50:004
+I lost agaaain~!
+Just once I wanna win it all~!
+#### 1F9A50:005
+Hee hee! First time in ages
+I won through the Battle Arena!
+#### 1F9A50:006
+Nana's gonna breeze through
+and win the whole thing!
+#### 1F9A50:007
+But I was sure I'd wiiin~!
+#### 1F9A50:008
+And the title's mine too!
+#### 1F9A50:009
+A duel against a stronger foe...
+This, too, is part of training!
+#### 1F9A50:010
+I'm no match for you at all!
+#### 1F9A50:011
+Yes! I won through
+for the first time in ages!
+#### 1F9A50:012
+Forgive me, but the
+championship will be mine!
+#### 1F9A50:013
+Ngh, ngh!
+How frustratiiiiing!
+#### 1F9A50:014
+Ufufufufu!
+And the title is mine as well!
+#### 1F9A50:015
+I'll show you that
+even I can do it!
+#### 1F9A50:016
+Am I just no good after aaall!?
+#### 1F9A50:017
+Woo-hoo-hoo!
+Lucky! I won!
+#### 1F9A50:018
+Just once, even I
+wanna win the tournament!
+#### 1F9A50:019
+I never thought I'd lose
+this fast!
+#### 1F9A50:020
+Yahoo!
+I made it past round one!
+#### 1F9A50:021
+No matter who you are,
+I'm going all out!
+#### 1F9A50:022
+So I couldn't beat you after all...
+#### 1F9A50:023
+Looks like I win.
+#### 1F9A50:024
+I'll win this and prove I've
+surpassed Big Bro George!
+#### 1F9A50:025
+So I'm still too green...
+#### 1F9A50:026
+That was easier than I thought.
+#### 1F9A50:027
+I shall show you my true power!
+#### 1F9A50:028
+You are strong indeed!
+Go on, then. Proceed.
+#### 1F9A50:029
+Did you see that? Behold
+Mikuni's speed attack!
+#### 1F9A50:030
+Now, come at me!
+#### 1F9A50:031
+To think my speed attack
+would be broken...
+#### 1F9A50:032
+Heh. It seems
+the victory is mine.
+#### 1F9A50:033
+My love will not lose!
+#### 1F9A50:034
+It seems your love
+for dueling is the real thing.
+#### 1F9A50:035
+Did you see?
+This is my love!
+#### 1F9A50:036
+Let me be clear...
+I have no intention of losing.
+#### 1F9A50:037
+I can't believe that I,
+of all people, lost...
+#### 1F9A50:038
+Well, let this frustration
+push you to try harder.
+#### 1F9A50:039
+Hoi hoi! Let the fun duel
+begin, hoo-hoo!
+#### 1F9A50:040
+Y-you're good, sonny...
+#### 1F9A50:041
+Yeah!
+This old man wins!
+#### 1F9A50:042
+You're not seriously thinking
+you can beat me, are you?
+#### 1F9A50:043
+N-n-no way, this can't...
+This is a dream... right?
+#### 1F9A50:044
+Hyo hyo hyo!
+You've still got a ways to go!
+#### 1F9A50:045
+The title is mine, ota!
+#### 1F9A50:046
+Losing was not in
+my predictions, ota!
+#### 1F9A50:047
+Just as I thought,
+you're no big deal, ota.
+#### 1F9A50:048
+I'll win this quick
+and take the title, ota!
+#### 1F9A50:049
+I never thought I'd lose, ota...
+#### 1F9A50:050
+Well, that's how it goes, ota!
+#### 1F9A50:051
+Now, are you prepared?
+#### 1F9A50:052
+You're rather good...
+#### 1F9A50:053
+Well, you did your best.
+Frankly, though, you're small fry.
+#### 1F9A50:054
+You come at me even knowing
+you're going to lose, hm?
+#### 1F9A50:055
+You're rather good...
+#### 1F9A50:056
+See? You lost, just like I said.
+#### 1F9A50:057
+<CMD 0D 51 01><CMD 0E 61 02>
+#### 1F9A50:058
+<CMD 0F 02 00>Ah!
+Big Bro Shobu!<wait>
+<CMD 0F 03 00>Yo,
+<CMD 0A>!<wait>
+So? Have you gotten stronger?
+{@}Yeah{@}Not yet<CMD 05 03 02 0C 02>
+#### 1F9A50:059
+<CMD 0F 02 00>Of course!
+Don't underestimate me!<wait>
+Take me too lightly
+and you'll get hurt!<wait>
+<CMD 0F 03 00>Alright, if you say so,
+I'll see for myself.<wait>
+Come on, bring it!<wait>
+<CMD 0F 02 00>Here I go!
+#### 1F9A50:060
+<CMD 0F 02 00>I SHOULD be stronger, but...<wait>
+I'm still not sure I can
+beat you, Big Bro Shobu.<wait>
+<CMD 0F 03 00>Haha, what's wrong?
+That's not like you.<wait>
+Well, whatever. Once you're
+confident, come at me anytime!<wait>
+I'll take you on!
+See ya!
+#### 1F9A50:061
+<CMD 0D 52 01><CMD 0E 63 02>
+#### 1F9A50:062
+<CMD 0F 02 00>Yes!
+I beat Big Bro Shobu!<wait>
+<CMD 0F 03 00>Ngh...
+I never thought I'd lose...<wait>
+<CMD 0D 10 00>
+#### 1F9A50:063
+<CMD 0D 41 01>
+#### 1F9A50:064
+<CMD 0F 02 00>Heh heh!<wait>
+Maybe I've already gone and
+passed you, Big Bro Shobu!<wait>
+<CMD 0E 10 00>
+#### 1F9A50:065
+<CMD 0E 41 02>
+#### 1F9A50:066
+<CMD 0F 03 00>Wh-what's that?
+That was just a warm-up!<wait>
+<CMD 0F 02 00>Then wanna go again?<wait>
+<CMD 0F 03 00>Sorry! I've got something
+to take care of now.<wait>
+<CMD 0F 02 00>Tch! Right now I bet I
+could beat you again and again!<wait>
+<CMD 0F 03 00>Well, I'll admit
+you beat me.<wait>
+Here, take this!
+#### 1F9A50:067
+<CMD 0F 03 00>Next time, I'm going
+all out!<wait>
+<CMD 0F 02 00>Yeah!
+I'll win next time too!
+#### 1F9A50:068
+<CMD 0D 53 01><CMD 0E 62 02>
+#### 1F9A50:069
+<CMD 0F 03 00>All right!<wait>
+<CMD 0F 02 00>Man, I'm still no match
+for Big Bro Shobu!<wait>
+<CMD 0E 10 00>
+#### 1F9A50:070
+<CMD 0E 41 02>
+#### 1F9A50:071
+<CMD 0F 03 00>You've gotten stronger, but
+you're not ready to beat me yet!<wait>
+<CMD 0D 10 00>
+#### 1F9A50:072
+<CMD 0D 41 01>
+#### 1F9A50:073
+<CMD 0F 02 00>Alright!
+I'll practice even more,<wait>
+and next time I'll win for sure!<wait>
+<CMD 0F 03 00>Haha! I'm looking forward to it!
+See ya!
+#### 1F9A50:074
+<CMD 0D 51 01><CMD 0E 61 02>
+#### 1F9A50:075
+<CMD 0F 03 00>Hey! I hear you've been
+on a roll lately.<wait>
+<CMD 0F 02 00>Heh heh... Kinda!<wait>
+Right now I feel like I could
+even beat you, Big Bro Shobu!<wait>
+<CMD 0F 03 00>Oh!
+Big talk, you!<wait>
+Then let's settle it right now!
+{@}Yes{@}No<CMD 05 03 02 0C 02>
+#### 1F9A50:076
+<CMD 0F 02 00>Alright, you're on!
+I'll show you how strong I am!
+#### 1F9A50:077
+<CMD 0F 02 00>Alright, let's do this!<wait>
+...Is what I'd say, but
+I'm kinda in a hurry right now.<wait>
+<CMD 0F 03 00>Aw, oh well.
+Let's duel next time!
+#### 1F9A50:078
+<CMD 0D 52 01><CMD 0E 63 02>
+#### 1F9A50:079
+<CMD 0F 02 00>How's that!
+I win!<wait>
+<CMD 0F 03 00>Ugh... Not bad.
+Here, take this.
+#### 1F9A50:080
+<CMD 0F 02 00>At this rate, I might end up
+the best duelist in Japan!<wait>
+<CMD 0E 10 00>
+#### 1F9A50:081
+<CMD 0E 41 02>
+#### 1F9A50:082
+<CMD 0F 03 00>Guess I can't slack off!<wait>
+Maybe I'll go train at
+the Doctor's place again.<wait>
+I won't lose next time!
+See ya!
+#### 1F9A50:083
+<CMD 0D 53 01><CMD 0E 62 02>
+#### 1F9A50:084
+<CMD 0F 02 00>Grrrrrrr!
+I was so close!<wait>
+<CMD 0F 03 00>Phew, that was close.
+That was a good match!<wait>
+<CMD 0D 10 00>
+#### 1F9A50:085
+<CMD 0D 41 01>
+#### 1F9A50:086
+<CMD 0F 02 00>Next time I'll win for sure!<wait>
+<CMD 0F 03 00>Looking forward to it.
+See ya!
+#### 1F9A50:087
+<CMD 0D 51 01><CMD 0E 61 02>
+#### 1F9A50:088
+<CMD 0F 02 00>Ah, Big Bro Shobu!<wait>
+<CMD 0F 03 00>Yo, <CMD 0A>!
+Let's duel!<wait>
+Lately you've been
+beating me every time,<wait>
+so it's time I showed you
+what I've really got.<wait>
+Come on, let's start!
+{@}Yes{@}No<CMD 05 03 02 0C 02>
+#### 1F9A50:089
+<CMD 0F 02 00>Heh heh! Today I'm gonna
+win again!<wait>
+<CMD 0F 03 00>Big talk, you!
+Let's go!
+#### 1F9A50:090
+<CMD 0F 02 00>Sorry!
+I'm in a hurry right now!<wait>
+<CMD 0F 03 00>Tch,
+oh well.<wait>
+Let's duel next time!
+See ya!
+#### 1F9A50:091
+<CMD 0D 52 01><CMD 0E 63 02>
+#### 1F9A50:092
+<CMD 0F 03 00>Uh-oh...
+He's gotten crazy strong...<wait>
+<CMD 0F 02 00>Alright! How's that!<wait>
+<CMD 0E 10 00>
+#### 1F9A50:093
+<CMD 0E 44 02>
+#### 1F9A50:094
+<CMD 0F 03 00>Nice going!
+Here, take this.<wait>
+You'll know how to use it.
+#### 1F9A50:095
+<CMD 0F 02 00>Thanks,
+Big Bro Shobu!<wait>
+<CMD 0F 03 00>Either I've gotten rusty,
+or <CMD 0A> got stronger...<wait>
+Either way, next time
+I won't lose, no matter what!
+#### 1F9A50:096
+<CMD 0D 53 01><CMD 0E 64 02>
+#### 1F9A50:097
+<CMD 0F 02 00>I lost~!<wait>
+<CMD 0F 03 00>Phew, that was a close one.
+Gotta win once in a while!<wait>
+<CMD 0F 02 00>Big Bro Shobu really
+is strong!<wait>
+<CMD 0F 03 00>That was a good match.
+See you later!
+#### 1F9A50:098
+<CMD 0D 51 01><CMD 0E 61 03>
+#### 1F9A50:099
+<CMD 0F 03 00>Hello, <CMD 0A>.
+Before the Battle Arena,<wait>
+how about a quick duel with me?
+{@}Yes{@}No<CMD 05 03 02 0C 02>
+#### 1F9A50:100
+<CMD 0F 02 00>Alright! You're on!
+I'll show you my power!<wait>
+<CMD 0F 03 00>Then let me see what
+the strongest duelist can do!
+#### 1F9A50:101
+<CMD 0F 02 00>Alright! Let's do it!
+...is what I'd like to say,<wait>
+but I'm in a hurry right now.
+Sorry!<wait>
+<CMD 0F 03 00>Ah, I see.
+Well, it can't be helped.<wait>
+Then I'll see you in the
+Battle Arena finals!
+#### 1F9A50:102
+<CMD 0D 51 01><CMD 0E 63 03>
+#### 1F9A50:103
+<CMD 0F 03 00>Well done! You truly are
+the strongest duelist.<wait>
+<CMD 0F 02 00>Lately I've been beating
+even Big Bro Shobu a lot!<wait>
+<CMD 0F 03 00>Oh, that's right. Take this.
+#### 1F9A50:104
+<CMD 0F 03 00>At this rate, even I
+can't afford to slack off.<wait>
+I won't lose at the
+next Battle Arena!<wait>
+Well, see you.
+#### 1F9A50:105
+<CMD 0D 53 01><CMD 0E 61 03>
+#### 1F9A50:106
+<CMD 0F 03 00>Phew, that was close.<wait>
+<CMD 0F 02 00>Ngh!
+You're way too strong!<wait>
+<CMD 0F 03 00>I was Japan's champion once.
+I can't lose that easily.<wait>
+<CMD 0F 02 00>Next time I won't
+lose, for sure!<wait>
+<CMD 0F 03 00>Haha, that's the spirit.
+I'll look forward to it.
+#### 1F9A50:107
+<CMD 0D 51 01><CMD 0E 61 03>
+#### 1F9A50:108
+<CMD 0F 03 00>Ah, <CMD 0A>.
+Have you seen Shobu?<wait>
+<CMD 0F 02 00>No, I haven't...<wait>
+<CMD 0F 03 00>I see...
+We were going to train together,<wait>
+and agreed to meet
+around here, but...<wait>
+<CMD 0F 02 00>Huh, training?
+Sounds fun.<wait>
+<CMD 0F 03 00>Oh, I know.
+Before Shobu gets here,<wait>
+how about a duel with me?
+{@}Yes{@}No<CMD 05 03 02 0C 02>
+#### 1F9A50:109
+<CMD 0F 02 00>Sure!
+I was just getting bored!<wait>
+<CMD 0F 03 00>Then let me see
+what you can do!
+#### 1F9A50:110
+<CMD 0F 02 00>I'd love to duel, but
+now's not a good time.<wait>
+<CMD 0F 03 00>Is that so?
+Well, it can't be helped.<wait>
+I'll look for Shobu
+a little longer.<wait>
+See you!
+#### 1F9A50:111
+<CMD 0D 52 01><CMD 0E 63 03>
+#### 1F9A50:112
+<CMD 0F 03 00>Well done!<wait>
+<CMD 0F 02 00>They don't call me the
+strongest duelist for nothing!<wait>
+<CMD 0F 03 00>Oh, that's right. Take this.
+I'm sure you can master it.
+#### 1F9A50:113
+<CMD 0F 03 00>At this rate, even I
+can't afford to slack off.<wait>
+I won't lose at the
+next Battle Arena!<wait>
+See you!
+#### 1F9A50:114
+<CMD 0D 53 01><CMD 0E 62 03>
+#### 1F9A50:115
+<CMD 0F 02 00>Ngh!
+You're too strong!<wait>
+A former Japan champ sure
+doesn't let me win easy!<wait>
+<CMD 0F 03 00>That was a good duel.<wait>
+It feels like you've fully
+caught up to Shobu and me.<wait>
+<CMD 0F 02 00>Not yet! I'll keep at it
+till I pass everyone!<wait>
+<CMD 0F 03 00>Haha, that's the spirit!
+See you!
+#### 1F9A50:116
+<CMD 0D 54 01><CMD 0E 61 04>
+#### 1F9A50:117
+<CMD 0F 03 00>Hold it!<wait>
+<CMD 0F 02 00>Ah!
+You're...<wait>
+<CMD 0F 03 00>I hear you've been calling
+yourself the strongest duelist...<wait>
+I'll teach you who's
+REALLY strong!<wait>
+Now, set your deck!
+{@}Yes{@}No<CMD 05 03 02 0C 02>
+#### 1F9A50:118
+<CMD 0F 02 00>Bring it on!
+I won't lose to anyone!<wait>
+<CMD 0F 03 00>You've sure got a big mouth!<wait>
+Fine.
+I'll rip off that mask of yours!
+#### 1F9A50:119
+<CMD 0F 02 00>Ngh!<wait>
+<CMD 0F 01 00><CMD 0D 20 00>
+#### 1F9A50:120
+<CMD 0F 03 00>Ah!
+Hey, get back here!<wait>
+<CMD 0F 01 00><CMD 0E 30 00>
+#### 1F9A50:121
+<CMD 0D 54 01><CMD 0E 61 04>
+#### 1F9A50:122
+<CMD 0F 02 00>That was close...<wait>
+<CMD 0F 03 00>You...
+Not bad!<wait>
+Looks like this
+"strongest duelist"<wait>
+didn't win that title
+by dumb luck...<wait>
+Take this!
+#### 1F9A50:123
+<CMD 0F 03 00>This time, I'll admit
+that I lost.<wait>
+But next time, I'll reap you!
+Remember that!
+#### 1F9A50:124
+<CMD 0D 54 01><CMD 0E 61 04>
+#### 1F9A50:125
+<CMD 0F 02 00>Ngh!
+S-so strong...<wait>
+<CMD 0F 03 00>What the...
+You're nothing but small fry!<wait>
+That fancy title,
+"strongest duelist"...<wait>
+you must've won it
+by dumb luck!<wait>
+Ridiculous!
+Get lost!
+#### 1F9A50:126
+<CMD 0D 54 01><CMD 0E 61 04>
+#### 1F9A50:127
+<CMD 0F 03 00>Hold it.<wait>
+<CMD 0F 02 00>Ngh!
+You're Kokujo...<wait>
+<CMD 0F 03 00>The Black Reaper
+has come to reap you.<wait>
+Prepare yourself!
+{@}Yes{@}No<CMD 05 03 02 0C 02>
+#### 1F9A50:128
+<CMD 0F 02 00>Bring it on!<wait>
+<CMD 0F 03 00>Come at me! RAAAAAH!
+#### 1F9A50:129
+<CMD 0F 02 00>Ngh!<wait>
+<CMD 0F 01 00><CMD 0D 20 00>
+#### 1F9A50:130
+<CMD 0F 03 00>Hold it, you!
+Running away!?<wait>
+<CMD 0F 01 00><CMD 0E 30 00>
+#### 1F9A50:131
+<CMD 0D 51 01><CMD 0E 63 04>
+#### 1F9A50:132
+<CMD 0F 02 00>How's that!<wait>
+<CMD 0F 03 00>Ngh!
+To think you'd be this good...<wait>
+Take this!
+#### 1F9A50:133
+<CMD 0F 03 00>Remember this!<wait>
+I'll crush you myself,
+no matter what!
+#### 1F9A50:134
+<CMD 0D 54 01><CMD 0E 61 04>
+#### 1F9A50:135
+<CMD 0F 03 00>Tch! All bark
+and no bite!<wait>
+Weaklings like you
+really get on my nerves.<wait>
+Go on!
+Get lost!
+#### 1F9A50:136
+<CMD 0D 51 01><CMD 0E 61 04>
+#### 1F9A50:137
+<CMD 0F 03 00>Hold it, <CMD 0A>!
+Today I crush you for good!<wait>
+Come on! Duel!
+{@}Yes{@}No<CMD 05 03 02 0C 02>
+#### 1F9A50:138
+<CMD 0F 02 00>Yeah! I won't lose!
+#### 1F9A50:139
+<CMD 0F 02 00>Sorry!
+I'm in a hurry!<wait>
+<CMD 0F 01 00><CMD 0D 20 00>
+#### 1F9A50:140
+<CMD 0F 03 00>Hold it, you!
+Running away!?<wait>
+<CMD 0F 01 00><CMD 0E 30 00>
+#### 1F9A50:141
+<CMD 0D 51 01><CMD 0E 61 04>
+#### 1F9A50:142
+<CMD 0F 02 00>Alright!
+I win again this time!<wait>
+<CMD 0F 03 00>Not bad... You live up to
+the name "strongest duelist."<wait>
+Take this with you!
+#### 1F9A50:143
+<CMD 0F 03 00>I'm the one who'll beat you!<wait>
+Listen, don't you dare lose
+to anyone but me!
+#### 1F9A50:144
+<CMD 0D 54 01><CMD 0E 61 04>
+#### 1F9A50:145
+<CMD 0F 02 00>Ngh!<wait>
+<CMD 0F 03 00>Hah!
+Did you get weaker or what?<wait>
+Looks like you're back to
+being a scrub duelist!<wait>
+I've got no use for weaklings!
+Later!
+#### 1F9A50:146
+<CMD 0D 51 01><CMD 0E 62 05>
+#### 1F9A50:147
+<CMD 0F 02 00>Ah, it's Nana's big sis.<wait>
+<CMD 0F 03 00>Oh, <CMD 0A>!
+Have you seen Nana around?<wait>
+<CMD 0F 02 00>No, I haven't...<wait>
+<CMD 0F 03 00>We promised to do some
+duel training together today...<wait>
+Honestly, where'd she go?<wait>
+<CMD 0F 02 00>Huh, training.
+Sounds fun.<wait>
+<CMD 0F 03 00>Oh, I know! <CMD 0A>,
+if you're free,<wait>
+wanna duel with me?
+{@}Yes{@}No<CMD 05 03 02 0C 02>
+#### 1F9A50:148
+<CMD 0F 02 00>Sure, let's do it!<wait>
+<CMD 0F 03 00>That's the spirit!
+Practice or not, I won't lose!
+#### 1F9A50:149
+<CMD 0F 02 00>Sorry!
+I'm in a hurry right now.<wait>
+<CMD 0F 03 00>Oh, then it can't be helped.
+Let's duel next time!
+#### 1F9A50:150
+<CMD 0D 51 01><CMD 0E 62 05>
+#### 1F9A50:151
+<CMD 0F 02 00>Alright!
+I win!<wait>
+<CMD 0F 03 00>You really live up to the
+"strongest duelist" name!<wait>
+Oh, I know!
+I'll give you this card.
+#### 1F9A50:152
+<CMD 0F 02 00>Yes!
+Thanks!<wait>
+<CMD 0F 03 00>Well, I'd better get going.
+Honestly... where'd Nana go?<wait>
+That was fun! Let's duel again!
+Bye-bye!
+#### 1F9A50:153
+<CMD 0D 53 01><CMD 0E 62 05>
+#### 1F9A50:154
+<CMD 0F 02 00>Aww!
+I was so close!<wait>
+<CMD 0F 03 00><CMD 0A>, you've still
+got a ways to go.<wait>
+Well, I'd better get going.
+Honestly... where'd Nana go?<wait>
+That was fun! Let's duel again!
+Bye-bye!
+#### 1F9A50:155
+<CMD 0D 51 01><CMD 0E 62 05>
+#### 1F9A50:156
+<CMD 0F 03 00>Hiii!<wait>
+<CMD 0F 02 00>Ah, it's Nana's big sis.<wait>
+<CMD 0F 03 00><CMD 0A>,
+are you free right now?<wait>
+If you'd like,
+before the Battle Arena,<wait>
+how about a duel with me?
+{@}Yes{@}No<CMD 05 03 02 0C 02>
+#### 1F9A50:157
+<CMD 0F 02 00>Okay!
+Let's go!<wait>
+<CMD 0F 03 00>That's the spirit!
+Alright, I won't lose!
+#### 1F9A50:158
+<CMD 0F 02 00>Sorry!
+I'm in a hurry right now.<wait>
+<CMD 0F 03 00>Oh, then it can't be helped.
+Let's duel next time!
+#### 1F9A50:159
+<CMD 0D 52 01><CMD 0E 62 05>
+#### 1F9A50:160
+<CMD 0F 02 00>It was close, but
+I managed to win!<wait>
+<CMD 0F 03 00>Oh my, I lost.<wait>
+<CMD 0A>, you really
+are strong.<wait>
+Here, I'll give you this card.
+#### 1F9A50:161
+<CMD 0F 03 00>See you at the Battle Arena!
+Bye-bye!
+#### 1F9A50:162
+<CMD 0D 53 01><CMD 0E 62 05>
+#### 1F9A50:163
+<CMD 0F 02 00>I lost!<wait>
+<CMD 0F 03 00>Yay, Mimi wins!
+That was a pretty good match!<wait>
+See you at the Battle Arena!
+Bye-bye!
+#### 1F9A50:164
+<CMD 0D 51 01><CMD 0E 61 05>
+#### 1F9A50:165
+<CMD 0F 02 00>Ah, it's Nana's big sis.<wait>
+<CMD 0F 03 00><CMD 0A>, let's duel!
+Today I'm gonna win!<wait>
+Let's get started!
+{@}Yes{@}No<CMD 05 03 02 0C 02>
+#### 1F9A50:166
+<CMD 0F 02 00>Wh-what's gotten into you
+all of a sudden...?<wait>
+<CMD 0F 03 00>Lately you've beaten me
+every single time,<wait>
+so today I came all fired up!
+Let's duel!
+#### 1F9A50:167
+<CMD 0F 02 00>Sorry!
+I'm in a hurry right now.<wait>
+<CMD 0F 03 00>Aww!
+Oh well.<wait>
+But next time we meet,
+you're dueling me!
+#### 1F9A50:168
+<CMD 0D 51 01><CMD 0E 63 05>
+#### 1F9A50:169
+<CMD 0F 02 00>Alright!
+I win this time too!<wait>
+<CMD 0F 03 00>Waaah!
+I l-lost again...<wait>
+<CMD 0F 02 00>Heh heh!<wait>
+<CMD 0E 10 00>
+#### 1F9A50:170
+<CMD 0E 41 05>
+#### 1F9A50:171
+<CMD 0F 03 00>You really are the strongest
+duelist. You're so strong...<wait>
+Oh, I know!
+I'll give you this.
+#### 1F9A50:172
+<CMD 0F 03 00>Next time we fight, I won't lose!
+See you!
+#### 1F9A50:173
+<CMD 0D 53 01><CMD 0E 62 05>
+#### 1F9A50:174
+<CMD 0F 02 00>I lost!<wait>
+<CMD 0F 03 00>Hee hee hee!
+This time I win!<wait>
+But you really are
+strong, <CMD 0A>!<wait>
+Somehow it feels like
+ages since I last won.<wait>
+That was fun!
+Let's duel again sometime!<wait>
+Bye now!
+#### 1F9A50:175
+<CMD 0D 54 01><CMD 0E 61 06>
+#### 1F9A50:176
+<CMD 0F 02 00>Ah!
+It's you!<wait>
+<CMD 0F 03 00>I haven't forgotten
+my grudge from back then.<wait>
+Until I've beaten every last
+one of you to a pulp,<wait>
+I'm not giving up!<wait>
+Now, get ready!
+{@}Yes{@}No<CMD 05 03 02 0C 02>
+#### 1F9A50:177
+<CMD 0F 02 00>Try as often as you like, it's
+the same! I'll beat you!<wait>
+<CMD 0F 03 00>Hmph! Your big attitude
+ends today! Let's go!
+#### 1F9A50:178
+<CMD 0F 02 00>I don't have time
+to deal with you right now!<wait>
+I'll play with you next time
+I've got nothing to do!<wait>
+<CMD 0F 03 00>Making lame excuses... You're
+scared of the great Gyu, huh?<wait>
+Tch!
+You chicken!
+#### 1F9A50:179
+<CMD 0D 51 01><CMD 0E 63 06>
+#### 1F9A50:180
+<CMD 0F 03 00>Gr... grrrrgh...
+Youuu......<wait>
+<CMD 0F 02 00>How's that!
+Same result every time!<wait>
+<CMD 0F 03 00>That was just
+a bad draw!<wait>
+Take this!
+#### 1F9A50:181
+<CMD 0F 03 00>Dummy, dummy!
+#### 1F9A50:182
+<CMD 0D 54 01><CMD 0E 62 06>
+#### 1F9A50:183
+<CMD 0F 02 00>D-dang it!<wait>
+<CMD 0F 03 00>Pfft... pfft...
+So lame!<wait>
+You were actually
+super weak, huh!<wait>
+Ahahahaha!
+Serves you right!<wait>
+But y'know, the great Gyu
+still isn't satisfied.<wait>
+I'm gonna keep hounding you
+from now on! Later!
+#### 1F9A50:184
+<CMD 0D 54 01><CMD 0E 62 06>
+#### 1F9A50:185
+<CMD 0F 03 00>Fooound youuu~<wait>
+<CMD 0F 02 00>You again!?
+You sure don't give up.<wait>
+<CMD 0E 10 00>
+#### 1F9A50:186
+<CMD 0E 41 06>
+#### 1F9A50:187
+<CMD 0F 03 00>Hmph, say what you want!<wait>
+I'll keep hounding you
+till you cry!<wait>
+Now, set your deck!
+{@}Yes{@}No<CMD 05 03 02 0C 02>
+#### 1F9A50:188
+<CMD 0F 02 00>Come as often as you like,
+I'll show you it's the same!
+#### 1F9A50:189
+<CMD 0F 02 00>I'm in a hurry right now!<wait>
+I don't have time
+to mess around with you!<wait>
+<CMD 0F 03 00>Ah! Hey, wait!
+Running away, you chicken!?
+#### 1F9A50:190
+<CMD 0D 51 01><CMD 0E 63 06>
+#### 1F9A50:191
+<CMD 0F 02 00>See?
+Why don't you just give up?<wait>
+<CMD 0F 03 00>Wh-why you...
+I'll never forgive you!<wait>
+I was just feeling
+a little off today!<wait>
+If the great Gyu got serious,
+I'd crush you flat, dummy!<wait>
+Take this!
+#### 1F9A50:192
+<CMD 0F 03 00>You'll pay for this!
+#### 1F9A50:193
+<CMD 0D 54 01><CMD 0E 62 06>
+#### 1F9A50:194
+<CMD 0F 03 00>Pfft... Kukukuku...<wait>
+When the great Gyu gets a little
+serious, see? Just like that!<wait>
+<CMD 0F 02 00>D-dang it...<wait>
+<CMD 0F 03 00>Serves you right!<wait>
+But y'know, this isn't nearly
+enough for me to forgive you.<wait>
+I'll keep hounding you!
+Gyahahahahahaha!
+#### 1F9A50:195
+<CMD 0D 54 01><CMD 0E 61 06>
+#### 1F9A50:196
+<CMD 0F 03 00>Tch!
+Ran into someone nasty.<wait>
+<CMD 0F 02 00>That's MY line!<wait>
+<CMD 0F 03 00>Just 'cause you've been
+winning a little lately,<wait>
+aren't you getting cocky?<wait>
+The great Gyujiro will teach
+you who's REALLY strong!<wait>
+C'mon, c'mon, you ready?
+{@}Yes{@}No<CMD 05 03 02 0C 02>
+#### 1F9A50:197
+<CMD 0F 02 00>Fine.
+You're on!
+#### 1F9A50:198
+<CMD 0F 02 00>I don't have time
+for you today!<wait>
+See ya!<wait>
+<CMD 0F 03 00>Ah! Running away!?
+Hey, get back here!
+#### 1F9A50:199
+<CMD 0D 51 01><CMD 0E 63 06>
+#### 1F9A50:200
+<CMD 0F 02 00>I win again!<wait>
+<CMD 0F 03 00>Gr... grrrrrgh...<wait>
+<CMD 0F 02 00>Weren't you gonna teach me
+who's REALLY strong?<wait>
+<CMD 0F 03 00>Shut up! Dummy, dummy!
+Take this!
+#### 1F9A50:201
+<CMD 0F 03 00>I hate you!
+Dummy! Stupid!
+#### 1F9A50:202
+<CMD 0D 54 01><CMD 0E 62 06>
+#### 1F9A50:203
+<CMD 0F 03 00>So who's the REAL champ who
+beat the strongest duelist~?<wait>
+C'mon, c'mon, say it!
+Who's REALLY the strongest~?<wait>
+<CMD 0F 02 00>Ngh!
+You only won by chance...<wait>
+<CMD 0F 03 00>Pfft! Pffffft!
+Nice sore-loser line!<wait>
+Well, the great Gyu's been
+the strongest since forever!<wait>
+Ahahahahahaha!
+#### 1F9A50:204
+<CMD 0D 55 01><CMD 0E 64 07>
+#### 1F9A50:205
+<CMD 0F 03 00>Yo!<wait>
+<CMD 0F 02 00>Ah, Mr. Jamira!<wait>
+<CMD 0F 03 00>Never thought you'd become
+the strongest duelist!<wait>
+As your master,
+I'm real proud! Nyoro!<wait>
+<CMD 0F 02 00>Heh heh...<wait>
+<CMD 0F 03 00>Now that
+<CMD 0A>'s the strongest,<wait>
+let me see for myself
+how well you can fight!<wait>
+Come on, bring it!
+{@}Yes{@}No<CMD 05 03 02 0C 02>
+#### 1F9A50:206
+<CMD 0F 02 00>Alright,
+here I go!
+#### 1F9A50:207
+<CMD 0F 03 00>Well, everybody has days
+when they're not feeling it.<wait>
+Let's duel next time
+we run into each other.<wait>
+See ya!
+#### 1F9A50:208
+<CMD 0D 52 01><CMD 0E 63 07>
+#### 1F9A50:209
+<CMD 0F 02 00>Yes!<wait>
+<CMD 0F 03 00>N-not bad!
+(I can't lay a finger on him!)<wait>
+<CMD 0D 10 00>
+#### 1F9A50:210
+<CMD 0D 45 01>
+#### 1F9A50:211
+<CMD 0F 02 00>Thanks to you, Mr. Jamira,
+I got this strong!<wait>
+<CMD 0E 10 00>
+#### 1F9A50:212
+<CMD 0E 44 07>
+#### 1F9A50:213
+<CMD 0F 03 00>Y-yeah!<wait>
+You're strong enough to live
+up to "strongest duelist."<wait>
+You ought to be able
+to master this card.
+#### 1F9A50:214
+<CMD 0F 02 00>Thanks, Mr. Jamira!<wait>
+<CMD 0F 03 00>Eh, don't mention it.
+See ya! Nyoro!
+#### 1F9A50:215
+<CMD 0D 55 01><CMD 0E 64 07>
+#### 1F9A50:216
+<CMD 0F 02 00>Wow! You really
+are strong, Mr. Jamira!<wait>
+<CMD 0F 03 00>(H-huh? I won?)<wait>
+Even as the strongest duelist,
+you're still no match for me.<wait>
+I'll play you again sometime.
+See ya!
+#### 1F9A50:217
+<CMD 0D 55 01><CMD 0E 64 07>
+#### 1F9A50:218
+<CMD 0F 03 00>Yo, <CMD 0A>!<wait>
+<CMD 0F 02 00>Ah!
+Mr. Jamira!<wait>
+<CMD 0F 03 00>Been a while. Time I gave
+you a little training!<wait>
+Come on, bring it!
+{@}Yes{@}No<CMD 05 03 02 0C 02>
+#### 1F9A50:219
+<CMD 0F 02 00>Yes! Please!
+#### 1F9A50:220
+<CMD 0F 03 00>What's wrong?
+Lost your nerve?<wait>
+Like that, folks won't respect
+you as the strongest duelist!<wait>
+<CMD 0F 02 00>No, I'm in a hurry right now.<wait>
+<CMD 0F 03 00>Oh, I see.
+Sorry for stopping you.<wait>
+See ya, then!
+#### 1F9A50:221
+<CMD 0D 52 01><CMD 0E 63 07>
+#### 1F9A50:222
+<CMD 0F 02 00>I did it!<wait>
+<CMD 0F 03 00>(This kid still doesn't know
+ what "holding back" means.)<wait>
+<CMD 0D 10 00>
+#### 1F9A50:223
+<CMD 0D 45 01>
+#### 1F9A50:224
+<CMD 0F 02 00>Huh?
+Mr. Jamira, what's up?<wait>
+<CMD 0E 10 00>
+#### 1F9A50:225
+<CMD 0E 45 07>
+#### 1F9A50:226
+<CMD 0F 03 00>Hm? No, it's nothing.<wait>
+More importantly, <CMD 0A>,
+you've gotten really strong!<wait>
+Maybe it's time I dueled
+you without holding back.<wait>
+<CMD 0F 02 00>Seriously!?
+Awesome!<wait>
+I always wanted to duel you
+at full power, Mr. Jamira!<wait>
+Let's start!<wait>
+<CMD 0F 03 00>N-now, hold on.
+Not yet.<wait>
+<CMD 0F 02 00>Aww, why not?
+You just said...<wait>
+<CMD 0F 03 00>Anyway, not yet!<wait>
+Here, take this and
+go home quietly for today!
+#### 1F9A50:227
+<CMD 0F 02 00>Thanks, Mr. Jamira!<wait>
+<CMD 0F 03 00>Eh, don't mention it.
+See ya!
+#### 1F9A50:228
+<CMD 0D 53 01><CMD 0E 64 07>
+#### 1F9A50:229
+<CMD 0F 02 00>Gaaah! You really
+are strong, Mr. Jamira!<wait>
+<CMD 0F 03 00>Heh... That's what happens
+when I get a little serious.<wait>
+(Never thought I'd
+ actually win.)<wait>
+I'll train you again
+when I've got time.<wait>
+See ya! Nyorororo!
+#### 1F9A50:230
+<CMD 0D 51 01><CMD 0E 61 08>
+#### 1F9A50:231
+<CMD 0F 03 00>Hey, <CMD 0A>.<wait>
+Never thought you'd become
+the strongest duelist...<wait>
+I was sure the strongest
+would be me...<wait>
+Well, that aside...<wait>
+How about a quick duel?
+{@}Yes{@}No<CMD 05 03 02 0C 02>
+#### 1F9A50:232
+<CMD 0F 02 00>Okay!
+Let's start!
+#### 1F9A50:233
+<CMD 0F 02 00>Sorry!
+I'm in a hurry right now.<wait>
+<CMD 0F 03 00>Well, if that's the case,
+it can't be helped.<wait>
+Play with me next time
+you've got a minute.<wait>
+See ya!
+#### 1F9A50:234
+<CMD 0D 52 01><CMD 0E 61 08>
+#### 1F9A50:235
+<CMD 0F 02 00>Alright!
+I win!<wait>
+<CMD 0F 03 00>You've won the Battle Arena
+so many times, and it shows.<wait>
+Thanks for the good duel.
+Take this as thanks.
+#### 1F9A50:236
+<CMD 0F 02 00>Thanks!<wait>
+<CMD 0F 03 00>Now, I'll tune my deck a bit
+more for the Battle Arena.<wait>
+See ya!
+#### 1F9A50:237
+<CMD 0D 53 01><CMD 0E 62 08>
+#### 1F9A50:238
+<CMD 0F 03 00>Phew, that was close.<wait>
+<CMD 0F 02 00>Gaaah,
+I lost!<wait>
+<CMD 0F 03 00>You've won the Battle Arena
+so many times, and it shows.<wait>
+That was a good duel.<wait>
+Now, I'll tune my deck a bit
+more for the Battle Arena.<wait>
+See ya!
+#### 1F9A50:239
+<CMD 0D 55 01><CMD 0E 61 08>
+#### 1F9A50:240
+<CMD 0F 03 00>Hey, <CMD 0A>.<wait>
+<CMD 0F 02 00>Ah, Toru.<wait>
+<CMD 0F 03 00>I tweaked my deck's
+balance a little.<wait>
+Mind helping me test it?
+{@}Yes{@}No<CMD 05 03 02 0C 02>
+#### 1F9A50:241
+<CMD 0F 02 00>Perfect timing! I wanted
+to check my deck's balance,<wait>
+too. Let's do it!
+#### 1F9A50:242
+<CMD 0F 03 00>Aw, you're no fun.<wait>
+Guess I'll run simulations
+all by my lonesome.<wait>
+Play with me next time you're
+free, okay? See ya!
+#### 1F9A50:243
+<CMD 0D 51 01><CMD 0E 62 08>
+#### 1F9A50:244
+<CMD 0F 03 00>Hmm, hmm... I'm starting to
+see this deck's weak points...<wait>
+The mana balance needs
+a little more...<wait>
+<CMD 0F 02 00>Wow, Toru...<wait>
+Do you always think this hard
+when you build a deck?<wait>
+<CMD 0F 03 00>Well, yeah.<wait>
+You should always keep
+an eye on your mana curve.<wait>
+Thanks to you, <CMD 0A>,
+I can build a good deck.<wait>
+Take this as thanks.
+#### 1F9A50:245
+<CMD 0F 03 00>Help me fine-tune
+again sometime!
+#### 1F9A50:246
+<CMD 0D 51 01><CMD 0E 62 08>
+#### 1F9A50:247
+<CMD 0F 03 00>Hmm, hmm... This deck's
+not bad at all...<wait>
+With this, I could aim for
+the Battle Arena title!<wait>
+<CMD 0F 02 00>So my deck still needs
+more tuning, huh...<wait>
+<CMD 0F 03 00>When your deck runs badly,
+check your mana curve,<wait>
+change card counts, and
+tune it in all sorts of ways.<wait>
+If you want to test a new deck,
+I'm always up for it.<wait>
+See ya!
+#### 20254C:000
+This settles it!
+#### 20254C:001
+Finally drew it!
+#### 20254C:002
+Let's go! Ultra Mantis!
+#### 20254C:003
+Please! Ultra Mantis!
+#### 20254C:004
+Here I go!
+#### 20254C:005
+I cannot afford to lose!
+#### 20254C:006
+Now, for the finale!
+#### 20254C:007
+I'm counting on you, Craze Valkyrie!
+#### 20254C:008
+Can you stop THIS?
+#### 20254C:009
+Time to dig in and hold on!
+#### 20254C:010
+Now, show big sis what you've got♡
+#### 20254C:011
+Come on, show your big sis♡
+#### 20254C:012
+This ends it!
+#### 20254C:013
+This ends it!
+#### 20254C:014
+Dance! Dance of light!
+#### 20254C:015
+I'll turn this around!
+#### 20254C:016
+Now, pests must disappear!
+#### 20254C:017
+Yes! Here it is, Chaos Worm!
+#### 20254C:018
+That settles it!
+#### 20254C:019
+Victory is mine!
+#### 20254C:020
+Come forth, Valdios!
+#### 20254C:021
+Mmmmmmn! I shall not lose!
+#### 20254C:022
+Now, for the finale!
+#### 20254C:023
+I'm counting on you, Craze Valkyrie!
+#### 20254C:024
+VICTORY IS MINE!
+#### 20254C:025
+AS IF I'D LOSE TO YOU!
+#### 20254C:026
+TOO NAIVE!
+#### 20254C:027
+I WON'T LOSE TO A HUMAN!
+#### 20254C:028
+VICTORY IS MINE!
+#### 20254C:029
+AS IF I'D LOSE TO YOU!
+#### 20254C:030
+LET'S DO THIS!
+#### 20254C:031
+VICTORY IS MINE!
+#### 20254C:032
+HOW'S THIS?
+#### 20254C:033
+I CANNOT LOSE!
+#### 20254C:034
+HOW'S THIS?
+#### 20254C:035
+I CANNOT LOSE!
+#### 20254C:036
+HOW'S THIS?
+#### 20254C:037
+I CANNOT LOSE!
+#### 20254C:038
+HOW'S THIS?
+#### 20254C:039
+I CANNOT LOSE!
+#### 20254C:040
+GIGIGI! TAKE THIS!
+#### 20254C:041
+GIGIGI! I WIN!
+#### 20254C:042
+GIGIGI! TAKE THIS!
+#### 20254C:043
+GIGIGI! I WIN!
+#### 20254C:044
+GIGIGI! TAKE THIS!
+#### 20254C:045
+GIGIGI! I WIN!
+#### 20254C:046
+GIGIGI! TAKE THIS!
+#### 20254C:047
+GIGIGI! I WIN!
+#### 20254C:048
+NOW YOU'RE FINISHED!
+#### 20254C:049
+I WON'T GO DOWN EASY!
+#### 20254C:050
+NOW YOU'RE FINISHED!
+#### 20254C:051
+I WON'T GO DOWN EASY!
+#### 20254C:052
+NOW YOU'RE FINISHED!
+#### 20254C:053
+I WON'T GO DOWN EASY!
+#### 20254C:054
+NOW YOU'RE FINISHED!
+#### 20254C:055
+I WON'T GO DOWN EASY!

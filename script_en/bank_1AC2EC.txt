@@ -1,0 +1,1126 @@
+#### 1AC2EC:000 @1A8838 term=FC
+
+#### 1AC2EC:001 @1A8839 term=FC
+・Double breaker
+#### 1AC2EC:002 @1A8842 term=FC
+・Double breaker
+・At the end of each of your turns,
+　you may untap this creature.
+#### 1AC2EC:003 @1A8872 term=FC
+・Blocker
+・This creature can't attack
+　players.
+#### 1AC2EC:004 @1A889B term=FC
+・When you put this creature into
+　the battle zone, search your
+　deck. You may take a spell from
+　your deck, show that spell to
+　your opponent, and put it into
+　your hand. Then shuffle your
+　deck.
+#### 1AC2EC:005 @1A88FC term=FC
+・Blocker
+・This creature can't attack
+　players.
+#### 1AC2EC:006 @1A8924 term=FC
+
+#### 1AC2EC:007 @1A8925 term=FC
+・Blocker
+・This creature can't attack
+　players.
+#### 1AC2EC:008 @1A894D term=FC
+・When this creature would be
+　destroyed, put it into your hand
+　instead.
+#### 1AC2EC:009 @1A898E term=FC
+・Shield trigger
+・Tap all your opponent's
+　creatures in the battle zone.
+#### 1AC2EC:010 @1A89BA term=FC
+・Choose up to 2 of your
+　creatures in the battle zone.
+　They can't be blocked this turn.
+#### 1AC2EC:011 @1A89F9 term=FC
+・At the end of each of your turns,
+　you may untap all your creatures
+　in the battle zone.
+#### 1AC2EC:012 @1A8A30 term=FC
+
+#### 1AC2EC:013 @1A8A31 term=FC
+・At the end of each of your turns,
+　you may untap this creature.
+#### 1AC2EC:014 @1A8A56 term=FC
+・Blocker
+・This creature can't attack
+　players.
+・At the end of each of your turns,
+　you may untap this creature.
+#### 1AC2EC:015 @1A8AA3 term=FC
+・Blocker
+・This creature can't attack
+　players.
+・While you have at least 1 Angel
+　Command in the battle zone, this
+　creature gets +2000 power.
+#### 1AC2EC:016 @1A8B0A term=FC
+・Choose up to 2 of your
+　opponent's creatures in the
+　battle zone and tap them.
+#### 1AC2EC:017 @1A8B35 term=FC
+・Blocker
+・This creature can't attack
+　players.
+#### 1AC2EC:018 @1A8B5D term=FC
+
+#### 1AC2EC:019 @1A8B5E term=FC
+・When you put this creature into
+　the battle zone, you may choose
+　one of your opponent's creatures
+　in the battle zone and tap it.
+#### 1AC2EC:020 @1A8BA3 term=FC
+・Blocker
+・This creature can't attack
+　players.
+#### 1AC2EC:021 @1A8BCB term=FC
+
+#### 1AC2EC:022 @1A8BCC term=FC
+・Blocker
+・This creature can't attack
+　players.
+#### 1AC2EC:023 @1A8BF4 term=FC
+・Choose one of your creatures in
+　the battle zone. It can't be
+　blocked this turn.
+#### 1AC2EC:024 @1A8C31 term=FC
+・Shield trigger
+・Choose one of your opponent's
+　creatures in the battle zone and
+　tap it.
+#### 1AC2EC:025 @1A8C61 term=FC
+・When you put this creature into
+　the battle zone, choose up to 2
+　creatures in the battle zone and
+　return them to their owners'
+　hands.
+#### 1AC2EC:026 @1A8CAB term=FC
+・Double breaker
+・This creature can't be blocked.
+#### 1AC2EC:027 @1A8CC9 term=FC
+・When you put this creature into
+　the battle zone, draw up to 2
+　cards.
+#### 1AC2EC:028 @1A8CF4 term=FC
+・Blocker
+#### 1AC2EC:029 @1A8CFC term=FC
+・When this creature would be
+　destroyed, return it to your hand
+　instead.
+#### 1AC2EC:030 @1A8D3D term=FC
+・When you put this creature into
+　the battle zone, return all
+　creatures in the battle zone that
+　have power 2000 or less to its
+　owner's hand.
+#### 1AC2EC:031 @1A8D8C term=FC
+・This creature can't be blocked
+　while you have at least 2 other
+　creatures in the battle zone.
+#### 1AC2EC:032 @1A8DCC term=FC
+・When you put this creature into
+　the battle zone, you may choose 1
+　creature in the battle zone and
+　return it to its owner's hand.
+#### 1AC2EC:033 @1A8E16 term=FC
+・Choose up to 2 creatures in the
+　battle zone and return them to
+　their owners' hands.
+#### 1AC2EC:034 @1A8E45 term=FC
+・Shield trigger
+・Search your deck. You may take
+　a card from your deck and put it
+　into your hand. Then shuffle
+　your deck.
+#### 1AC2EC:035 @1A8E90 term=FC
+・When you put this creature into
+　the battle zone, if you have a
+　Cyber Lord in the battle zone,
+　draw up to 3 cards.
+#### 1AC2EC:036 @1A8EDA term=FC
+・Blocker
+・This creature can't attack.
+#### 1AC2EC:037 @1A8EF6 term=FC
+・This creature can't be blocked.
+#### 1AC2EC:038 @1A8F0B term=FC
+・When this creature would be
+　destroyed, return it to your hand
+　instead.
+#### 1AC2EC:039 @1A8F4C term=FC
+・Blocker
+#### 1AC2EC:040 @1A8F54 term=FC
+・Shield trigger
+・Draw up to 3 cards.
+#### 1AC2EC:041 @1A8F6B term=FC
+・Blocker
+・This creature can't attack.
+#### 1AC2EC:042 @1A8F87 term=FC
+・When you put this creature into
+　the battle zone, you may draw a
+　card.
+#### 1AC2EC:043 @1A8FB2 term=FC
+・This creature can't be blocked.
+#### 1AC2EC:044 @1A8FC7 term=FC
+・Blocker
+・This creature can't attack.
+#### 1AC2EC:045 @1A8FE3 term=FC
+
+#### 1AC2EC:046 @1A8FE4 term=FC
+・Blocker
+・This creature can't attack.
+#### 1AC2EC:047 @1A9000 term=FC
+・Choose one of your opponent's
+　creatures in the battle zone and
+　tap it.
+#### 1AC2EC:048 @1A9029 term=FC
+・Shield trigger
+・Choose a creature in the battle
+　zone and return it to its owner's
+　hand.
+#### 1AC2EC:049 @1A905D term=FC
+・Double breaker
+#### 1AC2EC:050 @1A9066 term=FC
+・Double breaker
+#### 1AC2EC:051 @1A906F term=FC
+・When you put this creature into
+　the battle zone, destroy all
+　creatures that have power
+　3000 or less.
+#### 1AC2EC:052 @1A90BC term=FC
+・When you put this creature into
+　the battle zone, return up to 2
+　creatures from your graveyard
+　to your hand.
+#### 1AC2EC:053 @1A9105 term=FC
+・Blocker
+#### 1AC2EC:054 @1A910D term=FC
+・Double breaker
+・When you put this creature into
+　the battle zone, destroy 2 of
+　your other creatures or destroy
+　this creature.
+#### 1AC2EC:055 @1A9178 term=FC
+・Slayer
+#### 1AC2EC:056 @1A917F term=FC
+・Blocker
+・This creature can't attack.
+・When this creature wins a battle,
+　destroy it.
+#### 1AC2EC:057 @1A91C9 term=FC
+・Shield trigger
+・Destroy one of your opponent's
+　creatures.
+#### 1AC2EC:058 @1A91FF term=FC
+・Whenever any of your creatures
+　becomes blocked this turn, it
+　gets "slayer" until the end of the
+　turn.
+#### 1AC2EC:059 @1A9246 term=FC
+・When you put this creature into
+　the battle zone, your opponent
+　chooses one of his creatures and
+　destroys it.
+#### 1AC2EC:060 @1A9290 term=FC
+・When you put this creature into
+　the battle zone, your opponent
+　discards a card at random from
+　his hand.
+#### 1AC2EC:061 @1A92D7 term=FC
+・Blocker
+#### 1AC2EC:062 @1A92DF term=FC
+・When this creature wins a battle,
+　destroy it.
+#### 1AC2EC:063 @1A9305 term=FC
+・When you put this creature into
+　the battle zone, destroy one of
+　your creatures.
+#### 1AC2EC:064 @1A936E term=FC
+・Shield trigger
+・Return a creature from your
+　graveyard to your hand.
+#### 1AC2EC:065 @1A939F term=FC
+
+#### 1AC2EC:066 @1A93A0 term=FC
+・Slayer
+#### 1AC2EC:067 @1A93A7 term=FC
+・Blocker
+・This creature can't attack.
+・When this creature wins a battle,
+　destroy it.
+#### 1AC2EC:068 @1A93F1 term=FC
+
+#### 1AC2EC:069 @1A93F2 term=FC
+・Blocker
+・This creature can't attack.
+#### 1AC2EC:070 @1A940E term=FC
+・When you put this creature into
+　the battle zone, destroy one of
+　your creatures.
+#### 1AC2EC:071 @1A9477 term=FC
+・Destroy one of your opponent's
+　untapped creatures.
+#### 1AC2EC:072 @1A94B1 term=FC
+・Shield trigger
+・Your opponent discards a card at
+　random from his hand.
+#### 1AC2EC:073 @1A94E5 term=FC
+・When you put this creature into
+　the battle zone, destroy all
+　creatures that have "blocker".
+#### 1AC2EC:074 @1A9532 term=FC
+・Double breaker
+・Power attacker +4000
+#### 1AC2EC:075 @1A954C term=FC
+・Double breaker
+・This creature can attack
+　untapped creatures.
+#### 1AC2EC:076 @1A957C term=FC
+・Double breaker
+・While attacking, this creature
+　gets +1000 power for each fire
+　card in your graveyard.
+#### 1AC2EC:077 @1A95C2 term=FC
+・Double breaker
+・When you put this creature into
+　the battle zone, put 2 cards
+　from your mana zone into your
+　graveyard.
+#### 1AC2EC:078 @1A960F term=FC
+・This creature attacks each turn
+　if able.
+#### 1AC2EC:079 @1A9630 term=FC
+・This creature can attack
+　untapped creatures.
+#### 1AC2EC:080 @1A9657 term=FC
+・When you put this creature into
+　the battle zone, destroy one of
+　your creatures. Then your
+　opponent chooses one of his
+　creatures and destroys it.
+#### 1AC2EC:081 @1A96BA term=FC
+・One of your creatures gets
+　"power attacker +4000" and
+　"double breaker" until the end of
+　the turn.
+#### 1AC2EC:082 @1A970F term=FC
+・Choose 1 of your opponent's
+　untapped creatures in the battle
+　zone. Your creatures can attack
+　it this turn as though it were
+　tapped.
+#### 1AC2EC:083 @1A9757 term=FC
+・Power attacker +2000
+#### 1AC2EC:084 @1A9768 term=FC
+・When you put this creature into
+　the battle zone, you may destroy
+　1 of your opponent's creatures
+　that has power 2000 or less.
+#### 1AC2EC:085 @1A97C2 term=FC
+・While you have at least 1 Human
+　in the battle zone, this creature
+　gets +2000 power during its
+　attacks.
+#### 1AC2EC:086 @1A9803 term=FC
+・Power attacker +4000
+#### 1AC2EC:087 @1A9814 term=FC
+・When you put this creature into
+　the battle zone, put 1 card from
+　your mana zone into your
+　graveyard.
+#### 1AC2EC:088 @1A9859 term=FC
+・Shield trigger
+・Destroy one of your opponent's
+　creatures that has power 4000
+　or less.
+#### 1AC2EC:089 @1A9896 term=FC
+・Power attacker +2000
+#### 1AC2EC:090 @1A98A7 term=FC
+・While you have at least 1
+　Armorloid in the battle zone, this
+　creature gets +2000 power
+　during its attacks.
+#### 1AC2EC:091 @1A98E7 term=FC
+
+#### 1AC2EC:092 @1A98E8 term=FC
+・Power attacker +2000
+#### 1AC2EC:093 @1A98F9 term=FC
+・When you put this creature into
+　the battle zone, put 1 card from
+　your mana zone into your
+　graveyard.
+#### 1AC2EC:094 @1A993E term=FC
+・This creature attacks each turn
+　if able.
+#### 1AC2EC:095 @1A995F term=FC
+・Destroy 1 of your opponent's
+　creatures that has power 2000
+　or less.
+#### 1AC2EC:096 @1A9995 term=FC
+・One of your creatures gets
+　"power attacker +2000" until
+　the end of the turn.
+#### 1AC2EC:097 @1A99E2 term=FC
+・Double breaker
+・Power attacker +2000
+#### 1AC2EC:098 @1A99FC term=FC
+・Double breaker
+・Power attacker +4000
+#### 1AC2EC:099 @1A9A16 term=FC
+・This creature can't be blocked by
+　any creature that has power
+　4000 or less.
+#### 1AC2EC:100 @1A9A40 term=FC
+・When you put this creature into
+　the battle zone, you may put 1
+　creature from your graveyard
+　into your mana zone.
+#### 1AC2EC:101 @1A9A89 term=FC
+・When you put this creature into
+　the battle zone, your opponent
+　chooses one of his creatures in
+　the battle zone and puts it into
+　his mana zone.
+#### 1AC2EC:102 @1A9ADF term=FC
+
+#### 1AC2EC:103 @1A9AE0 term=FC
+・When this creature would be
+　destroyed, put it into your mana
+　zone instead.
+#### 1AC2EC:104 @1A9B23 term=FC
+・This creature can't be blocked by
+　any creature that has power
+　3000 or less.
+#### 1AC2EC:105 @1A9B4D term=FC
+・Shield trigger
+・Choose one of your opponent's
+　creatures in the battle zone and
+　put it into his mana zone.
+#### 1AC2EC:106 @1A9B87 term=FC
+・Each of your creatures in the
+　battle zone gets "power attacker
+　+2000" until the end of the
+　turn.
+#### 1AC2EC:107 @1A9BC4 term=FC
+・This creature can't attack
+　players.
+#### 1AC2EC:108 @1A9BE4 term=FC
+
+#### 1AC2EC:109 @1A9BE5 term=FC
+・When this creature would be
+　destroyed, put it into your mana
+　zone instead.
+#### 1AC2EC:110 @1A9C28 term=FC
+・Power attacker +2000
+#### 1AC2EC:111 @1A9C39 term=FC
+・When you put this creature into
+　the battle zone, you may put 1
+　card from your hand into your
+　mana zone.
+#### 1AC2EC:112 @1A9C81 term=FC
+・Put 1 of your creatures from the
+　battle zone into your mana zone.
+#### 1AC2EC:113 @1A9CB3 term=FC
+
+#### 1AC2EC:114 @1A9CB4 term=FC
+・Power attacker +2000
+#### 1AC2EC:115 @1A9CC5 term=FC
+・When this creature would be
+　destroyed, put it into your mana
+　zone instead.
+#### 1AC2EC:116 @1A9D08 term=FC
+・When you put this creature into
+　the battle zone, put the top card
+　of your deck into your mana zone.
+#### 1AC2EC:117 @1A9D54 term=FC
+・This creature can't attack
+　players.
+#### 1AC2EC:118 @1A9D74 term=FC
+
+#### 1AC2EC:119 @1A9D75 term=FC
+・Put the top 2 cards of your deck
+　into your mana zone.
+#### 1AC2EC:120 @1A9DAB term=FC
+・Shield trigger
+・Search your deck. You may take
+　a creature from your deck, show
+　that creature to your opponent,
+　and put it into your hand. Then
+　shuffle your deck.
+#### 1AC2EC:121 @1A9E00 term=FC
+・Evolution: Put on one of your
+　Guardians.
+・Double breaker
+・Blocker
+#### 1AC2EC:122 @1A9E1E term=FC
+・This creature can't be blocked.
+#### 1AC2EC:123 @1A9E33 term=FC
+・When you put this creature into
+　the battle zone, you may return a
+　spell from your graveyard to
+　your hand.
+#### 1AC2EC:124 @1A9E78 term=FC
+・Whenever this creature attacks,
+　search your deck. You may take a
+　spell from your deck, show that
+　spell to your opponent, and put it
+　into your hand. Then shuffle
+　your deck.
+#### 1AC2EC:125 @1A9ED6 term=FC
+・Blocker
+・Whenever this creature blocks,
+　untap it after it battles.
+#### 1AC2EC:126 @1A9F10 term=FC
+・Evolution: Put on one of your
+　Guardians.
+・When you put this creature into
+　the battle zone, tap all your
+　opponent's creatures in the
+　battle zone that have "blocker".
+#### 1AC2EC:127 @1A9F69 term=FC
+・Whenever this creature attacks,
+　you may look at one of your
+　opponent's shields. Then put it
+　back where it was.
+#### 1AC2EC:128 @1A9FB3 term=FC
+・This turn, ignore any effects
+　that would prevent your
+　creatures from attacking your
+　opponent.
+#### 1AC2EC:129 @1AA032 term=FC
+・When you put this creature into
+　the battle zone, you may draw a
+　card.
+#### 1AC2EC:130 @1AA05D term=FC
+・When you put this creature into
+　the battle zone, you may choose
+　one of your opponent's creatures
+　in the battle zone and tap it.
+#### 1AC2EC:131 @1AA0A2 term=FC
+
+#### 1AC2EC:132 @1AA0A3 term=FC
+・Shield trigger
+・Search your deck. You may take
+　a spell from your deck, show that
+　spell to your opponent, and put it
+　into your hand. Then shuffle
+　your deck.
+#### 1AC2EC:133 @1AA0F1 term=FC
+・Evolution: Put on one of your
+　Liquid People.
+・When you put this creature into
+　the battle zone, return all
+　creatures in the battle zone that
+　have "blocker" to their owners'
+　hands.
+#### 1AC2EC:134 @1AA152 term=FC
+・Whenever this creature attacks,
+　you may draw a number of cards
+　equal to the number of creatures
+　your opponent has in the battle
+　zone.
+#### 1AC2EC:135 @1AA196 term=FC
+・Double breaker
+・Liquid People can't be blocked.
+#### 1AC2EC:136 @1AA1D8 term=FC
+・Blocker
+・When you put this creature into
+　the battle zone, you may choose
+　a creature in the battle zone and
+　return it to its owner's hand.
+#### 1AC2EC:137 @1AA22A term=FC
+・Whenever this creature attacks,
+　you may draw a card.
+#### 1AC2EC:138 @1AA24F term=FC
+・Evolution: Put on one of your
+　Liquid People.
+・Double breaker
+・This creature can't be blocked.
+#### 1AC2EC:139 @1AA27F term=FC
+・このクリーチャーが　アタックするとき
+　バトルゾーンにある　‾　または　[1E][1F]の
+　クリーチャーを　1たい　えらび
+　もちぬしの　てふだに　もどしてよい
+#### 1AC2EC:140 @1AA2CE term=FC
+・Shield trigger
+・Draw a card for each of your
+　opponent's creatures in the
+　battle zone.
+#### 1AC2EC:141 @1AA302 term=FC
+・When you put this creature into
+　the battle zone, choose one of
+　your opponent's creatures in the
+　battle zone and put it on top of
+　his deck.
+#### 1AC2EC:142 @1AA357 term=FC
+
+#### 1AC2EC:143 @1AA358 term=FC
+・Blocker
+#### 1AC2EC:144 @1AA360 term=FC
+・Look at up to 3 of your
+　opponent's shields. Then put
+　them back where they were.
+#### 1AC2EC:145 @1AA3A1 term=FC
+・Evolution: Put on one of your
+　Parasite Worms.
+・Double breaker
+#### 1AC2EC:146 @1AA3B9 term=FC
+・Whenever this creature attacks,
+　your opponent discards a card at
+　random from his hand.
+#### 1AC2EC:147 @1AA3FA term=FC
+・Double breaker
+・Whenever this creature attacks,
+　choose one of your shields
+　without looking and put it into
+　your graveyard. You can't use
+　the "shield trigger" ability of that
+　shield.
+#### 1AC2EC:148 @1AA439 term=FC
+・When you put this creature into
+　the battle zone, destroy one of
+　your creatures that has power
+　3000 or less.
+#### 1AC2EC:149 @1AA488 term=FC
+・Whenever this creature attacks,
+　you may return a creature from
+　your graveyard to your hand.
+#### 1AC2EC:150 @1AA4C9 term=FC
+・Evolution: Put on one of your
+　Parasite Worms.
+・When you put this creature into
+　the battle zone, you may destroy
+　one of your opponent's
+　creatures.
+#### 1AC2EC:151 @1AA524 term=FC
+・Blocker
+・This creature can't attack
+　players.
+#### 1AC2EC:152 @1AA54C term=FC
+・Your opponent discards all cards
+　from his hand.
+#### 1AC2EC:153 @1AA569 term=FC
+・When this creature would be put
+　into your graveyard from the
+　battle zone, you may return it to
+　your hand instead. If you do,
+　discard a card from your hand.
+#### 1AC2EC:154 @1AA5DB term=FC
+・Whenever this creature attacks,
+　your opponent discards a card at
+　random from his hand.
+#### 1AC2EC:155 @1AA61C term=FC
+・Blocker
+・When this creature attacks a
+　player, destroy it after the
+　attack.
+#### 1AC2EC:156 @1AA653 term=FC
+・Shield trigger
+・Destroy one of your opponent's
+　creatures that has "blocker".
+#### 1AC2EC:157 @1AA690 term=FC
+・Evolution: Put on one of your
+　Humans.
+・Double breaker
+・Each of your other Humans in
+　the battle zone gets +1000
+　power.
+#### 1AC2EC:158 @1AA6F7 term=FC
+・Whenever this creature attacks,
+　choose a card in your opponent's
+　mana zone and put it into his
+　graveyard.
+#### 1AC2EC:159 @1AA736 term=FC
+・Double breaker
+・Whenever this creature attacks,
+　you may choose a creature in the
+　battle zone that has "blocker"
+　and destroy it.
+#### 1AC2EC:160 @1AA789 term=FC
+・When this creature is destroyed,
+　each player chooses 2 cards in
+　his mana zone and puts them into
+　his graveyard.
+#### 1AC2EC:161 @1AA7E8 term=FC
+・While attacking, this creature
+　gets +2000 power for each
+　other tapped creature you have
+　in the battle zone.
+#### 1AC2EC:162 @1AA83B term=FC
+・Evolution: Put on one of your
+　Humans.
+・While attacking, this creature
+　gets +2000 power for each
+　other Human in the battle zone.
+#### 1AC2EC:163 @1AA88E term=FC
+・This creature can attack
+　untapped creatures.
+#### 1AC2EC:164 @1AA8B5 term=FC
+・Shield trigger
+・Destroy all creatures that have
+　power 2000 or less.
+#### 1AC2EC:165 @1AA8F0 term=FC
+・While you have no other
+　creatures in the battle zone, this
+　creature gets "power attacker
+　+4000" and "double breaker".
+#### 1AC2EC:166 @1AA93E term=FC
+・Power attacker +1000
+・This creature attacks each turn
+　if able.
+#### 1AC2EC:167 @1AA970 term=FC
+・When this creature is destroyed,
+　each player chooses a card in his
+　mana zone and puts it into his
+　graveyard.
+#### 1AC2EC:168 @1AA9D3 term=FC
+・Each of your creatures in the
+　battle zone gets +1000 power
+　and can attack untapped
+　creatures this turn.
+#### 1AC2EC:169 @1AAA22 term=FC
+・Evolution: Put on one of your
+　Beast Folk.
+・Double breaker
+・When you put this creature into
+　the battle zone, put the top 2
+　cards of your deck into your
+　mana zone.
+#### 1AC2EC:170 @1AAA8A term=FC
+・Double breaker
+・This creature can't be blocked by
+　any creature that has power
+　5000 or less.
+#### 1AC2EC:171 @1AAABD term=FC
+・When you put this creature into
+　the battle zone, choose up to 2
+　cards in your opponent's mana
+　zone and put it into his
+　graveyard.
+#### 1AC2EC:172 @1AAB04 term=FC
+・When you put this creature into
+　the battle zone, search your
+　deck. You may take a creature
+　from your deck, show that
+　creature to your opponent, and
+　put it into your hand. Then
+　shuffle your deck.
+#### 1AC2EC:173 @1AAB6A term=FC
+・Your creatures each cost 1 less
+　to summon. They can't cost less
+　than 1.
+#### 1AC2EC:174 @1AABCA term=FC
+・Evolution: Put on one of your
+　Beast Folk.
+・While this creature is tapped,
+　each of your other Beast Folk in
+　the battle zone gets +2000
+　power.
+#### 1AC2EC:175 @1AAC33 term=FC
+・Power attacker +2000
+#### 1AC2EC:176 @1AAC44 term=FC
+・Shield trigger
+・Choose a card in your opponent's
+　mana zone and put it into his
+　graveyard.
+#### 1AC2EC:177 @1AAC76 term=FC
+・While attacking, this creature
+　gets +1000 power for each
+　other creature you have in the
+　battle zone.
+#### 1AC2EC:178 @1AACB8 term=FC
+・Whenever this creature attacks,
+　you may put the top card of your
+　deck into your mana zone.
+#### 1AC2EC:179 @1AAD03 term=FC
+・Your spells each cost 1 less to
+　cast. They can't cost less than
+　1.
+#### 1AC2EC:180 @1AAD5D term=FC
+・Search your deck. You may take
+　a card from your deck and put it
+　into your mana zone. Then
+　shuffle your deck.
+#### 1AC2EC:181 @1AADA5 term=FC
+・Double breaker
+#### 1AC2EC:182 @1AADAE term=FC
+・Evolution: Put on one of your
+　Initiates.
+・Each of your other light
+　creatures in the battle zone has
+　"blocker".
+#### 1AC2EC:183 @1AAE02 term=FC
+・Blocker
+・When this creature would be put
+　into your graveyard from the
+　battle zone, add it to your
+　shields face down instead.
+#### 1AC2EC:184 @1AAE4B term=FC
+・Blocker
+・This creature gets +1000 power
+　for each other light creature you
+　have in the battle zone.
+#### 1AC2EC:185 @1AAE93 term=FC
+・Shield trigger
+・Return a spell from your mana
+　zone to your hand.
+#### 1AC2EC:186 @1AAEC6 term=FC
+・Whenever this creature attacks,
+　you may return a light spell from
+　your graveyard to your hand.
+#### 1AC2EC:187 @1AAF03 term=FC
+・While all the cards in your mana
+　zone are light cards, this
+　creature has "Blocker"
+#### 1AC2EC:188 @1AAF44 term=FC
+・Shield trigger
+・Put this spell into your mana
+　zone instead of your graveyard.
+　Then return a card from your
+　mana zone to your hand.
+#### 1AC2EC:189 @1AAF9D term=FC
+・When this creature would be put
+　into your graveyard from the
+　battle zone, add it to your
+　shields face down instead.
+#### 1AC2EC:190 @1AAFDE term=FC
+・While all the cards in your mana
+　zone are light cards, this
+　creature gets +2000 power.
+#### 1AC2EC:191 @1AB021 term=FC
+・When you put this creature into
+　the battle zone, you may return a
+　spell from your mana zone to
+　your hand.
+#### 1AC2EC:192 @1AB06A term=FC
+・Add a card from your hand to
+　your shields face down.
+#### 1AC2EC:193 @1AB09E term=FC
+・This creature gets +1000 power
+　for each other water creature
+　you have in the battle zone.
+・Whenever this creature attacks,
+　you may draw a card for each of
+　your other water creatures in
+　the battle zone.
+#### 1AC2EC:194 @1AB13E term=FC
+・Evolution: Put on one of your
+　Leviathans.
+・Double breaker
+・Your other water creatures in
+　the battle zone can't be blocked.
+#### 1AC2EC:195 @1AB19A term=FC
+・When you put this creature into
+　the battle zone, return 2 cards
+　from your mana zone to your
+　hand. Then your opponent
+　chooses 2 cards in his mana zone
+　and returns them to his hand.
+#### 1AC2EC:196 @1AB1F4 term=FC
+・Whenever this creature attacks,
+　you may choose a creature in the
+　battle zone that has power
+　2000 or less and return it to its
+　owner's hand.
+#### 1AC2EC:197 @1AB245 term=FC
+・Reveal the top 4 cards of your
+　deck. Put all water cards from
+　among them into your hand and
+　the rest into your graveyard.
+#### 1AC2EC:198 @1AB29E term=FC
+・Whenever this creature attacks,
+　search your deck. You may take a
+　water card from your deck, show
+　that card to your opponent, and
+　put it into your hand. Then
+　shuffle your deck.
+#### 1AC2EC:199 @1AB305 term=FC
+・Whenever this creature attacks,
+　you may look at one of your
+　opponent's shields. Then put it
+　back where it was.
+#### 1AC2EC:200 @1AB34F term=FC
+・Shield trigger
+・Return a card from your mana
+　zone to your hand.
+#### 1AC2EC:201 @1AB382 term=FC
+・When you put this creature into
+　the battle zone, return a card
+　from your mana zone to your
+　hand. Then your opponent
+　chooses a card in his mana zone
+　and returns it to his hand.
+#### 1AC2EC:202 @1AB3DC term=FC
+・Blocker
+・This creature can't attack.
+・While all the cards in your mana
+　zone are water cards, this
+　creature gets +3000 power.
+#### 1AC2EC:203 @1AB43B term=FC
+・When you put this creature into
+　the battle zone, you may add a
+　card from your hand to your
+　shields face down. If you do,
+　choose one of your shields and
+　put it into your hand. You can't
+　use the "shield trigger" ability of
+　that shield.
+#### 1AC2EC:204 @1AB4BA term=FC
+・Shield trigger
+・Look at your opponent's hand and
+　shields. Then put the shields
+　back where they were.
+#### 1AC2EC:205 @1AB4EF term=FC
+・Double breaker
+#### 1AC2EC:206 @1AB4F8 term=FC
+・Evolution: Put on one of your
+　Ghosts.
+・Whenever another of your
+　darkness creatures would be put
+　into your graveyard from the
+　battle zone, you may return it to
+　your hand instead.
+#### 1AC2EC:207 @1AB568 term=FC
+・Whenever this creature attacks,
+　you may return a darkness
+　creature from your graveyard to
+　your hand.
+#### 1AC2EC:208 @1AB5AA term=FC
+・Slayer
+・This creature gets +1000 power
+　for each other darkness creature
+　you have in the battle zone.
+#### 1AC2EC:209 @1AB5F1 term=FC
+・Choose any number of your
+　shields and put them into your
+　hand. You can't use the "shield
+　trigger" abilities of those shields.
+#### 1AC2EC:210 @1AB624 term=FC
+
+#### 1AC2EC:211 @1AB625 term=FC
+・When you put this creature into
+　the battle zone, choose one of
+　your shields and return it to your
+　hand. You can't use the "shield
+　trigger" ability of that shield.
+#### 1AC2EC:212 @1AB67E term=FC
+・Shield trigger
+・You can't cast this spell unless
+　you destroy one of your darkness
+　creatures in the battle zone.
+・Return a creature from your
+　mana zone to your hand.
+#### 1AC2EC:213 @1AB6FD term=FC
+・While all the cards in your mana
+　zone are darkness cards, this
+　creature gets +2000 power.
+#### 1AC2EC:214 @1AB740 term=FC
+・Slayer
+#### 1AC2EC:215 @1AB747 term=FC
+・When this creature is put into
+　your graveyard from the battle
+　zone, you may return a creature
+　from your mana zone to your
+　hand.
+#### 1AC2EC:216 @1AB79F term=FC
+・Each of your creatures in the
+　battle zone gets "double breaker"
+　until the end of the turn.
+・Choose one of your shields and
+　put it into your graveyard.
+#### 1AC2EC:217 @1AB800 term=FC
+・Double breaker
+・This creature gets +1000 power
+　for each other fire creature you
+　have in the battle zone.
+・This creature can attack
+　untapped creatures.
+#### 1AC2EC:218 @1AB871 term=FC
+・Evolution: Put on one of your
+　Armored Dragons.
+・Double breaker
+・Each of your other fire
+　creatures has "power attacker
+　+2000".
+#### 1AC2EC:219 @1AB8DF term=FC
+・Double breaker
+#### 1AC2EC:220 @1AB8E8 term=FC
+・Whenever this creature attacks,
+　you may put a card from your
+　mana zone into your graveyard. If
+　you do, this creature gets "power
+　attacker +3000" and "double
+　breaker" until the end of the
+　turn.
+#### 1AC2EC:221 @1AB963 term=FC
+・If all the cards in your mana zone
+　are fire cards, each of your
+　creatures in the battle zone gets
+　"double breaker" and "power
+　attacker +4000" until the end
+　of the turn.
+#### 1AC2EC:222 @1AB9CE term=FC
+・Whenever this creature attacks,
+　you may destroy one of your
+　opponent's creatures that has
+　power 2000 or less.
+#### 1AC2EC:223 @1ABA22 term=FC
+・Whenever this creature attacks,
+　put a non-fire card from your
+　mana zone into your graveyard.
+　Then your opponent chooses a
+　non-fire card in his mana zone
+　and puts it into his graveyard.
+#### 1AC2EC:224 @1ABA78 term=FC
+・Destroy all your opponent's
+　creatures that have power
+　3000 or less.
+・Choose one of your shields and
+　put it into your graveyard.
+#### 1AC2EC:225 @1ABADF term=FC
+
+#### 1AC2EC:226 @1ABAE0 term=FC
+・While all the cards in your mana
+　zone are fire cards, this creature
+　gets +2000 power.
+#### 1AC2EC:227 @1ABB20 term=FC
+・This creature can't attack while
+　your opponent has more
+　creatures in the battle zone than
+　you do.
+#### 1AC2EC:228 @1ABB6B term=FC
+・Shield trigger
+・Destroy a creature that has
+　power 6000 or less.
+・Choose one of your shields and
+　put it into your graveyard.
+#### 1AC2EC:229 @1ABBD2 term=FC
+・Double breaker
+・Whenever this creature attacks,
+　return all creatures from your
+　mana zone to your hand.
+#### 1AC2EC:230 @1ABC1A term=FC
+・しんか　ジャイアント・インセクト
+・このクリーチャーが　バトルゾーンに　あるあいだ
+　じぶんの　ほかの　[1E][1F]クリーチャーが
+　バトルゾーンから　ぼちに　おかれるとき
+　そのクリーチャーを　じぶんの　マナゾーンに　おく
+#### 1AC2EC:231 @1ABC8E term=FC
+・Double breaker
+・This creature can't attack
+　creatures.
+#### 1AC2EC:232 @1ABCB3 term=FC
+・このクリーチャーが　アタックするとき
+　じぶんの　ぼちから　[1E][1F]のカードを　1まい　えらび
+　じぶんの　マナゾーンに　おいてよい
+#### 1AC2EC:233 @1ABCF7 term=FC
+・Choose any number of your
+　shields and put them into your
+　mana zone.
+#### 1AC2EC:234 @1ABD35 term=FC
+・このクリーチャーの　パワーは　バトルゾーンにある
+　じぶんの　ほかの　[1E][1F]クリーチャー　1たいにつき
+　+1000される
+・このクリーチャーは　パワー4000いかの
+　クリーチャーに　ブロックされない
+#### 1AC2EC:235 @1ABDA0 term=FC
+・When you put this creature into
+　the battle zone, you may choose
+　one of your opponent's evolution
+　creatures in the battle zone and
+　put the top card of that creature
+　into your opponent's graveyard.
+#### 1AC2EC:236 @1ABE09 term=FC
+・Shield trigger
+・Add a card from your mana zone
+　to your shields face down.
+#### 1AC2EC:237 @1ABE42 term=FC
+・じぶんの　マナゾーンにある　カードが　すべて
+　[1E][1F]のカードで　あるあいだ　このクリーチャーの
+　パワーは+3000され　「Wブレイカー」を　える
+#### 1AC2EC:238 @1ABE92 term=FC
+・Power attacker +3000
+#### 1AC2EC:239 @1ABEA3 term=FC
+・Whenever this creature attacks,
+　return a card from your mana
+　zone to your hand.
+#### 1AC2EC:240 @1ABEED term=FC
+・Shield trigger
+・Return a creature that costs 6
+　or more from your mana zone to
+　your hand.
+#### 1AC2EC:241 @1ABF28 term=FC
+・Double breaker
+・When you put this creature into
+　the battle zone, tap one of your
+　opponent's creatures in the
+　battle zone for each untapped
+　light card in your mana zone.
+#### 1AC2EC:242 @1ABFA2 term=FC
+・Evolution: Put on one of your
+　Angel Commands.
+・Double breaker
+・Players can't cast spells other
+　than light spells.
+#### 1AC2EC:243 @1ABFF1 term=FC
+・This creature can attack
+　untapped darkness creatures.
+・This creature can't attack
+　players.
+#### 1AC2EC:244 @1AC039 term=FC
+・When this creature would be
+　destroyed, add it to your shields
+　face down instead.
+#### 1AC2EC:245 @1AC07A term=FC
+・Shield trigger
+・Until the start of your next turn,
+　each of your creatures in the
+　battle zone gets "Blocker"
+#### 1AC2EC:246 @1AC0C1 term=FC
+・Double breaker
+・Each other light creature in the
+　battle zone gets +2000 power.
+#### 1AC2EC:247 @1AC117 term=FC
+・Players can't use the "shield
+　trigger" abilities of darkness
+　cards.
+#### 1AC2EC:248 @1AC14D term=FC
+・Blocker
+・Each darkness creature costs 2
+　more to summon, and each
+　darkness spell costs 2 more to
+　cast.
+#### 1AC2EC:249 @1AC1A0 term=FC
+・Whenever another creature is
+　put into the battle zone, you may
+　draw a card.
+#### 1AC2EC:250 @1AC1E9 term=FC
+・Tap all creatures in the battle
+　zone except light creatures.
+#### 1AC2EC:251 @1AC210 term=FC
+・Shield trigger
+#### 1AC2EC:252 @1AC217 term=FC
+・Shield trigger
+・When you put this creature into
+　the battle zone, you may choose
+　one of your opponent's creatures
+　in the battle zone and tap it.
+#### 1AC2EC:253 @1AC264 term=FC
+・This creature can't be attacked
+　or blocked by darkness
+　creatures.
+#### 1AC2EC:254 @1AC28D term=FC
+・Blocker
+・This creature can't attack
+　players.
+#### 1AC2EC:255 @1AC2B5 term=FC
+・At the end of the turn, untap all
+　your creatures in the battle
+　zone.

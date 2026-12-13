@@ -1,0 +1,14 @@
+#### 1A7350:000 @1A72FC term=FF
+
+#### 1A7350:001 @1A72FD term=FF
+
+#### 1A7350:002 @1A72FE term=FF
+<CMD 09> and <CMD 0A>: battle start!
+#### 1A7350:003 @1A730D term=FF
+<CMD 09> took <CMD 07> damage.
+#### 1A7350:004 @1A731E term=FF
+Transfer done. Checking...
+#### 1A7350:005 @1A7334 term=FC
+Rules Guide
+#### 1A7350:006 @1A733D term=FF
+　　  Getting ready to send...

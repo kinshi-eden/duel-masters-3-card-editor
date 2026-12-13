@@ -1,0 +1,5988 @@
+#### 1D7BFC:001
+Hanusa
+#### 1D4E84:001
+Hanusa<nl2>Radiance Elemental
+#### 1D7BFC:002
+Urth
+#### 1D4E84:002
+Urth<nl2>Purifying Elemental
+#### 1D7BFC:003
+Gran Gure
+#### 1D4E84:003
+Gran Gure<nl2>Space Guardian
+#### 1D7BFC:004
+Rayla
+#### 1D4E84:004
+Rayla<nl2>Truth Enforcer
+#### 1D7BFC:005
+Szubs Kin
+#### 1D4E84:005
+Szubs Kin<nl2>Twilight Guardian
+#### 1D7BFC:006
+Lah
+#### 1D4E84:006
+Lah<nl2>Purification Enforcer
+#### 1D7BFC:007
+Dia Nork
+#### 1D4E84:007
+Dia Nork<nl2>Moonlight Guardian
+#### 1D7BFC:008
+Chilias
+#### 1D4E84:008
+Chilias<nl2>the Oracle
+#### 1D7BFC:009
+Holy Awe
+#### 1D4E84:009
+Holy Awe
+#### 1D7BFC:010
+Laser Wing
+#### 1D4E84:010
+Laser Wing
+#### 1D7BFC:011
+Toel
+#### 1D4E84:011
+Toel<nl2>Vizier of Hope
+#### 1D7BFC:012
+Lok
+#### 1D4E84:012
+Lok<nl2>Vizier of Hunting
+#### 1D7BFC:013
+Frei
+#### 1D4E84:013
+Frei<nl2>Vizier of Air
+#### 1D7BFC:014
+Ruby Grass
+#### 1D4E84:014
+Ruby Grass
+#### 1D7BFC:015
+Iocant
+#### 1D4E84:015
+Iocant<nl2>the Oracle
+#### 1D7BFC:016
+Moonlight Flash
+#### 1D4E84:016
+Moonlight Flash
+#### 1D7BFC:017
+Senatine J. Tree
+#### 1D4E84:017
+Senatine Jade Tree
+#### 1D7BFC:018
+Iere
+#### 1D4E84:018
+Iere<nl2>Vizier of Bullets
+#### 1D7BFC:019
+Miele
+#### 1D4E84:019
+Miele<nl2>Vizier of Lightning
+#### 1D7BFC:020
+Emerald Grass
+#### 1D4E84:020
+Emerald Grass
+#### 1D7BFC:021
+Reusol
+#### 1D4E84:021
+Reusol<nl2>the Oracle
+#### 1D7BFC:022
+La Ura Giga
+#### 1D4E84:022
+La Ura Giga<nl2>Sky Guardian
+#### 1D7BFC:023
+Sonic Wing
+#### 1D4E84:023
+Sonic Wing
+#### 1D7BFC:024
+Solar Ray
+#### 1D4E84:024
+Solar Ray
+#### 1D7BFC:025
+Aqua Sniper
+#### 1D4E84:025
+Aqua Sniper
+#### 1D7BFC:026
+King Depthcon
+#### 1D4E84:026
+King Depthcon
+#### 1D7BFC:027
+King Ripped-Hide
+#### 1D4E84:027
+King Ripped-Hide
+#### 1D7BFC:028
+Seamine
+#### 1D4E84:028
+Seamine
+#### 1D7BFC:029
+Aqua Knight
+#### 1D4E84:029
+Aqua Knight
+#### 1D7BFC:030
+Saucer-H. Shark
+#### 1D4E84:030
+Saucer-Head Shark
+#### 1D7BFC:031
+Tropico
+#### 1D4E84:031
+Tropico
+#### 1D7BFC:032
+Unicorn Fish
+#### 1D4E84:032
+Unicorn Fish
+#### 1D7BFC:033
+Teleportation
+#### 1D4E84:033
+Teleportation
+#### 1D7BFC:034
+Crystal Memory
+#### 1D4E84:034
+Crystal Memory
+#### 1D7BFC:035
+Illusionary Merfolk
+#### 1D4E84:035
+Illusionary Merfolk
+#### 1D7BFC:036
+Revolver Fish
+#### 1D4E84:036
+Revolver Fish
+#### 1D7BFC:037
+Faerie Child
+#### 1D4E84:037
+Faerie Child
+#### 1D7BFC:038
+Aqua Soldier
+#### 1D4E84:038
+Aqua Soldier
+#### 1D7BFC:039
+King Coral
+#### 1D4E84:039
+King Coral
+#### 1D7BFC:040
+Cyber Brain
+#### 1D4E84:040
+Cyber Brain
+#### 1D7BFC:041
+Phantom Fish
+#### 1D4E84:041
+Phantom Fish
+#### 1D7BFC:042
+Aqua Hulcus
+#### 1D4E84:042
+Aqua Hulcus
+#### 1D7BFC:043
+Candy Drop
+#### 1D4E84:043
+Candy Drop
+#### 1D7BFC:044
+Hunter Fish
+#### 1D4E84:044
+Hunter Fish
+#### 1D7BFC:045
+Aqua Vehicle
+#### 1D4E84:045
+Aqua Vehicle
+#### 1D7BFC:046
+Aqua Guard
+#### 1D4E84:046
+Aqua Guard
+#### 1D7BFC:047
+Virtual Tripwire
+#### 1D4E84:047
+Virtual Tripwire
+#### 1D7BFC:048
+Spiral Gate
+#### 1D4E84:048
+Spiral Gate
+#### 1D7BFC:049
+Deathliger
+#### 1D4E84:049
+Deathliger<nl2>Lion of Chaos
+#### 1D7BFC:050
+Zagaan
+#### 1D4E84:050
+Zagaan<nl2>Knight of Darkness
+#### 1D7BFC:051
+Vampire Silphy
+#### 1D4E84:051
+Vampire Silphy
+#### 1D7BFC:052
+Gigargon
+#### 1D4E84:052
+Gigargon
+#### 1D7BFC:053
+Night Master
+#### 1D4E84:053
+Night Master<nl2>Shadow of Decay
+#### 1D7BFC:054
+Gigaberos
+#### 1D4E84:054
+Gigaberos
+#### 1D7BFC:055
+Gigagiele
+#### 1D4E84:055
+Gigagiele
+#### 1D7BFC:056
+Dark Clown
+#### 1D4E84:056
+Dark Clown
+#### 1D7BFC:057
+Terror Pit
+#### 1D4E84:057
+Terror Pit
+#### 1D7BFC:058
+Creeping Plague
+#### 1D4E84:058
+Creeping Plague
+#### 1D7BFC:059
+Swamp Worm
+#### 1D4E84:059
+Swamp Worm
+#### 1D7BFC:060
+Masked Horror
+#### 1D4E84:060
+Masked Horror<nl2>Shadow of Scorn
+#### 1D7BFC:061
+Dark Raven
+#### 1D4E84:061
+Dark Raven<nl2>Shadow of Grief
+#### 1D7BFC:062
+Bone Spider
+#### 1D4E84:062
+Bone Spider
+#### 1D7BFC:063
+Stinger Worm
+#### 1D4E84:063
+Stinger Worm
+#### 1D7BFC:064
+Dark Reversal
+#### 1D4E84:064
+Dark Reversal
+#### 1D7BFC:065
+Skeleton Soldier
+#### 1D4E84:065
+Skeleton Soldier<nl2>the Defiled
+#### 1D7BFC:066
+Bone Assassin
+#### 1D4E84:066
+Bone Assassin<nl2>the Ripper
+#### 1D7BFC:067
+Bloody Squito
+#### 1D4E84:067
+Bloody Squito
+#### 1D7BFC:068
+Bone Ghoul
+#### 1D4E84:068
+Writhing Bone Ghoul
+#### 1D7BFC:069
+Braineater
+#### 1D4E84:069
+Wandering Braineater
+#### 1D7BFC:070
+Black Feather
+#### 1D4E84:070
+Black Feather<nl2>Shadow of Rage
+#### 1D7BFC:071
+Death Smoke
+#### 1D4E84:071
+Death Smoke
+#### 1D7BFC:072
+Ghost Touch
+#### 1D4E84:072
+Ghost Touch
+#### 1D7BFC:073
+Scarlet Skyterror
+#### 1D4E84:073
+Scarlet Skyterror
+#### 1D7BFC:074
+Astrocomet Drgn
+#### 1D4E84:074
+Astrocomet Dragon
+#### 1D7BFC:075
+Gatling Skyterror
+#### 1D4E84:075
+Gatling Skyterror
+#### 1D7BFC:076
+Bolshack Dragon
+#### 1D4E84:076
+Bolshack Dragon
+#### 1D7BFC:077
+Ucarn
+#### 1D4E84:077
+Explosive Fighter Ucarn
+#### 1D7BFC:078
+Draglide
+#### 1D4E84:078
+Draglide
+#### 1D7BFC:079
+Gigio
+#### 1D4E84:079
+Nomad Hero Gigio
+#### 1D7BFC:080
+Rothus
+#### 1D4E84:080
+Rothus<nl2>the Traveler
+#### 1D7BFC:081
+Magma Gazer
+#### 1D4E84:081
+Magma Gazer
+#### 1D7BFC:082
+Chaos Strike
+#### 1D4E84:082
+Chaos Strike
+#### 1D7BFC:083
+Stonesaur
+#### 1D4E84:083
+Stonesaur
+#### 1D7BFC:084
+Meteosaur
+#### 1D4E84:084
+Meteosaur
+#### 1D7BFC:085
+Urherion
+#### 1D4E84:085
+Armored Walker Urherion
+#### 1D7BFC:086
+Volcanodon
+#### 1D4E84:086
+Super Explosive Volcanodon
+#### 1D7BFC:087
+Onslaught. Triceps
+#### 1D4E84:087
+Onslaughter Triceps
+#### 1D7BFC:088
+Tornado Flame
+#### 1D4E84:088
+Tornado Flame
+#### 1D7BFC:089
+Burning Hellion
+#### 1D4E84:089
+Fire Sweeper Burning Hellion
+#### 1D7BFC:090
+Horvath
+#### 1D4E84:090
+Fatal Attacker Horvath
+#### 1D7BFC:091
+Vorg
+#### 1D4E84:091
+Immortal Baron<nl2>Vorg
+#### 1D7BFC:092
+Zyler
+#### 1D4E84:092
+Brawler Zyler
+#### 1D7BFC:093
+Picora
+#### 1D4E84:093
+Artisan Picora
+#### 1D7BFC:094
+Braid Claw
+#### 1D4E84:094
+Deadly Fighter Braid Claw
+#### 1D7BFC:095
+Crimson Hammer
+#### 1D4E84:095
+Crimson Hammer
+#### 1D7BFC:096
+Burning Power
+#### 1D4E84:096
+Burning Power
+#### 1D7BFC:097
+Great-Horn
+#### 1D4E84:097
+Roaring Great-Horn
+#### 1D7BFC:098
+Deathblade Beetle
+#### 1D4E84:098
+Deathblade Beetle
+#### 1D7BFC:099
+Tower Shell
+#### 1D4E84:099
+Tower Shell
+#### 1D7BFC:100
+Thorny Mandra
+#### 1D4E84:100
+Thorny Mandra
+#### 1D7BFC:101
+Storm Shell
+#### 1D4E84:101
+Storm Shell
+#### 1D7BFC:102
+Tri-horn Shepherd
+#### 1D4E84:102
+Tri-horn Shepherd
+#### 1D7BFC:103
+Red-Eye Scorpion
+#### 1D4E84:103
+Red-Eye Scorpion
+#### 1D7BFC:104
+Longhorn
+#### 1D4E84:104
+Stampeding Longhorn
+#### 1D7BFC:105
+Natural Snare
+#### 1D4E84:105
+Natural Snare
+#### 1D7BFC:106
+Aura Blast
+#### 1D4E84:106
+Aura Blast
+#### 1D7BFC:107
+Poisonous Dahlia
+#### 1D4E84:107
+Poisonous Dahlia
+#### 1D7BFC:108
+Forest Hornet
+#### 1D4E84:108
+Forest Hornet
+#### 1D7BFC:109
+Coiling Vines
+#### 1D4E84:109
+Coiling Vines
+#### 1D7BFC:110
+Dome Shell
+#### 1D4E84:110
+Dome Shell
+#### 1D7BFC:111
+Poison. Mushroom
+#### 1D4E84:111
+Poisonous Mushroom
+#### 1D7BFC:112
+Pangaea's Song
+#### 1D4E84:112
+Pangaea's Song
+#### 1D7BFC:113
+Fear Fang
+#### 1D4E84:113
+Fear Fang
+#### 1D7BFC:114
+Golden W. Striker
+#### 1D4E84:114
+Golden Wing Striker
+#### 1D7BFC:115
+Mighty Shouter
+#### 1D4E84:115
+Mighty Shouter
+#### 1D7BFC:116
+Bronze-Arm Tribe
+#### 1D4E84:116
+Bronze-Arm Tribe
+#### 1D7BFC:117
+Steel Smasher
+#### 1D4E84:117
+Steel Smasher
+#### 1D7BFC:118
+Burning Mane
+#### 1D4E84:118
+Burning Mane
+#### 1D7BFC:119
+Ultimate Force
+#### 1D4E84:119
+Ultimate Force
+#### 1D7BFC:120
+Dimension Gate
+#### 1D4E84:120
+Dimension Gate
+#### 1D7BFC:121
+Ladia Bale
+#### 1D4E84:121
+Ladia Bale<nl2>the Inspirational
+#### 1D7BFC:122
+Ethel
+#### 1D4E84:122
+Ethel<nl2>Star Sea Elemental
+#### 1D7BFC:123
+Phal Eega
+#### 1D4E84:123
+Phal Eega<nl2>Dawn Guardian
+#### 1D7BFC:124
+Laguna
+#### 1D4E84:124
+Laguna<nl2>Lightning Enforcer
+#### 1D7BFC:125
+Spiral Grass
+#### 1D4E84:125
+Spiral Grass
+#### 1D7BFC:126
+Larba Geer
+#### 1D4E84:126
+Larba Geer<nl2>the Immaculate
+#### 1D7BFC:127
+Wyn
+#### 1D4E84:127
+Wyn<nl2>the Oracle
+#### 1D7BFC:128
+Diamond Cutter
+#### 1D4E84:128
+Diamond Cutter
+#### 1D7BFC:129
+Magris
+#### 1D4E84:129
+Magris<nl2>Vizier of Magnetism
+#### 1D7BFC:130
+Fonch
+#### 1D4E84:130
+Fonch<nl2>the Oracle
+#### 1D7BFC:131
+Reso Pacos
+#### 1D4E84:131
+Reso Pacos<nl2>Clear Sky Guardian
+#### 1D7BFC:132
+Logic Cube
+#### 1D4E84:132
+Logic Cube
+#### 1D7BFC:133
+Crystal Paladin
+#### 1D4E84:133
+Crystal Paladin
+#### 1D7BFC:134
+Plasma Chaser
+#### 1D4E84:134
+Plasma Chaser
+#### 1D7BFC:135
+King Nautilus
+#### 1D4E84:135
+King Nautilus
+#### 1D7BFC:136
+Aqua Bouncer
+#### 1D4E84:136
+Aqua Bouncer
+#### 1D7BFC:137
+Walter
+#### 1D4E84:137
+Hypersquid Walter
+#### 1D7BFC:138
+Crystal Lancer
+#### 1D4E84:138
+Crystal Lancer
+#### 1D7BFC:139
+Stained Glass
+#### 1D4E84:139
+Stained Glass
+#### 1D7BFC:140
+Deep Operation
+#### 1D4E84:140
+Deep Operation
+#### 1D7BFC:141
+Corile
+#### 1D4E84:141
+Corile
+#### 1D7BFC:142
+Scissor Eye
+#### 1D4E84:142
+Scissor Eye
+#### 1D7BFC:143
+Aqua Shooter
+#### 1D4E84:143
+Aqua Shooter
+#### 1D7BFC:144
+Recon Operation
+#### 1D4E84:144
+Recon Operation
+#### 1D7BFC:145
+Ultracide Worm
+#### 1D4E84:145
+Ultracide Worm
+#### 1D7BFC:146
+Maginn
+#### 1D4E84:146
+Dark Titan Maginn
+#### 1D7BFC:147
+Dark Fiend
+#### 1D4E84:147
+General Dark Fiend
+#### 1D7BFC:148
+Poison Worm
+#### 1D4E84:148
+Poison Worm
+#### 1D7BFC:149
+Amber Piercer
+#### 1D4E84:149
+Amber Piercer
+#### 1D7BFC:150
+Chaos Worm
+#### 1D4E84:150
+Chaos Worm
+#### 1D7BFC:151
+Gray Balloon
+#### 1D4E84:151
+Gray Balloon<nl2>Shadow of Greed
+#### 1D7BFC:152
+Lost Soul
+#### 1D4E84:152
+Lost Soul
+#### 1D7BFC:153
+Gigastand
+#### 1D4E84:153
+Gigastand
+#### 1D7BFC:154
+Horrid Worm
+#### 1D4E84:154
+Horrid Worm
+#### 1D7BFC:155
+Marrow Ooze
+#### 1D4E84:155
+Marrow Ooze<nl2>the Twister
+#### 1D7BFC:156
+Critical Blade
+#### 1D4E84:156
+Critical Blade
+#### 1D7BFC:157
+Valdios
+#### 1D4E84:157
+Armored Blaster Valdios
+#### 1D7BFC:158
+Bolzard Dragon
+#### 1D4E84:158
+Bolzard Dragon
+#### 1D7BFC:159
+Metalwing Skyt.
+#### 1D4E84:159
+Metalwing Skyterror
+#### 1D7BFC:160
+Bombersaur
+#### 1D4E84:160
+Bombersaur
+#### 1D7BFC:161
+Dogarn
+#### 1D4E84:161
+Dogarn<nl2>the Marauder
+#### 1D7BFC:162
+Balbaro
+#### 1D4E84:162
+Armored Cannon Balbaro
+#### 1D7BFC:163
+Curatops
+#### 1D4E84:163
+Cavalry General Curatops
+#### 1D7BFC:164
+Burst Shot
+#### 1D4E84:164
+Burst Shot
+#### 1D7BFC:165
+Galsaur
+#### 1D4E84:165
+Galsaur
+#### 1D7BFC:166
+Gett
+#### 1D4E84:166
+Mini Titan Gett
+#### 1D7BFC:167
+Kipo
+#### 1D4E84:167
+Engineer Kipo
+#### 1D7BFC:168
+Rumble Gate
+#### 1D4E84:168
+Rumble Gate
+#### 1D7BFC:169
+Dual Fang
+#### 1D4E84:169
+Fighter Dual Fang
+#### 1D7BFC:170
+Xeno Mantis
+#### 1D4E84:170
+Xeno Mantis
+#### 1D7BFC:171
+Fortress Shell
+#### 1D4E84:171
+Fortress Shell
+#### 1D7BFC:172
+Rumbling Terahorn
+#### 1D4E84:172
+Rumbling Terahorn
+#### 1D7BFC:173
+Elf-X
+#### 1D4E84:173
+Elf-X
+#### 1D7BFC:174
+Barkwhip
+#### 1D4E84:174
+Barkwhip<nl2>the Smasher
+#### 1D7BFC:175
+Silver Fist
+#### 1D4E84:175
+Silver Fist
+#### 1D7BFC:176
+Mana Crisis
+#### 1D4E84:176
+Mana Crisis
+#### 1D7BFC:177
+Tornado Horn
+#### 1D4E84:177
+Leaping Tornado Horn
+#### 1D7BFC:178
+Silver Axe
+#### 1D4E84:178
+Silver Axe
+#### 1D7BFC:179
+Essence Elf
+#### 1D4E84:179
+Essence Elf
+#### 1D7BFC:180
+Rainbow Stone
+#### 1D4E84:180
+Rainbow Stone
+#### 1D7BFC:181
+Miar
+#### 1D4E84:181
+Miar<nl2>Comet Elemental
+#### 1D7BFC:182
+Sieg Balicula
+#### 1D4E84:182
+Sieg Balicula<nl2>the Intense
+#### 1D7BFC:183
+Raza Vega
+#### 1D4E84:183
+Raza Vega<nl2>Thunder Guardian
+#### 1D7BFC:184
+Alek
+#### 1D4E84:184
+Alek<nl2>Solidity Enforcer
+#### 1D7BFC:185
+Logic Sphere
+#### 1D4E84:185
+Logic Sphere
+#### 1D7BFC:186
+Ra Vu
+#### 1D4E84:186
+Ra Vu<nl2>Seeker of Lightning
+#### 1D7BFC:187
+Sparkle Flower
+#### 1D4E84:187
+Sparkle Flower
+#### 1D7BFC:188
+Boomerang Comet
+#### 1D4E84:188
+Boomerang Comet
+#### 1D7BFC:189
+Aless
+#### 1D4E84:189
+Aless<nl2>the Oracle
+#### 1D7BFC:190
+Ur Pale
+#### 1D4E84:190
+Ur Pale<nl2>Seeker of Sunlight
+#### 1D7BFC:191
+Lena
+#### 1D4E84:191
+Lena<nl2>Vizier of Brilliance
+#### 1D7BFC:192
+Sundrop Armor
+#### 1D4E84:192
+Sundrop Armor
+#### 1D7BFC:193
+Chaos Fish
+#### 1D4E84:193
+Chaos Fish
+#### 1D7BFC:194
+Legendary Bynor
+#### 1D4E84:194
+Legendary Bynor
+#### 1D7BFC:195
+Aqua Deformer
+#### 1D4E84:195
+Aqua Deformer
+#### 1D7BFC:196
+King Neptas
+#### 1D4E84:196
+King Neptas
+#### 1D7BFC:197
+Streaming Shaper
+#### 1D4E84:197
+Streaming Shaper
+#### 1D7BFC:198
+King Ponitas
+#### 1D4E84:198
+King Ponitas
+#### 1D7BFC:199
+Stinger Ball
+#### 1D4E84:199
+Stinger Ball
+#### 1D7BFC:200
+Flood Valve
+#### 1D4E84:200
+Flood Valve
+#### 1D7BFC:201
+Shtra
+#### 1D4E84:201
+Shtra
+#### 1D7BFC:202
+Angler Cluster
+#### 1D4E84:202
+Angler Cluster
+#### 1D7BFC:203
+Emeral
+#### 1D4E84:203
+Emeral
+#### 1D7BFC:204
+Liquid Scope
+#### 1D4E84:204
+Liquid Scope
+#### 1D7BFC:205
+Giriel
+#### 1D4E84:205
+Giriel<nl2>Ghastly Warrior
+#### 1D7BFC:206
+Jack Viper
+#### 1D4E84:206
+Jack Viper<nl2>Shadow of Doom
+#### 1D7BFC:207
+Gamil
+#### 1D4E84:207
+Gamil<nl2>Knight of Hatred
+#### 1D7BFC:208
+Scratchclaw
+#### 1D4E84:208
+Scratchclaw
+#### 1D7BFC:209
+Ghastly Drain
+#### 1D4E84:209
+Ghastly Drain
+#### 1D7BFC:210
+Hang Worm
+#### 1D4E84:210
+Hang Worm<nl2>Fetid Larva
+#### 1D7BFC:211
+Baraga
+#### 1D4E84:211
+Baraga<nl2>Blade of Gloom
+#### 1D7BFC:212
+Eldritch Poison
+#### 1D4E84:212
+Eldritch Poison
+#### 1D7BFC:213
+Mudman
+#### 1D4E84:213
+Mudman
+#### 1D7BFC:214
+Belbetphlo
+#### 1D4E84:214
+Wailing Shadow Belbetphlo
+#### 1D7BFC:215
+Bone Piercer
+#### 1D4E84:215
+Bone Piercer
+#### 1D7BFC:216
+Snake Attack
+#### 1D4E84:216
+Snake Attack
+#### 1D7BFC:217
+Garkago Dragon
+#### 1D4E84:217
+Garkago Dragon
+#### 1D7BFC:218
+Jabaha
+#### 1D4E84:218
+Überdragon Jabaha
+#### 1D7BFC:219
+Boltail Dragon
+#### 1D4E84:219
+Boltail Dragon
+#### 1D7BFC:220
+Flametropus
+#### 1D4E84:220
+Flametropus
+#### 1D7BFC:221
+Blaze Cannon
+#### 1D4E84:221
+Blaze Cannon
+#### 1D7BFC:222
+Muramasa
+#### 1D4E84:222
+Muramasa<nl2>Duke of Blades
+#### 1D7BFC:223
+Quelos
+#### 1D4E84:223
+Armored Warrior Quelos
+#### 1D7BFC:224
+Searing Wave
+#### 1D4E84:224
+Searing Wave
+#### 1D7BFC:225
+Joe
+#### 1D4E84:225
+Explosive Dude Joe
+#### 1D7BFC:226
+Baby Zoppe
+#### 1D4E84:226
+Baby Zoppe
+#### 1D7BFC:227
+Bullraizer
+#### 1D4E84:227
+Snip Striker Bullraizer
+#### 1D7BFC:228
+Volcanic Arrows
+#### 1D4E84:228
+Volcanic Arrows
+#### 1D7BFC:229
+Earthstomp Giant
+#### 1D4E84:229
+Earthstomp Giant
+#### 1D7BFC:230
+Gigamantis
+#### 1D4E84:230
+Gigamantis
+#### 1D7BFC:231
+Dawn Giant
+#### 1D4E84:231
+Dawn Giant
+#### 1D7BFC:232
+Psyshroom
+#### 1D4E84:232
+Psyshroom
+#### 1D7BFC:233
+Aurora of Reversal
+#### 1D4E84:233
+Aurora of Reversal
+#### 1D7BFC:234
+Pomegranate
+#### 1D4E84:234
+Masked Pomegranate
+#### 1D7BFC:235
+Pouch Shell
+#### 1D4E84:235
+Pouch Shell
+#### 1D7BFC:236
+Mana Nexus
+#### 1D4E84:236
+Mana Nexus
+#### 1D7BFC:237
+Dash-Horn
+#### 1D4E84:237
+Raging Dash-Horn
+#### 1D7BFC:238
+Sword Butterfly
+#### 1D4E84:238
+Sword Butterfly
+#### 1D7BFC:239
+Sniper Mosquito
+#### 1D4E84:239
+Sniper Mosquito
+#### 1D7BFC:240
+Roar of the Earth
+#### 1D4E84:240
+Roar of the Earth
+#### 1D7BFC:241
+Rimuel
+#### 1D4E84:241
+Rimuel<nl2>Cloudbreak Elemental
+#### 1D7BFC:242
+Alcadeias
+#### 1D4E84:242
+Alcadeias<nl2>Lord of Spirits
+#### 1D7BFC:243
+Aeris
+#### 1D4E84:243
+Aeris<nl2>Flight Elemental
+#### 1D7BFC:244
+Ouks
+#### 1D4E84:244
+Ouks<nl2>Vizier of Restoration
+#### 1D7BFC:245
+Full Defensor
+#### 1D4E84:245
+Full Defensor
+#### 1D7BFC:246
+Re Bil
+#### 1D4E84:246
+Re Bil<nl2>Seeker of Archery
+#### 1D7BFC:247
+Fu Reil
+#### 1D4E84:247
+Fu Reil<nl2>Seeker of Storms
+#### 1D7BFC:248
+Milieus
+#### 1D4E84:248
+Milieus<nl2>the Daystretcher
+#### 1D7BFC:249
+Mist Rias
+#### 1D4E84:249
+Mist Rias<nl2>Sonic Guardian
+#### 1D7BFC:250
+Scream. Sunburst
+#### 1D4E84:250
+Screaming Sunburst
+#### 1D7BFC:251
+Amber Grass
+#### 1D4E84:251
+Amber Grass
+#### 1D7BFC:252
+Kolon
+#### 1D4E84:252
+Kolon<nl2>the Oracle
+#### 1D7BFC:253
+Gulan Rias
+#### 1D4E84:253
+Gulan Rias<nl2>Speed Guardian
+#### 1D7BFC:254
+Sarius
+#### 1D4E84:254
+Sarius<nl2>Vizier of Suppression
+#### 1D7BFC:255
+Whisking Whirlwind
+#### 1D4E84:255
+Whisking Whirlwind
+#### 1D8980:000
+King Aquakamui
+#### 1D6070:000
+King Aquakamui
+#### 1D8980:001
+Astral Reef
+#### 1D6070:001
+Astral Reef
+#### 1D8980:002
+Smile Angler
+#### 1D6070:002
+Smile Angler
+#### 1D8980:003
+Aquan
+#### 1D6070:003
+Aquan
+#### 1D8980:004
+Hydro Hurricane
+#### 1D6070:004
+Hydro Hurricane
+#### 1D8980:005
+Hunter Cluster
+#### 1D6070:005
+Hunter Cluster
+#### 1D8980:006
+Sunlit Keeper
+#### 1D6070:006
+Keeper of the Sunlit Abyss
+#### 1D8980:007
+Aqua Jolter
+#### 1D6070:007
+Aqua Jolter
+#### 1D8980:008
+Marine Flower
+#### 1D6070:008
+Marine Flower
+#### 1D8980:009
+Clone Factory
+#### 1D6070:009
+Clone Factory
+#### 1D8980:010
+Ballom
+#### 1D6070:010
+Ballom<nl2>Master of Death
+#### 1D8980:011
+Trox
+#### 1D6070:011
+Trox<nl2>General of Destruction
+#### 1D8980:012
+Gregoria
+#### 1D6070:012
+Gregoria<nl2>Princess of War
+#### 1D8980:013
+Photocide
+#### 1D6070:013
+Photocide<nl2>Lord of the Wastes
+#### 1D8980:014
+Chains of Sacrifice
+#### 1D6070:014
+Chains of Sacrifice
+#### 1D8980:015
+Volcano Smog
+#### 1D6070:015
+Volcano Smog<nl2>Deceptive Shade
+#### 1D8980:016
+Mongrel Man
+#### 1D6070:016
+Mongrel Man
+#### 1D8980:017
+Locomotiver
+#### 1D6070:017
+Locomotiver
+#### 1D8980:018
+Gigabolver
+#### 1D6070:018
+Gigabolver
+#### 1D8980:019
+Soul Gulp
+#### 1D6070:019
+Soul Gulp
+#### 1D8980:020
+Gregorian Worm
+#### 1D6070:020
+Gregorian Worm
+#### 1D8980:021
+Shadow Moon
+#### 1D6070:021
+Shadow Moon<nl2>Cursed Shade
+#### 1D8980:022
+Skeleton Thief
+#### 1D6070:022
+Skeleton Thief<nl2>the Revealer
+#### 1D8980:023
+Purple Piercer
+#### 1D6070:023
+Purple Piercer
+#### 1D8980:024
+Darkpact
+#### 1D6070:024
+Darkpact
+#### 1D8980:025
+Galklife Dragon
+#### 1D6070:025
+Galklife Dragon
+#### 1D8980:026
+Doboulgyser
+#### 1D6070:026
+Doboulgyser<nl2>Giant Rock Beast
+#### 1D8980:027
+Chaotic Skyterror
+#### 1D6070:027
+Chaotic Skyterror
+#### 1D8980:028
+Magmarex
+#### 1D6070:028
+Magmarex
+#### 1D8980:029
+Mega Detonator
+#### 1D6070:029
+Mega Detonator
+#### 1D8980:030
+Missile Boy
+#### 1D6070:030
+Missile Boy
+#### 1D8980:031
+Malevolent Sword
+#### 1D6070:031
+Sword of Malevolent Death
+#### 1D8980:032
+Pippie Kuppie
+#### 1D6070:032
+Pippie Kuppie
+#### 1D8980:033
+Blasto
+#### 1D6070:033
+Blasto<nl2>Explosive Soldier
+#### 1D8980:034
+Kamikaze
+#### 1D6070:034
+Kamikaze<nl2>Chainsaw Warrior
+#### 1D8980:035
+Niofa
+#### 1D6070:035
+Niofa<nl2>Horned Protector
+#### 1D8980:036
+Supporting Tulip
+#### 1D6070:036
+Supporting Tulip
+#### 1D8980:037
+Ancient Giant
+#### 1D6070:037
+Ancient Giant
+#### 1D8980:038
+Mystic Inscription
+#### 1D6070:038
+Mystic Inscription
+#### 1D8980:039
+Benevolent Sword
+#### 1D6070:039
+Sword of Benevolent Life
+#### 1D8980:040
+3-Eyed Dragonfly
+#### 1D6070:040
+Three-Eyed Dragonfly
+#### 1D8980:041
+Dew Mushroom
+#### 1D6070:041
+Dew Mushroom
+#### 1D8980:042
+Cannon Shell
+#### 1D6070:042
+Cannon Shell
+#### 1D8980:043
+Exploding Cactus
+#### 1D6070:043
+Exploding Cactus
+#### 1D8980:044
+Torcon
+#### 1D6070:044
+Torcon
+#### 1D8980:045
+Syrius
+#### 1D6070:045
+Syrius<nl2>Firmament Elemental
+#### 1D8980:046
+La Byle
+#### 1D6070:046
+La Byle<nl2>Seeker of the Winds
+#### 1D8980:047
+Syforce
+#### 1D6070:047
+Syforce<nl2>Aurora Elemental
+#### 1D8980:048
+Snork La
+#### 1D6070:048
+Snork La<nl2>Shrine Guardian
+#### 1D8980:049
+Glory Snow
+#### 1D6070:049
+Glory Snow
+#### 1D8980:050
+La Guile
+#### 1D6070:050
+La Guile<nl2>Seeker of Skyfire
+#### 1D8980:051
+Ballus Q
+#### 1D6070:051
+Ballus<nl2>Dogfight Enforcer Q
+#### 1D8980:052
+Thunder Net
+#### 1D6070:052
+Thunder Net
+#### 1D8980:053
+Gallia Zohl Q
+#### 1D6070:053
+Gallia Zohl<nl2>Iron Guardian Q
+#### 1D8980:054
+Kulus
+#### 1D6070:054
+Kulus<nl2>Soulshine Enforcer
+#### 1D8980:055
+Calgo
+#### 1D6070:055
+Calgo<nl2>Vizier of Rainclouds
+#### 1D8980:056
+Le Quist
+#### 1D6070:056
+Le Quist<nl2>the Oracle
+#### 1D8980:057
+King Tsunami
+#### 1D6070:057
+King Tsunami
+#### 1D8980:058
+King Mazelan
+#### 1D6070:058
+King Mazelan
+#### 1D8980:059
+Sea Slug
+#### 1D6070:059
+Sea Slug
+#### 1D8980:060
+Pokolul
+#### 1D6070:060
+Pokolul
+#### 1D8980:061
+Divine Riptide
+#### 1D6070:061
+Divine Riptide
+#### 1D8980:062
+Aqua Surfer
+#### 1D6070:062
+Aqua Surfer
+#### 1D8980:063
+Hydroturtle Q
+#### 1D6070:063
+Split-Head Hydroturtle Q
+#### 1D8980:064
+Miracle Quest
+#### 1D6070:064
+Miracle Quest
+#### 1D8980:065
+Lurking Eel
+#### 1D6070:065
+Lurking Eel
+#### 1D8980:066
+Spikestrike Q
+#### 1D6070:066
+Spikestrike Ichthys Q
+#### 1D8980:067
+Steel-T. Cluster
+#### 1D6070:067
+Steel-Turret Cluster
+#### 1D8980:068
+Solidskin Fish
+#### 1D6070:068
+Solidskin Fish
+#### 1D8980:069
+Death Cruzer
+#### 1D6070:069
+Death Cruzer<nl2>the Annihilator
+#### 1D8980:070
+Damudo
+#### 1D6070:070
+Sinister General Damudo
+#### 1D8980:071
+Vashuna
+#### 1D6070:071
+Vashuna<nl2>Sword Dancer
+#### 1D8980:072
+Skullsweeper Q
+#### 1D6070:072
+Skullsweeper Q
+#### 1D8980:073
+Slime Veil
+#### 1D6070:073
+Slime Veil
+#### 1D8980:074
+Gigakail
+#### 1D6070:074
+Gigakail
+#### 1D8980:075
+Horned Mutant
+#### 1D6070:075
+Horned Mutant
+#### 1D8980:076
+Scheming Hands
+#### 1D6070:076
+Scheming Hands
+#### 1D8980:077
+Gigaling Q
+#### 1D6070:077
+Gigaling Q
+#### 1D8980:078
+Gigazoul
+#### 1D6070:078
+Gigazoul
+#### 1D8980:079
+Wisp Howler
+#### 1D6070:079
+Wisp Howler<nl2>Shadow of Tears
+#### 1D8980:080
+Jewel Spider
+#### 1D6070:080
+Jewel Spider
+#### 1D8980:081
+Billion-Deg. Dragon
+#### 1D6070:081
+Billion-Degree Dragon
+#### 1D8980:082
+Bladerush Skyt. Q
+#### 1D6070:082
+Bladerush Skyterror Q
+#### 1D8980:083
+Twin-Cannon Skyt.
+#### 1D6070:083
+Twin-Cannon Skyterror
+#### 1D8980:084
+Bargon
+#### 1D6070:084
+Cannoneer Bargon
+#### 1D8980:085
+Catacl. Eruption
+#### 1D6070:085
+Cataclysmic Eruption
+#### 1D8980:086
+Bolgash Dragon
+#### 1D6070:086
+Bolgash Dragon
+#### 1D8980:087
+Bombat
+#### 1D6070:087
+Bombat<nl2>General of Speed
+#### 1D8980:088
+Cyclone Panic
+#### 1D6070:088
+Cyclone Panic
+#### 1D8980:089
+Javelin Wyvern
+#### 1D6070:089
+Storm Javelin Wyvern
+#### 1D8980:090
+Rikabu
+#### 1D6070:090
+Rikabu<nl2>the Dismantler
+#### 1D8980:091
+Kip Chippotto
+#### 1D6070:091
+Kip Chippotto
+#### 1D8980:092
+Blazosaur Q
+#### 1D6070:092
+Blazosaur Q
+#### 1D8980:093
+Avalanche Giant
+#### 1D6070:093
+Avalanche Giant
+#### 1D8980:094
+Obsidian Scarab
+#### 1D6070:094
+Obsidian Scarab
+#### 1D8980:095
+Nocturnal Giant
+#### 1D6070:095
+Nocturnal Giant
+#### 1D8980:096
+Bloodwing Mantis
+#### 1D6070:096
+Bloodwing Mantis
+#### 1D8980:097
+Brutal Charge
+#### 1D6070:097
+Brutal Charge
+#### 1D8980:098
+Moon Horn
+#### 1D6070:098
+Moon Horn
+#### 1D8980:099
+Balloonshroom Q
+#### 1D6070:099
+Balloonshroom Q
+#### 1D8980:100
+Enchanted Soil
+#### 1D6070:100
+Enchanted Soil
+#### 1D8980:101
+Scissor Scarab
+#### 1D6070:101
+Scissor Scarab
+#### 1D8980:102
+Ambush Scorpion
+#### 1D6070:102
+Ambush Scorpion
+#### 1D8980:103
+Smash Horn Q
+#### 1D6070:103
+Smash Horn Q
+#### 1D8980:104
+Crow Winger
+#### 1D6070:104
+Crow Winger
+#### 1D8980:105
+Craze Valkyrie
+#### 1D6070:105
+Craze Valkyrie<nl2>the Drastic
+#### 1D8980:106
+Laveil
+#### 1D6070:106
+Laveil<nl2>Seeker of Catastrophe
+#### 1D8980:107
+Lu Gila
+#### 1D6070:107
+Lu Gila<nl2>Silver Rift Guardian
+#### 1D8980:108
+Invincible Aura
+#### 1D6070:108
+Invincible Aura
+#### 1D8980:109
+Arc Bine
+#### 1D6070:109
+Arc Bine<nl2>the Astounding
+#### 1D8980:110
+Forbos
+#### 1D6070:110
+Forbos<nl2>Sanctum Guardian Q
+#### 1D8980:111
+Gariel
+#### 1D6070:111
+Gariel<nl2>Elemental of Sunbeams
+#### 1D8980:112
+Cosmogold
+#### 1D6070:112
+Cosmogold<nl2>Spectral Knight
+#### 1D8980:113
+Telitol
+#### 1D6070:113
+Telitol<nl2>the Explorer
+#### 1D8980:114
+Bonds of Justice
+#### 1D6070:114
+Bonds of Justice
+#### 1D8980:115
+Dava Torey
+#### 1D6070:115
+Dava Torey<nl2>Seeker of Clouds
+#### 1D8980:116
+Razorpine Tree
+#### 1D6070:116
+Razorpine Tree
+#### 1D8980:117
+Adomis
+#### 1D6070:117
+Adomis<nl2>the Oracle
+#### 1D8980:118
+Moontear
+#### 1D6070:118
+Moontear<nl2>Spectral Knight
+#### 1D8980:119
+Rain of Arrows
+#### 1D6070:119
+Rain of Arrows
+#### 1D8980:120
+Protective Force
+#### 1D6070:120
+Protective Force
+#### 1D8980:121
+Chen Treg
+#### 1D6070:121
+Chen Treg<nl2>Vizier of Blades
+#### 1D8980:122
+Chekicul
+#### 1D6070:122
+Chekicul<nl2>Vizier of Endurance
+#### 1D8980:123
+Kanesill
+#### 1D6070:123
+Kanesill<nl2>the Explorer
+#### 1D8980:124
+Lightning Grass
+#### 1D6070:124
+Lightning Grass
+#### 1D8980:125
+Ballas
+#### 1D6070:125
+Ballas<nl2>Vizier of Electrons
+#### 1D8980:126
+Yuluk
+#### 1D6070:126
+Yuluk<nl2>the Oracle
+#### 1D8980:127
+Vess
+#### 1D6070:127
+Vess<nl2>the Oracle
+#### 1D8980:128
+Sphere of Wonder
+#### 1D6070:128
+Sphere of Wonder
+#### 1D8980:129
+Q-tronic Hypermind
+#### 1D6070:129
+Q-tronic Hypermind
+#### 1D8980:130
+Crystal Jouster
+#### 1D6070:130
+Crystal Jouster
+#### 1D8980:131
+Aeropica
+#### 1D6070:131
+Aeropica
+#### 1D8980:132
+Inv. Technology
+#### 1D6070:132
+Invincible Technology
+#### 1D8980:133
+Fort Megacluster
+#### 1D6070:133
+Fort Megacluster
+#### 1D8980:134
+King Triumphant
+#### 1D6070:134
+King Triumphant
+#### 1D8980:135
+Midnight Crawler
+#### 1D6070:135
+Midnight Crawler
+#### 1D8980:136
+Raptor Fish
+#### 1D6070:136
+Raptor Fish
+#### 1D8980:137
+Kyuroro
+#### 1D6070:137
+Kyuroro
+#### 1D8980:138
+Ripple Lotus Q
+#### 1D6070:138
+Ripple Lotus Q
+#### 1D8980:139
+Neon Cluster
+#### 1D6070:139
+Neon Cluster
+#### 1D8980:140
+Hazard Crawler
+#### 1D6070:140
+Hazard Crawler
+#### 1D8980:141
+Overload Cluster
+#### 1D6070:141
+Overload Cluster
+#### 1D8980:142
+Thrash Crawler
+#### 1D6070:142
+Thrash Crawler
+#### 1D8980:143
+Shock Hurricane
+#### 1D6070:143
+Shock Hurricane
+#### 1D8980:144
+Mystic Dreamscape
+#### 1D6070:144
+Mystic Dreamscape
+#### 1D8980:145
+Sopian
+#### 1D6070:145
+Sopian
+#### 1D8980:146
+Aqua Rider
+#### 1D6070:146
+Aqua Rider
+#### 1D8980:147
+Promephius Q
+#### 1D6070:147
+Promephius Q
+#### 1D8980:148
+Madrillon Fish
+#### 1D6070:148
+Madrillon Fish
+#### 1D8980:149
+Steam Star
+#### 1D6070:149
+Steam Star
+#### 1D8980:150
+Zepimeteus
+#### 1D6070:150
+Zepimeteus
+#### 1D8980:151
+Energy Stream
+#### 1D6070:151
+Energy Stream
+#### 1D8980:152
+Spiral Gate
+#### 1D6070:152
+Spiral Gate
+#### 1D8980:153
+Gigazald
+#### 1D6070:153
+Phantasmal Horror Gigazald
+#### 1D8980:154
+Daidalos
+#### 1D6070:154
+Daidalos<nl2>General of Fury
+#### 1D8980:155
+Tank Mutant
+#### 1D6070:155
+Tank Mutant
+#### 1D8980:156
+Invincible Abyss
+#### 1D6070:156
+Invincible Abyss
+#### 1D8980:157
+Frost Specter
+#### 1D6070:157
+Frost Specter<nl2>Shadow of Age
+#### 1D8980:158
+Gnarvash
+#### 1D6070:158
+Gnarvash<nl2>Merchant of Blood
+#### 1D8980:159
+Schuka
+#### 1D6070:159
+Schuka<nl2>Duke of Amnesia
+#### 1D8980:160
+Grave Worm Q
+#### 1D6070:160
+Grave Worm Q
+#### 1D8980:161
+Vile Mulder
+#### 1D6070:161
+Vile Mulder<nl2>Wing of the Void
+#### 1D8980:162
+Wicked Soul Reinc.
+#### 1D6070:162
+Wicked Soul Reincarnation
+#### 1D8980:163
+Gigagriff
+#### 1D6070:163
+Gigagriff
+#### 1D8980:164
+Bazooka Mutant
+#### 1D6070:164
+Bazooka Mutant
+#### 1D8980:165
+Skullcutter
+#### 1D6070:165
+Skullcutter<nl2>Swarm Leader
+#### 1D8980:166
+Lupa
+#### 1D6070:166
+Lupa<nl2>Poison-Tipped Doll
+#### 1D8980:167
+Hell Slash
+#### 1D6070:167
+Hell Slash
+#### 1D8980:168
+Death Proclaim.
+#### 1D6070:168
+Proclamation of Death
+#### 1D8980:169
+Zorvaz
+#### 1D6070:169
+Zorvaz<nl2>the Bonecrusher
+#### 1D8980:170
+Grim Soul
+#### 1D6070:170
+Grim Soul<nl2>Shadow of Reversal
+#### 1D8980:171
+Tentacle Worm
+#### 1D6070:171
+Tentacle Worm
+#### 1D8980:172
+Cursed Pincher
+#### 1D6070:172
+Cursed Pincher
+#### 1D8980:173
+Grinning Axe
+#### 1D6070:173
+Grinning Axe<nl2>the Monstrosity
+#### 1D8980:174
+Junkatz
+#### 1D6070:174
+Junkatz<nl2>Rabid Doll
+#### 1D8980:175
+Lone Tear
+#### 1D6070:175
+Lone Tear<nl2>Shadow of Solitude
+#### 1D8980:176
+Death Smoke
+#### 1D6070:176
+Death Smoke
+#### 1D8980:177
+Executo
+#### 1D6070:177
+Lava Walker Executo
+#### 1D8980:178
+Bolmeteus Steel D.
+#### 1D6070:178
+Bolmeteus Steel Dragon
+#### 1D8980:179
+Exorious
+#### 1D6070:179
+Valiant Warrior Exorious
+#### 1D8980:180
+Inv. Cataclysm
+#### 1D6070:180
+Invincible Cataclysm
+#### 1D8980:181
+Q-tronic Gargant.
+#### 1D6070:181
+Q-tronic Gargantua
+#### 1D8980:182
+Valkaizer
+#### 1D6070:182
+Armored Decimator Valkaizer
+#### 1D8980:183
+Bazagazeal Drgn
+#### 1D6070:183
+Bazagazeal Dragon
+#### 1D8980:184
+Badlands Lizard
+#### 1D6070:184
+Badlands Lizard
+#### 1D8980:185
+Rikabu's Screwdr.
+#### 1D6070:185
+Rikabu's Screwdriver
+#### 1D8980:186
+Crisis Boulder
+#### 1D6070:186
+Crisis Boulder
+#### 1D8980:187
+Rumblesaur Q
+#### 1D6070:187
+Rumblesaur Q
+#### 1D8980:188
+Cutthroat Skyt.
+#### 1D6070:188
+Cutthroat Skyterror
+#### 1D8980:189
+Migasa
+#### 1D6070:189
+Migasa<nl2>Adept of Chaos
+#### 1D8980:190
+Cocco Lupia
+#### 1D6070:190
+Cocco Lupia
+#### 1D8980:191
+Spastic Missile
+#### 1D6070:191
+Spastic Missile
+#### 1D8980:192
+Comet Missile
+#### 1D6070:192
+Comet Missile
+#### 1D8980:193
+Legionnaire Lizard
+#### 1D6070:193
+Legionnaire Lizard
+#### 1D8980:194
+Gestuchar
+#### 1D6070:194
+Armored Scout Gestuchar
+#### 1D8980:195
+Machai
+#### 1D6070:195
+Automated Weaponmaster Machai
+#### 1D8980:196
+Magnus
+#### 1D6070:196
+Pyrofighter Magnus
+#### 1D8980:197
+Torchclencher
+#### 1D6070:197
+Torchclencher
+#### 1D8980:198
+Picora's Wrench
+#### 1D6070:198
+Picora's Wrench
+#### 1D8980:199
+Choya
+#### 1D6070:199
+Choya<nl2>the Unheeding
+#### 1D8980:200
+Phantom D. Flame
+#### 1D6070:200
+Phantom Dragon's Flame
+#### 1D8980:201
+Ultra Mantis
+#### 1D6070:201
+Ultra Mantis<nl2>Scourge of Fate
+#### 1D8980:202
+Cliffcrush Giant
+#### 1D6070:202
+Cliffcrush Giant
+#### 1D8980:203
+Splinterclaw Wasp
+#### 1D6070:203
+Splinterclaw Wasp
+#### 1D8980:204
+Invincible Unity
+#### 1D6070:204
+Invincible Unity
+#### 1D8980:205
+Vosh
+#### 1D6070:205
+Living Citadel Vosh
+#### 1D8980:206
+Clobber Totem
+#### 1D6070:206
+Clobber Totem
+#### 1D8980:207
+Factory Shell Q
+#### 1D6070:207
+Factory Shell Q
+#### 1D8980:208
+Forbidding Totem
+#### 1D6070:208
+Forbidding Totem
+#### 1D8980:209
+Charmilia
+#### 1D6070:209
+Charmilia<nl2>the Enticer
+#### 1D8980:210
+Mystic Treasure
+#### 1D6070:210
+Mystic Treasure Chest
+#### 1D8980:211
+Cantanker. Giant
+#### 1D6070:211
+Cantankerous Giant
+#### 1D8980:212
+Bliss Totem
+#### 1D6070:212
+Bliss Totem<nl2>Avatar of Luck
+#### 1D8980:213
+Feather Horn
+#### 1D6070:213
+Feather Horn<nl2>the Tracker
+#### 1D8980:214
+Paradise Horn
+#### 1D6070:214
+Paradise Horn
+#### 1D8980:215
+Innocent Hunter
+#### 1D6070:215
+Innocent Hunter<nl2>Blade of All
+#### 1D8980:216
+Pangaea's Will
+#### 1D6070:216
+Pangaea's Will
+#### 1D8980:217
+Trench Scarab
+#### 1D6070:217
+Trench Scarab
+#### 1D8980:218
+Illusory Berry
+#### 1D6070:218
+Illusory Berry
+#### 1D8980:219
+Carrier Shell
+#### 1D6070:219
+Carrier Shell
+#### 1D8980:220
+Mighty Bandit
+#### 1D6070:220
+Mighty Bandit<nl2>Ace of Thieves
+#### 1D8980:221
+Slumber Shell
+#### 1D6070:221
+Slumber Shell
+#### 1D8980:222
+Garabon
+#### 1D6070:222
+Garabon<nl2>the Glider
+#### 1D8980:223
+Dimension Gate
+#### 1D6070:223
+Dimension Gate
+#### 1D8980:224
+Faerie Life
+#### 1D6070:224
+Faerie Life
+#### 1D8980:225
+Siri
+#### 1D6070:225
+Siri<nl2>Glory Elemental
+#### 1D8980:226
+Gandar
+#### 1D6070:226
+Gandar<nl2>Seeker of Explosions
+#### 1D8980:227
+Kizar Basiku
+#### 1D6070:227
+Kizar Basiku<nl2>the Outrageous
+#### 1D8980:228
+Pulsar Tree
+#### 1D6070:228
+Pulsar Tree
+#### 1D8980:229
+Justice Jamming
+#### 1D6070:229
+Justice Jamming
+#### 1D8980:230
+Rondobil
+#### 1D6070:230
+Rondobil<nl2>the Explorer
+#### 1D8980:231
+Geoshine
+#### 1D6070:231
+Geoshine<nl2>Spectral Knight
+#### 1D8980:232
+Lightning Charger
+#### 1D6070:232
+Lightning Charger
+#### 1D8980:233
+Rodi Gale
+#### 1D6070:233
+Rodi Gale<nl2>Night Guardian
+#### 1D8980:234
+Rom
+#### 1D6070:234
+Rom<nl2>Vizier of Tendrils
+#### 1D8980:235
+Bex
+#### 1D6070:235
+Bex<nl2>the Oracle
+#### 1D8980:236
+Miracle Portal
+#### 1D6070:236
+Miracle Portal
+#### 1D8980:237
+Cosmic Nebula
+#### 1D6070:237
+Cosmic Nebula
+#### 1D8980:238
+King Benthos
+#### 1D6070:238
+King Benthos
+#### 1D8980:239
+Trenchdive Shark
+#### 1D6070:239
+Trenchdive Shark
+#### 1D8980:240
+Aqua Fencer
+#### 1D6070:240
+Aqua Fencer
+#### 1D8980:241
+Biancus
+#### 1D6070:241
+Biancus
+#### 1D8980:242
+Splash Zebrafish
+#### 1D6070:242
+Splash Zebrafish
+#### 1D8980:243
+Curious Eye
+#### 1D6070:243
+Curious Eye
+#### 1D8980:244
+Riptide Charger
+#### 1D6070:244
+Riptide Charger
+#### 1D8980:245
+Aqua Agent
+#### 1D6070:245
+Aqua Agent
+#### 1D8980:246
+Titanium Cluster
+#### 1D6070:246
+Titanium Cluster
+#### 1D8980:247
+Garatyano
+#### 1D6070:247
+Garatyano
+#### 1D8980:248
+Cetibols
+#### 1D6070:248
+Cetibols
+#### 1D8980:249
+Crath Lade
+#### 1D6070:249
+Crath Lade<nl2>Merciless King
+#### 1D8980:250
+Battleship Mutant
+#### 1D6070:250
+Battleship Mutant
+#### 1D8980:251
+Gigazabal
+#### 1D6070:251
+Phantasmal Horror Gigazabal
+#### 1D8980:252
+Gigabuster
+#### 1D6070:252
+Gigabuster
+#### 1D8980:253
+Hopeless Vortex
+#### 1D6070:253
+Hopeless Vortex
+#### 1D8980:254
+Ashura Fang
+#### 1D6070:254
+Three-Faced Ashura Fang
+#### 1D8980:255
+Scalpel Spider
+#### 1D6070:255
+Scalpel Spider
+#### 1D9408:000
+Venom Charger
+#### 1D6EC4:000
+Venom Charger
+#### 1D9408:001
+Dream Pirate
+#### 1D6EC4:001
+Dream Pirate<nl2>Shadow of Theft
+#### 1D9408:002
+Gezary
+#### 1D6EC4:002
+Gezary<nl2>Undercover Doll
+#### 1D9408:003
+Propeller Mutant
+#### 1D6EC4:003
+Propeller Mutant
+#### 1D9408:004
+Vacuum Gel
+#### 1D6EC4:004
+Vacuum Gel
+#### 1D9408:005
+Sky Crusher
+#### 1D6EC4:005
+Sky Crusher<nl2>the Agitator
+#### 1D9408:006
+Galiacruse
+#### 1D6EC4:006
+Armored Transport Galiacruse
+#### 1D9408:007
+Valkrowzer
+#### 1D6EC4:007
+Valkrowzer<nl2>Ultra Rock Beast
+#### 1D9408:008
+Kipo's Contraption
+#### 1D6EC4:008
+Kipo's Contraption
+#### 1D9408:009
+Apocalypse Vise
+#### 1D6EC4:009
+Apocalypse Vise
+#### 1D9408:010
+Naglu
+#### 1D6EC4:010
+Otherworldly Warrior Naglu
+#### 1D9408:011
+Cratersaur
+#### 1D6EC4:011
+Cratersaur
+#### 1D9408:012
+Energy Charger
+#### 1D6EC4:012
+Energy Charger
+#### 1D9408:013
+Gazarias Dragon
+#### 1D6EC4:013
+Gazarias Dragon
+#### 1D9408:014
+Astronaut Skyt.
+#### 1D6EC4:014
+Astronaut Skyterror
+#### 1D9408:015
+Garan
+#### 1D6EC4:015
+Wild Racer Chief Garan
+#### 1D9408:016
+Kooc Pollon
+#### 1D6EC4:016
+Kooc Pollon
+#### 1D9408:017
+Headlong Giant
+#### 1D6EC4:017
+Headlong Giant
+#### 1D9408:018
+Spinning Totem
+#### 1D6EC4:018
+Spinning Totem
+#### 1D9408:019
+World Tree
+#### 1D6EC4:019
+World Tree<nl2>Root of Life
+#### 1D9408:020
+Curse Totem
+#### 1D6EC4:020
+Curse Totem
+#### 1D9408:021
+Tangle Fist
+#### 1D6EC4:021
+Tangle Fist<nl2>the Weaver
+#### 1D9408:022
+Brood Shell
+#### 1D6EC4:022
+Brood Shell
+#### 1D9408:023
+Fruit of Eternity
+#### 1D6EC4:023
+Fruit of Eternity
+#### 1D9408:024
+Mulch Charger
+#### 1D6EC4:024
+Mulch Charger
+#### 1D9408:025
+Stinger Horn
+#### 1D6EC4:025
+Stinger Horn<nl2>the Delver
+#### 1D9408:026
+Popple
+#### 1D6EC4:026
+Popple<nl2>Flowerpetal Dancer
+#### 1D9408:027
+Launch Locust
+#### 1D6EC4:027
+Launch Locust
+#### 1D9408:028
+Frz. Icehammer
+#### 1D6EC4:028
+Freezing Icehammer
+#### 1D9408:029
+Nastasha
+#### 1D6EC4:029
+Nastasha<nl2>Channeler of Suns
+#### 1D9408:030
+Kuukai
+#### 1D6EC4:030
+Kuukai<nl2>Finder of Karma
+#### 1D9408:031
+Sasha
+#### 1D6EC4:031
+Sasha<nl2>Channeler of Suns
+#### 1D9408:032
+Thrumiss
+#### 1D6EC4:032
+Thrumiss<nl2>Zephyr Guardian
+#### 1D9408:033
+Nariel
+#### 1D6EC4:033
+Nariel<nl2>the Oracle
+#### 1D9408:034
+Solar Grass
+#### 1D6EC4:034
+Solar Grass
+#### 1D9408:035
+Laser Whip
+#### 1D6EC4:035
+Laser Whip
+#### 1D9408:036
+Dracobarrier
+#### 1D6EC4:036
+Dracobarrier
+#### 1D9408:037
+Misha
+#### 1D6EC4:037
+Misha<nl2>Channeler of Suns
+#### 1D9408:038
+Migalo
+#### 1D6EC4:038
+Migalo<nl2>Vizier of Spycraft
+#### 1D9408:039
+Sol Galla
+#### 1D6EC4:039
+Sol Galla<nl2>Halo Guardian
+#### 1D9408:040
+Lunar Charger
+#### 1D6EC4:040
+Lunar Charger
+#### 1D9408:041
+Emperor Quazla
+#### 1D6EC4:041
+Emperor Quazla
+#### 1D9408:042
+Aqua Ranger
+#### 1D6EC4:042
+Aqua Ranger
+#### 1D9408:043
+Aqua Grappler
+#### 1D6EC4:043
+Aqua Grappler
+#### 1D9408:044
+Vikorakys
+#### 1D6EC4:044
+Vikorakys
+#### 1D9408:045
+Marine Scramble
+#### 1D6EC4:045
+Marine Scramble
+#### 1D9408:046
+Lalicious
+#### 1D6EC4:046
+Lalicious
+#### 1D9408:047
+Prowling Elephish
+#### 1D6EC4:047
+Prowling Elephish
+#### 1D9408:048
+Wave Lance
+#### 1D6EC4:048
+Wave Lance
+#### 1D9408:049
+Illusion Fish
+#### 1D6EC4:049
+Illusion Fish
+#### 1D9408:050
+Candy Cluster
+#### 1D6EC4:050
+Candy Cluster
+#### 1D9408:051
+Grape Globbo
+#### 1D6EC4:051
+Grape Globbo
+#### 1D9408:052
+Eureka Charger
+#### 1D6EC4:052
+Eureka Charger
+#### 1D9408:053
+Abzo Dolba
+#### 1D6EC4:053
+Super Necrodragon Abzo Dolba
+#### 1D9408:054
+Megaria
+#### 1D6EC4:054
+Megaria<nl2>Empress of Dread
+#### 1D9408:055
+Galbazeek
+#### 1D6EC4:055
+Necrodragon Galbazeek
+#### 1D9408:056
+Scream Slicer
+#### 1D6EC4:056
+Scream Slicer<nl2>Shadow of Fear
+#### 1D9408:057
+Skeleton Vice
+#### 1D6EC4:057
+Skeleton Vice
+#### 1D9408:058
+Motorcycle Mutant
+#### 1D6EC4:058
+Motorcycle Mutant
+#### 1D9408:059
+Gachack
+#### 1D6EC4:059
+Gachack<nl2>Mechanical Doll
+#### 1D9408:060
+Dimension Splitter
+#### 1D6EC4:060
+Dimension Splitter
+#### 1D9408:061
+Gigaclaws
+#### 1D6EC4:061
+Gigaclaws
+#### 1D9408:062
+Giland
+#### 1D6EC4:062
+Necrodragon Giland
+#### 1D9408:063
+Tyrant Worm
+#### 1D6EC4:063
+Tyrant Worm
+#### 1D9408:064
+Corpse Charger
+#### 1D6EC4:064
+Corpse Charger
+#### 1D9408:065
+Bajula
+#### 1D6EC4:065
+Überdragon Bajula
+#### 1D9408:066
+Jagalzor
+#### 1D6EC4:066
+Magmadragon Jagalzor
+#### 1D9408:067
+Kyrstron
+#### 1D6EC4:067
+Kyrstron<nl2>Lair Delver
+#### 1D9408:068
+Galback
+#### 1D6EC4:068
+Slaphappy Soldier Galback
+#### 1D9408:069
+Furious Onslaught
+#### 1D6EC4:069
+Furious Onslaught
+#### 1D9408:070
+Bruiser Dragon
+#### 1D6EC4:070
+Bruiser Dragon
+#### 1D9408:071
+Rocketdive Skyt.
+#### 1D6EC4:071
+Rocketdive Skyterror
+#### 1D9408:072
+Volcano Charger
+#### 1D6EC4:072
+Volcano Charger
+#### 1D9408:073
+Torpedo Skyterror
+#### 1D6EC4:073
+Torpedo Skyterror
+#### 1D9408:074
+Melgars
+#### 1D6EC4:074
+Magmadragon Melgars
+#### 1D9408:075
+Ultimo
+#### 1D6EC4:075
+Missile Soldier Ultimo
+#### 1D9408:076
+Totto Pipicchi
+#### 1D6EC4:076
+Totto Pipicchi
+#### 1D9408:077
+Bailas Gale
+#### 1D6EC4:077
+Super Terradragon Bailas Gale
+#### 1D9408:078
+Kachua
+#### 1D6EC4:078
+Kachua<nl2>Keeper of the Icegate
+#### 1D9408:079
+Gamiratar
+#### 1D6EC4:079
+Terradragon Gamiratar
+#### 1D9408:080
+Carbonite Scarab
+#### 1D6EC4:080
+Carbonite Scarab
+#### 1D9408:081
+Root Charger
+#### 1D6EC4:081
+Root Charger
+#### 1D9408:082
+Coliseum Shell
+#### 1D6EC4:082
+Coliseum Shell
+#### 1D9408:083
+Dracodance Totem
+#### 1D6EC4:083
+Dracodance Totem
+#### 1D9408:084
+Muscle Charger
+#### 1D6EC4:084
+Muscle Charger
+#### 1D9408:085
+Regarion
+#### 1D6EC4:085
+Terradragon Regarion
+#### 1D9408:086
+Senia
+#### 1D6EC4:086
+Senia<nl2>Orchard Avenger
+#### 1D9408:087
+Bakkra Horn
+#### 1D6EC4:087
+Bakkra Horn<nl2>the Silent
+#### 1D9408:088
+Swine Snout
+#### 1D6EC4:088
+Quixotic Hero Swine Snout
+#### 1D9408:089
+Petrova
+#### 1D6EC4:089
+Petrova<nl2>Channeler of Suns
+#### 1D9408:090
+Glena Vuele
+#### 1D6EC4:090
+Glena Vuele<nl2>the Hypnotic
+#### 1D9408:091
+Mihail
+#### 1D6EC4:091
+Mihail<nl2>Celestial Elemental
+#### 1D9408:092
+Micute
+#### 1D6EC4:092
+Micute<nl2>the Oracle
+#### 1D9408:093
+Nexus Charger
+#### 1D6EC4:093
+Nexus Charger
+#### 1D9408:094
+Tra Rion
+#### 1D6EC4:094
+Tra Rion<nl2>Penumbra Guardian
+#### 1D9408:095
+Betrale
+#### 1D6EC4:095
+Betrale<nl2>the Explorer
+#### 1D9408:096
+Unified Resistance
+#### 1D6EC4:096
+Unified Resistance
+#### 1D9408:097
+Cyclolink
+#### 1D6EC4:097
+Cyclolink<nl2>Spectral Knight
+#### 1D9408:098
+Jil Warka
+#### 1D6EC4:098
+Jil Warka<nl2>Time Guardian
+#### 1D9408:099
+Kalute
+#### 1D6EC4:099
+Kalute<nl2>Vizier of Eternity
+#### 1D9408:100
+Cosmic Wing
+#### 1D6EC4:100
+Cosmic Wing
+#### 1D9408:101
+Aqua Master
+#### 1D6EC4:101
+Aqua Master
+#### 1D9408:102
+Motherboard
+#### 1D6EC4:102
+Marching Motherboard
+#### 1D9408:103
+Emperor Maroll
+#### 1D6EC4:103
+Emperor Maroll
+#### 1D9408:104
+Zeppelin Crawler
+#### 1D6EC4:104
+Zeppelin Crawler
+#### 1D9408:105
+Abduction Charger
+#### 1D6EC4:105
+Abduction Charger
+#### 1D9408:106
+Tekorax
+#### 1D6EC4:106
+Tekorax
+#### 1D9408:107
+Hokira
+#### 1D6EC4:107
+Hokira
+#### 1D9408:108
+Submarine Project
+#### 1D6EC4:108
+Submarine Project
+#### 1D9408:109
+Tentacle Cluster
+#### 1D6EC4:109
+Tentacle Cluster
+#### 1D9408:110
+Scout Cluster
+#### 1D6EC4:110
+Scout Cluster
+#### 1D9408:111
+Kelp Candle
+#### 1D6EC4:111
+Kelp Candle
+#### 1D9408:112
+Impossible Tunnel
+#### 1D6EC4:112
+Impossible Tunnel
+#### 1D9408:113
+Stallob
+#### 1D6EC4:113
+Stallob<nl2>the Lifequasher
+#### 1D9408:114
+Azaghast
+#### 1D6EC4:114
+Azaghast<nl2>Tyrant of Shadows
+#### 1D9408:115
+Gabzagul
+#### 1D6EC4:115
+Gabzagul<nl2>Warlord of Pain
+#### 1D9408:116
+Ice Vapor
+#### 1D6EC4:116
+Ice Vapor<nl2>Shadow of Anguish
+#### 1D9408:117
+Slash Charger
+#### 1D6EC4:117
+Slash Charger
+#### 1D9408:118
+Izorist Vhal
+#### 1D6EC4:118
+Necrodragon Izorist Vhal
+#### 1D9408:119
+Venom Worm
+#### 1D6EC4:119
+Venom Worm
+#### 1D9408:120
+Grinning Hunger
+#### 1D6EC4:120
+Grinning Hunger
+#### 1D9408:121
+Acid Reflux
+#### 1D6EC4:121
+Acid Reflux<nl2>the Fleshboiler
+#### 1D9408:122
+Trixo
+#### 1D6EC4:122
+Trixo<nl2>Wicked Doll
+#### 1D9408:123
+Bat Doctor
+#### 1D6EC4:123
+Bat Doctor<nl2>Shadow of Undeath
+#### 1D9408:124
+Zombie Carnival
+#### 1D6EC4:124
+Zombie Carnival
+#### 1D9408:125
+Ogrist Vhal
+#### 1D6EC4:125
+Magmadragon Ogrist Vhal
+#### 1D9408:126
+Balesk Baj
+#### 1D6EC4:126
+Balesk Baj<nl2>the Timeburner
+#### 1D9408:127
+Mykee
+#### 1D6EC4:127
+Shock Trooper Mykee
+#### 1D9408:128
+Grash
+#### 1D6EC4:128
+Simian Warrior Grash
+#### 1D9408:129
+Blizzard of Spears
+#### 1D6EC4:129
+Blizzard of Spears
+#### 1D9408:130
+Snaptongue Lizard
+#### 1D6EC4:130
+Snaptongue Lizard
+#### 1D9408:131
+Gigio's Hammer
+#### 1D6EC4:131
+Gigio's Hammer
+#### 1D9408:132
+Fists of Forever
+#### 1D6EC4:132
+Fists of Forever
+#### 1D9408:133
+Quakesaur
+#### 1D6EC4:133
+Quakesaur
+#### 1D9408:134
+Kain
+#### 1D6EC4:134
+Steam Rumbler Kain
+#### 1D9408:135
+Kooza
+#### 1D6EC4:135
+Aerodactyl Kooza
+#### 1D9408:136
+Relentless Blitz
+#### 1D6EC4:136
+Relentless Blitz
+#### 1D9408:137
+Stratosph. Giant
+#### 1D6EC4:137
+Stratosphere Giant
+#### 1D9408:138
+Vreemah
+#### 1D6EC4:138
+Vreemah<nl2>Freaky Mojo Totem
+#### 1D9408:139
+Storm Wrangler
+#### 1D6EC4:139
+Storm Wrangler<nl2>the Furious
+#### 1D9408:140
+Anrist Vhal
+#### 1D6EC4:140
+Terradragon Anrist Vhal
+#### 1D9408:141
+Mana Bonanza
+#### 1D6EC4:141
+Mana Bonanza
+#### 1D9408:142
+Silvermoon
+#### 1D6EC4:142
+Silvermoon Trailblazer
+#### 1D9408:143
+Whispering Totem
+#### 1D6EC4:143
+Whispering Totem
+#### 1D9408:144
+Vine Charger
+#### 1D6EC4:144
+Vine Charger
+#### 1D9408:145
+Solid Horn
+#### 1D6EC4:145
+Solid Horn
+#### 1D9408:146
+Whip Scorpion
+#### 1D6EC4:146
+Whip Scorpion
+#### 1D9408:147
+Cavern Raider
+#### 1D6EC4:147
+Cavern Raider
+#### 1D9408:148
+Sproutling Dance
+#### 1D6EC4:148
+Dance of the Sproutlings
+#### 1D9408:149
+Valborg
+#### 1D6EC4:149
+Divine Machine Armor Valborg
+#### 1D9408:150
+Zaschack
+#### 1D6EC4:150
+Überdragon Zaschack
+#### 1D9408:151
+Giliam
+#### 1D6EC4:151
+Giliam<nl2>the Tormentor
+#### 1D9408:152
+Amnis
+#### 1D6EC4:152
+Amnis<nl2>Holy Elemental
+#### 1D9408:153
+Olgate
+#### 1D6EC4:153
+Olgate<nl2>Nightmare Samurai
+#### 1D9408:154
+Velyrika Dragon
+#### 1D6EC4:154
+Velyrika Dragon
+#### 1D9408:155
+Ultimate Dragon
+#### 1D6EC4:155
+Ultimate Dragon
+#### 1D9408:156
+Saberfili
+#### 1D6EC4:156
+Saberfili<nl2>the Paladin
+#### 1D9408:157
+Baham
+#### 1D6EC4:157
+Überdragon Baham
+#### 1D9408:158
+Dyno Mantis
+#### 1D6EC4:158
+Dyno Mantis<nl2>the Mightspinner
+#### 1D9408:159
+Dark Hydra
+#### 1D6EC4:159
+Dark Hydra<nl2>Evil Planet Lord
+#### 1D9408:160
+Mirror F. Dragon
+#### 1D6EC4:160
+Mirror Force Dragon
+#### 1D9408:161
+Astral Warper
+#### 1D6EC4:161
+Astral Warper
+#### 1D9408:162
+Balga Geyser
+#### 1D6EC4:162
+Magmadragon Balga Geyser
+#### 1D9408:163
+Elena
+#### 1D6EC4:163
+Elena<nl2>Channeler of Suns
+#### 1D9408:164
+Pearl Carras
+#### 1D6EC4:164
+Pearl Carras<nl2>Barrier Guardian
+#### 1D9408:165
+Kazamira
+#### 1D6EC4:165
+Kazamira<nl2>Vizier of Silence
+#### 1D9408:166
+Aqua Hunter
+#### 1D6EC4:166
+Aqua Hunter
+#### 1D9408:167
+Emperor Aloera
+#### 1D6EC4:167
+Emperor Aloera
+#### 1D9408:168
+Twilight Terror
+#### 1D6EC4:168
+Twilight Terror<nl2>Shadow of Purgatory
+#### 1D9408:169
+Millstone Man
+#### 1D6EC4:169
+Millstone Man
+#### 1D9408:170
+Ganzo
+#### 1D6EC4:170
+Ganzo<nl2>Flame Fisherman
+#### 1D9408:171
+Galberius Dragon
+#### 1D6EC4:171
+Galberius Dragon
+#### 1D9408:172
+Verdant Hammer
+#### 1D6EC4:172
+Verdant Hammer
+#### 1D9408:173
+Parthia
+#### 1D6EC4:173
+Parthia<nl2>Dancing Faerie
+#### 1D9408:174
+Natalia
+#### 1D6EC4:174
+Natalia<nl2>Channeler of Suns
+#### 1D9408:175
+Nolka Solka
+#### 1D6EC4:175
+Nolka Solka<nl2>Vizier of Regeneration
+#### 1D9408:176
+Hurricane Fish
+#### 1D6EC4:176
+Hurricane Fish
+#### 1D9408:177
+Cannabis
+#### 1D6EC4:177
+Cannabis
+#### 1D9408:178
+Aioria
+#### 1D6EC4:178
+Aioria<nl2>Dark Princess
+#### 1D9408:179
+Hakanage
+#### 1D6EC4:179
+Hakanage<nl2>Shadow of Transience
+#### 1D9408:180
+Calamity Dragon
+#### 1D6EC4:180
+Calamity Dragon
+#### 1D9408:181
+Gett's Sling
+#### 1D6EC4:181
+Gett's Sling
+#### 1D9408:182
+Entropy Giant
+#### 1D6EC4:182
+Entropy Giant
+#### 1D9408:183
+Flipull
+#### 1D6EC4:183
+Flipull<nl2>Full Bloom Faerie
+#### 1B7A48:001
+Hanusa
+#### 1A8134:001
+Hanusa<nl2>Radiance Elemental
+#### 1B5BC4:001
+Hanusa<nl2>Radiance Elemental
+#### 1B7A48:002
+Urth
+#### 1A8134:002
+Urth<nl2>Purifying Elemental
+#### 1B5BC4:002
+Urth<nl2>Purifying Elemental
+#### 1B7A48:003
+Gran Gure
+#### 1A8134:003
+Gran Gure<nl2>Space Guardian
+#### 1B5BC4:003
+Gran Gure<nl2>Space Guardian
+#### 1B7A48:004
+Rayla
+#### 1A8134:004
+Rayla<nl2>Truth Enforcer
+#### 1B5BC4:004
+Rayla<nl2>Truth Enforcer
+#### 1B7A48:005
+Szubs Kin
+#### 1A8134:005
+Szubs Kin<nl2>Twilight Guardian
+#### 1B5BC4:005
+Szubs Kin<nl2>Twilight Guardian
+#### 1B7A48:006
+Lah
+#### 1A8134:006
+Lah<nl2>Purification Enforcer
+#### 1B5BC4:006
+Lah<nl2>Purification Enforcer
+#### 1B7A48:007
+Dia Nork
+#### 1A8134:007
+Dia Nork<nl2>Moonlight Guardian
+#### 1B5BC4:007
+Dia Nork<nl2>Moonlight Guardian
+#### 1B7A48:008
+Chilias
+#### 1A8134:008
+Chilias<nl2>the Oracle
+#### 1B5BC4:008
+Chilias<nl2>the Oracle
+#### 1B7A48:009
+Holy Awe
+#### 1A8134:009
+Holy Awe
+#### 1B5BC4:009
+Holy Awe
+#### 1B7A48:010
+Laser Wing
+#### 1A8134:010
+Laser Wing
+#### 1B5BC4:010
+Laser Wing
+#### 1B7A48:011
+Toel
+#### 1A8134:011
+Toel<nl2>Vizier of Hope
+#### 1B5BC4:011
+Toel<nl2>Vizier of Hope
+#### 1B7A48:012
+Lok
+#### 1A8134:012
+Lok<nl2>Vizier of Hunting
+#### 1B5BC4:012
+Lok<nl2>Vizier of Hunting
+#### 1B7A48:013
+Frei
+#### 1A8134:013
+Frei<nl2>Vizier of Air
+#### 1B5BC4:013
+Frei<nl2>Vizier of Air
+#### 1B7A48:014
+Ruby Grass
+#### 1A8134:014
+Ruby Grass
+#### 1B5BC4:014
+Ruby Grass
+#### 1B7A48:015
+Iocant
+#### 1A8134:015
+Iocant<nl2>the Oracle
+#### 1B5BC4:015
+Iocant<nl2>the Oracle
+#### 1B7A48:016
+Moonlight Flash
+#### 1A8134:016
+Moonlight Flash
+#### 1B5BC4:016
+Moonlight Flash
+#### 1B7A48:017
+Senatine J. Tree
+#### 1A8134:017
+Senatine Jade Tree
+#### 1B5BC4:017
+Senatine Jade Tree
+#### 1B7A48:018
+Iere
+#### 1A8134:018
+Iere<nl2>Vizier of Bullets
+#### 1B5BC4:018
+Iere<nl2>Vizier of Bullets
+#### 1B7A48:019
+Miele
+#### 1A8134:019
+Miele<nl2>Vizier of Lightning
+#### 1B5BC4:019
+Miele<nl2>Vizier of Lightning
+#### 1B7A48:020
+Emerald Grass
+#### 1A8134:020
+Emerald Grass
+#### 1B5BC4:020
+Emerald Grass
+#### 1B7A48:021
+Reusol
+#### 1A8134:021
+Reusol<nl2>the Oracle
+#### 1B5BC4:021
+Reusol<nl2>the Oracle
+#### 1B7A48:022
+La Ura Giga
+#### 1A8134:022
+La Ura Giga<nl2>Sky Guardian
+#### 1B5BC4:022
+La Ura Giga<nl2>Sky Guardian
+#### 1B7A48:023
+Sonic Wing
+#### 1A8134:023
+Sonic Wing
+#### 1B5BC4:023
+Sonic Wing
+#### 1B7A48:024
+Solar Ray
+#### 1A8134:024
+Solar Ray
+#### 1B5BC4:024
+Solar Ray
+#### 1B7A48:025
+Aqua Sniper
+#### 1A8134:025
+Aqua Sniper
+#### 1B5BC4:025
+Aqua Sniper
+#### 1B7A48:026
+King Depthcon
+#### 1A8134:026
+King Depthcon
+#### 1B5BC4:026
+King Depthcon
+#### 1B7A48:027
+King Ripped-Hide
+#### 1A8134:027
+King Ripped-Hide
+#### 1B5BC4:027
+King Ripped-Hide
+#### 1B7A48:028
+Seamine
+#### 1A8134:028
+Seamine
+#### 1B5BC4:028
+Seamine
+#### 1B7A48:029
+Aqua Knight
+#### 1A8134:029
+Aqua Knight
+#### 1B5BC4:029
+Aqua Knight
+#### 1B7A48:030
+Saucer-H. Shark
+#### 1A8134:030
+Saucer-Head Shark
+#### 1B5BC4:030
+Saucer-Head Shark
+#### 1B7A48:031
+Tropico
+#### 1A8134:031
+Tropico
+#### 1B5BC4:031
+Tropico
+#### 1B7A48:032
+Unicorn Fish
+#### 1A8134:032
+Unicorn Fish
+#### 1B5BC4:032
+Unicorn Fish
+#### 1B7A48:033
+Teleportation
+#### 1A8134:033
+Teleportation
+#### 1B5BC4:033
+Teleportation
+#### 1B7A48:034
+Crystal Memory
+#### 1A8134:034
+Crystal Memory
+#### 1B5BC4:034
+Crystal Memory
+#### 1B7A48:035
+Illusionary Merfolk
+#### 1A8134:035
+Illusionary Merfolk
+#### 1B5BC4:035
+Illusionary Merfolk
+#### 1B7A48:036
+Revolver Fish
+#### 1A8134:036
+Revolver Fish
+#### 1B5BC4:036
+Revolver Fish
+#### 1B7A48:037
+Faerie Child
+#### 1A8134:037
+Faerie Child
+#### 1B5BC4:037
+Faerie Child
+#### 1B7A48:038
+Aqua Soldier
+#### 1A8134:038
+Aqua Soldier
+#### 1B5BC4:038
+Aqua Soldier
+#### 1B7A48:039
+King Coral
+#### 1A8134:039
+King Coral
+#### 1B5BC4:039
+King Coral
+#### 1B7A48:040
+Cyber Brain
+#### 1A8134:040
+Cyber Brain
+#### 1B5BC4:040
+Cyber Brain
+#### 1B7A48:041
+Phantom Fish
+#### 1A8134:041
+Phantom Fish
+#### 1B5BC4:041
+Phantom Fish
+#### 1B7A48:042
+Aqua Hulcus
+#### 1A8134:042
+Aqua Hulcus
+#### 1B5BC4:042
+Aqua Hulcus
+#### 1B7A48:043
+Candy Drop
+#### 1A8134:043
+Candy Drop
+#### 1B5BC4:043
+Candy Drop
+#### 1B7A48:044
+Hunter Fish
+#### 1A8134:044
+Hunter Fish
+#### 1B5BC4:044
+Hunter Fish
+#### 1B7A48:045
+Aqua Vehicle
+#### 1A8134:045
+Aqua Vehicle
+#### 1B5BC4:045
+Aqua Vehicle
+#### 1B7A48:046
+Aqua Guard
+#### 1A8134:046
+Aqua Guard
+#### 1B5BC4:046
+Aqua Guard
+#### 1B7A48:047
+Virtual Tripwire
+#### 1A8134:047
+Virtual Tripwire
+#### 1B5BC4:047
+Virtual Tripwire
+#### 1B7A48:048
+Spiral Gate
+#### 1A8134:048
+Spiral Gate
+#### 1B5BC4:048
+Spiral Gate
+#### 1B7A48:049
+Deathliger
+#### 1A8134:049
+Deathliger<nl2>Lion of Chaos
+#### 1B5BC4:049
+Deathliger<nl2>Lion of Chaos
+#### 1B7A48:050
+Zagaan
+#### 1A8134:050
+Zagaan<nl2>Knight of Darkness
+#### 1B5BC4:050
+Zagaan<nl2>Knight of Darkness
+#### 1B7A48:051
+Vampire Silphy
+#### 1A8134:051
+Vampire Silphy
+#### 1B5BC4:051
+Vampire Silphy
+#### 1B7A48:052
+Gigargon
+#### 1A8134:052
+Gigargon
+#### 1B5BC4:052
+Gigargon
+#### 1B7A48:053
+Night Master
+#### 1A8134:053
+Night Master<nl2>Shadow of Decay
+#### 1B5BC4:053
+Night Master<nl2>Shadow of Decay
+#### 1B7A48:054
+Gigaberos
+#### 1A8134:054
+Gigaberos
+#### 1B5BC4:054
+Gigaberos
+#### 1B7A48:055
+Gigagiele
+#### 1A8134:055
+Gigagiele
+#### 1B5BC4:055
+Gigagiele
+#### 1B7A48:056
+Dark Clown
+#### 1A8134:056
+Dark Clown
+#### 1B5BC4:056
+Dark Clown
+#### 1B7A48:057
+Terror Pit
+#### 1A8134:057
+Terror Pit
+#### 1B5BC4:057
+Terror Pit
+#### 1B7A48:058
+Creeping Plague
+#### 1A8134:058
+Creeping Plague
+#### 1B5BC4:058
+Creeping Plague
+#### 1B7A48:059
+Swamp Worm
+#### 1A8134:059
+Swamp Worm
+#### 1B5BC4:059
+Swamp Worm
+#### 1B7A48:060
+Masked Horror
+#### 1A8134:060
+Masked Horror<nl2>Shadow of Scorn
+#### 1B5BC4:060
+Masked Horror<nl2>Shadow of Scorn
+#### 1B7A48:061
+Dark Raven
+#### 1A8134:061
+Dark Raven<nl2>Shadow of Grief
+#### 1B5BC4:061
+Dark Raven<nl2>Shadow of Grief
+#### 1B7A48:062
+Bone Spider
+#### 1A8134:062
+Bone Spider
+#### 1B5BC4:062
+Bone Spider
+#### 1B7A48:063
+Stinger Worm
+#### 1A8134:063
+Stinger Worm
+#### 1B5BC4:063
+Stinger Worm
+#### 1B7A48:064
+Dark Reversal
+#### 1A8134:064
+Dark Reversal
+#### 1B5BC4:064
+Dark Reversal
+#### 1B7A48:065
+Skeleton Soldier
+#### 1A8134:065
+Skeleton Soldier<nl2>the Defiled
+#### 1B5BC4:065
+Skeleton Soldier<nl2>the Defiled
+#### 1B7A48:066
+Bone Assassin
+#### 1A8134:066
+Bone Assassin<nl2>the Ripper
+#### 1B5BC4:066
+Bone Assassin<nl2>the Ripper
+#### 1B7A48:067
+Bloody Squito
+#### 1A8134:067
+Bloody Squito
+#### 1B5BC4:067
+Bloody Squito
+#### 1B7A48:068
+Bone Ghoul
+#### 1A8134:068
+Writhing Bone Ghoul
+#### 1B5BC4:068
+Writhing Bone Ghoul
+#### 1B7A48:069
+Braineater
+#### 1A8134:069
+Wandering Braineater
+#### 1B5BC4:069
+Wandering Braineater
+#### 1B7A48:070
+Black Feather
+#### 1A8134:070
+Black Feather<nl2>Shadow of Rage
+#### 1B5BC4:070
+Black Feather<nl2>Shadow of Rage
+#### 1B7A48:071
+Death Smoke
+#### 1A8134:071
+Death Smoke
+#### 1B5BC4:071
+Death Smoke
+#### 1B7A48:072
+Ghost Touch
+#### 1A8134:072
+Ghost Touch
+#### 1B5BC4:072
+Ghost Touch
+#### 1B7A48:073
+Scarlet Skyterror
+#### 1A8134:073
+Scarlet Skyterror
+#### 1B5BC4:073
+Scarlet Skyterror
+#### 1B7A48:074
+Astrocomet Drgn
+#### 1A8134:074
+Astrocomet Dragon
+#### 1B5BC4:074
+Astrocomet Dragon
+#### 1B7A48:075
+Gatling Skyterror
+#### 1A8134:075
+Gatling Skyterror
+#### 1B5BC4:075
+Gatling Skyterror
+#### 1B7A48:076
+Bolshack Dragon
+#### 1A8134:076
+Bolshack Dragon
+#### 1B5BC4:076
+Bolshack Dragon
+#### 1B7A48:077
+Ucarn
+#### 1A8134:077
+Explosive Fighter Ucarn
+#### 1B5BC4:077
+Explosive Fighter Ucarn
+#### 1B7A48:078
+Draglide
+#### 1A8134:078
+Draglide
+#### 1B5BC4:078
+Draglide
+#### 1B7A48:079
+Gigio
+#### 1A8134:079
+Nomad Hero Gigio
+#### 1B5BC4:079
+Nomad Hero Gigio
+#### 1B7A48:080
+Rothus
+#### 1A8134:080
+Rothus<nl2>the Traveler
+#### 1B5BC4:080
+Rothus<nl2>the Traveler
+#### 1B7A48:081
+Magma Gazer
+#### 1A8134:081
+Magma Gazer
+#### 1B5BC4:081
+Magma Gazer
+#### 1B7A48:082
+Chaos Strike
+#### 1A8134:082
+Chaos Strike
+#### 1B5BC4:082
+Chaos Strike
+#### 1B7A48:083
+Stonesaur
+#### 1A8134:083
+Stonesaur
+#### 1B5BC4:083
+Stonesaur
+#### 1B7A48:084
+Meteosaur
+#### 1A8134:084
+Meteosaur
+#### 1B5BC4:084
+Meteosaur
+#### 1B7A48:085
+Urherion
+#### 1A8134:085
+Armored Walker Urherion
+#### 1B5BC4:085
+Armored Walker Urherion
+#### 1B7A48:086
+Volcanodon
+#### 1A8134:086
+Super Explosive Volcanodon
+#### 1B5BC4:086
+Super Explosive Volcanodon
+#### 1B7A48:087
+Onslaught. Triceps
+#### 1A8134:087
+Onslaughter Triceps
+#### 1B5BC4:087
+Onslaughter Triceps
+#### 1B7A48:088
+Tornado Flame
+#### 1A8134:088
+Tornado Flame
+#### 1B5BC4:088
+Tornado Flame
+#### 1B7A48:089
+Burning Hellion
+#### 1A8134:089
+Fire Sweeper Burning Hellion
+#### 1B5BC4:089
+Fire Sweeper Burning Hellion
+#### 1B7A48:090
+Horvath
+#### 1A8134:090
+Fatal Attacker Horvath
+#### 1B5BC4:090
+Fatal Attacker Horvath
+#### 1B7A48:091
+Vorg
+#### 1A8134:091
+Immortal Baron<nl2>Vorg
+#### 1B5BC4:091
+Immortal Baron<nl2>Vorg
+#### 1B7A48:092
+Zyler
+#### 1A8134:092
+Brawler Zyler
+#### 1B5BC4:092
+Brawler Zyler
+#### 1B7A48:093
+Picora
+#### 1A8134:093
+Artisan Picora
+#### 1B5BC4:093
+Artisan Picora
+#### 1B7A48:094
+Braid Claw
+#### 1A8134:094
+Deadly Fighter Braid Claw
+#### 1B5BC4:094
+Deadly Fighter Braid Claw
+#### 1B7A48:095
+Crimson Hammer
+#### 1A8134:095
+Crimson Hammer
+#### 1B5BC4:095
+Crimson Hammer
+#### 1B7A48:096
+Burning Power
+#### 1A8134:096
+Burning Power
+#### 1B5BC4:096
+Burning Power
+#### 1B7A48:097
+Great-Horn
+#### 1A8134:097
+Roaring Great-Horn
+#### 1B5BC4:097
+Roaring Great-Horn
+#### 1B7A48:098
+Deathblade Beetle
+#### 1A8134:098
+Deathblade Beetle
+#### 1B5BC4:098
+Deathblade Beetle
+#### 1B7A48:099
+Tower Shell
+#### 1A8134:099
+Tower Shell
+#### 1B5BC4:099
+Tower Shell
+#### 1B7A48:100
+Thorny Mandra
+#### 1A8134:100
+Thorny Mandra
+#### 1B5BC4:100
+Thorny Mandra
+#### 1B7A48:101
+Storm Shell
+#### 1A8134:101
+Storm Shell
+#### 1B5BC4:101
+Storm Shell
+#### 1B7A48:102
+Tri-horn Shepherd
+#### 1A8134:102
+Tri-horn Shepherd
+#### 1B5BC4:102
+Tri-horn Shepherd
+#### 1B7A48:103
+Red-Eye Scorpion
+#### 1A8134:103
+Red-Eye Scorpion
+#### 1B5BC4:103
+Red-Eye Scorpion
+#### 1B7A48:104
+Longhorn
+#### 1A8134:104
+Stampeding Longhorn
+#### 1B5BC4:104
+Stampeding Longhorn
+#### 1B7A48:105
+Natural Snare
+#### 1A8134:105
+Natural Snare
+#### 1B5BC4:105
+Natural Snare
+#### 1B7A48:106
+Aura Blast
+#### 1A8134:106
+Aura Blast
+#### 1B5BC4:106
+Aura Blast
+#### 1B7A48:107
+Poisonous Dahlia
+#### 1A8134:107
+Poisonous Dahlia
+#### 1B5BC4:107
+Poisonous Dahlia
+#### 1B7A48:108
+Forest Hornet
+#### 1A8134:108
+Forest Hornet
+#### 1B5BC4:108
+Forest Hornet
+#### 1B7A48:109
+Coiling Vines
+#### 1A8134:109
+Coiling Vines
+#### 1B5BC4:109
+Coiling Vines
+#### 1B7A48:110
+Dome Shell
+#### 1A8134:110
+Dome Shell
+#### 1B5BC4:110
+Dome Shell
+#### 1B7A48:111
+Poison. Mushroom
+#### 1A8134:111
+Poisonous Mushroom
+#### 1B5BC4:111
+Poisonous Mushroom
+#### 1B7A48:112
+Pangaea's Song
+#### 1A8134:112
+Pangaea's Song
+#### 1B5BC4:112
+Pangaea's Song
+#### 1B7A48:113
+Fear Fang
+#### 1A8134:113
+Fear Fang
+#### 1B5BC4:113
+Fear Fang
+#### 1B7A48:114
+Golden W. Striker
+#### 1A8134:114
+Golden Wing Striker
+#### 1B5BC4:114
+Golden Wing Striker
+#### 1B7A48:115
+Mighty Shouter
+#### 1A8134:115
+Mighty Shouter
+#### 1B5BC4:115
+Mighty Shouter
+#### 1B7A48:116
+Bronze-Arm Tribe
+#### 1A8134:116
+Bronze-Arm Tribe
+#### 1B5BC4:116
+Bronze-Arm Tribe
+#### 1B7A48:117
+Steel Smasher
+#### 1A8134:117
+Steel Smasher
+#### 1B5BC4:117
+Steel Smasher
+#### 1B7A48:118
+Burning Mane
+#### 1A8134:118
+Burning Mane
+#### 1B5BC4:118
+Burning Mane
+#### 1B7A48:119
+Ultimate Force
+#### 1A8134:119
+Ultimate Force
+#### 1B5BC4:119
+Ultimate Force
+#### 1B7A48:120
+Dimension Gate
+#### 1A8134:120
+Dimension Gate
+#### 1B5BC4:120
+Dimension Gate
+#### 1B7A48:121
+Ladia Bale
+#### 1A8134:121
+Ladia Bale<nl2>the Inspirational
+#### 1B5BC4:121
+Ladia Bale<nl2>the Inspirational
+#### 1B7A48:122
+Ethel
+#### 1A8134:122
+Ethel<nl2>Star Sea Elemental
+#### 1B5BC4:122
+Ethel<nl2>Star Sea Elemental
+#### 1B7A48:123
+Phal Eega
+#### 1A8134:123
+Phal Eega<nl2>Dawn Guardian
+#### 1B5BC4:123
+Phal Eega<nl2>Dawn Guardian
+#### 1B7A48:124
+Laguna
+#### 1A8134:124
+Laguna<nl2>Lightning Enforcer
+#### 1B5BC4:124
+Laguna<nl2>Lightning Enforcer
+#### 1B7A48:125
+Spiral Grass
+#### 1A8134:125
+Spiral Grass
+#### 1B5BC4:125
+Spiral Grass
+#### 1B7A48:126
+Larba Geer
+#### 1A8134:126
+Larba Geer<nl2>the Immaculate
+#### 1B5BC4:126
+Larba Geer<nl2>the Immaculate
+#### 1B7A48:127
+Wyn
+#### 1A8134:127
+Wyn<nl2>the Oracle
+#### 1B5BC4:127
+Wyn<nl2>the Oracle
+#### 1B7A48:128
+Diamond Cutter
+#### 1A8134:128
+Diamond Cutter
+#### 1B5BC4:128
+Diamond Cutter
+#### 1B7A48:129
+Magris
+#### 1A8134:129
+Magris<nl2>Vizier of Magnetism
+#### 1B5BC4:129
+Magris<nl2>Vizier of Magnetism
+#### 1B7A48:130
+Fonch
+#### 1A8134:130
+Fonch<nl2>the Oracle
+#### 1B5BC4:130
+Fonch<nl2>the Oracle
+#### 1B7A48:131
+Reso Pacos
+#### 1A8134:131
+Reso Pacos<nl2>Clear Sky Guardian
+#### 1B5BC4:131
+Reso Pacos<nl2>Clear Sky Guardian
+#### 1B7A48:132
+Logic Cube
+#### 1A8134:132
+Logic Cube
+#### 1B5BC4:132
+Logic Cube
+#### 1B7A48:133
+Crystal Paladin
+#### 1A8134:133
+Crystal Paladin
+#### 1B5BC4:133
+Crystal Paladin
+#### 1B7A48:134
+Plasma Chaser
+#### 1A8134:134
+Plasma Chaser
+#### 1B5BC4:134
+Plasma Chaser
+#### 1B7A48:135
+King Nautilus
+#### 1A8134:135
+King Nautilus
+#### 1B5BC4:135
+King Nautilus
+#### 1B7A48:136
+Aqua Bouncer
+#### 1A8134:136
+Aqua Bouncer
+#### 1B5BC4:136
+Aqua Bouncer
+#### 1B7A48:137
+Walter
+#### 1A8134:137
+Hypersquid Walter
+#### 1B5BC4:137
+Hypersquid Walter
+#### 1B7A48:138
+Crystal Lancer
+#### 1A8134:138
+Crystal Lancer
+#### 1B5BC4:138
+Crystal Lancer
+#### 1B7A48:139
+Stained Glass
+#### 1A8134:139
+Stained Glass
+#### 1B5BC4:139
+Stained Glass
+#### 1B7A48:140
+Deep Operation
+#### 1A8134:140
+Deep Operation
+#### 1B5BC4:140
+Deep Operation
+#### 1B7A48:141
+Corile
+#### 1A8134:141
+Corile
+#### 1B5BC4:141
+Corile
+#### 1B7A48:142
+Scissor Eye
+#### 1A8134:142
+Scissor Eye
+#### 1B5BC4:142
+Scissor Eye
+#### 1B7A48:143
+Aqua Shooter
+#### 1A8134:143
+Aqua Shooter
+#### 1B5BC4:143
+Aqua Shooter
+#### 1B7A48:144
+Recon Operation
+#### 1A8134:144
+Recon Operation
+#### 1B5BC4:144
+Recon Operation
+#### 1B7A48:145
+Ultracide Worm
+#### 1A8134:145
+Ultracide Worm
+#### 1B5BC4:145
+Ultracide Worm
+#### 1B7A48:146
+Maginn
+#### 1A8134:146
+Dark Titan Maginn
+#### 1B5BC4:146
+Dark Titan Maginn
+#### 1B7A48:147
+Dark Fiend
+#### 1A8134:147
+General Dark Fiend
+#### 1B5BC4:147
+General Dark Fiend
+#### 1B7A48:148
+Poison Worm
+#### 1A8134:148
+Poison Worm
+#### 1B5BC4:148
+Poison Worm
+#### 1B7A48:149
+Amber Piercer
+#### 1A8134:149
+Amber Piercer
+#### 1B5BC4:149
+Amber Piercer
+#### 1B7A48:150
+Chaos Worm
+#### 1A8134:150
+Chaos Worm
+#### 1B5BC4:150
+Chaos Worm
+#### 1B7A48:151
+Gray Balloon
+#### 1A8134:151
+Gray Balloon<nl2>Shadow of Greed
+#### 1B5BC4:151
+Gray Balloon<nl2>Shadow of Greed
+#### 1B7A48:152
+Lost Soul
+#### 1A8134:152
+Lost Soul
+#### 1B5BC4:152
+Lost Soul
+#### 1B7A48:153
+Gigastand
+#### 1A8134:153
+Gigastand
+#### 1B5BC4:153
+Gigastand
+#### 1B7A48:154
+Horrid Worm
+#### 1A8134:154
+Horrid Worm
+#### 1B5BC4:154
+Horrid Worm
+#### 1B7A48:155
+Marrow Ooze
+#### 1A8134:155
+Marrow Ooze<nl2>the Twister
+#### 1B5BC4:155
+Marrow Ooze<nl2>the Twister
+#### 1B7A48:156
+Critical Blade
+#### 1A8134:156
+Critical Blade
+#### 1B5BC4:156
+Critical Blade
+#### 1B7A48:157
+Valdios
+#### 1A8134:157
+Armored Blaster Valdios
+#### 1B5BC4:157
+Armored Blaster Valdios
+#### 1B7A48:158
+Bolzard Dragon
+#### 1A8134:158
+Bolzard Dragon
+#### 1B5BC4:158
+Bolzard Dragon
+#### 1B7A48:159
+Metalwing Skyt.
+#### 1A8134:159
+Metalwing Skyterror
+#### 1B5BC4:159
+Metalwing Skyterror
+#### 1B7A48:160
+Bombersaur
+#### 1A8134:160
+Bombersaur
+#### 1B5BC4:160
+Bombersaur
+#### 1B7A48:161
+Dogarn
+#### 1A8134:161
+Dogarn<nl2>the Marauder
+#### 1B5BC4:161
+Dogarn<nl2>the Marauder
+#### 1B7A48:162
+Balbaro
+#### 1A8134:162
+Armored Cannon Balbaro
+#### 1B5BC4:162
+Armored Cannon Balbaro
+#### 1B7A48:163
+Curatops
+#### 1A8134:163
+Cavalry General Curatops
+#### 1B5BC4:163
+Cavalry General Curatops
+#### 1B7A48:164
+Burst Shot
+#### 1A8134:164
+Burst Shot
+#### 1B5BC4:164
+Burst Shot
+#### 1B7A48:165
+Galsaur
+#### 1A8134:165
+Galsaur
+#### 1B5BC4:165
+Galsaur
+#### 1B7A48:166
+Gett
+#### 1A8134:166
+Mini Titan Gett
+#### 1B5BC4:166
+Mini Titan Gett
+#### 1B7A48:167
+Kipo
+#### 1A8134:167
+Engineer Kipo
+#### 1B5BC4:167
+Engineer Kipo
+#### 1B7A48:168
+Rumble Gate
+#### 1A8134:168
+Rumble Gate
+#### 1B5BC4:168
+Rumble Gate
+#### 1B7A48:169
+Dual Fang
+#### 1A8134:169
+Fighter Dual Fang
+#### 1B5BC4:169
+Fighter Dual Fang
+#### 1B7A48:170
+Xeno Mantis
+#### 1A8134:170
+Xeno Mantis
+#### 1B5BC4:170
+Xeno Mantis
+#### 1B7A48:171
+Fortress Shell
+#### 1A8134:171
+Fortress Shell
+#### 1B5BC4:171
+Fortress Shell
+#### 1B7A48:172
+Rumbling Terahorn
+#### 1A8134:172
+Rumbling Terahorn
+#### 1B5BC4:172
+Rumbling Terahorn
+#### 1B7A48:173
+Elf-X
+#### 1A8134:173
+Elf-X
+#### 1B5BC4:173
+Elf-X
+#### 1B7A48:174
+Barkwhip
+#### 1A8134:174
+Barkwhip<nl2>the Smasher
+#### 1B5BC4:174
+Barkwhip<nl2>the Smasher
+#### 1B7A48:175
+Silver Fist
+#### 1A8134:175
+Silver Fist
+#### 1B5BC4:175
+Silver Fist
+#### 1B7A48:176
+Mana Crisis
+#### 1A8134:176
+Mana Crisis
+#### 1B5BC4:176
+Mana Crisis
+#### 1B7A48:177
+Tornado Horn
+#### 1A8134:177
+Leaping Tornado Horn
+#### 1B5BC4:177
+Leaping Tornado Horn
+#### 1B7A48:178
+Silver Axe
+#### 1A8134:178
+Silver Axe
+#### 1B5BC4:178
+Silver Axe
+#### 1B7A48:179
+Essence Elf
+#### 1A8134:179
+Essence Elf
+#### 1B5BC4:179
+Essence Elf
+#### 1B7A48:180
+Rainbow Stone
+#### 1A8134:180
+Rainbow Stone
+#### 1B5BC4:180
+Rainbow Stone
+#### 1B7A48:181
+Miar
+#### 1A8134:181
+Miar<nl2>Comet Elemental
+#### 1B5BC4:181
+Miar<nl2>Comet Elemental
+#### 1B7A48:182
+Sieg Balicula
+#### 1A8134:182
+Sieg Balicula<nl2>the Intense
+#### 1B5BC4:182
+Sieg Balicula<nl2>the Intense
+#### 1B7A48:183
+Raza Vega
+#### 1A8134:183
+Raza Vega<nl2>Thunder Guardian
+#### 1B5BC4:183
+Raza Vega<nl2>Thunder Guardian
+#### 1B7A48:184
+Alek
+#### 1A8134:184
+Alek<nl2>Solidity Enforcer
+#### 1B5BC4:184
+Alek<nl2>Solidity Enforcer
+#### 1B7A48:185
+Logic Sphere
+#### 1A8134:185
+Logic Sphere
+#### 1B5BC4:185
+Logic Sphere
+#### 1B7A48:186
+Ra Vu
+#### 1A8134:186
+Ra Vu<nl2>Seeker of Lightning
+#### 1B5BC4:186
+Ra Vu<nl2>Seeker of Lightning
+#### 1B7A48:187
+Sparkle Flower
+#### 1A8134:187
+Sparkle Flower
+#### 1B5BC4:187
+Sparkle Flower
+#### 1B7A48:188
+Boomerang Comet
+#### 1A8134:188
+Boomerang Comet
+#### 1B5BC4:188
+Boomerang Comet
+#### 1B7A48:189
+Aless
+#### 1A8134:189
+Aless<nl2>the Oracle
+#### 1B5BC4:189
+Aless<nl2>the Oracle
+#### 1B7A48:190
+Ur Pale
+#### 1A8134:190
+Ur Pale<nl2>Seeker of Sunlight
+#### 1B5BC4:190
+Ur Pale<nl2>Seeker of Sunlight
+#### 1B7A48:191
+Lena
+#### 1A8134:191
+Lena<nl2>Vizier of Brilliance
+#### 1B5BC4:191
+Lena<nl2>Vizier of Brilliance
+#### 1B7A48:192
+Sundrop Armor
+#### 1A8134:192
+Sundrop Armor
+#### 1B5BC4:192
+Sundrop Armor
+#### 1B7A48:193
+Chaos Fish
+#### 1A8134:193
+Chaos Fish
+#### 1B5BC4:193
+Chaos Fish
+#### 1B7A48:194
+Legendary Bynor
+#### 1A8134:194
+Legendary Bynor
+#### 1B5BC4:194
+Legendary Bynor
+#### 1B7A48:195
+Aqua Deformer
+#### 1A8134:195
+Aqua Deformer
+#### 1B5BC4:195
+Aqua Deformer
+#### 1B7A48:196
+King Neptas
+#### 1A8134:196
+King Neptas
+#### 1B5BC4:196
+King Neptas
+#### 1B7A48:197
+Streaming Shaper
+#### 1A8134:197
+Streaming Shaper
+#### 1B5BC4:197
+Streaming Shaper
+#### 1B7A48:198
+King Ponitas
+#### 1A8134:198
+King Ponitas
+#### 1B5BC4:198
+King Ponitas
+#### 1B7A48:199
+Stinger Ball
+#### 1A8134:199
+Stinger Ball
+#### 1B5BC4:199
+Stinger Ball
+#### 1B7A48:200
+Flood Valve
+#### 1A8134:200
+Flood Valve
+#### 1B5BC4:200
+Flood Valve
+#### 1B7A48:201
+Shtra
+#### 1A8134:201
+Shtra
+#### 1B5BC4:201
+Shtra
+#### 1B7A48:202
+Angler Cluster
+#### 1A8134:202
+Angler Cluster
+#### 1B5BC4:202
+Angler Cluster
+#### 1B7A48:203
+Emeral
+#### 1A8134:203
+Emeral
+#### 1B5BC4:203
+Emeral
+#### 1B7A48:204
+Liquid Scope
+#### 1A8134:204
+Liquid Scope
+#### 1B5BC4:204
+Liquid Scope
+#### 1B7A48:205
+Giriel
+#### 1A8134:205
+Giriel<nl2>Ghastly Warrior
+#### 1B5BC4:205
+Giriel<nl2>Ghastly Warrior
+#### 1B7A48:206
+Jack Viper
+#### 1A8134:206
+Jack Viper<nl2>Shadow of Doom
+#### 1B5BC4:206
+Jack Viper<nl2>Shadow of Doom
+#### 1B7A48:207
+Gamil
+#### 1A8134:207
+Gamil<nl2>Knight of Hatred
+#### 1B5BC4:207
+Gamil<nl2>Knight of Hatred
+#### 1B7A48:208
+Scratchclaw
+#### 1A8134:208
+Scratchclaw
+#### 1B5BC4:208
+Scratchclaw
+#### 1B7A48:209
+Ghastly Drain
+#### 1A8134:209
+Ghastly Drain
+#### 1B5BC4:209
+Ghastly Drain
+#### 1B7A48:210
+Hang Worm
+#### 1A8134:210
+Hang Worm<nl2>Fetid Larva
+#### 1B5BC4:210
+Hang Worm<nl2>Fetid Larva
+#### 1B7A48:211
+Baraga
+#### 1A8134:211
+Baraga<nl2>Blade of Gloom
+#### 1B5BC4:211
+Baraga<nl2>Blade of Gloom
+#### 1B7A48:212
+Eldritch Poison
+#### 1A8134:212
+Eldritch Poison
+#### 1B5BC4:212
+Eldritch Poison
+#### 1B7A48:213
+Mudman
+#### 1A8134:213
+Mudman
+#### 1B5BC4:213
+Mudman
+#### 1B7A48:214
+Belbetphlo
+#### 1A8134:214
+Wailing Shadow Belbetphlo
+#### 1B5BC4:214
+Wailing Shadow Belbetphlo
+#### 1B7A48:215
+Bone Piercer
+#### 1A8134:215
+Bone Piercer
+#### 1B5BC4:215
+Bone Piercer
+#### 1B7A48:216
+Snake Attack
+#### 1A8134:216
+Snake Attack
+#### 1B5BC4:216
+Snake Attack
+#### 1B7A48:217
+Garkago Dragon
+#### 1A8134:217
+Garkago Dragon
+#### 1B5BC4:217
+Garkago Dragon
+#### 1B7A48:218
+Jabaha
+#### 1A8134:218
+Überdragon Jabaha
+#### 1B5BC4:218
+Überdragon Jabaha
+#### 1B7A48:219
+Boltail Dragon
+#### 1A8134:219
+Boltail Dragon
+#### 1B5BC4:219
+Boltail Dragon
+#### 1B7A48:220
+Flametropus
+#### 1A8134:220
+Flametropus
+#### 1B5BC4:220
+Flametropus
+#### 1B7A48:221
+Blaze Cannon
+#### 1A8134:221
+Blaze Cannon
+#### 1B5BC4:221
+Blaze Cannon
+#### 1B7A48:222
+Muramasa
+#### 1A8134:222
+Muramasa<nl2>Duke of Blades
+#### 1B5BC4:222
+Muramasa<nl2>Duke of Blades
+#### 1B7A48:223
+Quelos
+#### 1A8134:223
+Armored Warrior Quelos
+#### 1B5BC4:223
+Armored Warrior Quelos
+#### 1B7A48:224
+Searing Wave
+#### 1A8134:224
+Searing Wave
+#### 1B5BC4:224
+Searing Wave
+#### 1B7A48:225
+Joe
+#### 1A8134:225
+Explosive Dude Joe
+#### 1B5BC4:225
+Explosive Dude Joe
+#### 1B7A48:226
+Baby Zoppe
+#### 1A8134:226
+Baby Zoppe
+#### 1B5BC4:226
+Baby Zoppe
+#### 1B7A48:227
+Bullraizer
+#### 1A8134:227
+Snip Striker Bullraizer
+#### 1B5BC4:227
+Snip Striker Bullraizer
+#### 1B7A48:228
+Volcanic Arrows
+#### 1A8134:228
+Volcanic Arrows
+#### 1B5BC4:228
+Volcanic Arrows
+#### 1B7A48:229
+Earthstomp Giant
+#### 1A8134:229
+Earthstomp Giant
+#### 1B5BC4:229
+Earthstomp Giant
+#### 1B7A48:230
+Gigamantis
+#### 1A8134:230
+Gigamantis
+#### 1B5BC4:230
+Gigamantis
+#### 1B7A48:231
+Dawn Giant
+#### 1A8134:231
+Dawn Giant
+#### 1B5BC4:231
+Dawn Giant
+#### 1B7A48:232
+Psyshroom
+#### 1A8134:232
+Psyshroom
+#### 1B5BC4:232
+Psyshroom
+#### 1B7A48:233
+Aurora of Reversal
+#### 1A8134:233
+Aurora of Reversal
+#### 1B5BC4:233
+Aurora of Reversal
+#### 1B7A48:234
+Pomegranate
+#### 1A8134:234
+Masked Pomegranate
+#### 1B5BC4:234
+Masked Pomegranate
+#### 1B7A48:235
+Pouch Shell
+#### 1A8134:235
+Pouch Shell
+#### 1B5BC4:235
+Pouch Shell
+#### 1B7A48:236
+Mana Nexus
+#### 1A8134:236
+Mana Nexus
+#### 1B5BC4:236
+Mana Nexus
+#### 1B7A48:237
+Dash-Horn
+#### 1A8134:237
+Raging Dash-Horn
+#### 1B5BC4:237
+Raging Dash-Horn
+#### 1B7A48:238
+Sword Butterfly
+#### 1A8134:238
+Sword Butterfly
+#### 1B5BC4:238
+Sword Butterfly
+#### 1B7A48:239
+Sniper Mosquito
+#### 1A8134:239
+Sniper Mosquito
+#### 1B5BC4:239
+Sniper Mosquito
+#### 1B7A48:240
+Roar of the Earth
+#### 1A8134:240
+Roar of the Earth
+#### 1B5BC4:240
+Roar of the Earth
+#### 1B7A48:241
+Rimuel
+#### 1A8134:241
+Rimuel<nl2>Cloudbreak Elemental
+#### 1B5BC4:241
+Rimuel<nl2>Cloudbreak Elemental
+#### 1B7A48:242
+Alcadeias
+#### 1A8134:242
+Alcadeias<nl2>Lord of Spirits
+#### 1B5BC4:242
+Alcadeias<nl2>Lord of Spirits
+#### 1B7A48:243
+Aeris
+#### 1A8134:243
+Aeris<nl2>Flight Elemental
+#### 1B5BC4:243
+Aeris<nl2>Flight Elemental
+#### 1B7A48:244
+Ouks
+#### 1A8134:244
+Ouks<nl2>Vizier of Restoration
+#### 1B5BC4:244
+Ouks<nl2>Vizier of Restoration
+#### 1B7A48:245
+Full Defensor
+#### 1A8134:245
+Full Defensor
+#### 1B5BC4:245
+Full Defensor
+#### 1B7A48:246
+Re Bil
+#### 1A8134:246
+Re Bil<nl2>Seeker of Archery
+#### 1B5BC4:246
+Re Bil<nl2>Seeker of Archery
+#### 1B7A48:247
+Fu Reil
+#### 1A8134:247
+Fu Reil<nl2>Seeker of Storms
+#### 1B5BC4:247
+Fu Reil<nl2>Seeker of Storms
+#### 1B7A48:248
+Milieus
+#### 1A8134:248
+Milieus<nl2>the Daystretcher
+#### 1B5BC4:248
+Milieus<nl2>the Daystretcher
+#### 1B7A48:249
+Mist Rias
+#### 1A8134:249
+Mist Rias<nl2>Sonic Guardian
+#### 1B5BC4:249
+Mist Rias<nl2>Sonic Guardian
+#### 1B7A48:250
+Scream. Sunburst
+#### 1A8134:250
+Screaming Sunburst
+#### 1B5BC4:250
+Screaming Sunburst
+#### 1B7A48:251
+Amber Grass
+#### 1A8134:251
+Amber Grass
+#### 1B5BC4:251
+Amber Grass
+#### 1B7A48:252
+Kolon
+#### 1A8134:252
+Kolon<nl2>the Oracle
+#### 1B5BC4:252
+Kolon<nl2>the Oracle
+#### 1B7A48:253
+Gulan Rias
+#### 1A8134:253
+Gulan Rias<nl2>Speed Guardian
+#### 1B5BC4:253
+Gulan Rias<nl2>Speed Guardian
+#### 1B7A48:254
+Sarius
+#### 1A8134:254
+Sarius<nl2>Vizier of Suppression
+#### 1B5BC4:254
+Sarius<nl2>Vizier of Suppression
+#### 1B7A48:255
+Whisking Whirlwind
+#### 1A8134:255
+Whisking Whirlwind
+#### 1B5BC4:255
+Whisking Whirlwind
+#### 1B8774:000
+King Aquakamui
+#### 1A8780:000
+King Aquakamui
+#### 1B6D10:000
+King Aquakamui
+#### 1B8774:001
+Astral Reef
+#### 1A8780:001
+Astral Reef
+#### 1B6D10:001
+Astral Reef
+#### 1B8774:002
+Smile Angler
+#### 1A8780:002
+Smile Angler
+#### 1B6D10:002
+Smile Angler
+#### 1B8774:003
+Aquan
+#### 1A8780:003
+Aquan
+#### 1B6D10:003
+Aquan
+#### 1B8774:004
+Hydro Hurricane
+#### 1A8780:004
+Hydro Hurricane
+#### 1B6D10:004
+Hydro Hurricane
+#### 1B8774:005
+Hunter Cluster
+#### 1A8780:005
+Hunter Cluster
+#### 1B6D10:005
+Hunter Cluster
+#### 1B8774:006
+Sunlit Keeper
+#### 1A8780:006
+Keeper of the Sunlit Abyss
+#### 1B6D10:006
+Keeper of the Sunlit Abyss
+#### 1B8774:007
+Aqua Jolter
+#### 1A8780:007
+Aqua Jolter
+#### 1B6D10:007
+Aqua Jolter
+#### 1B8774:008
+Marine Flower
+#### 1A8780:008
+Marine Flower
+#### 1B6D10:008
+Marine Flower
+#### 1B8774:009
+Clone Factory
+#### 1A8780:009
+Clone Factory
+#### 1B6D10:009
+Clone Factory
+#### 1B8774:010
+Ballom
+#### 1A8780:010
+Ballom<nl2>Master of Death
+#### 1B6D10:010
+Ballom<nl2>Master of Death
+#### 1B8774:011
+Trox
+#### 1A8780:011
+Trox<nl2>General of Destruction
+#### 1B6D10:011
+Trox<nl2>General of Destruction
+#### 1B8774:012
+Gregoria
+#### 1A8780:012
+Gregoria<nl2>Princess of War
+#### 1B6D10:012
+Gregoria<nl2>Princess of War
+#### 1B8774:013
+Photocide
+#### 1A8780:013
+Photocide<nl2>Lord of the Wastes
+#### 1B6D10:013
+Photocide<nl2>Lord of the Wastes
+#### 1B8774:014
+Chains of Sacrifice
+#### 1A8780:014
+Chains of Sacrifice
+#### 1B6D10:014
+Chains of Sacrifice
+#### 1B8774:015
+Volcano Smog
+#### 1A8780:015
+Volcano Smog<nl2>Deceptive Shade
+#### 1B6D10:015
+Volcano Smog<nl2>Deceptive Shade
+#### 1B8774:016
+Mongrel Man
+#### 1A8780:016
+Mongrel Man
+#### 1B6D10:016
+Mongrel Man
+#### 1B8774:017
+Locomotiver
+#### 1A8780:017
+Locomotiver
+#### 1B6D10:017
+Locomotiver
+#### 1B8774:018
+Gigabolver
+#### 1A8780:018
+Gigabolver
+#### 1B6D10:018
+Gigabolver
+#### 1B8774:019
+Soul Gulp
+#### 1A8780:019
+Soul Gulp
+#### 1B6D10:019
+Soul Gulp
+#### 1B8774:020
+Gregorian Worm
+#### 1A8780:020
+Gregorian Worm
+#### 1B6D10:020
+Gregorian Worm
+#### 1B8774:021
+Shadow Moon
+#### 1A8780:021
+Shadow Moon<nl2>Cursed Shade
+#### 1B6D10:021
+Shadow Moon<nl2>Cursed Shade
+#### 1B8774:022
+Skeleton Thief
+#### 1A8780:022
+Skeleton Thief<nl2>the Revealer
+#### 1B6D10:022
+Skeleton Thief<nl2>the Revealer
+#### 1B8774:023
+Purple Piercer
+#### 1A8780:023
+Purple Piercer
+#### 1B6D10:023
+Purple Piercer
+#### 1B8774:024
+Darkpact
+#### 1A8780:024
+Darkpact
+#### 1B6D10:024
+Darkpact
+#### 1B8774:025
+Galklife Dragon
+#### 1A8780:025
+Galklife Dragon
+#### 1B6D10:025
+Galklife Dragon
+#### 1B8774:026
+Doboulgyser
+#### 1A8780:026
+Doboulgyser<nl2>Giant Rock Beast
+#### 1B6D10:026
+Doboulgyser<nl2>Giant Rock Beast
+#### 1B8774:027
+Chaotic Skyterror
+#### 1A8780:027
+Chaotic Skyterror
+#### 1B6D10:027
+Chaotic Skyterror
+#### 1B8774:028
+Magmarex
+#### 1A8780:028
+Magmarex
+#### 1B6D10:028
+Magmarex
+#### 1B8774:029
+Mega Detonator
+#### 1A8780:029
+Mega Detonator
+#### 1B6D10:029
+Mega Detonator
+#### 1B8774:030
+Missile Boy
+#### 1A8780:030
+Missile Boy
+#### 1B6D10:030
+Missile Boy
+#### 1B8774:031
+Malevolent Sword
+#### 1A8780:031
+Sword of Malevolent Death
+#### 1B6D10:031
+Sword of Malevolent Death
+#### 1B8774:032
+Pippie Kuppie
+#### 1A8780:032
+Pippie Kuppie
+#### 1B6D10:032
+Pippie Kuppie
+#### 1B8774:033
+Blasto
+#### 1A8780:033
+Blasto<nl2>Explosive Soldier
+#### 1B6D10:033
+Blasto<nl2>Explosive Soldier
+#### 1B8774:034
+Kamikaze
+#### 1A8780:034
+Kamikaze<nl2>Chainsaw Warrior
+#### 1B6D10:034
+Kamikaze<nl2>Chainsaw Warrior
+#### 1B8774:035
+Niofa
+#### 1A8780:035
+Niofa<nl2>Horned Protector
+#### 1B6D10:035
+Niofa<nl2>Horned Protector
+#### 1B8774:036
+Supporting Tulip
+#### 1A8780:036
+Supporting Tulip
+#### 1B6D10:036
+Supporting Tulip
+#### 1B8774:037
+Ancient Giant
+#### 1A8780:037
+Ancient Giant
+#### 1B6D10:037
+Ancient Giant
+#### 1B8774:038
+Mystic Inscription
+#### 1A8780:038
+Mystic Inscription
+#### 1B6D10:038
+Mystic Inscription
+#### 1B8774:039
+Benevolent Sword
+#### 1A8780:039
+Sword of Benevolent Life
+#### 1B6D10:039
+Sword of Benevolent Life
+#### 1B8774:040
+3-Eyed Dragonfly
+#### 1A8780:040
+Three-Eyed Dragonfly
+#### 1B6D10:040
+Three-Eyed Dragonfly
+#### 1B8774:041
+Dew Mushroom
+#### 1A8780:041
+Dew Mushroom
+#### 1B6D10:041
+Dew Mushroom
+#### 1B8774:042
+Cannon Shell
+#### 1A8780:042
+Cannon Shell
+#### 1B6D10:042
+Cannon Shell
+#### 1B8774:043
+Exploding Cactus
+#### 1A8780:043
+Exploding Cactus
+#### 1B6D10:043
+Exploding Cactus
+#### 1B8774:044
+Torcon
+#### 1A8780:044
+Torcon
+#### 1B6D10:044
+Torcon
+#### 1B8774:045
+Syrius
+#### 1A8780:045
+Syrius<nl2>Firmament Elemental
+#### 1B6D10:045
+Syrius<nl2>Firmament Elemental
+#### 1B8774:046
+La Byle
+#### 1B6D10:046
+La Byle<nl2>Seeker of the Winds
+#### 1B8774:047
+Syforce
+#### 1B6D10:047
+Syforce<nl2>Aurora Elemental
+#### 1B8774:048
+Snork La
+#### 1B6D10:048
+Snork La<nl2>Shrine Guardian
+#### 1B8774:049
+Glory Snow
+#### 1B6D10:049
+Glory Snow
+#### 1B8774:050
+La Guile
+#### 1B6D10:050
+La Guile<nl2>Seeker of Skyfire
+#### 1B8774:051
+Ballus Q
+#### 1B6D10:051
+Ballus<nl2>Dogfight Enforcer Q
+#### 1B8774:052
+Thunder Net
+#### 1B6D10:052
+Thunder Net
+#### 1B8774:053
+Gallia Zohl Q
+#### 1B6D10:053
+Gallia Zohl<nl2>Iron Guardian Q
+#### 1B8774:054
+Kulus
+#### 1B6D10:054
+Kulus<nl2>Soulshine Enforcer
+#### 1B8774:055
+Calgo
+#### 1B6D10:055
+Calgo<nl2>Vizier of Rainclouds
+#### 1B8774:056
+Le Quist
+#### 1B6D10:056
+Le Quist<nl2>the Oracle
+#### 1B8774:057
+King Tsunami
+#### 1B6D10:057
+King Tsunami
+#### 1B8774:058
+King Mazelan
+#### 1B6D10:058
+King Mazelan
+#### 1B8774:059
+Sea Slug
+#### 1B6D10:059
+Sea Slug
+#### 1B8774:060
+Pokolul
+#### 1B6D10:060
+Pokolul
+#### 1B8774:061
+Divine Riptide
+#### 1B6D10:061
+Divine Riptide
+#### 1B8774:062
+Aqua Surfer
+#### 1B6D10:062
+Aqua Surfer
+#### 1B8774:063
+Hydroturtle Q
+#### 1B6D10:063
+Split-Head Hydroturtle Q
+#### 1B8774:064
+Miracle Quest
+#### 1B6D10:064
+Miracle Quest
+#### 1B8774:065
+Lurking Eel
+#### 1B6D10:065
+Lurking Eel
+#### 1B8774:066
+Spikestrike Q
+#### 1B6D10:066
+Spikestrike Ichthys Q
+#### 1B8774:067
+Steel-T. Cluster
+#### 1B6D10:067
+Steel-Turret Cluster
+#### 1B8774:068
+Solidskin Fish
+#### 1B6D10:068
+Solidskin Fish
+#### 1B8774:069
+Death Cruzer
+#### 1B6D10:069
+Death Cruzer<nl2>the Annihilator
+#### 1B8774:070
+Damudo
+#### 1B6D10:070
+Sinister General Damudo
+#### 1B8774:071
+Vashuna
+#### 1B6D10:071
+Vashuna<nl2>Sword Dancer
+#### 1B8774:072
+Skullsweeper Q
+#### 1B6D10:072
+Skullsweeper Q
+#### 1B8774:073
+Slime Veil
+#### 1B6D10:073
+Slime Veil
+#### 1B8774:074
+Gigakail
+#### 1B6D10:074
+Gigakail
+#### 1B8774:075
+Horned Mutant
+#### 1B6D10:075
+Horned Mutant
+#### 1B8774:076
+Scheming Hands
+#### 1B6D10:076
+Scheming Hands
+#### 1B8774:077
+Gigaling Q
+#### 1B6D10:077
+Gigaling Q
+#### 1B8774:078
+Gigazoul
+#### 1B6D10:078
+Gigazoul
+#### 1B8774:079
+Wisp Howler
+#### 1B6D10:079
+Wisp Howler<nl2>Shadow of Tears
+#### 1B8774:080
+Jewel Spider
+#### 1B6D10:080
+Jewel Spider
+#### 1B8774:081
+Billion-Deg. Dragon
+#### 1B6D10:081
+Billion-Degree Dragon
+#### 1B8774:082
+Bladerush Skyt. Q
+#### 1B6D10:082
+Bladerush Skyterror Q
+#### 1B8774:083
+Twin-Cannon Skyt.
+#### 1B6D10:083
+Twin-Cannon Skyterror
+#### 1B8774:084
+Bargon
+#### 1B6D10:084
+Cannoneer Bargon
+#### 1B8774:085
+Catacl. Eruption
+#### 1B6D10:085
+Cataclysmic Eruption
+#### 1B8774:086
+Bolgash Dragon
+#### 1B6D10:086
+Bolgash Dragon
+#### 1B8774:087
+Bombat
+#### 1B6D10:087
+Bombat<nl2>General of Speed
+#### 1B8774:088
+Cyclone Panic
+#### 1B6D10:088
+Cyclone Panic
+#### 1B8774:089
+Javelin Wyvern
+#### 1B6D10:089
+Storm Javelin Wyvern
+#### 1B8774:090
+Rikabu
+#### 1B6D10:090
+Rikabu<nl2>the Dismantler
+#### 1B8774:091
+Kip Chippotto
+#### 1B6D10:091
+Kip Chippotto
+#### 1B8774:092
+Blazosaur Q
+#### 1B6D10:092
+Blazosaur Q
+#### 1B8774:093
+Avalanche Giant
+#### 1B6D10:093
+Avalanche Giant
+#### 1B8774:094
+Obsidian Scarab
+#### 1B6D10:094
+Obsidian Scarab
+#### 1B8774:095
+Nocturnal Giant
+#### 1B6D10:095
+Nocturnal Giant
+#### 1B8774:096
+Bloodwing Mantis
+#### 1B6D10:096
+Bloodwing Mantis
+#### 1B8774:097
+Brutal Charge
+#### 1B6D10:097
+Brutal Charge
+#### 1B8774:098
+Moon Horn
+#### 1B6D10:098
+Moon Horn
+#### 1B8774:099
+Balloonshroom Q
+#### 1B6D10:099
+Balloonshroom Q
+#### 1B8774:100
+Enchanted Soil
+#### 1B6D10:100
+Enchanted Soil
+#### 1B8774:101
+Scissor Scarab
+#### 1B6D10:101
+Scissor Scarab
+#### 1B8774:102
+Ambush Scorpion
+#### 1B6D10:102
+Ambush Scorpion
+#### 1B8774:103
+Smash Horn Q
+#### 1B6D10:103
+Smash Horn Q
+#### 1B8774:104
+Crow Winger
+#### 1B6D10:104
+Crow Winger
+#### 1B8774:105
+Craze Valkyrie
+#### 1B6D10:105
+Craze Valkyrie<nl2>the Drastic
+#### 1B8774:106
+Laveil
+#### 1B6D10:106
+Laveil<nl2>Seeker of Catastrophe
+#### 1B8774:107
+Lu Gila
+#### 1B6D10:107
+Lu Gila<nl2>Silver Rift Guardian
+#### 1B8774:108
+Invincible Aura
+#### 1B6D10:108
+Invincible Aura
+#### 1B8774:109
+Arc Bine
+#### 1B6D10:109
+Arc Bine<nl2>the Astounding
+#### 1B8774:110
+Forbos
+#### 1B6D10:110
+Forbos<nl2>Sanctum Guardian Q
+#### 1B8774:111
+Gariel
+#### 1B6D10:111
+Gariel<nl2>Elemental of Sunbeams
+#### 1B8774:112
+Cosmogold
+#### 1B6D10:112
+Cosmogold<nl2>Spectral Knight
+#### 1B8774:113
+Telitol
+#### 1B6D10:113
+Telitol<nl2>the Explorer
+#### 1B8774:114
+Bonds of Justice
+#### 1B6D10:114
+Bonds of Justice
+#### 1B8774:115
+Dava Torey
+#### 1B6D10:115
+Dava Torey<nl2>Seeker of Clouds
+#### 1B8774:116
+Razorpine Tree
+#### 1B6D10:116
+Razorpine Tree
+#### 1B8774:117
+Adomis
+#### 1B6D10:117
+Adomis<nl2>the Oracle
+#### 1B8774:118
+Moontear
+#### 1B6D10:118
+Moontear<nl2>Spectral Knight
+#### 1B8774:119
+Rain of Arrows
+#### 1B6D10:119
+Rain of Arrows
+#### 1B8774:120
+Protective Force
+#### 1B6D10:120
+Protective Force
+#### 1B8774:121
+Chen Treg
+#### 1B6D10:121
+Chen Treg<nl2>Vizier of Blades
+#### 1B8774:122
+Chekicul
+#### 1B6D10:122
+Chekicul<nl2>Vizier of Endurance
+#### 1B8774:123
+Kanesill
+#### 1B6D10:123
+Kanesill<nl2>the Explorer
+#### 1B8774:124
+Lightning Grass
+#### 1B6D10:124
+Lightning Grass
+#### 1B8774:125
+Ballas
+#### 1B6D10:125
+Ballas<nl2>Vizier of Electrons
+#### 1B8774:126
+Yuluk
+#### 1B6D10:126
+Yuluk<nl2>the Oracle
+#### 1B8774:127
+Vess
+#### 1B6D10:127
+Vess<nl2>the Oracle
+#### 1B8774:128
+Sphere of Wonder
+#### 1B6D10:128
+Sphere of Wonder
+#### 1B8774:129
+Q-tronic Hypermind
+#### 1B6D10:129
+Q-tronic Hypermind
+#### 1B8774:130
+Crystal Jouster
+#### 1B6D10:130
+Crystal Jouster
+#### 1B8774:131
+Aeropica
+#### 1B6D10:131
+Aeropica
+#### 1B8774:132
+Inv. Technology
+#### 1B6D10:132
+Invincible Technology
+#### 1B8774:133
+Fort Megacluster
+#### 1B6D10:133
+Fort Megacluster
+#### 1B8774:134
+King Triumphant
+#### 1B6D10:134
+King Triumphant
+#### 1B8774:135
+Midnight Crawler
+#### 1B6D10:135
+Midnight Crawler
+#### 1B8774:136
+Raptor Fish
+#### 1B6D10:136
+Raptor Fish
+#### 1B8774:137
+Kyuroro
+#### 1B6D10:137
+Kyuroro
+#### 1B8774:138
+Ripple Lotus Q
+#### 1B6D10:138
+Ripple Lotus Q
+#### 1B8774:139
+Neon Cluster
+#### 1B6D10:139
+Neon Cluster
+#### 1B8774:140
+Hazard Crawler
+#### 1B6D10:140
+Hazard Crawler
+#### 1B8774:141
+Overload Cluster
+#### 1B6D10:141
+Overload Cluster
+#### 1B8774:142
+Thrash Crawler
+#### 1B6D10:142
+Thrash Crawler
+#### 1B8774:143
+Shock Hurricane
+#### 1B6D10:143
+Shock Hurricane
+#### 1B8774:144
+Mystic Dreamscape
+#### 1B6D10:144
+Mystic Dreamscape
+#### 1B8774:145
+Sopian
+#### 1B6D10:145
+Sopian
+#### 1B8774:146
+Aqua Rider
+#### 1B6D10:146
+Aqua Rider
+#### 1B8774:147
+Promephius Q
+#### 1B6D10:147
+Promephius Q
+#### 1B8774:148
+Madrillon Fish
+#### 1B6D10:148
+Madrillon Fish
+#### 1B8774:149
+Steam Star
+#### 1B6D10:149
+Steam Star
+#### 1B8774:150
+Zepimeteus
+#### 1B6D10:150
+Zepimeteus
+#### 1B8774:151
+Energy Stream
+#### 1B6D10:151
+Energy Stream
+#### 1B8774:152
+Spiral Gate
+#### 1B6D10:152
+Spiral Gate
+#### 1B8774:153
+Gigazald
+#### 1B6D10:153
+Phantasmal Horror Gigazald
+#### 1B8774:154
+Daidalos
+#### 1B6D10:154
+Daidalos<nl2>General of Fury
+#### 1B8774:155
+Tank Mutant
+#### 1B6D10:155
+Tank Mutant
+#### 1B8774:156
+Invincible Abyss
+#### 1B6D10:156
+Invincible Abyss
+#### 1B8774:157
+Frost Specter
+#### 1B6D10:157
+Frost Specter<nl2>Shadow of Age
+#### 1B8774:158
+Gnarvash
+#### 1B6D10:158
+Gnarvash<nl2>Merchant of Blood
+#### 1B8774:159
+Schuka
+#### 1B6D10:159
+Schuka<nl2>Duke of Amnesia
+#### 1B8774:160
+Grave Worm Q
+#### 1B6D10:160
+Grave Worm Q
+#### 1B8774:161
+Vile Mulder
+#### 1B6D10:161
+Vile Mulder<nl2>Wing of the Void
+#### 1B8774:162
+Wicked Soul Reinc.
+#### 1B6D10:162
+Wicked Soul Reincarnation
+#### 1B8774:163
+Gigagriff
+#### 1B6D10:163
+Gigagriff
+#### 1B8774:164
+Bazooka Mutant
+#### 1B6D10:164
+Bazooka Mutant
+#### 1B8774:165
+Skullcutter
+#### 1B6D10:165
+Skullcutter<nl2>Swarm Leader
+#### 1B8774:166
+Lupa
+#### 1B6D10:166
+Lupa<nl2>Poison-Tipped Doll
+#### 1B8774:167
+Hell Slash
+#### 1B6D10:167
+Hell Slash
+#### 1B8774:168
+Death Proclaim.
+#### 1B6D10:168
+Proclamation of Death
+#### 1B8774:169
+Zorvaz
+#### 1B6D10:169
+Zorvaz<nl2>the Bonecrusher
+#### 1B8774:170
+Grim Soul
+#### 1B6D10:170
+Grim Soul<nl2>Shadow of Reversal
+#### 1B8774:171
+Tentacle Worm
+#### 1B6D10:171
+Tentacle Worm
+#### 1B8774:172
+Cursed Pincher
+#### 1B6D10:172
+Cursed Pincher
+#### 1B8774:173
+Grinning Axe
+#### 1B6D10:173
+Grinning Axe<nl2>the Monstrosity
+#### 1B8774:174
+Junkatz
+#### 1B6D10:174
+Junkatz<nl2>Rabid Doll
+#### 1B8774:175
+Lone Tear
+#### 1B6D10:175
+Lone Tear<nl2>Shadow of Solitude
+#### 1B8774:176
+Death Smoke
+#### 1B6D10:176
+Death Smoke
+#### 1B8774:177
+Executo
+#### 1B6D10:177
+Lava Walker Executo
+#### 1B8774:178
+Bolmeteus Steel D.
+#### 1B6D10:178
+Bolmeteus Steel Dragon
+#### 1B8774:179
+Exorious
+#### 1B6D10:179
+Valiant Warrior Exorious
+#### 1B8774:180
+Inv. Cataclysm
+#### 1B6D10:180
+Invincible Cataclysm
+#### 1B8774:181
+Q-tronic Gargant.
+#### 1B6D10:181
+Q-tronic Gargantua
+#### 1B8774:182
+Valkaizer
+#### 1B6D10:182
+Armored Decimator Valkaizer
+#### 1B8774:183
+Bazagazeal Drgn
+#### 1B6D10:183
+Bazagazeal Dragon
+#### 1B8774:184
+Badlands Lizard
+#### 1B6D10:184
+Badlands Lizard
+#### 1B8774:185
+Rikabu's Screwdr.
+#### 1B6D10:185
+Rikabu's Screwdriver
+#### 1B8774:186
+Crisis Boulder
+#### 1B6D10:186
+Crisis Boulder
+#### 1B8774:187
+Rumblesaur Q
+#### 1B6D10:187
+Rumblesaur Q
+#### 1B8774:188
+Cutthroat Skyt.
+#### 1B6D10:188
+Cutthroat Skyterror
+#### 1B8774:189
+Migasa
+#### 1B6D10:189
+Migasa<nl2>Adept of Chaos
+#### 1B8774:190
+Cocco Lupia
+#### 1B6D10:190
+Cocco Lupia
+#### 1B8774:191
+Spastic Missile
+#### 1B6D10:191
+Spastic Missile
+#### 1B8774:192
+Comet Missile
+#### 1B6D10:192
+Comet Missile
+#### 1B8774:193
+Legionnaire Lizard
+#### 1B6D10:193
+Legionnaire Lizard
+#### 1B8774:194
+Gestuchar
+#### 1B6D10:194
+Armored Scout Gestuchar
+#### 1B8774:195
+Machai
+#### 1B6D10:195
+Automated Weaponmaster Machai
+#### 1B8774:196
+Magnus
+#### 1B6D10:196
+Pyrofighter Magnus
+#### 1B8774:197
+Torchclencher
+#### 1B6D10:197
+Torchclencher
+#### 1B8774:198
+Picora's Wrench
+#### 1B6D10:198
+Picora's Wrench
+#### 1B8774:199
+Choya
+#### 1B6D10:199
+Choya<nl2>the Unheeding
+#### 1B8774:200
+Phantom D. Flame
+#### 1B6D10:200
+Phantom Dragon's Flame
+#### 1B8774:201
+Ultra Mantis
+#### 1B6D10:201
+Ultra Mantis<nl2>Scourge of Fate
+#### 1B8774:202
+Cliffcrush Giant
+#### 1B6D10:202
+Cliffcrush Giant
+#### 1B8774:203
+Splinterclaw Wasp
+#### 1B6D10:203
+Splinterclaw Wasp
+#### 1B8774:204
+Invincible Unity
+#### 1B6D10:204
+Invincible Unity
+#### 1B8774:205
+Vosh
+#### 1B6D10:205
+Living Citadel Vosh
+#### 1B8774:206
+Clobber Totem
+#### 1B6D10:206
+Clobber Totem
+#### 1B8774:207
+Factory Shell Q
+#### 1B6D10:207
+Factory Shell Q
+#### 1B8774:208
+Forbidding Totem
+#### 1B6D10:208
+Forbidding Totem
+#### 1B8774:209
+Charmilia
+#### 1B6D10:209
+Charmilia<nl2>the Enticer
+#### 1B8774:210
+Mystic Treasure
+#### 1B6D10:210
+Mystic Treasure Chest
+#### 1B8774:211
+Cantanker. Giant
+#### 1B6D10:211
+Cantankerous Giant
+#### 1B8774:212
+Bliss Totem
+#### 1B6D10:212
+Bliss Totem<nl2>Avatar of Luck
+#### 1B8774:213
+Feather Horn
+#### 1B6D10:213
+Feather Horn<nl2>the Tracker
+#### 1B8774:214
+Paradise Horn
+#### 1B6D10:214
+Paradise Horn
+#### 1B8774:215
+Innocent Hunter
+#### 1B6D10:215
+Innocent Hunter<nl2>Blade of All
+#### 1B8774:216
+Pangaea's Will
+#### 1B6D10:216
+Pangaea's Will
+#### 1B8774:217
+Trench Scarab
+#### 1B6D10:217
+Trench Scarab
+#### 1B8774:218
+Illusory Berry
+#### 1B6D10:218
+Illusory Berry
+#### 1B8774:219
+Carrier Shell
+#### 1B6D10:219
+Carrier Shell
+#### 1B8774:220
+Mighty Bandit
+#### 1B6D10:220
+Mighty Bandit<nl2>Ace of Thieves
+#### 1B8774:221
+Slumber Shell
+#### 1B6D10:221
+Slumber Shell
+#### 1B8774:222
+Garabon
+#### 1B6D10:222
+Garabon<nl2>the Glider
+#### 1B8774:223
+Dimension Gate
+#### 1B6D10:223
+Dimension Gate
+#### 1B8774:224
+Faerie Life
+#### 1B6D10:224
+Faerie Life
+#### 1B8774:225
+Valborg
+#### 1B6D10:225
+Divine Machine Armor Valborg
+#### 1B8774:226
+Zaschack
+#### 1B6D10:226
+Überdragon Zaschack
+#### 1B8774:227
+Giliam
+#### 1B6D10:227
+Giliam<nl2>the Tormentor
+#### 1B8774:228
+Amnis
+#### 1B6D10:228
+Amnis<nl2>Holy Elemental
+#### 1B8774:229
+Olgate
+#### 1B6D10:229
+Olgate<nl2>Nightmare Samurai
+#### 1B8774:230
+Velyrika Dragon
+#### 1B6D10:230
+Velyrika Dragon
+#### 1B8774:231
+Brigade Shell Q
+#### 1B6D10:231
+Brigade Shell Q
+#### 1B8774:232
+Pearl Carras
+#### 1B6D10:232
+Pearl Carras<nl2>Barrier Guardian
+#### 1B8774:233
+Kazamira
+#### 1B6D10:233
+Kazamira<nl2>Vizier of Silence
+#### 1B8774:234
+Aqua Hunter
+#### 1B6D10:234
+Aqua Hunter
+#### 1B8774:235
+Emperor Aloera
+#### 1B6D10:235
+Emperor Aloera
+#### 1B8774:236
+Twilight Terror
+#### 1B6D10:236
+Twilight Terror<nl2>Shadow of Purgatory
+#### 1B8774:237
+Millstone Man
+#### 1B6D10:237
+Millstone Man
+#### 1B8774:238
+Ganzo
+#### 1B6D10:238
+Ganzo<nl2>Flame Fisherman
+#### 1B8774:239
+Galberius Dragon
+#### 1B6D10:239
+Galberius Dragon
+#### 1B8774:240
+Verdant Hammer
+#### 1B6D10:240
+Verdant Hammer
+#### 1B8774:241
+Parthia
+#### 1B6D10:241
+Parthia<nl2>Dancing Faerie
+#### 1B8774:242
+Your shields
+#### 1B8774:243
+Opponent's shields
+#### 1B8774:244
+Opponent's hand
+#### 1B8774:245
+You
+#### 1B8774:246
+Opponent
+#### 1B0214:001
+{^120}Hanusa
+#### 1B0214:002
+{^108}Urth
+#### 1B0214:003
+{^120}Gran Gure
+#### 1B0214:004
+{^120}Rayla
+#### 1B0214:005
+{^120}Szubs Kin
+#### 1B0214:006
+{^120}Lah
+#### 1B0214:007
+{^108}Dia Nork
+#### 1B0214:008
+{^120}Chilias
+#### 1B0214:009
+{^108}Holy Awe
+#### 1B0214:010
+{^108}Laser Wing
+#### 1B0214:011
+{^108}Toel
+#### 1B0214:012
+{^108}Lok
+#### 1B0214:013
+{^108}Frei
+#### 1B0214:014
+{^108}Ruby Grass
+#### 1B0214:015
+{^120}Iocant
+#### 1B0214:016
+{^108}Moonlight Flash
+#### 1B0214:017
+{^120}Senatine J. Tree
+#### 1B0214:018
+{^108}Iere
+#### 1B0214:019
+{^108}Miele
+#### 1B0214:020
+{^108}Emerald Grass
+#### 1B0214:021
+{^120}Reusol
+#### 1B0214:022
+{^108}La Ura Giga
+#### 1B0214:023
+{^108}Sonic Wing
+#### 1B0214:024
+{^108}Solar Ray
+#### 1B0214:025
+{^108}Aqua Sniper
+#### 1B0214:026
+{^120}King Depthcon
+#### 1B0214:027
+{^108}King Ripped-Hide
+#### 1B0214:028
+{^108}Seamine
+#### 1B0214:029
+{^108}Aqua Knight
+#### 1B0214:030
+{^108}Saucer-H. Shark
+#### 1B0214:031
+{^120}Tropico
+#### 1B0214:032
+{^120}Unicorn Fish
+#### 1B0214:033
+{^108}Teleportation
+#### 1B0214:034
+{^120}Crystal Memory
+#### 1B0214:035
+{^120}Illusionary Merfolk
+#### 1B0214:036
+{^120}Revolver Fish
+#### 1B0214:037
+{^120}Faerie Child
+#### 1B0214:038
+{^108}Aqua Soldier
+#### 1B0214:039
+{^108}King Coral
+#### 1B0214:040
+{^108}Cyber Brain
+#### 1B0214:041
+{^120}Phantom Fish
+#### 1B0214:042
+{^120}Aqua Hulcus
+#### 1B0214:043
+{^120}Candy Drop
+#### 1B0214:044
+{^120}Hunter Fish
+#### 1B0214:045
+{^120}Aqua Vehicle
+#### 1B0214:046
+{^108}Aqua Guard
+#### 1B0214:047
+{^120}Virtual Tripwire
+#### 1B0214:048
+{^108}Spiral Gate
+#### 1B0214:049
+{^120}Deathliger
+#### 1B0214:050
+{^120}Zagaan
+#### 1B0214:051
+{^120}Vampire Silphy
+#### 1B0214:052
+{^108}Gigargon
+#### 1B0214:053
+{^120}Night Master
+#### 1B0214:054
+{^108}Gigaberos
+#### 1B0214:055
+{^108}Gigagiele
+#### 1B0214:056
+{^120}Dark Clown
+#### 1B0214:057
+{^120}Terror Pit
+#### 1B0214:058
+{^120}Creeping Plague
+#### 1B0214:059
+{^108}Swamp Worm
+#### 1B0214:060
+{^120}Masked Horror
+#### 1B0214:061
+{^120}Dark Raven
+#### 1B0214:062
+{^108}Bone Spider
+#### 1B0214:063
+{^108}Stinger Worm
+#### 1B0214:064
+{^120}Dark Reversal
+#### 1B0214:065
+{^120}Skeleton Soldier
+#### 1B0214:066
+{^120}Bone Assassin
+#### 1B0214:067
+{^120}Bloody Squito
+#### 1B0214:068
+{^108}Bone Ghoul
+#### 1B0214:069
+{^108}Braineater
+#### 1B0214:070
+{^108}Black Feather
+#### 1B0214:071
+{^108}Death Smoke
+#### 1B0214:072
+{^120}Ghost Touch
+#### 1B0214:073
+{^108}Scarlet Skyterror
+#### 1B0214:074
+{^120}Astrocomet Drgn
+#### 1B0214:075
+{^108}Gatling Skyterror
+#### 1B0214:076
+{^120}Bolshack Dragon
+#### 1B0214:077
+{^108}Ucarn
+#### 1B0214:078
+{^120}Draglide
+#### 1B0214:079
+{^120}Gigio
+#### 1B0214:080
+{^108}Rothus
+#### 1B0214:081
+{^120}Magma Gazer
+#### 1B0214:082
+{^108}Chaos Strike
+#### 1B0214:083
+{^120}Stonesaur
+#### 1B0214:084
+{^108}Meteosaur
+#### 1B0214:085
+{^120}Urherion
+#### 1B0214:086
+{^120}Volcanodon
+#### 1B0214:087
+{^108}Onslaught. Triceps
+#### 1B0214:088
+{^120}Tornado Flame
+#### 1B0214:089
+{^120}Burning Hellion
+#### 1B0214:090
+{^120}Horvath
+#### 1B0214:091
+{^108}Vorg
+#### 1B0214:092
+{^120}Zyler
+#### 1B0214:093
+{^108}Picora
+#### 1B0214:094
+{^120}Braid Claw
+#### 1B0214:095
+{^120}Crimson Hammer
+#### 1B0214:096
+{^108}Burning Power
+#### 1B0214:097
+{^120}Great-Horn
+#### 1B0214:098
+{^120}Deathblade Beetle
+#### 1B0214:099
+{^108}Tower Shell
+#### 1B0214:100
+{^120}Thorny Mandra
+#### 1B0214:101
+{^120}Storm Shell
+#### 1B0214:102
+{^108}Tri-horn Shepherd
+#### 1B0214:103
+{^108}Red-Eye Scorpion
+#### 1B0214:104
+{^108}Longhorn
+#### 1B0214:105
+{^120}Natural Snare
+#### 1B0214:106
+{^108}Aura Blast
+#### 1B0214:107
+{^108}Poisonous Dahlia
+#### 1B0214:108
+{^120}Forest Hornet
+#### 1B0214:109
+{^120}Coiling Vines
+#### 1B0214:110
+{^108}Dome Shell
+#### 1B0214:111
+{^108}Poison. Mushroom
+#### 1B0214:112
+{^120}Pangaea's Song
+#### 1B0214:113
+{^108}Fear Fang
+#### 1B0214:114
+{^120}Golden W. Striker
+#### 1B0214:115
+{^120}Mighty Shouter
+#### 1B0214:116
+{^120}Bronze-Arm Tribe
+#### 1B0214:117
+{^108}Steel Smasher
+#### 1B0214:118
+{^108}Burning Mane
+#### 1B0214:119
+{^108}Ultimate Force
+#### 1B0214:120
+{^120}Dimension Gate
+#### 1B0214:121
+{^120}Ladia Bale
+#### 1B0214:122
+{^120}Ethel
+#### 1B0214:123
+{^108}Phal Eega
+#### 1B0214:124
+{^108}Laguna
+#### 1B0214:125
+{^108}Spiral Grass
+#### 1B0214:126
+{^120}Larba Geer
+#### 1B0214:127
+{^108}Wyn
+#### 1B0214:128
+{^120}Diamond Cutter
+#### 1B0214:129
+{^120}Magris
+#### 1B0214:130
+{^120}Fonch
+#### 1B0214:131
+{^120}Reso Pacos
+#### 1B0214:132
+{^108}Logic Cube
+#### 1B0214:133
+{^120}Crystal Paladin
+#### 1B0214:134
+{^120}Plasma Chaser
+#### 1B0214:135
+{^108}King Nautilus
+#### 1B0214:136
+{^108}Aqua Bouncer
+#### 1B0214:137
+{^120}Walter
+#### 1B0214:138
+{^120}Crystal Lancer
+#### 1B0214:139
+{^108}Stained Glass
+#### 1B0214:140
+{^108}Deep Operation
+#### 1B0214:141
+{^108}Corile
+#### 1B0214:142
+{^120}Scissor Eye
+#### 1B0214:143
+{^108}Aqua Shooter
+#### 1B0214:144
+{^120}Recon Operation
+#### 1B0214:145
+{^120}Ultracide Worm
+#### 1B0214:146
+{^108}Maginn
+#### 1B0214:147
+{^120}Dark Fiend
+#### 1B0214:148
+{^120}Poison Worm
+#### 1B0214:149
+{^120}Amber Piercer
+#### 1B0214:150
+{^108}Chaos Worm
+#### 1B0214:151
+{^120}Gray Balloon
+#### 1B0214:152
+{^108}Lost Soul
+#### 1B0214:153
+{^120}Gigastand
+#### 1B0214:154
+{^108}Horrid Worm
+#### 1B0214:155
+{^120}Marrow Ooze
+#### 1B0214:156
+{^120}Critical Blade
+#### 1B0214:157
+{^108}Valdios
+#### 1B0214:158
+{^120}Bolzard Dragon
+#### 1B0214:159
+{^108}Metalwing Skyt.
+#### 1B0214:160
+{^108}Bombersaur
+#### 1B0214:161
+{^120}Dogarn
+#### 1B0214:162
+{^120}Balbaro
+#### 1B0214:163
+{^120}Curatops
+#### 1B0214:164
+{^108}Burst Shot
+#### 1B0214:165
+{^120}Galsaur
+#### 1B0214:166
+{^108}Gett
+#### 1B0214:167
+{^108}Kipo
+#### 1B0214:168
+{^120}Rumble Gate
+#### 1B0214:169
+{^108}Dual Fang
+#### 1B0214:170
+{^120}Xeno Mantis
+#### 1B0214:171
+{^120}Fortress Shell
+#### 1B0214:172
+{^120}Rumbling Terahorn
+#### 1B0214:173
+{^108}Elf-X
+#### 1B0214:174
+{^120}Barkwhip
+#### 1B0214:175
+{^108}Silver Fist
+#### 1B0214:176
+{^120}Mana Crisis
+#### 1B0214:177
+{^108}Tornado Horn
+#### 1B0214:178
+{^108}Silver Axe
+#### 1B0214:179
+{^120}Essence Elf
+#### 1B0214:180
+{^120}Rainbow Stone
+#### 1B0214:181
+{^108}Miar
+#### 1B0214:182
+{^120}Sieg Balicula
+#### 1B0214:183
+{^120}Raza Vega
+#### 1B0214:184
+{^120}Alek
+#### 1B0214:185
+{^120}Logic Sphere
+#### 1B0214:186
+{^108}Ra Vu
+#### 1B0214:187
+{^120}Sparkle Flower
+#### 1B0214:188
+{^108}Boomerang Comet
+#### 1B0214:189
+{^108}Aless
+#### 1B0214:190
+{^108}Ur Pale
+#### 1B0214:191
+{^108}Lena
+#### 1B0214:192
+{^120}Sundrop Armor
+#### 1B0214:193
+{^108}Chaos Fish
+#### 1B0214:194
+{^120}Legendary Bynor
+#### 1B0214:195
+{^120}Aqua Deformer
+#### 1B0214:196
+{^120}King Neptas
+#### 1B0214:197
+{^108}Streaming Shaper
+#### 1B0214:198
+{^108}King Ponitas
+#### 1B0214:199
+{^120}Stinger Ball
+#### 1B0214:200
+{^108}Flood Valve
+#### 1B0214:201
+{^120}Shtra
+#### 1B0214:202
+{^120}Angler Cluster
+#### 1B0214:203
+{^120}Emeral
+#### 1B0214:204
+{^108}Liquid Scope
+#### 1B0214:205
+{^120}Giriel
+#### 1B0214:206
+{^120}Jack Viper
+#### 1B0214:207
+{^108}Gamil
+#### 1B0214:208
+{^108}Scratchclaw
+#### 1B0214:209
+{^120}Ghastly Drain
+#### 1B0214:210
+{^120}Hang Worm
+#### 1B0214:211
+{^108}Baraga
+#### 1B0214:212
+{^120}Eldritch Poison
+#### 1B0214:213
+{^108}Mudman
+#### 1B0214:214
+{^120}Belbetphlo
+#### 1B0214:215
+{^120}Bone Piercer
+#### 1B0214:216
+{^120}Snake Attack
+#### 1B0214:217
+{^120}Garkago Dragon
+#### 1B0214:218
+{^120}Jabaha
+#### 1B0214:219
+{^120}Boltail Dragon
+#### 1B0214:220
+{^108}Flametropus
+#### 1B0214:221
+{^108}Blaze Cannon
+#### 1B0214:222
+{^120}Muramasa
+#### 1B0214:223
+{^120}Quelos
+#### 1B0214:224
+{^120}Searing Wave
+#### 1B0214:225
+{^108}Joe
+#### 1B0214:226
+{^120}Baby Zoppe
+#### 1B0214:227
+{^120}Bullraizer
+#### 1B0214:228
+{^120}Volcanic Arrows
+#### 1B0214:229
+{^108}Earthstomp Giant
+#### 1B0214:230
+{^108}Gigamantis
+#### 1B0214:231
+{^108}Dawn Giant
+#### 1B0214:232
+{^120}Psyshroom
+#### 1B0214:233
+{^120}Aurora of Reversal
+#### 1B0214:234
+{^120}Pomegranate
+#### 1B0214:235
+{^108}Pouch Shell
+#### 1B0214:236
+{^108}Mana Nexus
+#### 1B0214:237
+{^120}Dash-Horn
+#### 1B0214:238
+{^108}Sword Butterfly
+#### 1B0214:239
+{^120}Sniper Mosquito
+#### 1B0214:240
+{^120}Roar of the Earth
+#### 1B0214:241
+{^120}Rimuel
+#### 1B0214:242
+{^108}Alcadeias
+#### 1B0214:243
+{^120}Aeris
+#### 1B0214:244
+{^120}Ouks
+#### 1B0214:245
+{^120}Full Defensor
+#### 1B0214:246
+{^108}Re Bil
+#### 1B0214:247
+{^108}Fu Reil
+#### 1B0214:248
+{^120}Milieus
+#### 1B0214:249
+{^108}Mist Rias
+#### 1B0214:250
+{^108}Scream. Sunburst
+#### 1B0214:251
+{^120}Amber Grass
+#### 1B0214:252
+{^108}Kolon
+#### 1B0214:253
+{^108}Gulan Rias
+#### 1B0214:254
+{^120}Sarius
+#### 1B0214:255
+{^120}Whisking Whirlwind
+#### 1B081C:000
+{^120}King Aquakamui
+#### 1B081C:001
+{^108}Astral Reef
+#### 1B081C:002
+{^120}Smile Angler
+#### 1B081C:003
+{^120}Aquan
+#### 1B081C:004
+{^120}Hydro Hurricane
+#### 1B081C:005
+{^120}Hunter Cluster
+#### 1B081C:006
+{^120}Sunlit Keeper
+#### 1B081C:007
+{^120}Aqua Jolter
+#### 1B081C:008
+{^120}Marine Flower
+#### 1B081C:009
+{^120}Clone Factory
+#### 1B081C:010
+{^108}Ballom
+#### 1B081C:011
+{^108}Trox
+#### 1B081C:012
+{^108}Gregoria
+#### 1B081C:013
+{^120}Photocide
+#### 1B081C:014
+{^120}Chains of Sacrifice
+#### 1B081C:015
+{^108}Volcano Smog
+#### 1B081C:016
+{^108}Mongrel Man
+#### 1B081C:017
+{^120}Locomotiver
+#### 1B081C:018
+{^108}Gigabolver
+#### 1B081C:019
+{^120}Soul Gulp
+#### 1B081C:020
+{^108}Gregorian Worm
+#### 1B081C:021
+{^120}Shadow Moon
+#### 1B081C:022
+{^108}Skeleton Thief
+#### 1B081C:023
+{^120}Purple Piercer
+#### 1B081C:024
+{^120}Darkpact
+#### 1B081C:025
+{^120}Galklife Dragon
+#### 1B081C:026
+{^108}Doboulgyser
+#### 1B081C:027
+{^120}Chaotic Skyterror
+#### 1B081C:028
+{^120}Magmarex
+#### 1B081C:029
+{^120}Mega Detonator
+#### 1B081C:030
+{^108}Missile Boy
+#### 1B081C:031
+{^120}Malevolent Sword
+#### 1B081C:032
+{^120}Pippie Kuppie
+#### 1B081C:033
+{^108}Blasto
+#### 1B081C:034
+{^120}Kamikaze
+#### 1B081C:035
+{^120}Niofa
+#### 1B081C:036
+{^120}Supporting Tulip
+#### 1B081C:037
+{^120}Ancient Giant
+#### 1B081C:038
+{^108}Mystic Inscription
+#### 1B081C:039
+{^108}Benevolent Sword
+#### 1B081C:040
+{^108}3-Eyed Dragonfly
+#### 1B081C:041
+{^108}Dew Mushroom
+#### 1B081C:042
+{^120}Cannon Shell
+#### 1B081C:043
+{^120}Exploding Cactus
+#### 1B081C:044
+{^108}Torcon
+#### 1B081C:045
+{^120}Valborg
+#### 1B081C:046
+{^120}Your shields
+#### 1B081C:047
+{^120}Opponent's shields
+#### 1B081C:048
+{^108}Opponent's hand

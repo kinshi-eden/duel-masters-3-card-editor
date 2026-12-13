@@ -1,0 +1,427 @@
+#### 1B30D0:000
+Please connect a GBA link cable.
+Press B to cancel.
+#### 1B30D0:001
+Please connect a GBA link cable.
+B: Cancel   A: Start link
+#### 1B30D0:002
+<CMD 0A> was moved from
+the graveyard to the shields.
+#### 1B30D0:003
+Link error.
+Turn the power off and on again.
+#### 1B30D0:004
+You won't give anything. OK?
+{@36}Yes{@108}No<CMD 17 03 02 0C 02>
+#### 1B30D0:005
+DMP 10000!!
+For debugging
+#### 1B30D0:006
+All recipes unlocked!
+For debugging
+#### 1B30D0:015
+Light & Water Super Defense deck
+Control the board, then grind!
+#### 1B30D0:016
+Water & Darkness Villain deck
+Never let 'em have their way!
+#### 1B30D0:017
+Darkness & Fire Wrecker deck
+Wipe out every enemy creature!
+#### 1B30D0:018
+Fire & Nature Super Rush deck
+Attack fast and hard!
+#### 1B30D0:019
+Nature & Light Big Guys deck
+Finish 'em with one big blast!
+#### 1B30D0:020
+Want to duel?
+{@36}Yes{@84}No<CMD 17 03 02 09 02>
+#### 1B30D0:021
+Back to the main menu.
+#### 1B30D0:022
+<CMD 0A>'s house.
+Tune your decks or save here.
+#### 1B30D0:023
+The place to buy packs!
+You can also pick opponents to duel.
+#### 1B30D0:024
+Battle Arena now open!
+Win 6 rounds to take the title!
+#### 1B30D0:025
+Duel the Temple members
+under 3 special rules!
+#### 1B30D0:026
+Link battles, link trades
+and option settings.
+#### 1B30D0:027
+Build new decks
+or tune your decks.
+#### 1B30D0:028
+See information on
+all kinds of decks.
+#### 1B30D0:029
+<CMD 0A>'s
+battle record so far!
+#### 1B30D0:030
+Overwrite your save
+with the current data.
+#### 1B30D0:031
+Battle Arena now open!
+Enter for 300 DP!
+#### 1B30D0:032
+Welcome! Booster pack
+Set 1 just came in!
+#### 1B30D0:033
+Pick any opponent you like
+and duel as often as you want.
+#### 1B30D0:034
+Use a link cable
+to duel with friends!
+#### 1B30D0:035
+Use a link cable
+to trade cards!
+#### 1B30D0:036
+Change options or check
+how to play.
+#### 1B30D0:037
+Enter passwords
+to get secret cards!
+#### 1B30D0:038
+See the basic rules of
+how to play Duel Masters.
+#### 1B30D0:039
+Read deck-building hints
+and keyword explanations.
+#### 1B30D0:040
+Choose the controls
+used during duels.
+#### 1B30D0:041
+Change the player's
+name.
+#### 1B30D0:042
+Every card limited to 1 copy:
+a Highlander rules duel.
+#### 1B30D0:043
+Only commons allowed in your deck:
+a Full Common Battle.
+#### 1B30D0:044
+Only Set 6 cards allowed:
+a limited-format duel.
+#### 1B30D0:045
+About this Duel Temple.
+#### 1B30D0:046
+Copy a deck.
+Choose an empty deck case.
+#### 1B30D0:047
+Copy the deck here?
+{@36}Yes{@84}No<CMD 17 03 02 09 02>
+#### 1B30D0:048
+Temple <CMD 0A> Battle
+Round <CMD 0B> - Start!
+#### 1B30D0:049
+Temple <CMD 0A> Battle
+Round <CMD 0B> - Won!
+#### 1B30D0:050
+Temple <CMD 0A> Battle
+Defeated in round <CMD 0B>!
+#### 1B30D0:051
+Temple <CMD 0A> Battle
+Won all 3 duels!
+#### 1B30D0:052
+Hmm, beating the Temple members...
+You're quite something, it seems.
+#### 1B30D0:053
+As a reward, I'll give you this.
+Choose any pack you like.
+#### 1B30D0:054
+New duelist: <CMD 0A>!
+Now available in free duels!
+#### 1B30D0:055
+Data saved.
+#### 1B30D0:056
+This is the Duel Temple,
+where you polish your dueling.<wait>
+Here you can face 3 Temple
+members in a row.<wait>
+But at the Temple you can't
+use your usual deck.<wait>
+Highlander, Full Common
+and Set 6: each one<wait>
+uses a deck built
+under different rules.
+#### 1B30D0:057
+Arena Round <CMD 0A>
+VS <CMD 0B> - Start!
+#### 1B30D0:058
+Knocked out in round <CMD 0A>!
+#### 1B30D0:059
+<CMD 0A> got <CMD 0B> DP
+in prize money!
+#### 1B30D0:060
+You won all 7 arena rounds!
+<CMD 0A> is the champion!
+#### 1B30D0:061
+Taking on the arena?
+{@36}Yes{@108}No<CMD 17 03 02 0D 02>
+#### 1B30D0:062
+Whoops, not enough DP.
+Entry costs 300 DP.
+#### 1B30D0:063
+Save your current data?
+{@36}Yes{@108}No<CMD 17 03 02 0D 02>
+#### 1B30D0:064
+This is the Duel Temple,
+where you polish your dueling.<wait>
+Here you can face 3 Temple
+members in a row.<wait>
+But at the Temple you can't
+use your usual deck.<wait>
+Highlander, Full Common
+and Set 6: each one<wait>
+uses a deck built
+under different rules.
+#### 1B30D0:065
+Arena Semifinal
+VS <CMD 0A> - Start!
+#### 1B30D0:066
+Arena Final
+VS <CMD 0A> - Start!
+#### 1B30D0:067
+That password is wrong.
+#### 1B30D0:068
+<CMD 0A>
+got <CMD 0B>!
+#### 1B30D0:069
+Welcome to Duel Masters!
+I'm Sho, the Duel Shaker!<wait>
+Now I'll explain how the game
+goes, so listen up!
+#### 1B30D0:070
+First, at the very top is your house.
+There you can tune your decks<wait>
+and check your record.
+You save your data there, too.
+#### 1B30D0:071
+When you want to duel,
+head to the shop or the arena.
+#### 1B30D0:072
+The shop has free duels:
+1-point matches vs anyone you like.
+#### 1B30D0:073
+The arena has 2-point matches:
+a 6-round knockout tournament!
+#### 1B30D0:074
+Win free duels or arena duels
+and you get DP!<wait>
+Save up DP and the card shop
+will trade it for booster packs!<wait>
+Tune up your deck and
+go for the arena title!
+#### 1B30D0:075
+Link play and option settings
+are at the DM Center.
+#### 1B30D0:076
+So, that's about it.
+Got all that?<wait>
+First, let's head
+to the card shop!
+#### 1B30D0:077
+Welcome!
+Oh, a new face!<wait>
+Is this your first time
+playing Duel Masters?<wait>
+Alright, first I'll teach you
+the rules of Duel Masters!<wait>
+If you don't want to hear it,
+press START to skip.
+#### 1B30D0:078
+Got it? If you want to see
+the rules again,<wait>
+you can review them in
+the DM Center options.<wait>
+To celebrate you starting
+Duel Masters, take this!<wait>
+Pick 1 of these 5 decks.
+#### 1B30D0:079
+Just this once, as a special treat,
+I'll throw this in too!
+#### 1B30D0:080
+<CMD 0A> got lots
+more cards!<wait>
+Check your decks and cards
+at your house.<wait>
+When you want more cards,
+I'll trade you packs for DP.<wait>
+Well then, go for the arena title.
+Good luck!
+#### 1B30D0:081
+Whoa, before you take on
+the arena,<wait>
+you'd better get used to dueling
+in free duels first.
+#### 1B30D0:082
+New duelist: Sayuki!
+Now available in free duels!
+#### 1B30D0:083
+New duelist: Teacher!
+Now available in free duels!
+#### 1B30D0:084
+New duelist: Gedo!
+Now available in free duels!
+#### 1B30D0:085
+A Button: Confirm
+B Button: Back
+#### 1B30D0:086
+Save failed.
+#### 1B30D0:087
+Mimi
+#### 1B30D0:088
+Gyujiro
+#### 1B30D0:089
+Mikuni
+#### 1B30D0:090
+Aizen
+#### 1B30D0:091
+Root
+#### 1B30D0:092
+Fuayu
+#### 1B30D0:093
+Waiting for the other player...
+#### 1B30D0:094
+Cancel the trade and go back?
+{@36}Yes{@108}No<CMD 17 03 02 0D 02>
+#### 1B30D0:095
+Looks like you're short on DP.
+Win duels to earn DP!
+#### 1B30D0:096
+Cancelled.
+Going back somewhere.
+#### 1B30D0:097
+The trade was cancelled.
+Please press the A Button.
+#### 1B30D0:098
+No trade was made!
+#### 1B30D0:099
+Trade complete!
+#### 1B30D0:100
+Trade complete!<wait>
+<CMD 0A>
+got Deck Recipe 99!
+#### 1B30D0:101
+Some decks can't be used anymore
+because cards were removed.<wait>
+Please check the decks
+that can't be used.
+#### 1B30D0:102
+Done checking decks?
+{@36}Yes{@108}No<CMD 17 03 02 0C 02>
+#### 1B30D0:103
+Got every card!
+For debugging
+#### 1B30D0:104
+All characters unlocked!
+For debugging
+#### 1B30D0:105
+Enter after winning 6 titles.
+For debugging
+#### 1B30D0:106
+<CMD 0A>
+got 5000 DP!!
+#### 1B30D0:107
+Congratulations!
+<CMD 0A> wins!<wait>
+<CMD 0A>
+got 1000 DP!<wait>
+And <CMD 0A> also
+got Deck Recipe 98!
+#### 1B30D0:108
+Too bad!
+<CMD 0B> wins!<wait>
+<CMD 0A>
+got 200 DP!<wait>
+And <CMD 0A> also
+got Deck Recipe 98!
+#### 1B30D0:109
+Congratulations!
+<CMD 0A> wins!<wait>
+<CMD 0A>
+got 1000 DP!
+#### 1B30D0:110
+Too bad!
+<CMD 0B> wins!<wait>
+<CMD 0A>
+got 200 DP!
+#### 1B30D0:111
+Duel the same opponent again?
+{@36}Yes{@108}No<CMD 17 03 02 0C 02>
+#### 1B30D0:164
+<CMD 0A>
+got Set 1 cards!!
+#### 1B30D0:165
+<CMD 0A>
+got Set 1 cards!!
+#### 1B30D0:166
+<CMD 0A>
+got Set 1 cards!!
+#### 1B30D0:167
+<CMD 0A>
+got Set 1 cards!!
+#### 1B30D0:168
+<CMD 0A>
+got Set 1 cards!!
+#### 1B30D0:169
+<CMD 0A>
+got Set 1 cards!!
+#### 1B30D0:170
+<CMD 0A>
+got Set 1 cards!!
+#### 1B30D0:171
+<CMD 0A>
+got Set 1 cards!!
+#### 1B30D0:172
+<CMD 0A>
+got Set 1 cards!!
+#### 1B30D0:173
+<CMD 0A>
+got Set 1 cards!!
+#### 1B30D0:174
+<CMD 0A>
+got Set 1 cards!!
+#### 1B30D0:175
+<CMD 0A>
+got Set 1 cards!!
+#### 1B30D0:176
+<CMD 0A> got every
+card from Sets 1-5!!
+#### 1B30D0:177
+<CMD 0A>
+got Set 2 cards!!
+#### 1B30D0:178
+<CMD 0A>
+got Set 3 cards!!
+#### 1B30D0:179
+<CMD 0A>
+got Set 4 cards!!
+#### 1B30D0:180
+<CMD 0A>
+got Set 5 cards!!
+#### 1B30D0:181
+<CMD 0A>
+got Set 6 cards!!
+#### 1B30D0:182
+Password OK!
+Now showing the ending.
+#### 1B30D0:204
+Success! <CMD 0A>
+Titles won: <CMD 07>
+#### 1A7350:002
+<CMD 09> and <CMD 0A>: battle start!
+#### 1A7350:003
+<CMD 09> took <CMD 07> damage.
+#### 1A7350:004
+Transfer done. Checking...
+#### 1A7350:005
+Rules Guide
+#### 1A7350:006
+{^216}Getting ready to send...

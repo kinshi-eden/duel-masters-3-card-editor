@@ -1,0 +1,958 @@
+#### 1F6AC0:001
+<CMD 0F 02 00>Ah!
+That's...!<wait>
+<CMD 0F 01 00><CMD 0D 20 00>
+#### 1F6AC0:003
+<CMD 0F 02 00>Today we settle this for good!<wait>
+<CMD 0F 03 00>KEKEKEKE!
+I WILL DEFEAT YOU<wait>
+AND BECOME THE ONE TRUE
+DUEL KID!<wait>
+<CMD 0F 02 00>Get ready!
+#### 1F6AC0:005
+<CMD 0F 02 00>Kyaaah!<wait>
+<CMD 0D 20 00>
+#### 1F6AC0:006
+<CMD 0F 03 00>I WON...
+I BEAT THE REAL ONE!<wait>
+FROM NOW ON, I WILL BE
+DUEL KID MECHA MIMI<wait>
+AND EVERYONE WILL
+LOVE ME!<wait>
+NOW HAND OVER
+ALL OF YOUR CARDS!<wait>
+<CMD 0D 54 01>
+#### 1F6AC0:007
+<CMD 0F 02 00>That's enough!<wait>
+<CMD 0F 03 00>TCH! WHAT A NUISANCE...<wait>
+<CMD 0F 01 00><CMD 0E 30 00>
+#### 1F6AC0:008
+<CMD 0F 02 00>Hey, wait!<wait>
+<CMD 0E 61 05>
+#### 1F6AC0:009
+<CMD 0F 03 00>Thank you,
+<CMD 0A>!<wait>
+<CMD 0F 02 00>You okay?<wait>
+<CMD 0F 03 00>I'm fine!
+Hurry, go after Mecha Mimi!<wait>
+<CMD 0F 01 00><CMD 0D 20 00><CMD 0E 30 00>
+#### 1F6AC0:011
+<CMD 0F 02 00>Found you!<wait>
+<CMD 0F 03 00>GIH!<wait>
+<CMD 0F 02 00>Now come quietly!<wait>
+<CMD 0E 30 00>
+#### 1F6AC0:013
+<CMD 0F 03 00>Now, now, not so fast.<wait>
+<CMD 0F 02 00>Argh! You again!
+Get out of this town right now!<wait>
+<CMD 0F 03 00>And if I refuse...?<wait>
+<CMD 0F 02 00>Quit joking around!
+There's no way you can<wait>
+rule the dueling world
+with Mecha Duelists!<wait>
+<CMD 0F 03 00>Is that so?
+Duelists all bow down<wait>
+before overwhelming
+strength...<wait>
+Just like young Hakuoh did,
+once Japan's top duelist!<wait>
+Besides...
+I'm almost there.<wait>
+I've nearly gathered the data
+of every duelist in this town...<wait>
+Then I need only input it
+into my Mecha Duelists...<wait>
+<CMD 0F 02 00>Grr...!<wait>
+<CMD 0E 10 00>
+#### 1F6AC0:015
+<CMD 0F 03 00>And once the strongest duelist
+holds the Legendary Card,<wait>
+my revenge will be complete!
+Hahahahaha!<wait>
+<CMD 0F 02 00>The Legendary... Card?<wait>
+<CMD 0F 03 00>So Root hasn't told you
+anything yet, has he?<wait>
+Heh heh... Should you really
+be standing here chatting?<wait>
+Right about now, my Mecha Shobu
+should be running wild in the Arena.<wait>
+<CMD 0F 02 00>Oh no!
+The Arena!<wait>
+<CMD 0F 03 00>Hahahahahahaha!<wait>
+<CMD 0F 01 00><CMD 0D 20 00><CMD 0E 30 00>
+#### 1F6AC0:017
+<CMD 0F 02 00>Yeah! I did it!<wait>
+<CMD 0F 03 00>And this tournament's
+winner is... <CMD 0A>!<wait>
+Congratulations, champ!<wait>
+As prize money, the winner
+gets <CMD 07> DP!
+#### 1F6AC0:018
+Plus a prize pack with rare cards!
+Pick any pack you like!
+#### 1F6AC0:020
+<CMD 0F 03 00>And that's not all! This time
+the winner also gets a Puzzle Card!<wait>
+<CMD 0F 02 00>Alright!
+Puzzle Card number 8 is mine!
+#### 1F6AC0:022
+<CMD 0F 03 00>GI... GIGI...
+P... PUZZLE CARD...<wait>
+<CMD 0F 02 00>What!?
+It can still move!?<wait>
+<CMD 0F 03 00>MUST GIVE DOCTOR SIGN
+THE PUZZLE CARD...<wait>
+<CMD 0F 02 00>Forget it! You're out of
+energy. You're about to shut down!<wait>
+Just stay still!<wait>
+<CMD 0F 03 00>GIGI... GI...
+DOCTOR SIGN...<wait>
+DOCTOR SIGN... WHO
+GAVE US A "HEART"...<wait>
+WE WILL... PRO... TECT...
+DOCTOR SIGN...<wait>
+<CMD 0F 02 00>Mecha Shobu... you...<wait>
+<CMD 0F 03 00>BEEEEEEEEEEEEEEEEEEP<wait>
+<CMD 0F 01 00><CMD 0E 30 00>
+#### 1F6AC0:024
+<CMD 0F 03 00>Looks like it's finally stopped.<wait>
+<CMD 0F 02 00>Doctor...
+This guy...<wait>
+<CMD 0F 03 00>Who'd have thought it had a
+heart so close to a human's...<wait>
+That fool...
+#### 1F6AC0:026
+<CMD 0F 02 00>Doctor?<wait>
+<CMD 0F 03 00>What is it?<wait>
+<CMD 0F 02 00>What's this Legendary Card?
+Has it got to do with Puzzle Cards?<wait>
+<CMD 0F 03 00>So Sign told you...<wait>
+Those Puzzle Cards are
+not just picture cards.<wait>
+When a true duelist gathers
+all 9 of the pieces,<wait>
+they become the Legendary Card...<wait>
+<CMD 0F 02 00>What kind of card is
+the Legendary Card?<wait>
+Do you have one too, Doctor?<wait>
+<CMD 0F 03 00>Yes, I had one long ago.
+But the Legendary Card<wait>
+passes through the ages,
+changing owners and changing form<wait>
+with each new generation
+of duelists.<wait>
+So no one knows what kind
+of Legendary Card<wait>
+the Puzzle Cards you gathered
+will turn into.<wait>
+<CMD 0F 02 00>So I won't know till
+I try, huh...<wait>
+Alright!
+Just one more to go!<wait>
+<CMD 0F 01 00><CMD 0D 20 00><CMD 0E 30 00>
+#### 1F6AC0:028
+<CMD 0F 02 00>Gaaaah!
+I lost again!<wait>
+<CMD 0F 03 00>Phew, I win again.
+That makes it 10 wins, 0 losses.<wait>
+<CMD 0F 02 00>Dang it! One more time!
+I'll keep going till I win!<wait>
+<CMD 0F 03 00>Now, now. Winning isn't
+the point this time, remember?<wait>
+<CMD 0D 20 00>
+#### 1F6AC0:030
+<CMD 0F 02 00>Huh? You two dueling out
+here? That's pretty rare.<wait>
+<CMD 0F 03 00>...Ah, <CMD 0A>.
+Good timing.<wait>
+We were training
+to put a stop to<wait>
+Doctor Sign's evil plans.<wait>
+<CMD 0F 02 00>Ooh, sounds like fun!<wait>
+Train me too, why
+don't you!<wait>
+<CMD 0F 03 00>Sure, no problem.
+I'll go first, then!
+#### 1F6AC0:032
+<CMD 0F 02 00>Ugh! He's nothing like before!
+So this is the ex-champ's power...<wait>
+<CMD 0F 03 00>What's wrong? At this rate you
+can't protect the dueling world!<wait>
+<CMD 0D 10 00>
+#### 1F6AC0:034
+<CMD 0F 02 00>I'm gonna go tune my deck.
+Wait here!<wait>
+<CMD 0F 01 00><CMD 0D 20 00><CMD 0E 30 00>
+#### 1F6AC0:036
+<CMD 0F 02 00>Sorry to keep you!
+I won't lose this time!<wait>
+<CMD 0F 03 00>Alright, let's begin!
+#### 1F6AC0:038
+<CMD 0F 03 00>Not bad at all!
+You're way stronger than before.<wait>
+<CMD 0F 02 00>Heh heh!<wait>
+<CMD 0E 30 00>
+#### 1F6AC0:040
+<CMD 0F 03 00>Alright! Then I'm up next!
+No holding back!<wait>
+<CMD 0F 02 00>You got it!
+Bring it on!
+#### 1F6AC0:042
+<CMD 0F 02 00>Whoa!
+S... so strong...<wait>
+<CMD 0F 03 00>You've still got a ways to go!
+You can't beat those guys like that!<wait>
+Go rework your deck
+and come back.<wait>
+We'll be waiting right here.<wait>
+<CMD 0F 01 00><CMD 0D 20 00><CMD 0E 30 00>
+#### 1F6AC0:044
+<CMD 0F 03 00>Whoa!
+Not bad at all!<wait>
+<CMD 0F 02 00>How about that!<wait>
+<CMD 0F 03 00>Just what we'd expect
+from you!<wait>
+Here, take this.
+I bet you can handle it.
+#### 1F6AC0:045
+<CMD 0F 03 00>You've been getting stronger
+and stronger lately!<wait>
+<CMD 0F 01 00><CMD 0E 30 00>
+#### 1F6AC0:047
+<CMD 0F 03 00>With this, we'll be fine
+no matter who shows up.<wait>
+<CMD 0F 02 00>Alright, Sign!
+Come at me any way you like!<wait>
+<CMD 0F 01 00><CMD 0D 20 00><CMD 0E 30 00>
+#### 1F6AC0:049
+<CMD 0F 02 00>Whoa!
+Wh-what!? A weirdo!<wait>
+<CMD 0F 03 00>Hey, hey, that's rude.<wait>
+<CMD 0F 02 00>Well, you ARE weird.
+You're wearing a bucket...<wait>
+<CMD 0F 03 00>Wait, could you be
+<CMD 0A>?<wait>
+<CMD 0F 02 00>H-how do you
+know my name?<wait>
+<CMD 0F 03 00>I knew it!
+It's the kid Shobu told us about.<wait>
+<CMD 0F 02 00>You know Big Bro Shobu?<wait>
+<CMD 0F 03 00>Something like that.<wait>
+We're both duelists, so let's
+skip the small talk.<wait>
+Got your deck on you?<wait>
+<CMD 0F 02 00>You bet!
+#### 1F6AC0:051
+<CMD 0F 03 00>Oh-ho, just like Shobu said,
+you're quite the duelist.<wait>
+<CMD 0F 02 00>How's that!<wait>
+<CMD 0F 03 00>I'll give you this. Whether you
+can master it is up to you.
+#### 1F6AC0:052
+<CMD 0F 03 00>I came out after the Doctor
+told me about some bad guys...<wait>
+<CMD 0F 02 00>Those guys? With me around,
+they're a piece of cake!<wait>
+<CMD 0F 03 00>Hahaha!
+How reassuring.<wait>
+With you here, this town
+is in good hands.<wait>
+Time to go, Fuayu.<wait>
+<CMD 0F 01 00><CMD 0D 20 00><CMD 0E 30 00>
+#### 1F6AC0:054
+<CMD 0F 03 00>Oh-ho, just like Shobu said,
+you're quite the duelist.<wait>
+<CMD 0F 02 00>Argh! He's dressed like a joke,
+but he's so strong...<wait>
+<CMD 0F 03 00>Hahaha! If you judge people
+by looks, you've got a ways to go.<wait>
+<CMD 0F 02 00>I lost today, but next
+time I'll win for sure!<wait>
+<CMD 0F 03 00>Hahaha!
+How reassuring.<wait>
+With you here, this town
+is in good hands.<wait>
+Time to go, Fuayu.<wait>
+<CMD 0F 01 00><CMD 0D 20 00><CMD 0E 30 00>
+#### 1F6AC0:056
+<CMD 0F 02 00>Ah!
+Found you!<wait>
+<CMD 0F 03 00>KEKEKE!
+NOW, DUEL ME!
+#### 1F6AC0:058
+<CMD 0F 03 00>HAVE YOU GOTTEN WEAKER
+SINCE LAST TIME?<wait>
+AHAHAHAHAHAHAHA!<wait>
+<CMD 0F 02 00>D... dang it...<wait>
+<CMD 0F 01 00><CMD 0D 20 00><CMD 0E 30 00>
+#### 1F6AC0:060
+<CMD 0F 02 00>How's that!<wait>
+<CMD 0F 03 00>KUKUKUKU...<wait>
+<CMD 0F 02 00>Wh-what's so funny!?<wait>
+<CMD 0F 03 00>THANK YOU FOR ALL YOUR
+TROUBLE.<wait>
+BUT BEATING ME NO
+LONGER MEANS ANYTHING.<wait>
+ALL THE DATA ON THIS
+TOWN'S DUELISTS IS IN...<wait>
+RIGHT NOW, DOCTOR SIGN
+IS AT THE ARENA...<wait>
+<CMD 0F 02 00>What!?
+Sign's at the Arena!?<wait>
+<CMD 0F 03 00>AHAHAHAHA!
+IT IS TOO LATE!<wait>
+<CMD 0F 02 00>I'll stop him, no matter what!<wait>
+<CMD 0F 01 00><CMD 0D 20 00>
+#### 1F6AC0:061
+<CMD 0F 03 00>MY ROLE ENDS HERE...<wait>
+DOCTOR SIGN...
+GOOD... LUCK...<wait>
+<CMD 0F 01 00><CMD 0E 30 00>
+#### 1F6AC0:063
+<CMD 0F 02 00>Gwaaaaah!<wait>
+<CMD 0F 01 00><CMD 0D 20 00>
+#### 1F6AC0:064
+<CMD 0F 03 00>Heh heh heh... How weak...
+But of course.<wait>
+I have the data on every
+duelist in this town, after all.<wait>
+Now then, I'll be taking this
+tournament's prize Puzzle Card.<wait>
+<CMD 0D 54 02>
+#### 1F6AC0:065
+<CMD 0F 02 00>Hold it!<wait>
+<CMD 0F 01 00><CMD 0D 10 00>
+#### 1F6AC0:067
+<CMD 0F 02 00>That's far enough!<wait>
+<CMD 0F 01 00><CMD 0D 10 00>
+#### 1F6AC0:069
+<CMD 0F 02 00>I won't let you rule
+the dueling world!<wait>
+<CMD 0F 03 00>My, my, here comes
+another feisty one.<wait>
+<CMD 0D 20 00>
+#### 1F6AC0:071
+<CMD 0F 02 00>Sign, stop this
+foolishness!<wait>
+<CMD 0F 03 00>So you've come, Doctor Root.
+No... Teacher.<wait>
+Your former student has
+returned, stronger than ever.<wait>
+Surely you could praise me a little.
+Behold my magnificent body!
+#### 1F6AC0:073
+<CMD 0F 02 00>Your body...!<wait>
+Y... you rebuilt
+your own body!?<wait>
+<CMD 0F 03 00>Heh heh... All the data that
+Mecha Shobu and the others<wait>
+collected is inside this body...<wait>
+With this data, I can
+lose to no one!<wait>
+I've already absorbed every
+strong duelist in this town!<wait>
+Just 2 or 3 more towns
+with strong duelists,<wait>
+and I'll be an invincible duelist!<wait>
+<CMD 0D 20 00>
+#### 1F6AC0:075
+<CMD 0F 02 00>How could you...<wait>
+<CMD 0F 03 00>But the strongest duelist
+needs the strongest card...<wait>
+Yes, let us have one last dance.
+I want the 8 Puzzle Cards<wait>
+<CMD 0A> holds...
+No, the Legendary Card...<wait>
+And you all want one last chance
+to defeat me and take back<wait>
+this Puzzle Card, don't you?<wait>
+So how about we duel, each
+staking our Puzzle Cards?<wait>
+If you can beat me, this
+Puzzle Card is yours.<wait>
+I'll be waiting in the
+Battle Arena finals!<wait>
+Fight it out among yourselves
+to decide who will challenge me!<wait>
+<CMD 0F 02 00>You're on!
+I'm gonna beat you for sure!<wait>
+<CMD 0F 03 00>Hahahahaha!
+That's the spirit!<wait>
+<CMD 0D 20 00>
+#### 1F6AC0:077
+<CMD 0F 02 00>Wait!
+With that body, you...<wait>
+<CMD 0F 03 00>Teacher... I just wanted to
+become strong, no matter what...<wait>
+I can never go back
+to those days...<wait>
+Now, boys!
+Do try to entertain me!<wait>
+<CMD 0E 30 00>
+#### 1F6AC0:078
+<CMD 0F 02 00>I'm sorry, everyone.
+Please stop him...<wait>
+Sign was my very
+first student...<wait>
+If we don't stop him now,
+in that body, he won't last...<wait>
+<CMD 0E 61 01>
+#### 1F6AC0:079
+<CMD 0F 03 00>Leave it to us!
+Just believe in us!<wait>
+<CMD 0F 02 00>Mm...
+I'm counting on you all.<wait>
+<CMD 0F 01 00><CMD 0D 20 00><CMD 0E 30 00>
+#### 1F6AC0:081
+<CMD 0F 02 00>Yeah! I did it!<wait>
+<CMD 0F 03 00>And this tournament's
+winner is... <CMD 0A>!<wait>
+Congratulations, champ!<wait>
+As prize money, the winner
+gets <CMD 07> DP!
+#### 1F6AC0:082
+Plus a prize pack with rare cards!
+Pick any pack you like!
+#### 1F6AC0:084
+<CMD 0F 02 00>How's that! See that!?
+That's our power!<wait>
+<CMD 0F 03 00>Ugh... I was so close to
+becoming the strongest duelist<wait>
+and ruling the dueling
+world...<wait>
+Well done,
+<CMD 0A>.<wait>
+A promise is a promise.
+Take this.
+#### 1F6AC0:085
+<CMD 0F 02 00>Alright! Puzzle Card number 9
+is mine!
+#### 1F6AC0:087
+<CMD 0F 02 00>Sign...<wait>
+<CMD 0F 03 00>So just piecing together
+other people's data<wait>
+was never enough to beat
+a truly strong duelist...<wait>
+<CMD 0F 02 00>You... you knew that
+from the start...<wait>
+<CMD 0F 01 00><CMD 0D 20 00>
+#### 1F6AC0:089
+<CMD 0F 02 00>DOCTOR SIGN! I WILL
+CRUSH THESE PESTS...<wait>
+<CMD 0F 03 00>That's enough, Mecha Mimi.
+Go back to my teacher.<wait>
+<CMD 0F 02 00>DOCTOR SIGN!
+NO!<wait>
+WE MUST STAY BY
+YOUR SIDE, DOCTOR...<wait>
+<CMD 0F 03 00>I'm truly sorry I dragged you
+into such foolishness.<wait>
+Now rest, Mecha Mimi.<wait>
+<CMD 0F 01 00>Click.<wait>
+<CMD 0F 02 00>DOCTOR SIGN... WHO
+GAVE US A "HEART"...<wait>
+I... LO... VE... YOU...
+DOCTOR... SIGN...<wait>
+TOGETHER... FOR... EVER...<wait>
+BEEEEEEEEEEEEEEEEEP<wait>
+<CMD 0F 01 00><CMD 0D 20 00>
+#### 1F6AC0:091
+<CMD 0F 02 00>Sign...<wait>
+<CMD 0E 10 00>
+#### 1F6AC0:093
+<CMD 0F 03 00>Teacher, that was fun.<wait>
+<CMD 0F 02 00>You fool, don't talk. We must
+operate and restore your body...<wait>
+<CMD 0F 03 00>Heh. Please don't underestimate
+my technical skills.<wait>
+Unlike those kids, this body
+won't break down so easily!<wait>
+Someday, with my own power,
+I'll become the strongest duelist!<wait>
+Boys! I look forward
+to our next meeting!<wait>
+<CMD 0D 20 00>
+#### 1F6AC0:095
+<CMD 0F 02 00>You bet!
+I won't lose!<wait>
+<CMD 0F 03 00>Farewell!
+#### 1F6AC0:097
+<CMD 0F 02 00>W... whoa...
+He flew away...<wait>
+<CMD 0F 03 00>So he's gone...<wait>
+Well, looking at him,
+he should be all right.<wait>
+In any case,
+good work, everyone!<wait>
+<CMD 0D 10 00>
+#### 1F6AC0:099
+<CMD 0F 02 00>Heh heh! I completed
+the Puzzle Card,<wait>
+so that makes me the
+strongest duelist, right?<wait>
+<CMD 0F 03 00>Well then, we'll be starting
+the 2nd Strongest Duelist Cup,<wait>
+so I'll need all those
+Puzzle Cards back.<wait>
+<CMD 0F 02 00>N... no way!<wait>
+<CMD 0F 03 00>Hyo hyo hyo!
+Just kidding, just kidding!<wait>
+You're this tournament's
+strongest duelist!<wait>
+<CMD 0F 01 00><CMD 0E 30 00>
+#### 1F6AC0:101
+<CMD 0F 03 00>You really got strong
+in such a short time!<wait>
+<CMD 0F 01 00><CMD 0E 30 00>
+#### 1F6AC0:103
+<CMD 0F 03 00>Mm-hm! As your master,
+I'm so proud!<wait>
+So you don't lose that
+Legendary Card,<wait>
+I'll hold on to it for you.
+C'mon, let me see it...<wait>
+<CMD 0D 10 00>
+#### 1F6AC0:105
+<CMD 0F 02 00>...What do you think you're doing?<wait>
+<CMD 0F 03 00>Ah, er, I was
+just kidding! Yes!<wait>
+<CMD 0F 01 00><CMD 0D 20 00><CMD 0E 30 00>
+#### 1F6AC0:107
+<CMD 0F 03 00><CMD 0A>, you got
+way too strong!<wait>
+<CMD 0F 02 00>Heh heh heh!<wait>
+I never thought I'd make it
+this far, though!<wait>
+<CMD 0E 30 00>
+#### 1F6AC0:109
+<CMD 0F 03 00>Give us some dueling
+tips sometime, okay?<wait>
+<CMD 0F 02 00>Sure!
+Leave it to me!<wait>
+<CMD 0E 30 00>
+#### 1F6AC0:111
+<CMD 0F 03 00>You did it, <CMD 0A>!<wait>
+<CMD 0F 02 00>Heh heh heh!<wait>
+I beat Big Bro Shobu,
+Japan's best, a few times,<wait>
+so maybe I'll be Japan's
+best pretty soon too!<wait>
+<CMD 0F 03 00>Well, I guess you're finally
+on the same level as me.<wait>
+<CMD 0F 02 00>And who was it that got really
+upset last time?<wait>
+<CMD 0F 03 00>Gulp!
+W-w-well, anyway, I<wait>
+only get serious when
+it really counts!<wait>
+<CMD 0E 10 00>
+#### 1F6AC0:113
+So, wanna have a
+duel after this?<wait>
+<CMD 0D 10 00>
+#### 1F6AC0:115
+<CMD 0F 02 00>Of course! You're on!<wait>
+<CMD 0E 30 00>
+#### 1F6AC0:117
+<CMD 0F 03 00>And so this time's champion
+is <CMD 0A>!<wait>
+But don't get comfy. Duelists
+get stronger every day.<wait>
+Let your guard down for a
+second and they'll pass you!<wait>
+<CMD 0F 02 00>I know, I know!
+I got the Legendary Card too,<wait>
+so I'll keep dueling like crazy
+and get even stronger!<wait>
+I won't lose to anyone!
+#### 1F6AC0:118
+I'm not as strong as Sho, but
+I think I'm stronger than you!
+#### 1F6AC0:119
+Waaaaaah!
+I can't believe I lost!
+#### 1F6AC0:120
+Yay!
+Even I can win!
+#### 1F6AC0:121
+I'll show you what I've got!
+#### 1F6AC0:122
+Ngh...!
+Wh... why you...
+#### 1F6AC0:123
+Woo-hoo!
+How's that for power!
+#### 1F6AC0:124
+I can see it...
+I can see you losing!
+#### 1F6AC0:125
+Why me!?
+Against such an evil one!?
+#### 1F6AC0:126
+Justice always prevails!
+#### 1F6AC0:127
+POWER LEVEL 50...
+STARTING DATA CAPTURE
+#### 1F6AC0:128
+GIGIGI...
+DATA CAPTURE FAILED!
+#### 1F6AC0:129
+DUELIST DATA
+CAPTURE COMPLETE
+#### 1F6AC0:130
+I'm the one who's gonna win!
+#### 1F6AC0:131
+Waaah...
+I lost again...
+#### 1F6AC0:132
+Yaaay! I win!
+You're not so tough!
+#### 1F6AC0:133
+I'll teach you that years of
+experience aren't everything!
+#### 1F6AC0:134
+Ngh!
+Not bad!
+#### 1F6AC0:135
+Hmph.
+You're still wet behind the ears.
+#### 1F6AC0:136
+Let's see how good
+you really are!
+#### 1F6AC0:137
+Ugh...
+I got beat...
+#### 1F6AC0:138
+Heh heh!
+I win!
+#### 1F6AC0:139
+So you're <CMD 0A>.
+Show me what you've got!
+#### 1F6AC0:140
+I can't believe I lost...
+#### 1F6AC0:141
+Well, that about does it.
+#### 1F6AC0:142
+Think you can beat me?
+#### 1F6AC0:143
+I thought I could win...
+#### 1F6AC0:144
+Yaaay!
+I won♡
+#### 1F6AC0:145
+Show me the skills
+that beat Nana!
+#### 1F6AC0:146
+I can't believe I lost...
+#### 1F6AC0:147
+Hee hee... You're still
+just a kid after all.
+#### 1F6AC0:148
+GEGEGEGEGEGEGE!
+ARE YOU READY?
+#### 1F6AC0:149
+GAGAGA... GA...
+DOES NOT COMPUTE...
+#### 1F6AC0:150
+GEGEGEGEGE!
+TOO EASY, TOO EASY!
+#### 1F6AC0:151
+I WILL TAKE YOUR
+PUZZLE CARDS TOO!
+#### 1F6AC0:152
+TCH!
+SO CLOSE...
+#### 1F6AC0:153
+KEKEKEKE!
+WEAK! TOO WEAK!
+#### 1F6AC0:154
+You'd better be ready...
+'Cause now you made me mad!
+#### 1F6AC0:155
+Bera! Berarara!
+#### 1F6AC0:156
+Bwahyahyahya! Like, that was
+an easy win for Lord Gyu, y'know?
+#### 1F6AC0:157
+Show me what you've got!
+#### 1F6AC0:158
+Why you...
+You'll pay for that!
+#### 1F6AC0:159
+Hahahahaha!
+You're no match for me!
+#### 1F6AC0:160
+THE PUZZLE CARD IS MINE!
+BUZZ OFF, KIDDO!
+#### 1F6AC0:161
+BA... BABUBU...
+IMPOSSIBLE... ME...?
+#### 1F6AC0:162
+THIS GUY IS SO WEAK!
+SO, SO WEAK!
+#### 1F6AC0:163
+YOU MOCKED LORD GYUJIRO!
+I WON'T FORGIVE YOU!
+#### 1F6AC0:164
+GU... I CAN'T BELIEVE I LOST
+TO SUCH SMALL FRY...
+#### 1F6AC0:165
+GIKYAKYAKYAKYA!
+YOU'RE A TOTAL JOKE!
+#### 1F6AC0:166
+You won't get off easy!
+Get ready!
+#### 1F6AC0:167
+Agaga... How could little me
+lose to small fry like you...
+#### 1F6AC0:168
+Bwahyahyahya!
+I can't stand weaklings!
+#### 1F6AC0:169
+If we're doing this,
+I'm not holding back!
+#### 1F6AC0:170
+Ugh... I never thought
+I'd lose...
+#### 1F6AC0:171
+Alright!
+I win!
+#### 1F6AC0:172
+Crying won't save you
+this time!
+#### 1F6AC0:173
+Dang it! There's no way
+little me could lose!
+#### 1F6AC0:174
+Huh? Huuuh?
+Is that all you've got?
+#### 1F6AC0:175
+Underestimate me 'cause I'm
+younger, and you'll regret it!
+#### 1F6AC0:176
+Ngh!
+S... so strong...
+#### 1F6AC0:177
+I told you not
+to underestimate me...
+#### 1F6AC0:178
+Let's get started!
+#### 1F6AC0:179
+Not bad!
+#### 1F6AC0:180
+If you're losing to me,
+you've got a long way to go.
+#### 1F6AC0:181
+DATA COLLECTED! NOW
+I NEED YOUR PUZZLE CARD.
+#### 1F6AC0:182
+GI! GAGAGA!
+IMPOSSIBLE... NOT HERE...
+#### 1F6AC0:183
+GYAGYAGYAGYA!
+VICTORY IS MIIINE!
+#### 1F6AC0:184
+Practice or not,
+I'm going all out.
+#### 1F6AC0:185
+I lose.
+You've gotten strong!
+#### 1F6AC0:186
+Looks like I win.
+#### 1F6AC0:187
+Here I come!
+#### 1F6AC0:188
+Whoa whoa whoa!
+And I wasn't even going easy...
+#### 1F6AC0:189
+Alright!
+I win!
+#### 1F6AC0:190
+Let's start off with
+a little warm-up.
+#### 1F6AC0:191
+Oh-ho...
+Not bad!
+#### 1F6AC0:192
+Well, that's about it.
+#### 1F6AC0:193
+I WILL FINISH THIS HERE!
+#### 1F6AC0:194
+KH!
+IS THIS... THE END...
+#### 1F6AC0:195
+I WILL NOT LET YOU GET IN
+DOCTOR SIGN'S WAY!
+#### 1F6AC0:196
+So it's you who made it here.
+Now, shall we begin!
+#### 1F6AC0:197
+After all... all I've done...
+I still can't win...?
+#### 1F6AC0:198
+Heh heh heh...
+That ended quickly.
+#### 1F6AC0:199
+This time, the title is mine!
+#### 1F6AC0:200
+Dang it!
+Someone took the title again!
+#### 1F6AC0:201
+Alright!
+This time I'm the champ!
+#### 1F6AC0:202
+I'm the one who'll win this!
+#### 1F6AC0:203
+Grrrrrr!
+I was so close!
+#### 1F6AC0:204
+The title is mine!
+#### 1F6AC0:205
+You've become a regular
+in the finals now, huh?
+#### 1F6AC0:206
+You win!
+You've gotten really strong.
+#### 1F6AC0:207
+Phew, that was close,
+but I win!
+#### 1F6AC0:208
+Let's begin!
+#### 1F6AC0:209
+It stings, but you win.
+Congratulations!
+#### 1F6AC0:210
+Alright!
+I win!
+#### 1F6AC0:211
+I'm crushing you right here!
+Now set your deck!
+#### 1F6AC0:212
+Ngh! Not bad...
+You're the real deal...
+#### 1F6AC0:213
+Hyaaahahahahaha!
+Serves you right!
+#### 1F6AC0:214
+Small fry...
+Stay out of my way!
+#### 1F6AC0:215
+No way I lost to
+small fry like you!
+#### 1F6AC0:216
+Just small fry after all!
+#### 1F6AC0:217
+Just my luck, facing you...
+But... I won't lose!
+#### 1F6AC0:218
+Ugh...
+I couldn't win after all...
+#### 1F6AC0:219
+This time I win!
+#### 1F6AC0:220
+Let's duel!
+I'm aiming for the title too!
+#### 1F6AC0:221
+Noooooooo...
+I thought I could win...
+#### 1F6AC0:222
+You tried hard, but
+this time I win!
+#### 1F6AC0:223
+Winning a few lately's gone
+to your head, hasn't it?
+#### 1F6AC0:224
+D... dang it...
+This guy... I won't forgive him...
+#### 1F6AC0:225
+Ha, see that!
+Little me is stronger after all!
+#### 1F6AC0:226
+You really think someone
+like you can beat little me?
+#### 1F6AC0:227
+Grrrr... Don't get cocky
+over one lucky win!
+#### 1F6AC0:228
+Ahyahyahyahya!
+Giving up already, widdle baby?
+#### 1F6AC0:229
+If you want the title,
+you gotta beat me first!
+#### 1F6AC0:230
+Ngh... Well done...
+(Couldn't you go easy on me!?)
+#### 1F6AC0:231
+Whoo-hoo! Nyorororororo!
+Can't believe I actually won!
+#### 1F6AC0:232
+Sorry, pal, but the champ's
+gonna be the great Jamira!
+#### 1F6AC0:233
+Wh... why you...
+You'll pay for that!
+#### 1F6AC0:234
+Of course the great me wins!
+Nyorororororo!
+#### 1F6AC0:235
+So you're my opponent...
+Doesn't look like an easy win.
+#### 1F6AC0:236
+Ngh!
+I lose...
+#### 1F6AC0:237
+Heh heh...
+This time, the title is mine!
+#### 1F6AC0:238
+I'll beat you here and
+go on to win it all!
+#### 1F6AC0:239
+I never thought I'd
+lose in a place like this...
+#### 1F6AC0:240
+Well, that's about it.
+#### 1F6AC0:241
+I-I hope I win...
+Just kidding... Ha... ha...
+#### 1F6AC0:242
+Eeeek!
+I couldn't win after all!
+#### 1F6AC0:243
+Yaaay!
+I can't believe I won!
+#### 1F6AC0:244
+As long as I'm here, I'm
+going for the title!
+#### 1F6AC0:245
+Just once, I wanna make
+it to round 3!
+#### 1F6AC0:246
+It's been ages since I got
+this far in the Arena!
+#### 1F6AC0:247
+So you're next...
+You're a worthy opponent!
+#### 1F6AC0:248
+You really showed me the
+difference in our levels!
+#### 1F6AC0:249
+You're not the only one
+who's been getting stronger.
+#### 1F6AC0:250
+Well then, let's test our
+skills in this Battle Arena!
+#### 1F6AC0:251
+Ngh! Not bad!
+I never knew you'd gotten so strong!
+#### 1F6AC0:252
+Heh heh...
+Like taking candy from a baby.
+#### 1F6AC0:253
+You're next, huh?
+I'd better get serious.
+#### 1F6AC0:254
+I'm impressed!
+I never thought you'd go this far.
+#### 1F6AC0:255
+Phew, that was close.
+Good duel!

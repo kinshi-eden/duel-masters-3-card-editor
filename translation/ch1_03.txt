@@ -1,0 +1,263 @@
+#### 1EFF7C:078
+<CMD 0F 03 00>Huh? Did I run something over?
+Ah, whatever.<wait>
+<CMD 0F 02 00>Ugh... that's brutal...<wait>
+<CMD 0F 03 00>Yoo-hoo! Attention, everyone!<wait>
+All you duelists out there,
+dueling hard as ever today?<wait>
+<CMD 0F 02 00>Wh... who's that
+old geezer...?<wait>
+<CMD 0F 03 00>Hey, you there!<wait>
+Don't call people old geezers!
+And listen when people talk!<wait>
+To celebrate the Duel Dome,
+I thought I'd do my part too.<wait>
+It's called: The Ultimate
+Duelist Showdown! Catchy, no?<wait>
+The rules are simple.
+Whoever collects all the<wait>
+Puzzle Cards I've prepared wins,
+and is the ultimate duelist!<wait>
+There are 9 Puzzle Cards in all!
+And if you collect all 9...<wait>
+Oops, no no no!
+That's a surprise for later.<wait>
+Of course, since everyone
+taking part is a duelist,<wait>
+feel free to win Puzzle Cards
+from your rivals in duels!<wait>
+<CMD 0D 10 00>
+#### 1EFF7C:080
+<CMD 0F 02 00>Huh... the ultimate...<wait>
+<CMD 0F 03 00>Oh, right, right!
+I forgot an important rule.<wait>
+Everyone, in this event...<wait>
+you may only use Fighting Spirit
+cards and cards given to you!<wait>
+Dueling with a different deck
+than usual is fun once in a while.<wait>
+Now, the first Puzzle Card...<wait>
+I think I'll give it to the
+Battle Arena champion.<wait>
+Well then, good luck, everyone!<wait>
+<CMD 0F 01 00><CMD 0E 30 00>
+#### 1EFF7C:082
+<CMD 0F 03 00>Oh, looks like the Doc is up to
+something fun again.<wait>
+So I just gotta win, win, win<wait>
+and collect all those
+Puzzle Card thingies.<wait>
+<CMD 0F 02 00>Ah! Shobu Kirifuda!
+...You're the real one, right...?<wait>
+<CMD 0F 03 00>Huh? The real one?
+What are you talking about?<wait>
+There's no such thing as a real
+or fake me, obviously.<wait>
+Anyway, you're entering too, right?
+The Doc's Ultimate Showdown?<wait>
+<CMD 0F 02 00>More importantly,
+who was that guy?<wait>
+<CMD 0F 03 00>Oh, that's Dr. Root.
+He's kind of like my mentor.<wait>
+<CMD 0F 02 00>Huh... Wait, forget that!
+Today you're dueling me!<wait>
+<CMD 0F 03 00>Alright, let's go!
+...is what I'd like to say, but<wait>
+let's save the fun for the real deal.<wait>
+I need to tune my deck
+for the arena, too.<wait>
+Let's meet here again!
+See ya!<wait>
+<CMD 0E 30 00>
+#### 1EFF7C:083
+<CMD 0F 02 00>Ah! Wait up!<wait>
+<CMD 0F 01 00><CMD 0D 20 00>
+#### 1EFF7C:085
+<CMD 0F 03 00>Hmm, honestly,
+where could it have gone...<wait>
+<CMD 0D 51 01>
+#### 1EFF7C:086
+Hm? You were at the Duel Dome's
+opening ceremony, weren't you...<wait>
+<CMD 0F 02 00>Oh, and you're the old geezer...
+Shobu Kirifuda's mentor...<wait>
+<CMD 0F 03 00>Don't call me old geezer.
+Call me Doctor.<wait>
+More importantly, have you seen
+Mecha Shobu anywhere?<wait>
+<CMD 0F 02 00>Mecha Shobu? I saw a
+robot-looking Shobu Kirifuda...<wait>
+<CMD 0F 03 00>Right, of course...
+How could you have seen it...<wait>
+Wait, you SAW it!?<wait>
+<CMD 0F 02 00>Yeah. It looked like it was
+searching for strong duelists...<wait>
+What is that thing?<wait>
+<CMD 0F 03 00>A robot I built long ago to train
+Shobu, just as strong as he is.<wait>
+I'm sure I'd put it away
+in the storeroom...<wait>
+But someone stole it!<wait>
+<CMD 0F 02 00>Whoa!
+As strong as Shobu Kirifuda!?<wait>
+So if I can beat that robot,
+I can beat Shobu Kirifuda too!<wait>
+<CMD 0F 03 00>Hmm, who knows.
+I suppose it's not impossible.<wait>
+More importantly, young man, will
+you help me get Mecha Shobu back?<wait>
+Truth is, Shobu and the others
+really didn't like that thing.<wait>
+If they find out it's walking
+around, I'll be in BIG trouble...<wait>
+<CMD 0F 02 00>Not sure I get it, but...<wait>
+I just have to go find
+that robot, right?<wait>
+The real Shobu Kirifuda won't
+duel me anyway,<wait>
+and fighting the robot I can study
+his style! Two birds, one stone!<wait>
+<CMD 0F 03 00>Then I'm counting on you!
+#### 1EFF7C:088
+<CMD 0F 03 00>BZZT... IMPOSSIBLE.
+BEATEN BY SMALL FRY...<wait>
+CALCULATION ERROR.
+FAREWELL!<wait>
+<CMD 0E 30 00>
+#### 1EFF7C:089
+<CMD 0F 02 00>Ah! Wait!<wait>
+<CMD 0E 65 1B>
+#### 1EFF7C:090
+<CMD 0F 03 00>This time's champion
+is <CMD 0A>!<wait>
+Congratulations on your victory!
+How do you feel, in one word?<wait>
+<CMD 0F 02 00>Uh... that wasn't
+the real Shobu Kirifuda...<wait>
+<CMD 0F 03 00>Wh-WHAT did you say!?
+This is huge news!<wait>
+It seems the finalist
+wasn't Shobu after all!<wait>
+I did think something
+was a little off!<wait>
+Then where on earth
+has the real Shobu gone!?<wait>
+<CMD 0F 01 00><CMD 0E 30 00>
+#### 1EFF7C:092
+<CMD 0F 03 00>Phew, the bathroom line
+took forever.<wait>
+Alright, <CMD 0A>,
+let's start the final!<wait>
+<CMD 0F 02 00>It's already over!<wait>
+<CMD 0F 03 00>What!?<wait>
+<CMD 0D 10 00>
+#### 1EFF7C:094
+<CMD 0F 02 00>The final was between
+Mecha Shobu and me.<wait>
+And of course, I won!<wait>
+<CMD 0F 03 00>Mecha Shobu!?<wait>
+I fought it once before
+in the Doc's training...<wait>
+He said it'd never go outside
+again since we all hated it...<wait>
+Hang on, I'm heading
+over to the Doc's!<wait>
+<CMD 0E 30 00>
+#### 1EFF7C:095
+<CMD 0F 02 00>Ah! Wait!<wait>
+So you're STILL not
+gonna duel me!?<wait>
+<CMD 0E 65 1B>
+#### 1EFF7C:096
+<CMD 0F 03 00>...He's gone.<wait>
+Well, be that as it may,
+this time's champion is you!<wait>
+<CMD 0A>,
+congratulations!<wait>
+First, as prize money, the
+champion receives <CMD 07> DP!<wait>
+<CMD 0F 05 03>
+#### 1EFF7C:098
+<CMD 0F 03 00>Plus a prize pack with rare cards!
+Pick whichever pack you like!
+#### 1EFF7C:100
+<CMD 0F 03 00>And this is what
+Dr. Root mentioned:<wait>
+proof of the ultimate duelist,
+a Puzzle Card!<wait>
+<CMD 0F 05 05>
+#### 1EFF7C:101
+<CMD 0F 06 03><CMD 0A>
+got a Puzzle Card!
+#### 1EFF7C:103
+<CMD 0F 02 00>Whoa!
+So this is a Puzzle Card...<wait>
+<CMD 0F 03 00>As I'm sure you all remember,<wait>
+whoever collects all 9 Puzzle Cards
+is the ultimate duelist!<wait>
+First up, <CMD 0A>
+gets Puzzle Card number 1!<wait>
+Everyone else,
+follow <CMD 0A>'s lead!<wait>
+See you all at the next arena!
+The goodbye!
+#### 1EFF7C:105
+<CMD 0F 06 03><CMD 0A>
+got Valborg!<wait>
+<CMD 0F 05 02>
+#### 1EFF7C:107
+<CMD 0F 02 00>Doc,
+I beat Mecha Shobu!<wait>
+<CMD 0F 03 00>Oh! Well done!
+So where's Mecha Shobu?<wait>
+<CMD 0F 02 00>It ran away.<wait>
+<CMD 0F 03 00>Then that's no good at all!<wait>
+<CMD 0F 02 00>Hey, that thing
+runs away crazy fast!<wait>
+<CMD 0F 03 00>I see...
+Then it can't be helped.<wait>
+Oh well. Keep investigating
+what Mecha Shobu & co. are up to.<wait>
+<CMD 0F 02 00>Okay!
+...Wait, "and co."!?<wait>
+<CMD 0F 03 00>The truth is... Mecha Shobu
+isn't the only robot.<wait>
+There are 4 in all: Mecha Hakuoh,
+Mecha Mimi and Mecha George too.<wait>
+And, well, in the end,
+all 4 got stolen...<wait>
+It seems someone
+is controlling them<wait>
+and plotting something
+no good.<wait>
+<CMD 0F 02 00>Just leave it to
+the great <CMD 0A>!<wait>
+One or four, doesn't matter,
+I'll take care of 'em all!<wait>
+<CMD 0F 03 00>But be careful.<wait>
+Whoever is controlling
+Mecha Shobu and the others<wait>
+is a very dangerous person...<wait>
+<CMD 0F 02 00>No problem!
+Leave it to me!<wait>
+<CMD 0F 01 00><CMD 0D 20 00><CMD 0E 30 00>
+#### 1EFF7C:109
+<CMD 0F 03 00><CMD 0A>, congrats on
+winning the Battle Arena!<wait>
+You started dueling
+after me,<wait>
+and you already won
+the Battle Arena. Amazing!<wait>
+<CMD 0F 02 00>Heh heh!
+Well, obviously!<wait>
+<CMD 0F 03 00>Oh, I know!
+Want to go to Koron-Koron?<wait>
+I hear the new Fighting Spirit
+Set 2 just came in!<wait>
+<CMD 0F 02 00>Fighting what?
+Set who...? Say what?<wait>
+<CMD 0F 03 00>FIGHT-ING SPIR-IT SET TWO!
+I'm going on ahead,<wait>
+so hurry up and
+come too, <CMD 0A>!<wait>
+<CMD 0F 01 00><CMD 0D 20 00><CMD 0E 30 00>

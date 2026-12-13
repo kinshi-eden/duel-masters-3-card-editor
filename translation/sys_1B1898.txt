@@ -1,0 +1,333 @@
+#### 1B1898:000
+What kind of game is Duel Masters?
+The basics of the game.
+#### 1B1898:001
+The basic controls
+during a duel.
+#### 1B1898:002
+Untap and draw:
+the start-of-turn step.
+#### 1B1898:003
+About the charge step.
+#### 1B1898:004
+Creatures and spells:
+the main step.
+#### 1B1898:005
+About battles between
+creatures.
+#### 1B1898:006
+About Double Breaker.
+#### 1B1898:007
+About Blocker.
+#### 1B1898:008
+About Power Attacker.
+#### 1B1898:009
+About Shield Trigger.
+#### 1B1898:010
+About Slayer.
+#### 1B1898:011
+About evolution creatures.
+#### 1B1898:012
+Duel Masters is a card game for
+two players, each bringing<wait>
+a 40-card deck to battle.<wait>
+You summon monsters
+called creatures,<wait>
+attack your opponent,
+destroy all their shields,<wait>
+and the player who lands a
+direct attack on them wins!
+#### 1B1898:013
+Move the cursor with the +Pad
+and choose cards with A.<wait>
+To choose several cards, mark
+each one you want with A,<wait>
+then press START
+to confirm.<wait>
+To advance steps and turns,
+press START.<wait>
+Press L to see the details
+of the card under the cursor.<wait>
+Press R to see an explanation
+of what's happening now.<wait>
+Cards left in your deck and your
+graveyard are on the sub-screen.<wait>
+Press SELECT to show
+the sub-screen.
+#### 1B1898:014
+When this creature
+attacks your opponent's shields,<wait>
+it can break 2 shields
+at once.<wait>
+If your opponent has only 1 shield,
+only that last shield breaks,<wait>
+so you can't break shields and
+finish them in the same attack.
+#### 1B1898:015
+When an enemy creature attacks,
+tap a creature with Blocker<wait>
+to stop that attack.
+Then those creatures battle.<wait>
+Even with summoning sickness,
+a creature can block.
+#### 1B1898:016
+While attacking, this creature
+gets stronger by the given amount.<wait>
+After the attack, its power
+returns to normal.
+#### 1B1898:017
+If a broken shield is
+a Shield Trigger card,<wait>
+you can use it at once
+without paying its mana cost.<wait>
+Spells you normally can only use
+on your turn work on theirs,<wait>
+so you can aim for a big comeback!<wait>
+You can also put it into your
+hand instead of using it.
+#### 1B1898:018
+An opponent that battles this
+creature goes to the graveyard,<wait>
+even if it wins. An ability that
+always takes its foe down with it.
+#### 1B1898:019
+Put an evolution creature on top
+of a creature of the given race.<wait>
+Without a creature to use
+as its base, you can't summon it.<wait>
+Evolution creatures also don't
+get summoning sickness,<wait>
+so they can attack the turn
+they come into play.
+#### 1B1898:020
+At the start of your turn,
+untap all your cards.
+#### 1B1898:021
+In the draw step, draw
+1 card from your deck.
+#### 1B1898:022
+If your deck runs out, you lose
+right then, so be careful.<wait>
+These steps happen automatically,
+so you don't need to do anything.
+#### 1B1898:023
+In this step, you can put 1 card
+from your hand in your mana zone.
+#### 1B1898:024
+Cards in your mana zone pay
+the mana when you use cards.<wait>
+You can charge up to 1 card a turn.
+You don't have to if you don't want.
+#### 1B1898:025
+In this step, you can
+use cards from your hand.<wait>
+Cards are creatures or spells.
+Pay their mana to use them.<wait>
+Creatures go into the battle zone
+and fight as long as they stay.<wait>
+Spells go to the graveyard
+after their effect. One use only.<wait>
+As long as you have mana and cards,
+you can use as many as you like.
+#### 1B1898:026
+Choose 1 card you want
+to use from your hand.
+#### 1B1898:027
+Once you've chosen a card,
+pay its mana cost.
+#### 1B1898:028
+In this step, your creatures
+attack your opponent.<wait>
+Destroy all their shields and land
+a direct attack to win!
+#### 1B1898:029
+First, choose 1 creature
+to take part in the attack.
+#### 1B1898:030
+Next, choose the target
+of the attack.<wait>
+You can attack the opponent
+or their tapped creatures.
+#### 1B1898:031
+Destroyed shields go into
+their owner's hand.
+#### 1B1898:032
+As long as you have creatures that
+can attack, you can keep attacking.
+#### 1B1898:033
+When you're attacked, if you have
+a creature with Blocker,<wait>
+you can use that creature
+to block the attack.
+#### 1B1898:034
+In a battle between creatures,
+the one with more power wins.<wait>
+If their power is equal, both lose
+and go to the graveyard.<wait>
+Destroy all their shields and land
+a direct attack to win!
+#### 1B1898:035
+<CMD 0A>
+summoned Forest Hornet!
+#### 1B1898:036
+Once you've chosen a card,
+pay its mana cost.
+#### 1B1898:037
+Here's how to play
+Duel Masters.<wait>
+Press START to skip.<wait>
+At the start of your turn,
+untap all your cards.
+#### 1B1898:038
+Save failed.
+#### 1B1898:039
+Load failed.
+#### 1B1898:040
+Data saved.
+#### 1B1898:041
+Bolshack Go
+#### 1B1898:042
+Red Guided
+#### 1B1898:043
+ Mono Red
+#### 1B1898:044
+ Shobu SP
+#### 1B1898:045
+White Out
+#### 1B1898:046
+ Diamond
+#### 1B1898:047
+Beat Melon
+#### 1B1898:048
+Turbo Melon
+#### 1B1898:049
+Dark Clan
+#### 1B1898:050
+Amber Prison
+#### 1B1898:051
+Black Out
+#### 1B1898:052
+ The Abyss
+#### 1B1898:053
+Super Pretty
+#### 1B1898:054
+Hyper Pretty
+#### 1B1898:055
+Mega Pretty
+#### 1B1898:056
+Giga Pretty
+#### 1B1898:057
+Ion Surge
+#### 1B1898:058
+Spell Chaser
+#### 1B1898:059
+White Fire
+#### 1B1898:060
+ Psion G
+#### 1B1898:061
+Monkey Mountain
+#### 1B1898:062
+Gorilla Mountain
+#### 1B1898:063
+Baboon Mountain
+#### 1B1898:064
+Humbaba Mountain
+#### 1B1898:065
+Magma Drop
+#### 1B1898:066
+The Bouncer
+#### 1B1898:067
+Shaper Blue
+#### 1B1898:068
+Bounce Beat
+#### 1B1898:069
+Jamila Poison
+#### 1B1898:070
+Jamila Viper
+#### 1B1898:071
+Jamila Venom
+#### 1B1898:072
+Jamila Nox
+#### 1B1898:073
+  Black Dot
+#### 1B1898:074
+  Diamond
+#### 1B1898:075
+  Sparkle
+#### 1B1898:076
+  Gomoku
+#### 1B1898:077
+Aqua Borg
+#### 1B1898:078
+ Darkness
+#### 1B1898:079
+ Draw Beat
+#### 1B1898:080
+ The Deck
+#### 1B1898:081
+Save the current state?
+{@48}Yes{@120}No<CMD 17 03 02 09 02>
+#### 1B1898:082
+Slot <CMD 0B> already has a deck.
+Please choose an empty deck slot.
+#### 1B1898:083
+<CMD 0A> vs <CMD 0B>
+Duel start!
+#### 1B1898:084
+<CMD 0A> gets 1 point!
+#### 1B1898:085
+<CMD 0A> wins!
+#### 1B1898:086
+Duel again?
+{@48}Yes{@120}No<CMD 17 03 02 09 02>
+#### 1B1898:087
+Press A to return to DM Center.
+#### 1B1898:088
+Sending deck data...
+#### 1B1898:089
+Is this OK?
+{@48}Yes{@120}No<CMD 17 03 02 09 02>
+#### 1B1898:090
+Is this OK?
+{@48}Yes{@120}No<CMD 17 03 02 09 02>
+#### 1B1898:091
+Continuing will overwrite your save.
+{@48}Yes{@120}No<CMD 18 03 02 09 02>
+#### 1B1898:092
+How many <CMD 0A> will you give?
+{@24}0{@60}1{@96}2{@132}3{@168}4<CMD 25 01 02 04 02 07 02 0A 02 0D 02>
+#### 1B1898:093
+How many <CMD 0A> will you give?
+{@24}0{@60}1{@96}2{@132}3{@168}4<CMD 26 01 02 04 02 07 02 0A 02 0D 02>
+#### 1B1898:094
+How many <CMD 0A> will you give?
+{@24}0{@60}1{@96}2{@132}3{@168}4<CMD 27 01 02 04 02 07 02 0A 02 0D 02>
+#### 1B1898:095
+How many <CMD 0A> will you give?
+{@24}0{@60}1{@96}2{@132}3{@168}4<CMD 28 01 02 04 02 07 02 0A 02 0D 02>
+#### 1B1898:096
+How many <CMD 0A> will you give?
+{@24}0{@60}1{@96}2{@132}3{@168}4<CMD 29 01 02 04 02 07 02 0A 02 0D 02>
+#### 1B1898:097
+Set 4, Challenge of Black Shadow,
+is now in the card shops!<wait>
+The fated clash of ゔ and _
+draws everyone in... It begins now!!
+#### 1B1898:098
+Returning to the DM Center.
+#### 1B1898:099
+Choose your opponent.
+L/R Buttons change their deck.
+#### 1B1898:100
+Tournament champion!
+Congratulations!<wait>
+<CMD 0A> got 3500 DP
+in prize money!
+#### 1B1898:101
+Tournament champion!
+Congratulations!<wait>
+<CMD 0A> got 4000 DP
+in prize money!
+#### 1B1898:102
+<CMD 0A> won a free duel
+and got 500 DP!

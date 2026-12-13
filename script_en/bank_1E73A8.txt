@@ -1,0 +1,758 @@
+#### 1E73A8:000 @1E5634 term=FC
+　  Angel Command
+#### 1E73A8:001 @1E5643 term=FC
+　　Starlight Tree
+#### 1E73A8:002 @1E5650 term=FC
+　　　　Initiate
+#### 1E73A8:003 @1E565D term=FC
+　　　 Berserker
+#### 1E73A8:004 @1E566B term=FC
+　　　  Guardian
+#### 1E73A8:005 @1E5679 term=FC
+　　 Light Bringer
+#### 1E73A8:006 @1E5687 term=FC
+　　Mecha Thunder
+#### 1E73A8:007 @1E5695 term=FC
+　　　 Leviathan
+#### 1E73A8:008 @1E56A3 term=FC
+　　  Cyber Virus
+#### 1E73A8:009 @1E56B1 term=FC
+　　 Liquid People
+#### 1E73A8:010 @1E56C1 term=FC
+　　　  Gel Fish
+#### 1E73A8:011 @1E56CF term=FC
+　　　　  Fish
+#### 1E73A8:012 @1E56DC term=FC
+　　　Cyber Lord
+#### 1E73A8:013 @1E56EB term=FC
+　　Cyber Cluster
+#### 1E73A8:014 @1E56F9 term=FC
+　  Demon Command
+#### 1E73A8:015 @1E5708 term=FC
+　　  Living Dead
+#### 1E73A8:016 @1E5719 term=FC
+　　　　 Ghost
+#### 1E73A8:017 @1E5727 term=FC
+　　Parasite Worm
+#### 1E73A8:018 @1E5735 term=FC
+　　　 Dark Lord
+#### 1E73A8:019 @1E5744 term=FC
+　　　  Chimera
+#### 1E73A8:020 @1E5751 term=FC
+　　  Brain Jacker
+#### 1E73A8:021 @1E5760 term=FC
+　　　　Hedrian
+#### 1E73A8:022 @1E576E term=FC
+　  Armored Dragon
+#### 1E73A8:023 @1E577E term=FC
+　  Armored Wyvern
+#### 1E73A8:024 @1E578D term=FC
+　　　 Dragonoid
+#### 1E73A8:025 @1E579D term=FC
+　　　　Human
+#### 1E73A8:026 @1E57AB term=FC
+　　　 Armorloid
+#### 1E73A8:027 @1E57B9 term=FC
+　　  Rock Beast
+#### 1E73A8:028 @1E57C7 term=FC
+　　Machine Eater
+#### 1E73A8:029 @1E57D4 term=FC
+　　　 Fire Bird
+#### 1E73A8:030 @1E57E3 term=FC
+　　 Horned Beast
+#### 1E73A8:031 @1E57F1 term=FC
+　　  Giant Insect
+#### 1E73A8:032 @1E57FF term=FC
+　　　Beast Folk
+#### 1E73A8:033 @1E580D term=FC
+　　Colony Beetle
+#### 1E73A8:034 @1E581B term=FC
+　 Balloon Mushroom
+#### 1E73A8:035 @1E5829 term=FC
+　　　 Tree Folk
+#### 1E73A8:036 @1E5836 term=FC
+　　　　 Giant
+#### 1E73A8:037 @1E5844 term=FC
+　 Rainbow Phantom
+#### 1E73A8:038 @1E5852 term=FC
+　　　 Gladiator
+#### 1E73A8:039 @1E5861 term=FC
+　　  Sea Hacker
+#### 1E73A8:040 @1E586E term=FC
+　　  Earth Eater
+#### 1E73A8:041 @1E587B term=FC
+　　　Devil Mask
+#### 1E73A8:042 @1E588A term=FC
+　　 Death Puppet
+#### 1E73A8:043 @1E589A term=FC
+　　  Dune Gecko
+#### 1E73A8:044 @1E58A9 term=FC
+　　　Xenoparts
+#### 1E73A8:045 @1E58B8 term=FC
+　　Mystery Totem
+#### 1E73A8:046 @1E58C5 term=FC
+　　  Snow Faerie
+#### 1E73A8:047 @1E58D2 term=FC
+　　　  Survivor
+#### 1E73A8:048 @1E58E1 term=FC
+　　 Mecha del Sol
+#### 1E73A8:049 @1E58EF term=FC
+　　Zombie Dragon
+#### 1E73A8:050 @1E5900 term=FC
+　  Volcano Dragon
+#### 1E73A8:051 @1E5910 term=FC
+　　 Earth Dragon
+#### 1E73A8:052 @1E591F term=FC
+Shobu
+#### 1E73A8:053 @1E5924 term=FC
+Hakuoh
+#### 1E73A8:054 @1E5929 term=FC
+Kokujo
+#### 1E73A8:055 @1E592E term=FC
+Mimi
+#### 1E73A8:056 @1E5931 term=FC
+Gyujiro
+#### 1E73A8:057 @1E5938 term=FC
+Jamira
+#### 1E73A8:058 @1E593F term=FC
+Toru
+#### 1E73A8:059 @1E5942 term=FC
+Rekuta
+#### 1E73A8:060 @1E5947 term=FC
+George
+#### 1E73A8:061 @1E594E term=FC
+Bucketman
+#### 1E73A8:062 @1E5955 term=FC
+Nana
+#### 1E73A8:063 @1E5958 term=FC
+Pokunen
+#### 1E73A8:064 @1E595D term=FC
+Megakichi
+#### 1E73A8:065 @1E5962 term=FC
+Yuki
+#### 1E73A8:066 @1E5966 term=FC
+Mikuni
+#### 1E73A8:067 @1E596B term=FC
+Aizen
+#### 1E73A8:068 @1E5970 term=FC
+Root
+#### 1E73A8:069 @1E5974 term=FC
+Sign
+#### 1E73A8:070 @1E5978 term=FC
+Ota Q
+#### 1E73A8:071 @1E597E term=FC
+P-chan
+#### 1E73A8:072 @1E5983 term=FC
+Mecha Shobu
+#### 1E73A8:073 @1E598A term=FC
+Mecha Hakuoh
+#### 1E73A8:074 @1E5991 term=FC
+Mecha Mimi
+#### 1E73A8:075 @1E5996 term=FC
+Mecha George
+#### 1E73A8:076 @1E599F term=FC
+　　 Shobu
+#### 1E73A8:077 @1E59A7 term=FC
+　　Hakuoh
+#### 1E73A8:078 @1E59AF term=FC
+　　Kokujo
+#### 1E73A8:079 @1E59B7 term=FC
+　　  Mimi
+#### 1E73A8:080 @1E59BD term=FC
+　　Gyujiro
+#### 1E73A8:081 @1E59C7 term=FC
+　　 Jamira
+#### 1E73A8:082 @1E59D1 term=FC
+　　  Toru
+#### 1E73A8:083 @1E59D8 term=FC
+　　Rekuta
+#### 1E73A8:084 @1E59E0 term=FC
+　　George
+#### 1E73A8:085 @1E59E9 term=FC
+　Bucketman
+#### 1E73A8:086 @1E59F2 term=FC
+　　  Nana
+#### 1E73A8:087 @1E59F8 term=FC
+　  Pokunen
+#### 1E73A8:088 @1E5A00 term=FC
+　 Megakichi
+#### 1E73A8:089 @1E5A08 term=FC
+　　  Yuki
+#### 1E73A8:090 @1E5A0F term=FC
+　　 Mikuni
+#### 1E73A8:091 @1E5A17 term=FC
+　　 Aizen
+#### 1E73A8:092 @1E5A1F term=FC
+　　  Root
+#### 1E73A8:093 @1E5A26 term=FC
+　　  Sign
+#### 1E73A8:094 @1E5A2D term=FC
+　　 Ota Q
+#### 1E73A8:095 @1E5A36 term=FC
+　　P-chan
+#### 1E73A8:096 @1E5A3D term=FC
+ Mecha Shobu
+#### 1E73A8:097 @1E5A46 term=FC
+ Mecha Hakuoh
+#### 1E73A8:098 @1E5A4F term=FC
+　Mecha Mimi
+#### 1E73A8:099 @1E5A56 term=FC
+ Mecha George
+#### 1E73A8:100 @1E5A60 term=FC
+Fire & Nature: super-aggro deck!
+Crush them before they can react!
+#### 1E73A8:101 @1E5A87 term=FC
+Darkness & Fire: wrecking deck!
+No creature is safe from me!
+#### 1E73A8:102 @1E5AB2 term=FC
+Water & Darkness: trickery deck!
+I'm the one in control here!
+#### 1E73A8:103 @1E5AD9 term=FC
+Light & Water: super-defense deck!
+Slow, but sure to finish the job!
+#### 1E73A8:104 @1E5B00 term=FC
+Nature & Light: heavyweight deck!
+Overwhelm them with raw power!
+#### 1E73A8:105 @1E5B2A term=FC
+Is this deck OK?
+　　　 Yes　　　  No<CMD 17 03 02 0C 02>
+#### 1E73A8:106 @1E5B4C term=FC
+An official DM deck case.
+Lets you carry more decks at once.
+#### 1E73A8:107 @1E5B71 term=FC
+Sorry, the deck cases
+are sold out.
+#### 1E73A8:108 @1E5B89 term=FC
+Fighting Spirit Set 1 booster pack.
+Full of the basic cards.
+#### 1E73A8:109 @1E5BB4 term=FC
+Fighting Spirit Set 2 booster pack.
+New ability: Stealth!
+#### 1E73A8:110 @1E5BDD term=FC
+Fighting Spirit Set 3 booster pack.
+New ability: Turbo Rush!
+#### 1E73A8:111 @1E5C0A term=FC
+Fighting Spirit Set 4 booster pack.
+This time's theme: races!
+#### 1E73A8:112 @1E5C31 term=FC
+Is this OK?
+　　　 Yes　　　  No<CMD 17 03 02 0C 02>
+#### 1E73A8:113 @1E5C4F term=FC
+You bought a deck case!
+You can now carry one more deck!
+#### 1E73A8:114 @1E5C70 term=FC
+Cancel and go back?
+　　　 Yes　　　  No<CMD 17 03 02 0C 02>
+#### 1E73A8:115 @1E5C93 term=F8
+That password is wrong.
+#### 1E73A8:116 @1E5CA2 term=F8
+You've already entered
+that password.
+#### 1E73A8:117 @1E5CBE term=F8
+<CMD 0A>
+got <CMD 0B>!
+#### 1E73A8:118 @1E5CCE term=FC
+Build new decks
+or tune your decks.
+#### 1E73A8:119 @1E5CEE term=FC
+<CMD 0A>'s
+current status.
+#### 1E73A8:120 @1E5D00 term=FC
+Overwrite your save
+with the current data.
+#### 1E73A8:121 @1E5D17 term=FC
+Advance time by 1 week.
+You might get some allowance.
+#### 1E73A8:122 @1E5D36 term=FC
+Back to the main map.
+#### 1E73A8:123 @1E5D44 term=F8
+You can't tune your deck yet.
+#### 1E73A8:124 @1E5D57 term=FC
+Save your current data?
+　　　 Yes　　　  No<CMD 17 03 02 0C 02>
+#### 1E73A8:125 @1E5D7D term=F8
+Data saved.
+#### 1E73A8:126 @1E5D8C term=F8
+Save failed.
+#### 1E73A8:127 @1E5D9B term=FC
+Advance time by 1 week?
+　　　 Yes　　　  No<CMD 17 03 02 0C 02>
+#### 1E73A8:128 @1E5DC0 term=F8
+<CMD 0A> got <CMD 07> DP
+as allowance!
+#### 1E73A8:129 @1E5DDA term=FC
+This is the Battle Arena.
+Entry costs 300 DP.
+#### 1E73A8:130 @1E5DF7 term=FC
+There's no Battle Arena this week.
+Come back again!
+#### 1E73A8:131 @1E5E18 term=FC
+This month's Limited: Highlander.
+Entry costs 300 DP.
+#### 1E73A8:132 @1E5E3F term=FC
+This month's Limited: Full Common.
+Entry costs 300 DP.
+#### 1E73A8:133 @1E5E64 term=FC
+This month's Limited: No Foils.
+Entry costs 300 DP.
+#### 1E73A8:134 @1E5E8A term=FC
+This month's Limited: No Spells.
+Entry costs 300 DP.
+#### 1E73A8:135 @1E5EB0 term=FC
+Want to hear the rules?
+#### 1E73A8:136 @1E5EC0 term=FC
+Back to the main map.
+#### 1E73A8:137 @1E5ECE term=FC
+Enter the Battle Arena?
+　　　 Yes　　　  No<CMD 17 03 02 0C 02>
+#### 1E73A8:138 @1E5EF4 term=F8
+Whoops, no 40-card deck found.
+Get a 40-card deck ready first.
+#### 1E73A8:139 @1E5F1E term=F8
+Whoops, you don't have enough DP.
+Entry costs 300 DP.
+#### 1E73A8:140 @1E5F40 term=FC
+Enter the Limited Battle?
+　　　 Yes　　　  No<CMD 17 03 02 0C 02>
+#### 1E73A8:141 @1E5F68 term=F8
+Whoops, looks like you don't
+have a Highlander deck.<wait>
+Get a Highlander deck ready
+and come back!
+#### 1E73A8:142 @1E5FA3 term=F8
+Whoops, looks like you don't
+have a Full Common deck.<wait>
+Get a Full Common deck ready
+and come back!
+#### 1E73A8:143 @1E5FDA term=F8
+Whoops, looks like you don't
+have a No Foils deck.<wait>
+Get a No Foils deck ready
+and come back!
+#### 1E73A8:144 @1E6013 term=F8
+Whoops, looks like you don't
+have a No Spells deck.<wait>
+Get a No Spells deck ready
+and come back!
+#### 1E73A8:145 @1E604C term=F8
+A 6-duel elimination tournament
+using normal decks!<wait>
+You can't change decks
+partway, so be careful!
+#### 1E73A8:146 @1E6089 term=F8
+A 4-duel elimination tournament
+using Highlander decks!<wait>
+You can't change decks
+partway, so be careful!<wait>
+In Highlander, your deck may
+contain only one copy<wait>
+of each card.
+On the deck tuning screen,<wait>
+decks marked HL
+are Highlander decks.
+#### 1E73A8:147 @1E6128 term=F8
+A 4-duel elimination tournament
+using Full Common decks!<wait>
+You can't change decks
+partway, so be careful!<wait>
+In Full Common, your deck
+may contain only<wait>
+common cards.
+On the deck tuning screen,<wait>
+decks marked FC
+are Full Common decks.
+#### 1E73A8:148 @1E61B6 term=F8
+A 4-duel elimination tournament
+using No Foils decks!<wait>
+You can't change decks
+partway, so be careful!<wait>
+A No Foils deck<wait>
+can't contain Super Rare
+or Very Rare cards!<wait>
+On the deck tuning screen,
+decks marked NF<wait>
+are No Foils decks.
+#### 1E73A8:149 @1E6253 term=F8
+A 4-duel elimination tournament
+using No Spells decks!<wait>
+You can't change decks
+partway, so be careful!<wait>
+A No Spells deck
+can't contain spell cards!<wait>
+On the deck tuning screen,<wait>
+decks with the creature mark
+are No Spells decks.
+#### 1E73A8:150 @1E62E7 term=FC
+Welcome!
+Want to trade DP for packs?
+#### 1E73A8:151 @1E6302 term=FC
+Pick any opponent you like
+and have a duel.
+#### 1E73A8:152 @1E631B term=FC
+A mini tournament once a month.
+Win 3 in a row to take the title.
+#### 1E73A8:153 @1E633D term=FC
+A mini tournament for badges.
+Entry requires 3 badges.
+#### 1E73A8:154 @1E6365 term=FC
+Back to the main map.
+#### 1E73A8:155 @1E6373 term=FC
+Enter the Monthly Cup?
+　　　 Yes　　　  No<CMD 17 03 02 0C 02>
+#### 1E73A8:156 @1E639A term=FC
+Entering the Spring Challenge?
+　　　 Yes　　　  No<CMD 17 03 02 0C 02>
+#### 1E73A8:157 @1E63C3 term=FC
+Entering the Summer Challenge?
+　　　 Yes　　　  No<CMD 17 03 02 0C 02>
+#### 1E73A8:158 @1E63E8 term=FC
+Entering the Autumn Challenge?
+　　　 Yes　　　  No<CMD 17 03 02 0C 02>
+#### 1E73A8:159 @1E640E term=FC
+Entering the Winter Challenge?
+　　　 Yes　　　  No<CMD 17 03 02 0C 02>
+#### 1E73A8:160 @1E6435 term=F8
+You need 3 badges to enter
+this mini tournament.<wait>
+Collect badges in free duels,
+then come back again.
+#### 1E73A8:161 @1E6478 term=FC
+Talk with <CMD 0A>.
+Maybe you'll hear a hint?
+#### 1E73A8:162 @1E6492 term=FC
+Nobody seems to be here today...
+#### 1E73A8:163 @1E64A4 term=FC
+Back to the main map.
+#### 1E73A8:164 @1E64B2 term=FC
+I'll fuse 4 cards together
+to create a different card!
+#### 1E73A8:165 @1E64D3 term=FC
+I'll trade my treasures for
+the badges you've collected!
+#### 1E73A8:166 @1E64F2 term=FC
+What, leaving already?
+#### 1E73A8:167 @1E64FF term=FC
+You can look at all kinds
+of deck recipes here!
+#### 1E73A8:168 @1E651D term=FC
+You want to study
+the rules?
+#### 1E73A8:169 @1E6531 term=FC
+Take care out there.
+#### 1E73A8:170 @1E653D term=FC
+Use a link cable to
+duel with a friend.
+#### 1E73A8:171 @1E655D term=FC
+Use a link cable to
+trade cards.
+#### 1E73A8:172 @1E657E term=FC
+Enter a password and
+something might happen!?
+#### 1E73A8:173 @1E6596 term=FC
+Change how strong your rivals are.
+Current strength: <CMD 0A>
+#### 1E73A8:174 @1E65B6 term=FC
+Normal
+#### 1E73A8:175 @1E65BA term=FC
+Weak
+#### 1E73A8:176 @1E65BE term=FC
+Back to the main map!
+#### 1E73A8:177 @1E65CD term=FC
+Choose your rivals' strength!
+　　　 Normal　　 Weak<CMD 05 03 02 0C 02>
+#### 1E73A8:178 @1E65F4 term=FC
+Is this OK?
+　　　 Yes　　　  No<CMD 17 03 02 0C 02>
+#### 1E73A8:179 @1E6612 term=FC
+Finish checking?
+　　　 Yes　　　  No<CMD 17 03 02 0C 02>
+#### 1E73A8:180 @1E6633 term=FF
+Copy deck <CMD 07>.
+Choose an empty deck case.
+#### 1E73A8:181 @1E6655 term=FC
+Copy deck <CMD 07> here?
+　　　 Yes　　　  No<CMD 17 03 02 0C 02>
+#### 1E73A8:182 @1E667D term=FC
+Warning! A cleared deck
+can't be restored.<wait>
+Clear deck <CMD 07>?
+　　　 Yes　　　  No<CMD 18 03 02 0C 02>
+#### 1E73A8:183 @1E66BF term=FF
+Deck <CMD 07> cleared.
+#### 1E73A8:184 @1E66CF term=F8
+You got a deck case!
+You can now carry one more deck!
+#### 1E73A8:185 @1E66F3 term=FC
+A cool, official DM deck case!
+Lets you carry more decks!
+#### 1E73A8:186 @1E671B term=FC
+Sorry, the deck cases
+are sold out.
+#### 1E73A8:187 @1E6730 term=FC
+Fighting Spirit Set 1
+Full of the basic cards!
+#### 1E73A8:188 @1E6752 term=FC
+Fighting Spirit Set 2
+New ability: Stealth!
+#### 1E73A8:189 @1E6771 term=FC
+Fighting Spirit Set 3
+New ability: Turbo Rush!
+#### 1E73A8:190 @1E6794 term=FC
+Fighting Spirit Set 4
+Packed with super creatures!
+#### 1E73A8:191 @1E67B4 term=FC
+Your deck can contain
+any card.
+#### 1E73A8:192 @1E67D1 term=FC
+Decks with GBA original cards
+can't be used.
+#### 1E73A8:193 @1E67F3 term=FC
+Use a link cable
+to trade cards.
+#### 1E73A8:194 @1E6813 term=FC
+Use a link cable to
+trade entire decks.
+#### 1E73A8:195 @1E6838 term=FC
+The basics of
+Duel Masters.
+#### 1E73A8:196 @1E6852 term=FC
+What the information
+on a card means.
+#### 1E73A8:197 @1E686A term=FC
+Start of turn:
+untapping and drawing.
+#### 1E73A8:198 @1E6885 term=FC
+How mana charging works.
+#### 1E73A8:199 @1E6893 term=FC
+Summoning creatures and spells:
+the main step.
+#### 1E73A8:200 @1E68B3 term=FC
+Attack with your creatures!
+Attacking and blocking.
+#### 1E73A8:201 @1E68D7 term=FC
+☹Attack Trigger{K29D}
+#### 1E73A8:202 @1E68E4 term=FC
+☹Crew Breaker{K29D}
+#### 1E73A8:203 @1E68F2 term=FC
+☹Combo{K29D}
+#### 1E73A8:204 @1E68FB term=FC
+☹Survivor{K29D}
+#### 1E73A8:205 @1E6907 term=FC
+☹Shield Break{K29D}
+#### 1E73A8:206 @1E6916 term=FC
+☹Summoning Sickness{K29D}
+#### 1E73A8:207 @1E6922 term=FC
+☹Evolution Creature{K29D}
+#### 1E73A8:208 @1E6931 term=FC
+☹Stealth{K29D}
+#### 1E73A8:209 @1E693A term=FC
+☹Speed Attacker{K29D}
+#### 1E73A8:210 @1E694A term=FC
+☹Slayer{K29D}
+#### 1E73A8:211 @1E6954 term=FC
+☹Turbo Rush{K29D}
+#### 1E73A8:212 @1E6961 term=FC
+☹Tap Ability{K29D}
+#### 1E73A8:213 @1E696E term=FC
+☹Charger{K29D}
+#### 1E73A8:214 @1E697A term=FC
+☹Deck Balance{K29D}
+#### 1E73A8:215 @1E6989 term=FC
+☹Power Attacker{K29D}
+#### 1E73A8:216 @1E6997 term=FC
+☹Hunter{K29D}
+#### 1E73A8:217 @1E69A0 term=FC
+☹Blocker{K29D}
+#### 1E73A8:218 @1E69AB term=FC
+☹Shield Trigger{K29D}
+#### 1E73A8:219 @1E69B6 term=FC
+☹Triple Breaker{K29D}
+#### 1E73A8:220 @1E69C2 term=FC
+☹Double Breaker{K29D}
+#### 1E73A8:221 @1E69CE term=FC
+An ability that activates
+when a creature attacks,
+after the target is chosen.
+It lets you attack and use
+a special ability at once.
+#### 1E73A8:222 @1E6A23 term=FC
+{K27B} icon
+When this creature breaks
+a shield, for each of your
+other creatures of the given
+race in the battle zone,
+break one more shield.
+#### 1E73A8:223 @1E6A9A term=FC
+Cards that affect each other
+and become stronger
+when combined.
+Charger spells + Yuuk,
+Phenomenon + Full Command...
+The combos are endless!
+Find your own combos!
+#### 1E73A8:224 @1E6B08 term=FC
+☺ icon
+Your Survivors in the
+battle zone share each
+other's ☺ icon abilities.
+#### 1E73A8:225 @1E6B47 term=FC
+When a creature's attack
+destroys a shield, that's
+called a shield break.
+If a spell or creature ability
+destroys a shield, that's not
+a break, so you can't use
+its Shield Trigger!
+#### 1E73A8:226 @1E6BBE term=FC
+A summoned creature has
+summoning sickness that turn,
+so it can't attack or
+use ↺ abilities.
+But even with summoning
+sickness, it can still block!
+#### 1E73A8:227 @1E6C2D term=FC
+A creature summoned on top
+of a creature of the given race.
+Without a creature to evolve
+from, you can't summon it.
+In return, evolution creatures
+don't get summoning sickness,
+so they can attack right away!
+#### 1E73A8:228 @1E6CB4 term=FC
+A creature with this ability
+can't be blocked if your opponent
+has even one card of the given
+civilization in their mana zone!
+#### 1E73A8:229 @1E6CFE term=FC
+ヽ icon
+A creature with this ability
+doesn't get summoning sickness,
+so it can attack or use ↺
+abilities the turn it's summoned.
+#### 1E73A8:230 @1E6D53 term=FC
+{K27C} icon
+An opponent's creature that
+battles this creature goes to
+the graveyard after the battle,
+win or lose.
+#### 1E73A8:231 @1E6D9F term=FC
+👁 icon
+When another of your creatures
+breaks an opponent's shield,
+abilities with the 👁 icon
+activate for that turn.
+#### 1E73A8:232 @1E6DF0 term=FC
+↺ icon
+An ability you use by tapping
+the creature instead of attacking.
+If the creature can't attack
+due to summoning sickness or
+being tapped, you can't
+use its ↺ ability.
+#### 1E73A8:233 @1E6E69 term=FC
+A spell with Charger goes to
+your mana zone after use,
+not to your graveyard.
+#### 1E73A8:234 @1E6E9B term=FC
+Put a good balance of cheap
+and expensive cards in your deck.
+With only expensive cards,
+you'll be overrun early
+before you can do anything.
+With only cheap cards,
+you'll run out of steam late.
+#### 1E73A8:235 @1E6F14 term=FC
+This creature gets stronger
+by the given amount
+while it's attacking.
+After the attack, its power
+returns to normal.
+#### 1E73A8:236 @1E6F62 term=FC
+GBA original ability
+If this creature loses a battle
+to a creature of the given race,
+it doesn't go to the graveyard,
+and the creature of that race
+that battled it goes to
+the graveyard after the battle.
+#### 1E73A8:237 @1E6FDE term=FC
+{K278} icon
+When an opponent's creature
+attacks, tap this creature to
+make the attacker battle
+this blocker instead.
+Only blockers can stop
+your opponent's attacks!
+#### 1E73A8:238 @1E706B term=FC
+{K27F} icon
+If a broken shield is a card
+with Shield Trigger, you can
+play it at once without
+paying its mana cost.
+Shield Triggers are your
+chance for a big comeback!
+#### 1E73A8:239 @1E70CF term=FC
+{K27A} icon
+An ability that breaks 3 shields
+with a single attack!
+But just like Double Breaker,
+when the opponent has 2 or fewer
+shields, you can't break them
+and finish them in one attack.
+#### 1E73A8:240 @1E7144 term=FC
+{K279} icon
+An ability that breaks 2 shields
+with a single attack!
+But when the opponent has only
+1 shield, you can't break it
+and finish them in one attack.
+#### 1E73A8:241 @1E71AA term=FC
+An Innocent Hunter deck!
+Buy time with blockers,
+and once you have enough mana,
+evolve Innocent Hunter into
+any creature you like!
+#### 1E73A8:242 @1E71FF term=FC
+A Crystal Fusion deck.
+Charge mana, no matter what!
+Boost your mana big-time
+with Crystal Fusion,
+then use M. Creation to bring
+back Wyvern and Burlesque
+from your mana zone to evolve!
+#### 1E73A8:243 @1E7272 term=FC
+An extra pack!
+#### 1E73A8:244 @1E727F term=FC
+My treasure card:
+Gilliam!
+#### 1E73A8:245 @1E7294 term=FC
+My treasure card:
+Amnis!
+#### 1E73A8:246 @1E72A9 term=FC
+My treasure card:
+A. Nebula!
+#### 1E73A8:247 @1E72C2 term=FC
+My treasure card:
+A. Nebula!
+#### 1E73A8:248 @1E72DB term=FC
+You want to trade for this?
+　　　 Yes　　　  No<CMD 17 03 02 0C 02>
+#### 1E73A8:249 @1E72FE term=F8
+Looks like you already
+have 9 of that card.
+#### 1E73A8:250 @1E7317 term=FC
+Choose the pack and civilization
+of your prize card.
+#### 1E73A8:251 @1E7336 term=F8
+You can't pick this card: you don't
+have enough, or it's in a deck.
+#### 1E73A8:252 @1E735E term=F8
+You got the deck recipe
+for <CMD 0B>!
+#### 1E73A8:253 @1E7375 term=F8
+<CMD 0A>
+got <CMD 07> DP!
+#### 1E73A8:254 @1E7386 term=F8
+You can't duel yet.
+#### 1E73A8:255 @1E7395 term=F8
+You can't trade yet.

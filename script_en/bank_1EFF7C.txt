@@ -1,0 +1,1560 @@
+#### 1EFF7C:000 @1EBAD4 term=FC
+<CMD 0D 51 01>
+#### 1EFF7C:001 @1EBAD9 term=FC
+<CMD 0F 02 00>My name is <CMD 0A>!<wait>
+Top of my class, and a star
+athlete in every sport!<wait>
+My best sport is definitely
+socc<wait>
+<CMD 0F 01 00><CMD 0E 61 0E>
+#### 1EFF7C:002 @1EBB17 term=F8
+<CMD 0F 06 01>KA-BLAM!!<CMD 0D 20 00>
+#### 1EFF7C:003 @1EBB2A term=FC
+<CMD 0D 54 01>
+#### 1EFF7C:004 @1EBB2F term=FC
+<CMD 0F 02 00>Ow... that really hurt!<wait>
+<CMD 0F 03 00>Ouch, ouch, ouch...
+S-sorry, <CMD 0A>!<wait>
+<CMD 0F 02 00>Megakichi, you clumsy oaf!
+Watch where you're going...<wait>
+<CMD 0D 10 00>
+#### 1EFF7C:005 @1EBB7A term=FC
+<CMD 0F 02 00>What's with that guy?
+Why's he in such a hurry...<wait>
+A card game, huh...
+Sounds kind of fun, actually.<wait>
+Come to think of it, he said
+he was going to Koron-Koron.<wait>
+Maybe I'll go take a look.<wait>
+<CMD 0F 01 00><CMD 0D 30 00>
+#### 1EFF7C:006 @1EBBE3 term=FC
+Alright, here we go!
+Full throttle again today!<wait>
+Listen up! A duel is all about...
+Shields go KABOOM, and then...<wait>
+<CMD 0E 64 0E>
+#### 1EFF7C:007 @1EBC28 term=FC
+<CMD 0F 03 00>Wow, Shobu's talks are
+always so educational...<wait>
+<CMD 0D 51 01>
+#### 1EFF7C:008 @1EBC52 term=FC
+<CMD 0F 02 00>Yo.<wait>
+<CMD 0F 03 00>Huh? <CMD 0A>,
+you came!?<wait>
+Don't tell me you're into
+Duel Masters now?<wait>
+<CMD 0F 02 00>Hm? Yeah, kinda.
+Anyway, who's that guy?<wait>
+<CMD 0F 01 00><CMD 0D 20 00><CMD 0E 30 00>
+#### 1EFF7C:009 @1EBCB2 term=FC
+That's Shobu Kirifuda!
+The best duelist in Japan!<wait>
+<CMD 0D 51 01><CMD 0E 64 0E>
+#### 1EFF7C:010 @1EBCDD term=F8
+<CMD 0F 03 00>If you're going to duel too,
+<CMD 0A>,<wait>
+you'd better listen closely
+to Shobu's explanation.
+#### 1EFF7C:011 @1EBD11 term=FC
+<CMD 0D 51 01><CMD 0E 64 0E>
+#### 1EFF7C:012 @1EBD1A term=FC
+<CMD 0F 03 00>So? Did you get the gist
+of the rules?<wait>
+If there's anything you don't get,
+you can look them up at the Temple.<wait>
+Then again, it might've been
+a bit hard for a beginner...<wait>
+<CMD 0F 02 00>Nah, I've pretty much got it.<wait>
+<CMD 0E 10 00>
+#### 1EFF7C:013 @1EBD89 term=FC
+<CMD 0E 41 0E>
+#### 1EFF7C:014 @1EBD8E term=FC
+<CMD 0F 03 00>That fast!?<wait>
+<CMD 0F 02 00>But even if I know the rules,
+I don't have any cards...<wait>
+<CMD 0E 30 00>
+#### 1EFF7C:015 @1EBDBF term=FC
+<CMD 0E 65 1A>
+#### 1EFF7C:016 @1EBDC4 term=F8
+<CMD 0F 03 00>Hi there, welcome!
+Oh, you're new here, aren't you?<wait>
+To celebrate your first duel,
+I'll give you a deck.<wait>
+Pick one of these
+five decks.
+#### 1EFF7C:017 @1EBE15 term=FC
+<CMD 0D 51 01><CMD 0E 65 1A>
+#### 1EFF7C:018 @1EBE1E term=FC
+<CMD 0F 03 00>When that deck stops cutting it,
+use the cards you collect<wait>
+to tune it up!<wait>
+You can trade DP for booster packs
+right here in my shop.<wait>
+<CMD 0F 01 00><CMD 0E 30 00>
+#### 1EFF7C:019 @1EBE85 term=FC
+<CMD 0E 64 0E>
+#### 1EFF7C:020 @1EBE8A term=FC
+<CMD 0F 03 00>Lucky you, <CMD 0A>!<wait>
+Well, I'd better get going.
+See you!<wait>
+<CMD 0F 01 00><CMD 0D 20 00><CMD 0E 30 00>
+#### 1EFF7C:021 @1EBEBD term=FC
+<CMD 0D 51 01><CMD 0E 61 09>
+#### 1EFF7C:022 @1EBEC6 term=F8
+<CMD 0F 03 00>Hey, I hear you just
+started dueling.<wait>
+Want to have a practice
+duel with me?<wait>
+<CMD 0F 02 00>You look kinda weak...<wait>
+I'd rather fight someone
+who looks tougher...<wait>
+<CMD 0F 03 00>Ngh... Then if you beat me,<wait>
+I'll give you some of my cards.
+How about it?<wait>
+<CMD 0F 02 00>Fine, let's do it.
+#### 1EFF7C:023 @1EBF6C term=FC
+<CMD 0D 51 01><CMD 0E 63 09>
+#### 1EFF7C:024 @1EBF75 term=FC
+<CMD 0F 03 00>Waaaaah!<wait>
+I lost to someone who
+just started playing!<wait>
+I thought I could at least
+beat a beginner...<wait>
+<CMD 0F 02 00>See? You ARE weak.<wait>
+<CMD 0F 03 00>Ngh, nghhh...
+You sure learn fast.<wait>
+As promised,
+here are your cards.<wait>
+W-well, see you around...
+Waaaaaah!<wait>
+<CMD 0F 01 00><CMD 0E 30 00>
+#### 1EFF7C:025 @1EC018 term=FC
+<CMD 0F 05 01>
+#### 1EFF7C:026 @1EC01D term=FC
+<CMD 0F 06 03><CMD 0A> got cards from
+Fighting Spirit Set 1!<wait>
+<CMD 0F 05 02>
+#### 1EFF7C:027 @1EC044 term=FC
+<CMD 0D 54 01><CMD 0E 64 09>
+#### 1EFF7C:028 @1EC04D term=FC
+<CMD 0F 02 00>D-dang it!
+I thought I could win...<wait>
+<CMD 0F 03 00>Heh heh! You're still
+just a beginner after all.<wait>
+Don't let it get you down.<wait>
+I'll play with you again
+whenever I'm free.<wait>
+Bye-bye!
+Ahahahahaha!<wait>
+<CMD 0F 01 00><CMD 0E 30 00>
+#### 1EFF7C:029 @1EC0C2 term=FC
+<CMD 0F 02 00>Darn it...<wait>
+<CMD 0F 01 00><CMD 0D 20 00>
+#### 1EFF7C:030 @1EC0D7 term=FC
+<CMD 0D 54 01><CMD 0E 64 09>
+#### 1EFF7C:031 @1EC0E0 term=F8
+<CMD 0F 03 00>Gishashasha!
+It's the super-strong Rekuta!<wait>
+Oh, if it isn't <CMD 0A>,
+who lost to me.<wait>
+Gotten any stronger yet?<wait>
+<CMD 0F 02 00>Tch! Don't get cocky
+over one lucky win!<wait>
+I'll show you I'm not
+the same as last time!<wait>
+<CMD 0F 03 00>Then the great Rekuta
+will teach you another lesson.<wait>
+Come at me, if you dare.
+#### 1EFF7C:032 @1EC190 term=FC
+<CMD 0D 51 01><CMD 0E 63 09>
+#### 1EFF7C:033 @1EC199 term=FC
+<CMD 0F 02 00>Yes!
+How do you like that!<wait>
+<CMD 0F 03 00>Waaaaah!
+I thought I'd win again...<wait>
+<CMD 0F 02 00>Last time I just wasn't
+used to dueling yet.<wait>
+Once you get the hang of it,
+it's no big deal!<wait>
+<CMD 0F 03 00>Ngh, nghhh...
+You sure learn fast.<wait>
+As promised,
+here are your cards.<wait>
+W-well, see you around...
+Waaaaaah!<wait>
+<CMD 0F 01 00><CMD 0E 30 00>
+#### 1EFF7C:034 @1EC249 term=FC
+<CMD 0F 05 01>
+#### 1EFF7C:035 @1EC24E term=FC
+<CMD 0F 06 03><CMD 0A> got cards from
+Fighting Spirit Set 1!<wait>
+<CMD 0F 05 02>
+#### 1EFF7C:036 @1EC275 term=FC
+<CMD 0D 54 01><CMD 0E 64 09>
+#### 1EFF7C:037 @1EC27E term=FC
+<CMD 0F 03 00>Gishashasha!
+Rekuta is the strongest!<wait>
+<CMD 0F 02 00>Dang it!
+Don't get cocky<wait>
+over one win!
+Next time I'll beat you, just watch!<wait>
+<CMD 0F 03 00>Challenge me as often as you like.<wait>
+I'll play with you again
+whenever I'm free.<wait>
+Bye-bye!
+Ahahahahahahaha!<wait>
+<CMD 0F 01 00><CMD 0D 20 00><CMD 0E 30 00>
+#### 1EFF7C:038 @1EC321 term=FC
+<CMD 0E 65 02>
+#### 1EFF7C:039 @1EC326 term=FC
+<CMD 0F 03 00>Oh, looks like you beat Rekuta.
+Not bad at all!<wait>
+<CMD 0F 02 00>Ah! You're Shobu Kirifuda!
+Duel me!<wait>
+<CMD 0F 03 00>Alright! Bring it... is what
+I'd love to say, but...<wait>
+I'm in a hurry right now.
+Sorry!<wait>
+Instead, and I know it's not
+much, take this!<wait>
+<CMD 0F 05 01>
+#### 1EFF7C:040 @1EC3C1 term=FC
+<CMD 0F 02 00>Hey! Wait up!<wait>
+<CMD 0E 64 0E>
+#### 1EFF7C:041 @1EC3D5 term=FC
+<CMD 0F 03 00>Huh?
+Wasn't that just Shobu Kirifuda?<wait>
+<CMD 0A>,
+were you talking to Shobu!?<wait>
+Lucky, lucky!<wait>
+Someday I want to be the best
+in Japan, just like Shobu!<wait>
+<CMD 0F 02 00>So that guy's the best
+duelist in Japan...<wait>
+<CMD 0F 01 00><CMD 0D 20 00><CMD 0E 30 00>
+#### 1EFF7C:042 @1EC461 term=FC
+<CMD 0D 51 01><CMD 0E 64 07>
+#### 1EFF7C:043 @1EC46A term=F8
+<CMD 0F 03 00>Hold it right there!
+You're a duelist, ain't ya?<wait>
+You can't fool the eyes of
+the great Jamira! Let's duel!<wait>
+<CMD 0F 02 00>...Are you any good?<wait>
+<CMD 0F 03 00>Heh... I was once the rival
+of THE Shobu Kirifuda.<wait>
+<CMD 0F 02 00>Whoa, awesome!
+Please, duel with me!<wait>
+<CMD 0F 03 00>(Heh heh heh... This is why
+ hunting beginners never gets old!)<wait>
+Fine by me. Bring it on!
+#### 1EFF7C:044 @1EC533 term=FC
+<CMD 0D 51 01><CMD 0E 63 07>
+#### 1EFF7C:045 @1EC53C term=FC
+<CMD 0F 03 00>Wh-what the...!<wait>
+<CMD 0F 02 00>So weak!<wait>
+<CMD 0F 03 00>So strong!<wait>
+<CMD 0F 02 00>Were you REALLY
+Shobu Kirifuda's rival?<wait>
+<CMD 0E 10 00>
+#### 1EFF7C:046 @1EC57F term=FC
+<CMD 0E 44 07>
+#### 1EFF7C:047 @1EC584 term=FC
+<CMD 0F 03 00>Y-you idiot!<wait>
+You only just started dueling,
+so I went easy on you<wait>
+on purpose, so you could
+get used to your deck!<wait>
+A truly strong player never
+lets their opponent<wait>
+notice they're holding back!<wait>
+<CMD 0F 02 00>R-really...?
+Sorry I doubted you...<wait>
+<CMD 0F 03 00>W-well, as long as you get it.
+See ya!<wait>
+<CMD 0F 02 00>Um, Mr. Jamira!<wait>
+<CMD 0F 03 00>Huh?<wait>
+<CMD 0F 02 00>Please teach me about
+dueling again sometime!<wait>
+<CMD 0F 03 00>S-sure, sometime
+when I've got a minute!<wait>
+<CMD 0F 02 00>Thank you so much!<wait>
+<CMD 0F 01 00><CMD 0D 20 00>
+#### 1EFF7C:048 @1EC6A4 term=F8
+<CMD 0F 03 00>Phew, I somehow fooled him...
+Kids these days are tough.<wait>
+...But "Mr. Jamira," huh...
+Kinda makes me blush.
+#### 1EFF7C:049 @1EC6E9 term=FC
+<CMD 0D 54 01><CMD 0E 64 07>
+#### 1EFF7C:050 @1EC6F2 term=FC
+<CMD 0F 03 00>Hmph, that's about what I expected.<wait>
+(Heh heh... Against a beginner,
+ even I can win.)<wait>
+<CMD 0F 02 00>Shobu Kirifuda's old rival...
+He's seriously strong...<wait>
+<CMD 0F 03 00>Well? Did you learn
+something about dueling?<wait>
+Now, you lost the duel,
+so hand over your cards...<wait>
+<CMD 0D 10 00>
+#### 1EFF7C:051 @1EC78B term=FC
+<CMD 0D 41 01>
+#### 1EFF7C:052 @1EC790 term=FC
+<CMD 0F 02 00>Mr. Jamira!
+Please make me your student!<wait>
+<CMD 0F 03 00>Wh-wh-WHAT did you say!?<wait>
+<CMD 0F 02 00>I want to get way stronger
+and surpass Shobu Kirifuda!<wait>
+So... please teach me more
+about dueling!<wait>
+<CMD 0F 03 00>Uh, ah, um, y-yeah,
+I guess that's fine...<wait>
+<CMD 0F 02 00>Thank you so much! Alright!!<wait>
+<CMD 0F 01 00><CMD 0D 20 00>
+#### 1EFF7C:053 @1EC840 term=F8
+<CMD 0F 03 00>Hey, wait, where're you going!?<wait>
+...Phew...
+I barely scraped a win...<wait>
+Kids these days are tough.<wait>
+...But "Mr. Jamira," huh...
+Kinda makes me blush.
+#### 1EFF7C:054 @1EC89A term=FC
+<CMD 0D 51 01><CMD 0E 61 0D>
+#### 1EFF7C:055 @1EC8A3 term=FC
+<CMD 0F 03 00>Wait a moment!<wait>
+<CMD 0F 02 00>Hm?
+What's your deal?<wait>
+<CMD 0F 03 00>I am the Monk of Darkness, Pokunen.<wait>
+Mmmmm!
+I sense it, I sense it...<wait>
+The aura of an evil duelist!
+I shall purify you myself!<wait>
+Now, set your deck!
+　　　 Yes　　　  No<CMD 05 03 02 0C 02>
+#### 1EFF7C:056 @1EC92B term=F8
+<CMD 0F 02 00>No idea what you're on about,
+but I guess that means a duel!
+#### 1EFF7C:057 @1EC950 term=FC
+<CMD 0F 02 00>Heh, sorry!<wait>
+I'm kinda busy right now,
+so I'll play you next time!<wait>
+<CMD 0D 20 00>
+#### 1EFF7C:058 @1EC982 term=F8
+<CMD 0F 03 00>Ah! Hey, you!
+Waaait!
+#### 1EFF7C:059 @1EC996 term=FC
+<CMD 0D 51 01><CMD 0E 63 0D>
+#### 1EFF7C:060 @1EC99F term=F8
+<CMD 0F 02 00>Heh heh heh,
+looks like I win!<wait>
+<CMD 0F 03 00>Ngh!
+To think that I would lose...<wait>
+It seems my training
+is still lacking.<wait>
+I must train in dueling all over
+again. I won't lose next time!<wait>
+<CMD 0F 02 00>Hey, hold on!<wait>
+Since you're at it, why not
+study dueling together with me?<wait>
+<CMD 0F 03 00>Huh...?
+Together... with you?<wait>
+<CMD 0F 02 00>If you're gonna duel,
+you need a good rival!<wait>
+Let's both do our best!<wait>
+<CMD 0F 03 00>Y... Yes!
+#### 1EFF7C:061 @1ECA7E term=FC
+<CMD 0D 54 01><CMD 0E 61 0D>
+#### 1EFF7C:062 @1ECA87 term=F8
+<CMD 0F 03 00>KAAAAAATSU!
+Your training is still lacking.<wait>
+<CMD 0F 02 00>Dang it!
+I was so close...<wait>
+<CMD 0F 03 00>Heh heh... If it frustrates you,
+come challenge me again.<wait>
+I'll take you on any number of times.
+#### 1EFF7C:063 @1ECAED term=FC
+<CMD 0D 51 01><CMD 0E 61 0D>
+#### 1EFF7C:064 @1ECAF6 term=F8
+<CMD 0F 02 00>Ah! Found you, Baldy McBaldface!
+This time I'm gonna win!<wait>
+<CMD 0F 03 00>B-baldy...
+...Heh heh, very well.<wait>
+I don't know how much stronger
+you've gotten, but bring it on!
+#### 1EFF7C:065 @1ECB5B term=FC
+<CMD 0D 51 01><CMD 0E 61 16>
+#### 1EFF7C:066 @1ECB64 term=FC
+<CMD 0F 02 00>Ah, Shobu Kirifuda!
+Duel me!<wait>
+We couldn't last time,
+but now... huh?<wait>
+<CMD 0F 03 00>Bzzt bzzt...<wait>
+<CMD 0F 02 00>Y-you seem kind of
+different than before...<wait>
+<CMD 0F 03 00>DUELIST DETECTED.
+ANALYSIS STARTING......<wait>
+COMBAT POWER: ONLY 5.
+...HMPH. TRASH!<wait>
+<CMD 0D 10 00>
+#### 1EFF7C:067 @1ECC01 term=FC
+<CMD 0D 44 01>
+#### 1EFF7C:068 @1ECC06 term=FC
+<CMD 0F 02 00>...Wait, that's not him!
+A r... robot!?<wait>
+<CMD 0F 03 00>ORDERS: DO NOT ENGAGE
+WEAK OPPONENTS...<wait>
+SEARCHING FOR
+NEXT TARGET...<wait>
+<CMD 0E 30 00>
+#### 1EFF7C:069 @1ECC53 term=F8
+<CMD 0F 02 00>Ah, it left...
+What WAS that?
+#### 1EFF7C:070 @1ECC6E term=FC
+<CMD 0D 51 01><CMD 0E 64 0E>
+#### 1EFF7C:071 @1ECC77 term=FC
+<CMD 0F 03 00><CMD 0A>!
+Look at that!<wait>
+They finally finished the arena!<wait>
+<CMD 0F 02 00>Wh-what is that thing?<wait>
+<CMD 0F 03 00>That's the Duel Dome, made
+just for Duel Masters!<wait>
+Our town finally got
+its own Battle Arena!<wait>
+<CMD 0F 02 00>Huh? What?
+Battle Arnia...? Say what?<wait>
+<CMD 0F 03 00>BAT-TLE A-RE-NA!
+Geez! Just come with me!<wait>
+<CMD 0E 30 00>
+#### 1EFF7C:072 @1ECD3A term=FC
+<CMD 0F 02 00>Hey, wait
+up!<wait>
+<CMD 0F 01 00><CMD 0D 30 00>
+#### 1EFF7C:073 @1ECD55 term=FC
+<CMD 0D 51 01><CMD 0E 65 1B>
+#### 1EFF7C:074 @1ECD5E term=FC
+<CMD 0F 03 00>Hey, everybody!
+Are you fired up!?<wait>
+The Battle Arena has finally
+come to this town!<wait>
+All you duelists who are
+confident in your skills,<wait>
+come and take the challenge!
+The rules are simple!<wait>
+It's a tournament where you
+must win six duels in a row!<wait>
+<CMD 0F 02 00>Huh. So whoever wins every duel
+to the end is the strongest.<wait>
+<CMD 0F 03 00>That's right! But you can't
+change decks during the event,<wait>
+so be careful!<wait>
+<CMD 0F 02 00>So unless your deck can handle
+all kinds of opponents,<wait>
+winning will be tough...<wait>
+<CMD 0F 03 00>Entering the Battle Arena
+costs 300 DP,<wait>
+but you still get DP
+even if you lose partway,<wait>
+so don't be afraid to fail,
+and keep on challenging!<wait>
+And of course, the champion
+gets lots of DP<wait>
+plus a pack with rare cards!<wait>
+The arena is held in weeks 1 and 3
+of every month, right here at...<wait>
+<CMD 0D 10 00>
+#### 1EFF7C:075 @1ECF2C term=FC
+<CMD 0D 51 12>
+#### 1EFF7C:076 @1ECF31 term=FC
+<CMD 0F 01 00>KA-BLAM!!
+#### 1EFF7C:077 @1ECF40 term=FC
+<CMD 0D 54 01><CMD 0E 61 12>
+#### 1EFF7C:078 @1ECF49 term=FC
+<CMD 0F 03 00>Huh? Did I run something over?
+Ah, whatever.<wait>
+<CMD 0F 02 00>Ugh... that's brutal...<wait>
+<CMD 0F 03 00>Yoo-hoo! Attention, everyone!<wait>
+All you duelists out there,
+dueling hard as ever today?<wait>
+<CMD 0F 02 00>Wh... who's that
+old geezer...?<wait>
+<CMD 0F 03 00>Hey, you there!<wait>
+Don't call people old geezers!
+And listen when people talk!<wait>
+To celebrate the Duel Dome,
+I thought I'd do my part too.<wait>
+It's called: The Ultimate
+Duelist Showdown! Catchy, no?<wait>
+The rules are simple.
+Whoever collects all the<wait>
+Puzzle Cards I've prepared wins,
+and is the ultimate duelist!<wait>
+There are 9 Puzzle Cards in all!
+And if you collect all 9...<wait>
+Oops, no no no!
+That's a surprise for later.<wait>
+Of course, since everyone
+taking part is a duelist,<wait>
+feel free to win Puzzle Cards
+from your rivals in duels!<wait>
+<CMD 0D 10 00>
+#### 1EFF7C:079 @1ED119 term=FC
+<CMD 0D 41 01>
+#### 1EFF7C:080 @1ED11E term=FC
+<CMD 0F 02 00>Huh... the ultimate...<wait>
+<CMD 0F 03 00>Oh, right, right!
+I forgot an important rule.<wait>
+Everyone, in this event...<wait>
+you may only use Fighting Spirit
+cards and cards given to you!<wait>
+Dueling with a different deck
+than usual is fun once in a while.<wait>
+Now, the first Puzzle Card...<wait>
+I think I'll give it to the
+Battle Arena champion.<wait>
+Well then, good luck, everyone!<wait>
+<CMD 0F 01 00><CMD 0E 30 00>
+#### 1EFF7C:081 @1ED1F6 term=FC
+<CMD 0E 65 02>
+#### 1EFF7C:082 @1ED1FB term=FC
+<CMD 0F 03 00>Oh, looks like the Doc is up to
+something fun again.<wait>
+So I just gotta win, win, win<wait>
+and collect all those
+Puzzle Card thingies.<wait>
+<CMD 0F 02 00>Ah! Shobu Kirifuda!
+...You're the real one, right...?<wait>
+<CMD 0F 03 00>Huh? The real one?
+What are you talking about?<wait>
+There's no such thing as a real
+or fake me, obviously.<wait>
+Anyway, you're entering too, right?
+The Doc's Ultimate Showdown?<wait>
+<CMD 0F 02 00>More importantly,
+who was that guy?<wait>
+<CMD 0F 03 00>Oh, that's Dr. Root.
+He's kind of like my mentor.<wait>
+<CMD 0F 02 00>Huh... Wait, forget that!
+Today you're dueling me!<wait>
+<CMD 0F 03 00>Alright, let's go!
+...is what I'd like to say, but<wait>
+let's save the fun for the real deal.<wait>
+I need to tune my deck
+for the arena, too.<wait>
+Let's meet here again!
+See ya!<wait>
+<CMD 0E 30 00>
+#### 1EFF7C:083 @1ED380 term=FC
+<CMD 0F 02 00>Ah! Wait up!<wait>
+<CMD 0F 01 00><CMD 0D 20 00>
+#### 1EFF7C:084 @1ED397 term=FC
+<CMD 0E 61 12>
+#### 1EFF7C:085 @1ED39C term=FC
+<CMD 0F 03 00>Hmm, honestly,
+where could it have gone...<wait>
+<CMD 0D 51 01>
+#### 1EFF7C:086 @1ED3BC term=F8
+Hm? You were at the Duel Dome's
+opening ceremony, weren't you...<wait>
+<CMD 0F 02 00>Oh, and you're the old geezer...
+Shobu Kirifuda's mentor...<wait>
+<CMD 0F 03 00>Don't call me old geezer.
+Call me Doctor.<wait>
+More importantly, have you seen
+Mecha Shobu anywhere?<wait>
+<CMD 0F 02 00>Mecha Shobu? I saw a
+robot-looking Shobu Kirifuda...<wait>
+<CMD 0F 03 00>Right, of course...
+How could you have seen it...<wait>
+Wait, you SAW it!?<wait>
+<CMD 0F 02 00>Yeah. It looked like it was
+searching for strong duelists...<wait>
+What is that thing?<wait>
+<CMD 0F 03 00>A robot I built long ago to train
+Shobu, just as strong as he is.<wait>
+I'm sure I'd put it away
+in the storeroom...<wait>
+But someone stole it!<wait>
+<CMD 0F 02 00>Whoa!
+As strong as Shobu Kirifuda!?<wait>
+So if I can beat that robot,
+I can beat Shobu Kirifuda too!<wait>
+<CMD 0F 03 00>Hmm, who knows.
+I suppose it's not impossible.<wait>
+More importantly, young man, will
+you help me get Mecha Shobu back?<wait>
+Truth is, Shobu and the others
+really didn't like that thing.<wait>
+If they find out it's walking
+around, I'll be in BIG trouble...<wait>
+<CMD 0F 02 00>Not sure I get it, but...<wait>
+I just have to go find
+that robot, right?<wait>
+The real Shobu Kirifuda won't
+duel me anyway,<wait>
+and fighting the robot I can study
+his style! Two birds, one stone!<wait>
+<CMD 0F 03 00>Then I'm counting on you!
+#### 1EFF7C:087 @1ED673 term=FC
+<CMD 0D 54 01><CMD 0E 63 16>
+#### 1EFF7C:088 @1ED67C term=FC
+<CMD 0F 03 00>BZZT... IMPOSSIBLE.
+BEATEN BY SMALL FRY...<wait>
+CALCULATION ERROR.
+FAREWELL!<wait>
+<CMD 0E 30 00>
+#### 1EFF7C:089 @1ED6B3 term=FC
+<CMD 0F 02 00>Ah! Wait!<wait>
+<CMD 0E 65 1B>
+#### 1EFF7C:090 @1ED6C4 term=FC
+<CMD 0F 03 00>This time's champion
+is <CMD 0A>!<wait>
+Congratulations on your victory!
+How do you feel, in one word?<wait>
+<CMD 0F 02 00>Uh... that wasn't
+the real Shobu Kirifuda...<wait>
+<CMD 0F 03 00>Wh-WHAT did you say!?
+This is huge news!<wait>
+It seems the finalist
+wasn't Shobu after all!<wait>
+I did think something
+was a little off!<wait>
+Then where on earth
+has the real Shobu gone!?<wait>
+<CMD 0F 01 00><CMD 0E 30 00>
+#### 1EFF7C:091 @1ED7B0 term=FC
+<CMD 0E 61 02>
+#### 1EFF7C:092 @1ED7B5 term=FC
+<CMD 0F 03 00>Phew, the bathroom line
+took forever.<wait>
+Alright, <CMD 0A>,
+let's start the final!<wait>
+<CMD 0F 02 00>It's already over!<wait>
+<CMD 0F 03 00>What!?<wait>
+<CMD 0D 10 00>
+#### 1EFF7C:093 @1ED805 term=FC
+<CMD 0D 41 01>
+#### 1EFF7C:094 @1ED80A term=FC
+<CMD 0F 02 00>The final was between
+Mecha Shobu and me.<wait>
+And of course, I won!<wait>
+<CMD 0F 03 00>Mecha Shobu!?<wait>
+I fought it once before
+in the Doc's training...<wait>
+He said it'd never go outside
+again since we all hated it...<wait>
+Hang on, I'm heading
+over to the Doc's!<wait>
+<CMD 0E 30 00>
+#### 1EFF7C:095 @1ED8A5 term=FC
+<CMD 0F 02 00>Ah! Wait!<wait>
+So you're STILL not
+gonna duel me!?<wait>
+<CMD 0E 65 1B>
+#### 1EFF7C:096 @1ED8CF term=FC
+<CMD 0F 03 00>...He's gone.<wait>
+Well, be that as it may,
+this time's champion is you!<wait>
+<CMD 0A>,
+congratulations!<wait>
+First, as prize money, the
+champion receives <CMD 07> DP!<wait>
+<CMD 0F 05 03>
+#### 1EFF7C:097 @1ED935 term=FC
+<CMD 0F 06 02>
+#### 1EFF7C:098 @1ED93A term=F8
+<CMD 0F 03 00>Plus a prize pack with rare cards!
+Pick whichever pack you like!
+#### 1EFF7C:099 @1ED96A term=FC
+<CMD 0D 51 01><CMD 0E 65 1B>
+#### 1EFF7C:100 @1ED973 term=FC
+<CMD 0F 03 00>And this is what
+Dr. Root mentioned:<wait>
+proof of the ultimate duelist,
+a Puzzle Card!<wait>
+<CMD 0F 05 05>
+#### 1EFF7C:101 @1ED9B2 term=F8
+<CMD 0F 06 03><CMD 0A>
+got a Puzzle Card!
+#### 1EFF7C:102 @1ED9CE term=FC
+<CMD 0F 05 06>
+#### 1EFF7C:103 @1ED9D3 term=F8
+<CMD 0F 02 00>Whoa!
+So this is a Puzzle Card...<wait>
+<CMD 0F 03 00>As I'm sure you all remember,<wait>
+whoever collects all 9 Puzzle Cards
+is the ultimate duelist!<wait>
+First up, <CMD 0A>
+gets Puzzle Card number 1!<wait>
+Everyone else,
+follow <CMD 0A>'s lead!<wait>
+See you all at the next arena!
+The goodbye!
+#### 1EFF7C:104 @1EDA83 term=FC
+<CMD 0F 01 00>
+#### 1EFF7C:105 @1EDA88 term=FC
+<CMD 0F 06 03><CMD 0A>
+got Valborg!<wait>
+<CMD 0F 05 02>
+#### 1EFF7C:106 @1EDAA9 term=FC
+<CMD 0D 51 01><CMD 0E 61 12>
+#### 1EFF7C:107 @1EDAB2 term=FC
+<CMD 0F 02 00>Doc,
+I beat Mecha Shobu!<wait>
+<CMD 0F 03 00>Oh! Well done!
+So where's Mecha Shobu?<wait>
+<CMD 0F 02 00>It ran away.<wait>
+<CMD 0F 03 00>Then that's no good at all!<wait>
+<CMD 0F 02 00>Hey, that thing
+runs away crazy fast!<wait>
+<CMD 0F 03 00>I see...
+Then it can't be helped.<wait>
+Oh well. Keep investigating
+what Mecha Shobu & co. are up to.<wait>
+<CMD 0F 02 00>Okay!
+...Wait, "and co."!?<wait>
+<CMD 0F 03 00>The truth is... Mecha Shobu
+isn't the only robot.<wait>
+There are 4 in all: Mecha Hakuoh,
+Mecha Mimi and Mecha George too.<wait>
+And, well, in the end,
+all 4 got stolen...<wait>
+It seems someone
+is controlling them<wait>
+and plotting something
+no good.<wait>
+<CMD 0F 02 00>Just leave it to
+the great <CMD 0A>!<wait>
+One or four, doesn't matter,
+I'll take care of 'em all!<wait>
+<CMD 0F 03 00>But be careful.<wait>
+Whoever is controlling
+Mecha Shobu and the others<wait>
+is a very dangerous person...<wait>
+<CMD 0F 02 00>No problem!
+Leave it to me!<wait>
+<CMD 0F 01 00><CMD 0D 20 00><CMD 0E 30 00>
+#### 1EFF7C:108 @1EDCB4 term=FC
+<CMD 0D 51 01><CMD 0E 64 0E>
+#### 1EFF7C:109 @1EDCBD term=FC
+<CMD 0F 03 00><CMD 0A>, congrats on
+winning the Battle Arena!<wait>
+You started dueling
+after me,<wait>
+and you already won
+the Battle Arena. Amazing!<wait>
+<CMD 0F 02 00>Heh heh!
+Well, obviously!<wait>
+<CMD 0F 03 00>Oh, I know!
+Want to go to Koron-Koron?<wait>
+I hear the new Fighting Spirit
+Set 2 just came in!<wait>
+<CMD 0F 02 00>Fighting what?
+Set who...? Say what?<wait>
+<CMD 0F 03 00>FIGHT-ING SPIR-IT SET TWO!
+I'm going on ahead,<wait>
+so hurry up and
+come too, <CMD 0A>!<wait>
+<CMD 0F 01 00><CMD 0D 20 00><CMD 0E 30 00>
+#### 1EFF7C:110 @1EDDBF term=FC
+<CMD 0D 51 01><CMD 0E 64 0C>
+#### 1EFF7C:111 @1EDDC8 term=FC
+<CMD 0F 03 00>Oh my, so you're the arena
+champion everyone's talking about.<wait>
+<CMD 0F 02 00>Hm?
+Who are you?<wait>
+<CMD 0F 03 00>Nice to meet you!
+I'm Nana. Pleased to meet you♡<wait>
+Say, Nana would love to see
+what the arena champ can do♡<wait>
+<CMD 0F 02 00>If it's a duel you want,
+I'll take you on anytime!<wait>
+<CMD 0F 03 00>At the Monthly Cup that's
+starting here at this shop,<wait>
+Nana wants to fight you♡
+I'll be waiting at the Monthly Cup!<wait>
+<CMD 0F 01 00><CMD 0E 30 00>
+#### 1EFF7C:112 @1EDE96 term=FC
+<CMD 0E 65 1A>
+#### 1EFF7C:113 @1EDE9B term=FC
+<CMD 0F 03 00>Hey, <CMD 0A>!
+Congrats on winning the arena!<wait>
+You only just started
+dueling the other day,<wait>
+and you've already won.
+You sure learn fast!<wait>
+I wish my Rekuta would
+follow your example.<wait>
+<CMD 0F 02 00>Mister, I hear you're holding
+a tournament here too?<wait>
+<CMD 0F 03 00>Oh, yes, yes! To celebrate the
+release of Fighting Spirit Set 2,<wait>
+my shop is holding a little
+elimination tournament too.<wait>
+It's single matches, and you
+have to win three in a row.<wait>
+Entry is free, and the
+champion gets a prize,<wait>
+so think of it as arena practice
+and come join in!<wait>
+The Monthly Cup is held once
+a month, in week 2.<wait>
+Power up your deck with the new
+Fighting Spirit Set 2 and try it!<wait>
+<CMD 0F 01 00><CMD 0D 20 00><CMD 0E 30 00>
+#### 1EFF7C:114 @1EE01F term=FC
+<CMD 0D 52 01><CMD 0E 65 1A>
+#### 1EFF7C:115 @1EE028 term=F8
+<CMD 0F 02 00>Alright!
+I'm the champion!<wait>
+<CMD 0F 03 00><CMD 0A>,
+congratulations!<wait>
+As the champion's prize,
+I'll give you one card.<wait>
+Choose the pack and civilization
+of the card you want.
+#### 1EFF7C:116 @1EE085 term=FC
+<CMD 0F 03 00>Keep it up and do your
+best at the Battle Arena too!<wait>
+<CMD 0F 01 00><CMD 0E 30 00>
+#### 1EFF7C:117 @1EE0AC term=FC
+<CMD 0E 65 0C>
+#### 1EFF7C:118 @1EE0B1 term=FC
+<CMD 0F 03 00>Ngh!
+I almost had you...<wait>
+<CMD 0D 10 00>
+#### 1EFF7C:119 @1EE0CE term=FC
+<CMD 0D 41 01>
+#### 1EFF7C:120 @1EE0D3 term=FC
+<CMD 0F 02 00>Heh heh, sorry!<wait>
+Even if my opponent's a girl,
+I go all out!<wait>
+<CMD 0F 03 00>And here I was, putting on
+my best ladylike act...<wait>
+<CMD 0F 02 00>......Huh?<wait>
+<CMD 0F 03 00>I demand a rematch!
+I'll be waiting in the park!<wait>
+Prepare yourself and
+come to the park!<wait>
+<CMD 0F 01 00><CMD 0E 30 00>
+#### 1EFF7C:121 @1EE162 term=FC
+<CMD 0F 02 00>Wh...
+What's HER problem!?<wait>
+<CMD 0F 01 00><CMD 0D 20 00>
+#### 1EFF7C:122 @1EE17D term=FC
+<CMD 0D 51 01><CMD 0E 65 0C>
+#### 1EFF7C:123 @1EE186 term=F8
+<CMD 0F 03 00>So you didn't run away...
+I'll give you credit for guts.<wait>
+<CMD 0F 02 00>Hmph, sounds like losing
+really got to you!<wait>
+A rematch, huh...
+Fine! I'll take you on anytime!<wait>
+<CMD 0F 03 00>This time I'm serious.
+Let's duel!
+#### 1EFF7C:124 @1EE1FF term=FC
+<CMD 0D 51 01><CMD 0E 63 0C>
+#### 1EFF7C:125 @1EE208 term=FC
+<CMD 0F 02 00>Heh heh!
+I win!<wait>
+<CMD 0F 03 00>It hurts, but I lost fair and square.
+I thought if I beat the arena champ,<wait>
+my big sister would finally
+acknowledge me...<wait>
+<CMD 0F 02 00>Then let's get stronger together
+and show your sister!<wait>
+<CMD 0F 03 00>Together?<wait>
+<CMD 0F 02 00>Yeah! Dueling together with
+everyone is more fun,<wait>
+and we'll get stronger for sure!<wait>
+<CMD 0F 03 00>Really!?<wait>
+<CMD 0F 02 00>Of course! Once you've dueled,
+you're friends, right?<wait>
+<CMD 0F 03 00>Thank you!<wait>
+<CMD 0F 01 00><CMD 0D 20 00><CMD 0E 30 00>
+#### 1EFF7C:126 @1EE305 term=FC
+<CMD 0D 54 01><CMD 0E 61 0C>
+#### 1EFF7C:127 @1EE30E term=FC
+<CMD 0F 03 00>Oh, please. Battle Arena
+champion or not,<wait>
+you're not that impressive.<wait>
+<CMD 0F 02 00>Ngh! That was a fluke!
+If I got serious...<wait>
+<CMD 0F 03 00>Oh my, getting worked up!
+Then come at me seriously next time.<wait>
+I'll take you on anytime!<wait>
+<CMD 0F 02 00>Dang it!
+Just you wait!<wait>
+<CMD 0F 01 00><CMD 0D 20 00><CMD 0E 30 00>
+#### 1EFF7C:128 @1EE3B8 term=FC
+<CMD 0D 51 01><CMD 0E 61 0C>
+#### 1EFF7C:129 @1EE3C1 term=FC
+<CMD 0F 02 00>Alright, let's duel!
+I won't lose this time!<wait>
+<CMD 0F 03 00>You never learn, do you?
+Back for another beating!<wait>
+I'm going to crush you
+again this time!<wait>
+<CMD 0F 01 00><CMD 0D 20 00><CMD 0E 30 00>
+#### 1EFF7C:130 @1EE418 term=FC
+<CMD 0D 54 01>
+#### 1EFF7C:131 @1EE41D term=FC
+<CMD 0F 02 00>Ah!<wait>
+<CMD 0F 01 00><CMD 0D 20 00>
+#### 1EFF7C:132 @1EE42E term=FC
+<CMD 0D 55 09><CMD 0E 61 16>
+#### 1EFF7C:133 @1EE437 term=FC
+<CMD 0F 02 00>Waaaaah!<wait>
+<CMD 0F 03 00>BZZT BZZT...<wait>
+DUELIST HUNTING
+IS SO MUCH FUN!<wait>
+<CMD 0F 02 00>Sh... Shobu...
+Why are you doing this...<wait>
+<CMD 0F 03 00>BZZZZZZZZT!
+WHERE ARE THE RARES?<wait>
+HERE?
+OR MAYBE HERE?<wait>
+<CMD 0F 02 00>Eeek!
+S-stop it!<wait>
+<CMD 0F 01 00><CMD 0D 20 00>
+#### 1EFF7C:134 @1EE4CD term=FC
+<CMD 0D 54 01>
+#### 1EFF7C:135 @1EE4D2 term=FC
+<CMD 0F 02 00>Stop it!<wait>
+<CMD 0F 01 00><CMD 0D 10 00>
+#### 1EFF7C:136 @1EE4E5 term=FC
+<CMD 0D 54 04>
+#### 1EFF7C:137 @1EE4EA term=FC
+<CMD 0F 02 00>Hold it, Kirifuda!
+What the hell are you do...<wait>
+...Hm? No, you're not him.
+Just what are you!?<wait>
+<CMD 0F 03 00>BZZT!
+DUELIST DETECTED!<wait>
+CHECKING DATA...
+KYOSHIRO KOKUJO!<wait>
+<CMD 0F 02 00>Fakes of him going around?
+He's gotten pretty famous.<wait>
+Hey, junk heap!
+The Grim Reaper will smash you!<wait>
+<CMD 0F 03 00>GISHAAAA!<wait>
+<CMD 0F 01 00><CMD 0D 20 00><CMD 0E 30 00>
+#### 1EFF7C:138 @1EE5B3 term=FC
+<CMD 0D 51 04><CMD 0E 63 16>
+#### 1EFF7C:139 @1EE5BC term=FC
+<CMD 0F 03 00>BZZT...<wait>
+<CMD 0F 02 00>Heh! Weak!
+Guess you only copied his looks?<wait>
+Now to finish you off...
+Ah! Get back here!<wait>
+<CMD 0E 30 00>
+#### 1EFF7C:140 @1EE605 term=FC
+Tch!
+It got away.<wait>
+<CMD 0E 61 09>
+#### 1EFF7C:141 @1EE614 term=FC
+<CMD 0F 03 00>U-um...
+Thank you...<wait>
+<CMD 0F 02 00>Hmph. It's not like
+I did it to help you!<wait>
+More importantly...
+Hey, you! The shrimp watching!<wait>
+<CMD 0E 30 00>
+#### 1EFF7C:142 @1EE661 term=FC
+<CMD 0E 64 01>
+#### 1EFF7C:143 @1EE666 term=FC
+<CMD 0F 03 00>Don't call me shrimp!<wait>
+<CMD 0F 02 00>You were about to go after
+that weird thing too.<wait>
+A duelist, huh.
+I'll give you credit for guts.<wait>
+Once you're a skilled duelist,
+the Grim Reaper will crush you.<wait>
+<CMD 0F 01 00><CMD 0D 20 00>
+#### 1EFF7C:144 @1EE6E0 term=FC
+<CMD 0D 51 09>
+#### 1EFF7C:145 @1EE6E5 term=FC
+<CMD 0F 02 00>Ah, you're <CMD 0A>.
+You'd better be careful too.<wait>
+...But why would there be
+a fake Shobu...<wait>
+<CMD 0F 01 00><CMD 0D 20 00><CMD 0E 30 00>
+#### 1EFF7C:146 @1EE72B term=FC
+<CMD 0D 51 01><CMD 0E 61 0A>
+#### 1EFF7C:147 @1EE734 term=F8
+<CMD 0F 02 00>Whoa, what's that!?
+A baby wearing sunglasses!<wait>
+<CMD 0F 03 00>What? Got a problem
+with sunglasses?<wait>
+...Hm?<wait>
+You the <CMD 0A>
+the Doc was talking about?<wait>
+<CMD 0F 02 00>How do you know my name...<wait>
+<CMD 0F 03 00>Never mind the details.
+Between duelists, a duel<wait>
+is how you say hello, right?
+Let's get started!<wait>
+<CMD 0F 02 00>No idea what's going on,
+but I won't lose a duel!
+#### 1EFF7C:148 @1EE801 term=FC
+<CMD 0D 51 01><CMD 0E 61 0A>
+#### 1EFF7C:149 @1EE80A term=F8
+<CMD 0F 03 00>Not bad at all. No wonder
+the Doc has his eye on you.<wait>
+<CMD 0F 02 00>The Doc... You don't mean
+Dr. Root?<wait>
+<CMD 0F 03 00>That's right.<wait>
+I train in dueling at
+the Doc's laboratory.<wait>
+The name's George,
+the wandering Dandy Baby.<wait>
+<CMD 0F 02 00>("Dandy"... Who calls
+ themselves that...)<wait>
+<CMD 0F 03 00>Take this with you.<wait>
+You've earned the right
+to carry it.
+#### 1EFF7C:150 @1EE8D8 term=FC
+<CMD 0F 03 00>You've probably heard from the Doc,<wait>
+but whoever is controlling
+the Mecha Duelists<wait>
+seems to be seriously bad news.
+You watch yourself too!<wait>
+<CMD 0F 01 00><CMD 0D 20 00><CMD 0E 30 00>
+#### 1EFF7C:151 @1EE92D term=FC
+<CMD 0D 53 01><CMD 0E 61 0A>
+#### 1EFF7C:152 @1EE936 term=FC
+<CMD 0F 02 00>Dang it!<wait>
+<CMD 0F 03 00>Not good enough yet.<wait>
+Come back once you're more
+confident. I'll take you on.<wait>
+<CMD 0F 01 00><CMD 0D 20 00><CMD 0E 30 00>
+#### 1EFF7C:153 @1EE97D term=FC
+<CMD 0D 51 01><CMD 0E 61 0A>
+#### 1EFF7C:154 @1EE986 term=F8
+<CMD 0F 03 00>Oh, you're back again.<wait>
+<CMD 0F 02 00>Let's duel!
+I won't lose this time!
+#### 1EFF7C:155 @1EE9AB term=FC
+<CMD 0D 51 01><CMD 0E 64 07>
+#### 1EFF7C:156 @1EE9B4 term=FC
+<CMD 0F 02 00>Ah!
+Mr. Jamira!<wait>
+<CMD 0F 03 00>Well, if it ain't <CMD 0A>.<wait>
+You doing your training like
+your master told you?<wait>
+<CMD 0F 02 00>Yeah!<wait>
+<CMD 0F 03 00>Good, good. By the way,
+those Puzzle Card thingies...<wait>
+how many have you got?
+　　　 1 card　　　2 cards<CMD 05 03 02 0C 02>
+#### 1EFF7C:157 @1EEA42 term=F8
+<CMD 0F 02 00>I've only got my first one.<wait>
+<CMD 0F 03 00>I-I see, I see.
+I've only got one too. Same as you!<wait>
+(Actually I don't have any yet!)<wait>
+<CMD 0F 02 00>................<wait>
+<CMD 0F 03 00>By the way...
+have you seen Hakuoh?<wait>
+I hear he's got
+a Puzzle Card too...<wait>
+<CMD 0F 02 00>Hakuoh?<wait>
+<CMD 0F 03 00>Oh right, <CMD 0A>,
+you've never met Hakuoh.<wait>
+He's a former Japan champion,
+a long-haired, wimpy-looking guy.<wait>
+Back in the day, he was
+one of my rivals too, y'know.<wait>
+<CMD 0F 02 00>Whoa! Mr. Jamira,
+you're seriously amazing!<wait>
+<CMD 0F 03 00>Heh heh heh, I guess.
+Don't stare, you'll make me blush.<wait>
+Alright, I'm in a good mood today,
+so I'll give you this.
+#### 1EFF7C:158 @1EEB95 term=F8
+<CMD 0F 03 00>Oops, look at the time.
+Where Hakuoh is...<wait>
+maybe George would know...
+Well, see ya!
+#### 1EFF7C:159 @1EEBD1 term=F8
+<CMD 0F 02 00>I've got two now.<wait>
+<CMD 0F 03 00>T-t-t-two already!?<wait>
+<CMD 0F 02 00>Yeah. How many do
+you have, Mr. Jamira?<wait>
+<CMD 0F 03 00>M-m-m-me? Me?
+I've got two as well, yup.<wait>
+<CMD 0F 02 00>Cool!<wait>
+<CMD 0F 03 00>By the way...
+have you seen Hakuoh?<wait>
+I hear he's got
+a Puzzle Card too...<wait>
+<CMD 0F 02 00>Hakuoh?<wait>
+<CMD 0F 03 00>Oh right, <CMD 0A>,
+you've never met Hakuoh.<wait>
+He's a former Japan champion,
+a long-haired, wimpy-looking guy.<wait>
+Back in the day, he was
+one of my rivals too, y'know.<wait>
+<CMD 0F 02 00>Whoa! Mr. Jamira,
+you're seriously amazing!<wait>
+<CMD 0F 03 00>Heh heh heh, I guess.
+Don't stare, you'll make me blush.<wait>
+Oops, look at the time.
+Where Hakuoh is...<wait>
+maybe George would know...
+Well, see ya!
+#### 1EFF7C:160 @1EED4F term=FC
+<CMD 0D 51 01><CMD 0E 61 0A>
+#### 1EFF7C:161 @1EED58 term=FC
+<CMD 0F 03 00>Hm? Back again?
+What's up?<wait>
+<CMD 0F 02 00>Where's this Hakuoh guy?<wait>
+<CMD 0F 03 00>What's this, out of nowhere...<wait>
+<CMD 0F 02 00>Well... Mr. Jamira said
+you might know where<wait>
+this Hakuoh guy is,
+George...<wait>
+<CMD 0F 03 00>"MISTER" Jamira!?<wait>
+<CMD 0F 02 00>Yeah!
+He's my master!<wait>
+<CMD 0F 03 00>I-I see...<wait>
+Well, whoever it is,
+it's good to have a master.<wait>
+Now, about where Hakuoh is...
+I can't just tell you that.<wait>
+<CMD 0F 02 00>Another duel?
+I'll fight you as often as it takes!<wait>
+<CMD 0F 03 00>No...<wait>
+Bring me the card
+I tell you to.<wait>
+<CMD 0D 10 00>
+#### 1EFF7C:162 @1EEE93 term=FC
+<CMD 0D 44 01>
+#### 1EFF7C:163 @1EEE98 term=FC
+<CMD 0F 02 00>Whaaat!?
+You're gonna take my cards!?<wait>
+<CMD 0F 03 00>Don't make it sound so bad!<wait>
+I won't take it.
+Just bring it here, that's all.<wait>
+<CMD 0D 10 00>
+#### 1EFF7C:164 @1EEEE7 term=FC
+<CMD 0D 41 01>
+#### 1EFF7C:165 @1EEEEC term=F8
+<CMD 0F 02 00>Oh, is that all?
+Then it's a piece of cake!<wait>
+So, what do I need to bring?
+#### 1EFF7C:166 @1EEF12 term=F8
+<CMD 0F 03 00>Alright then...<wait>
+Bring me
+Iris.<wait>
+<CMD 0F 02 00>Heh heh heh!
+I already have Iris!<wait>
+Here, how's that!
+#### 1EFF7C:167 @1EEF56 term=FC
+<CMD 0F 03 00>Bring me
+<CMD 0B>.<wait>
+<CMD 0F 02 00>Dang it, that's one
+card I don't have...<wait>
+Wait for me!
+I'll get it right away!<wait>
+<CMD 0F 01 00><CMD 0D 20 00><CMD 0E 30 00>
+#### 1EFF7C:168 @1EEFB1 term=FC
+<CMD 0D 51 01><CMD 0E 61 0A>
+#### 1EFF7C:169 @1EEFBA term=FC
+<CMD 0F 03 00>Well? Did you find
+<CMD 0B>?<wait>
+<CMD 0F 02 00>Wait a little longer,
+I'm still looking!<wait>
+<CMD 0F 01 00><CMD 0D 20 00><CMD 0E 30 00>
+#### 1EFF7C:170 @1EEFFE term=FC
+<CMD 0D 51 01><CMD 0E 61 0A>
+#### 1EFF7C:171 @1EF007 term=F8
+<CMD 0F 03 00>Well? Did you find
+<CMD 0B>?<wait>
+<CMD 0F 02 00>Heh heh heh!
+Found it!
+#### 1EFF7C:172 @1EF031 term=F8
+<CMD 0F 03 00>Oh! Not bad at all!<wait>
+Alright, a promise is a promise.
+Hakuoh said he's entering the arena.<wait>
+If you want to fight him,
+win your way through the arena!<wait>
+<CMD 0F 02 00>Thanks, George!<wait>
+<CMD 0F 03 00>Well, good luck!
+#### 1EFF7C:173 @1EF0A8 term=FC
+<CMD 0D 51 01><CMD 0E 65 02>
+#### 1EFF7C:174 @1EF0B1 term=F8
+<CMD 0F 02 00>Ah! Shobu Kirifuda!
+Today we're dueling for sure!<wait>
+<CMD 0F 03 00>Sure, let's do it!<wait>
+<CMD 0F 02 00>Huh... for real!?
+I thought you'd turn me down again.<wait>
+<CMD 0F 03 00>I've got time on my hands!
+Plus, at the last arena<wait>
+some weirdo meant we
+never got to fight!<wait>
+<CMD 0F 02 00>Yes!
+I'll show you how strong I am!<wait>
+<CMD 0F 03 00>Sure, bring it on!
+#### 1EFF7C:175 @1EF15F term=FC
+<CMD 0D 52 01><CMD 0E 61 02>
+#### 1EFF7C:176 @1EF168 term=F8
+<CMD 0F 02 00>Yes!<wait>
+<CMD 0F 03 00>Didn't think I'd lose!<wait>
+<CMD 0F 02 00>Heh heh, how about that!
+I beat the best duelist in Japan!<wait>
+<CMD 0F 03 00>I didn't think you'd be this strong...
+Then again, come to think of it,<wait>
+<CMD 0A> did win
+the arena.<wait>
+Oh, I know, take this.
+I bet you can make good use of it.
+#### 1EFF7C:177 @1EF209 term=FC
+<CMD 0F 02 00>WITH THIS MACHINE BODY
+AND MY NEWLY ACQUIRED<wait>
+"HEART," HUMANS WILL
+BE CHILD'S PLAY!<wait>
+<CMD 0F 01 00><CMD 0D 20 00><CMD 0E 30 00>
+#### 1EFF7C:178 @1EF253 term=FC
+<CMD 0F 03 00>......Alright!<wait>
+Next time we duel,
+I won't let my guard down!<wait>
+<CMD 0F 02 00>Hah! No matter how many times
+we play, I'll win!<wait>
+<CMD 0F 03 00>Big talk, you!
+Then at the next arena,<wait>
+let's settle this properly!
+I'll be waiting in the final!<wait>
+<CMD 0F 01 00><CMD 0D 20 00><CMD 0E 30 00>
+#### 1EFF7C:179 @1EF2DB term=FC
+<CMD 0D 53 01><CMD 0E 65 02>
+#### 1EFF7C:180 @1EF2E4 term=FC
+<CMD 0F 02 00>Dang it!
+I was so close!<wait>
+<CMD 0F 03 00>Hahaha, close one.
+You were doing pretty well.<wait>
+But you'll never beat me
+with that just yet.<wait>
+<CMD 0D 10 00>
+#### 1EFF7C:181 @1EF33B term=FC
+<CMD 0D 41 01>
+#### 1EFF7C:182 @1EF340 term=F8
+<CMD 0F 02 00>Hmph!
+You only barely won!<wait>
+<CMD 0F 03 00>Urk!<wait>
+<CMD 0F 02 00>Alright, just you wait!<wait>
+I'll duel like crazy and
+catch up with you in no time!<wait>
+<CMD 0F 03 00>Haha, can't wait to see it!<wait>
+See you at the arena.
+Later!
+#### 1EFF7C:183 @1EF3B0 term=FC
+<CMD 0D 52 01><CMD 0E 65 1B>
+#### 1EFF7C:184 @1EF3B9 term=F8
+<CMD 0F 03 00>This time's champion
+is <CMD 0A>!<wait>
+<CMD 0A>,
+congratulations!<wait>
+First, as prize money, the
+champion receives 3500 DP!
+#### 1EFF7C:185 @1EF407 term=F8
+<CMD 0F 03 00>Plus a prize pack with rare cards!
+Pick whichever pack you like!
+#### 1EFF7C:186 @1EF437 term=FC
+<CMD 0D 51 01><CMD 0E 61 03>
+#### 1EFF7C:187 @1EF440 term=F8
+<CMD 0F 03 00><CMD 0A>,
+congratulations on winning!<wait>
+I'd heard about you
+from Shobu and the others,<wait>
+but I never imagined you'd be
+this strong... I lose.<wait>
+I'll hand my Puzzle Card
+over to you. Please take it.
+#### 1EFF7C:188 @1EF4AE term=FC
+<CMD 0F 02 00>Huh? Really?
+Alright! That's number three!<wait>
+At this rate, I'll grab
+the other six too!<wait>
+<CMD 0F 01 00><CMD 0D 20 00><CMD 0E 30 00>
+#### 1EFF7C:189 @1EF4F8 term=FC
+<CMD 0D 51 16><CMD 0E 64 13>
+#### 1EFF7C:190 @1EF501 term=FC
+<CMD 0F 03 00>Well? Is the duelist data
+coming along nicely?<wait>
+<CMD 0F 02 00>YES. CURRENTLY AT 60%.<wait>
+<CMD 0F 03 00>Excellent.
+Heh heh heh...<wait>
+The duelists in this town
+are so full of spirit,<wait>
+they make for such fine data...<wait>
+<CMD 0D 20 00>
+#### 1EFF7C:191 @1EF578 term=FC
+<CMD 0D 51 18>
+#### 1EFF7C:192 @1EF57D term=FC
+<CMD 0F 02 00>ISN'T IT ABOUT TIME
+WE GOT TO FIGHT TOO!?<wait>
+<CMD 0F 01 00><CMD 0D 20 00>
+#### 1EFF7C:193 @1EF5A4 term=FC
+<CMD 0D 51 19>
+#### 1EFF7C:194 @1EF5A9 term=FC
+<CMD 0F 02 00>I'M SICK OF WAITING.
+LET ME LOOSE! NOW!<wait>
+<CMD 0F 03 00>Yes, I suppose it's time
+you got moving as well.<wait>
+Do as you please.<wait>
+<CMD 0F 02 00>WE'LL SHOW THEM WE'RE
+NOT THE SAME AS WHEN WE<wait>
+WERE AT ROOT'S PLACE!<wait>
+<CMD 0F 01 00><CMD 0D 20 00>
+#### 1EFF7C:195 @1EF62F term=FC
+<CMD 0D 51 18>
+#### 1EFF7C:196 @1EF634 term=FC
+<CMD 0F 05 03>
+#### 1EFF7C:197 @1EF639 term=FC
+<CMD 0F 06 02>
+#### 1EFF7C:198 @1EF63E term=FC
+<CMD 0F 01 00><CMD 0A>
+got <CMD 07> DP!<wait>
+<CMD 0F 05 04>
+#### 1EFF7C:199 @1EF659 term=FC
+<CMD 0F 05 01>
+#### 1EFF7C:200 @1EF65E term=FC
+<CMD 0F 06 03>
+#### 1EFF7C:201 @1EF663 term=FC
+<CMD 0F 01 00><CMD 0A>
+got <CMD 0B>!<wait>
+<CMD 0F 05 02>
+#### 1EFF7C:202 @1EF67D term=FC
+<CMD 0F 05 05>
+#### 1EFF7C:203 @1EF682 term=FC
+<CMD 0F 06 03>
+#### 1EFF7C:204 @1EF687 term=FC
+<CMD 0F 01 00><CMD 0A>
+got a Puzzle Card!<wait>
+<CMD 0F 05 06>
+#### 1EFF7C:205 @1EF6A8 term=FC
+<CMD 0D 52 01><CMD 0E 65 1B>
+#### 1EFF7C:206 @1EF6B1 term=F8
+<CMD 0F 02 00>Yes!<wait>
+<CMD 0F 03 00>This time's champion
+is <CMD 0A>!<wait>
+Congratulations on your victory!<wait>
+As prize money, the
+champion receives <CMD 07> DP!
+#### 1EFF7C:207 @1EF700 term=F8
+<CMD 0F 03 00>Plus a prize pack with rare cards!
+Pick whichever pack you like!
+#### 1EFF7C:208 @1EF730 term=FC
+<CMD 0D 51 01><CMD 0E 65 1B>
+#### 1EFF7C:209 @1EF739 term=F8
+<CMD 0F 03 00>Everyone else,
+follow <CMD 0A>'s lead!<wait>
+See you all at the next arena!
+The goodbye!
+#### 1EFF7C:210 @1EF771 term=F8
+Sorry, the Battle Arena
+isn't ready yet.<wait>
+Have some free duels at the shop
+and polish your skills!
+#### 1EFF7C:211 @1EF7B5 term=FC
+<CMD 0F 03 00>Get a lot stronger
+before you fight me!<wait>
+Good luck!<wait>
+<CMD 0F 01 00><CMD 0E 30 00>
+#### 1EFF7C:212 @1EF7E8 term=FC
+<CMD 0D 52 01><CMD 0E 65 1A>
+#### 1EFF7C:213 @1EF7F1 term=F8
+<CMD 0F 02 00>Yes!<wait>
+<CMD 0F 03 00>This time's champion
+is <CMD 0A>!<wait>
+Congratulations! As your prize,
+I'll give you one card.<wait>
+Choose the pack and civilization
+of the card you want.
+#### 1EFF7C:214 @1EF854 term=FC
+<CMD 0D 55 01><CMD 0E 65 1A>
+#### 1EFF7C:215 @1EF85D term=FC
+<CMD 0F 03 00>Keep it up and do your
+best at the Battle Arena too!<wait>
+<CMD 0F 01 00><CMD 0D 20 00><CMD 0E 30 00>
+#### 1EFF7C:216 @1EF888 term=FC
+<CMD 0D 52 01><CMD 0E 65 1A>
+#### 1EFF7C:217 @1EF891 term=FC
+<CMD 0F 03 00>Congratulations! To our
+splendid champion, <CMD 0A>,<wait>
+I present 100 badges!<wait>
+<CMD 0F 01 00>
+#### 1EFF7C:218 @1EF8C3 term=F8
+<CMD 0F 06 02><CMD 0A>
+got 100 badges!<wait>
+<CMD 0F 02 00>Yes!<wait>
+<CMD 0F 03 00>Dr. Root said that if you
+collect badges, he'll trade them<wait>
+for something nice.<wait>
+Look forward to the next
+Seasonal Challenge!
+#### 1EFF7C:219 @1EF942 term=FC
+<CMD 0D 52 01><CMD 0E 65 1B>
+#### 1EFF7C:220 @1EF94B term=F8
+<CMD 0F 02 00>Alright!<wait>
+<CMD 0F 03 00>This Limited Battle's champion
+is <CMD 0A>!<wait>
+Congratulations on your victory!<wait>
+First, as prize money, the
+champion receives <CMD 07> DP!
+#### 1EFF7C:221 @1EF9A9 term=F8
+<CMD 0F 03 00>And as a prize,
+you also get a special card!
+#### 1EFF7C:222 @1EF9CF term=F8
+<CMD 0F 03 00>Everyone else, keep aiming
+for the championship!<wait>
+Look forward to the next
+Limited Battle!
+#### 1EFF7C:223 @1EFA11 term=F8
+<CMD 0F 03 00>And this time, as a special bonus,
+you also get a Puzzle Card!
+#### 1EFF7C:224 @1EFA3A term=FC
+<CMD 0D 53 01><CMD 0E 65 1B>
+#### 1EFF7C:225 @1EFA43 term=FC
+<CMD 0F 02 00>I couldn't win!<wait>
+<CMD 0F 03 00>Too bad.
+Every deck has a weakness!<wait>
+Study the weaknesses of the
+decks you couldn't beat.<wait>
+You're sure to find a way to beat
+the opponents that trouble you!<wait>
+And of course, don't forget
+to look at your own deck's<wait>
+weaknesses and cover them, too!<wait>
+<CMD 0F 01 00><CMD 0D 20 00><CMD 0E 30 00>
+#### 1EFF7C:226 @1EFAF3 term=FC
+<CMD 0D 53 01><CMD 0E 65 1B>
+#### 1EFF7C:227 @1EFAFC term=FC
+<CMD 0F 02 00>Dang it!
+I thought I could win!<wait>
+<CMD 0F 03 00>Too bad.<wait>
+If you keep losing duels,
+take another look at your deck!<wait>
+Is your mana curve balanced?
+Are your civilizations balanced?<wait>
+Are there cards in your deck
+you hardly got to use?<wait>
+Sometimes it helps to use
+your rivals' decks for ideas.<wait>
+<CMD 0F 01 00><CMD 0D 20 00><CMD 0E 30 00>
+#### 1EFF7C:228 @1EFBCB term=FC
+<CMD 0D 53 01><CMD 0E 65 1B>
+#### 1EFF7C:229 @1EFBD4 term=FC
+<CMD 0F 02 00>I lost!<wait>
+<CMD 0F 03 00>Too bad. If your deck
+has no problems but<wait>
+you still can't win,
+look at how you play.<wait>
+When you play a card from your
+hand or attack with a creature,<wait>
+take one last look
+at the table first!<wait>
+You might be missing
+some small detail.<wait>
+<CMD 0F 01 00><CMD 0D 20 00><CMD 0E 30 00>
+#### 1EFF7C:230 @1EFC87 term=FC
+<CMD 0D 53 01><CMD 0E 65 1B>
+#### 1EFF7C:231 @1EFC90 term=FC
+<CMD 0F 02 00>Dang it! I'd never lose
+with my usual deck!<wait>
+<CMD 0F 03 00>Too bad. But the conditions
+are the same for everyone.<wait>
+Under special rules like
+the Limited Battle,<wait>
+cards you don't usually play
+can turn out surprisingly useful.<wait>
+Check your Card File for
+cards you might have overlooked!<wait>
+<CMD 0F 01 00><CMD 0D 20 00><CMD 0E 30 00>
+#### 1EFF7C:232 @1EFD42 term=FC
+<CMD 0D 53 01><CMD 0E 65 1A>
+#### 1EFF7C:233 @1EFD4B term=FC
+<CMD 0F 02 00>I thought I had it!<wait>
+<CMD 0F 03 00>Oh, too bad.<wait>
+Do your best to win
+the next tournament.<wait>
+<CMD 0F 01 00><CMD 0D 20 00><CMD 0E 30 00>
+#### 1EFF7C:234 @1EFD9C term=FC
+<CMD 0F 01 00><CMD 0D 20 00><CMD 0E 30 00>
+#### 1EFF7C:235 @1EFDA9 term=FC
+<CMD 0D 41 01>
+#### 1EFF7C:236 @1EFDAE term=FC
+...Hm?
+What's that card in your hand?<wait>
+<CMD 0F 03 00>Oh, this is
+Duel Masters!<wait>
+It's a super fun card game
+that's really big with us right now!<wait>
+It's dramatic and thrilling,
+and so exciting that...<wait>
+...Ah! Oh no!<wait>
+The Full-Throttle Bolshack Class
+is about to start!<wait>
+I've gotta hurry to Koron-Koron!
+See you!<wait>
+<CMD 0F 01 00><CMD 0E 30 00>
+#### 1EFF7C:237 @1EFE72 term=F8
+<CMD 0F 06 01><CMD 0D 30 00><CMD 0E 30 00>
+#### 1EFF7C:238 @1EFE7F term=FC
+<CMD 0D 45 01>
+#### 1EFF7C:239 @1EFE84 term=FC
+<CMD 0F 02 00>For real!?<wait>
+Yes! Big Bro Shobu, the best
+in Japan, praised me!<wait>
+Alright! By next time,
+I'm gonna be way, way stronger!<wait>
+<CMD 0F 03 00>Haha, I'm looking forward to it.
+See ya!<wait>
+<CMD 0F 01 00><CMD 0D 20 00><CMD 0E 30 00>
+#### 1EFF7C:240 @1EFEF3 term=FC
+I'm Toru, the duelist they call
+the Theorist. Think you can win?
+#### 1EFF7C:241 @1EFF18 term=FC
+Ngh! Not bad...
+I lost...
+#### 1EFF7C:242 @1EFF2C term=FC
+Hahaha! Sorry!
+This round goes to me!
+#### 1EFF7C:243 @1EFF46 term=FC
+<CMD 0F 01 00><CMD 0A>
+got 3000 DP!<wait>
+<CMD 0F 05 04>
+#### 1EFF7C:244 @1EFF63 term=FC
+<CMD 0F 06 01>
+#### 1EFF7C:245 @1EFF68 term=F8
+<CMD 0A>
+got <CMD 0B>!
+#### 1EFF7C:246 @1EFF79 term=FF
+　　　ヤコ[1E]ずルコ[1E]ずぷサ[1E]ず*サ[1E]ず/サ[1E]ずはサ[1E]ず[E3]サ[1E]ず(シ[1E]ずRシ[1E]ずイシ[1E]ずンシ[1E]ずびス[1E]ずゔス[1E]ずるス[1E]ず「ス[1E]ずソス[1E]ずトス[1E]ずぱセ[1E]ず[1E]セ[1E]ずゆセ[1E]ずれセ[1E]ずスセ[1E]ずニセ[1E]ずしソ[1E]ずなソ[1E]ずぺタ[1E]ず‾タ[1E]ずDタ[1E]ずMタ[1E]ずツタ[1E]ずラタ[1E]ず<CMD C0 1E 08 90>チ[1E]ずぅチ[1E]ずIツ[1E]ずNツ[1E]ずなツ[1E]ずほツ[1E]ず!テ[1E]ず&テ[1E]ずチテ[1E]ずユテ[1E]ずあト[1E]ずこト[1E]ず3ナ[1E]ず[3C]ナ[1E]ずまナ[1E]ずやナ[1E]ず‥ニ[1E]ず[E9]ニ[1E]ず{K2C6}[1E]ずろヌ[1E]ず[90]ヌ[1E]ず[40]ネ[1E]ずぇネ[1E]ず[A3]ネ[1E]ず+ノ[1E]ずPノ[1E]ずめノ[1E]ずをノ[1E]ずっノ[1E]ずほハ[1E]ずらハ[1E]ず[ED]ハ[1E]ず<F6>ハ[1E]ずαヒ[1E]ずえヒ[1E]ずがフ[1E]ずざフ[1E]ずSフ[1E]ずせフ[1E]ずぬフ[1E]ず:ヘ[1E]ずUヘ[1E]ずδヘ[1E]ず、マ[1E]ず1マ[1E]ず[40]マ[1E]ずIマ[1E]ずぽム[1E]ず[1E]ム[1E]ず<F6>ム[1E]ず<wait>
+ム[1E]ずみモ[1E]ずぁモ[1E]ずゃモ[1E]ずシモ[1E]ずてヨ[1E]ずふヨ[1E]ずウヨ[1E]ずトヨ[1E]ず[B0]ラ[1E]ずオラ[1E]ずごリ[1E]ずぞリ[1E]ず・リ[1E]ずマリ[1E]ず5ル[1E]ず:ル[1E]ずこル[1E]ずてル[1E]ずイル[1E]ずホル[1E]ずモル[1E]ずもレ[1E]ずりレ[1E]ずゥレ[1E]ずイレ[1E]ずエワ[1E]ずスワ[1E]ずソン[1E]ずネン[1E]ずをガ[1E]ずぉガ[1E]ず[1F]<CMD 1E>ず(<CMD 1E>ずゆ<CMD 1E>ずャ<CMD 1E>ずア<CMD 1E>ずホ<CMD 1E>ずモ<CMD 1E>ずい[E1][1E]ずへ[E1][1E]ずよ[E1][1E]ず
+#### 1EFF7C:247 @1EFF79 term=FF
+　　　ヤコ[1E]ずルコ[1E]ずぷサ[1E]ず*サ[1E]ず/サ[1E]ずはサ[1E]ず[E3]サ[1E]ず(シ[1E]ずRシ[1E]ずイシ[1E]ずンシ[1E]ずびス[1E]ずゔス[1E]ずるス[1E]ず「ス[1E]ずソス[1E]ずトス[1E]ずぱセ[1E]ず[1E]セ[1E]ずゆセ[1E]ずれセ[1E]ずスセ[1E]ずニセ[1E]ずしソ[1E]ずなソ[1E]ずぺタ[1E]ず‾タ[1E]ずDタ[1E]ずMタ[1E]ずツタ[1E]ずラタ[1E]ず<CMD C0 1E 08 90>チ[1E]ずぅチ[1E]ずIツ[1E]ずNツ[1E]ずなツ[1E]ずほツ[1E]ず!テ[1E]ず&テ[1E]ずチテ[1E]ずユテ[1E]ずあト[1E]ずこト[1E]ず3ナ[1E]ず[3C]ナ[1E]ずまナ[1E]ずやナ[1E]ず‥ニ[1E]ず[E9]ニ[1E]ず{K2C6}[1E]ずろヌ[1E]ず[90]ヌ[1E]ず[40]ネ[1E]ずぇネ[1E]ず[A3]ネ[1E]ず+ノ[1E]ずPノ[1E]ずめノ[1E]ずをノ[1E]ずっノ[1E]ずほハ[1E]ずらハ[1E]ず[ED]ハ[1E]ず<F6>ハ[1E]ずαヒ[1E]ずえヒ[1E]ずがフ[1E]ずざフ[1E]ずSフ[1E]ずせフ[1E]ずぬフ[1E]ず:ヘ[1E]ずUヘ[1E]ずδヘ[1E]ず、マ[1E]ず1マ[1E]ず[40]マ[1E]ずIマ[1E]ずぽム[1E]ず[1E]ム[1E]ず<F6>ム[1E]ず<wait>
+ム[1E]ずみモ[1E]ずぁモ[1E]ずゃモ[1E]ずシモ[1E]ずてヨ[1E]ずふヨ[1E]ずウヨ[1E]ずトヨ[1E]ず[B0]ラ[1E]ずオラ[1E]ずごリ[1E]ずぞリ[1E]ず・リ[1E]ずマリ[1E]ず5ル[1E]ず:ル[1E]ずこル[1E]ずてル[1E]ずイル[1E]ずホル[1E]ずモル[1E]ずもレ[1E]ずりレ[1E]ずゥレ[1E]ずイレ[1E]ずエワ[1E]ずスワ[1E]ずソン[1E]ずネン[1E]ずをガ[1E]ずぉガ[1E]ず[1F]<CMD 1E>ず(<CMD 1E>ずゆ<CMD 1E>ずャ<CMD 1E>ずア<CMD 1E>ずホ<CMD 1E>ずモ<CMD 1E>ずい[E1][1E]ずへ[E1][1E]ずよ[E1][1E]ず
+#### 1EFF7C:248 @1EFF79 term=FF
+　　　ヤコ[1E]ずルコ[1E]ずぷサ[1E]ず*サ[1E]ず/サ[1E]ずはサ[1E]ず[E3]サ[1E]ず(シ[1E]ずRシ[1E]ずイシ[1E]ずンシ[1E]ずびス[1E]ずゔス[1E]ずるス[1E]ず「ス[1E]ずソス[1E]ずトス[1E]ずぱセ[1E]ず[1E]セ[1E]ずゆセ[1E]ずれセ[1E]ずスセ[1E]ずニセ[1E]ずしソ[1E]ずなソ[1E]ずぺタ[1E]ず‾タ[1E]ずDタ[1E]ずMタ[1E]ずツタ[1E]ずラタ[1E]ず<CMD C0 1E 08 90>チ[1E]ずぅチ[1E]ずIツ[1E]ずNツ[1E]ずなツ[1E]ずほツ[1E]ず!テ[1E]ず&テ[1E]ずチテ[1E]ずユテ[1E]ずあト[1E]ずこト[1E]ず3ナ[1E]ず[3C]ナ[1E]ずまナ[1E]ずやナ[1E]ず‥ニ[1E]ず[E9]ニ[1E]ず{K2C6}[1E]ずろヌ[1E]ず[90]ヌ[1E]ず[40]ネ[1E]ずぇネ[1E]ず[A3]ネ[1E]ず+ノ[1E]ずPノ[1E]ずめノ[1E]ずをノ[1E]ずっノ[1E]ずほハ[1E]ずらハ[1E]ず[ED]ハ[1E]ず<F6>ハ[1E]ずαヒ[1E]ずえヒ[1E]ずがフ[1E]ずざフ[1E]ずSフ[1E]ずせフ[1E]ずぬフ[1E]ず:ヘ[1E]ずUヘ[1E]ずδヘ[1E]ず、マ[1E]ず1マ[1E]ず[40]マ[1E]ずIマ[1E]ずぽム[1E]ず[1E]ム[1E]ず<F6>ム[1E]ず<wait>
+ム[1E]ずみモ[1E]ずぁモ[1E]ずゃモ[1E]ずシモ[1E]ずてヨ[1E]ずふヨ[1E]ずウヨ[1E]ずトヨ[1E]ず[B0]ラ[1E]ずオラ[1E]ずごリ[1E]ずぞリ[1E]ず・リ[1E]ずマリ[1E]ず5ル[1E]ず:ル[1E]ずこル[1E]ずてル[1E]ずイル[1E]ずホル[1E]ずモル[1E]ずもレ[1E]ずりレ[1E]ずゥレ[1E]ずイレ[1E]ずエワ[1E]ずスワ[1E]ずソン[1E]ずネン[1E]ずをガ[1E]ずぉガ[1E]ず[1F]<CMD 1E>ず(<CMD 1E>ずゆ<CMD 1E>ずャ<CMD 1E>ずア<CMD 1E>ずホ<CMD 1E>ずモ<CMD 1E>ずい[E1][1E]ずへ[E1][1E]ずよ[E1][1E]ず
+#### 1EFF7C:249 @1EFF79 term=FF
+　　　ヤコ[1E]ずルコ[1E]ずぷサ[1E]ず*サ[1E]ず/サ[1E]ずはサ[1E]ず[E3]サ[1E]ず(シ[1E]ずRシ[1E]ずイシ[1E]ずンシ[1E]ずびス[1E]ずゔス[1E]ずるス[1E]ず「ス[1E]ずソス[1E]ずトス[1E]ずぱセ[1E]ず[1E]セ[1E]ずゆセ[1E]ずれセ[1E]ずスセ[1E]ずニセ[1E]ずしソ[1E]ずなソ[1E]ずぺタ[1E]ず‾タ[1E]ずDタ[1E]ずMタ[1E]ずツタ[1E]ずラタ[1E]ず<CMD C0 1E 08 90>チ[1E]ずぅチ[1E]ずIツ[1E]ずNツ[1E]ずなツ[1E]ずほツ[1E]ず!テ[1E]ず&テ[1E]ずチテ[1E]ずユテ[1E]ずあト[1E]ずこト[1E]ず3ナ[1E]ず[3C]ナ[1E]ずまナ[1E]ずやナ[1E]ず‥ニ[1E]ず[E9]ニ[1E]ず{K2C6}[1E]ずろヌ[1E]ず[90]ヌ[1E]ず[40]ネ[1E]ずぇネ[1E]ず[A3]ネ[1E]ず+ノ[1E]ずPノ[1E]ずめノ[1E]ずをノ[1E]ずっノ[1E]ずほハ[1E]ずらハ[1E]ず[ED]ハ[1E]ず<F6>ハ[1E]ずαヒ[1E]ずえヒ[1E]ずがフ[1E]ずざフ[1E]ずSフ[1E]ずせフ[1E]ずぬフ[1E]ず:ヘ[1E]ずUヘ[1E]ずδヘ[1E]ず、マ[1E]ず1マ[1E]ず[40]マ[1E]ずIマ[1E]ずぽム[1E]ず[1E]ム[1E]ず<F6>ム[1E]ず<wait>
+ム[1E]ずみモ[1E]ずぁモ[1E]ずゃモ[1E]ずシモ[1E]ずてヨ[1E]ずふヨ[1E]ずウヨ[1E]ずトヨ[1E]ず[B0]ラ[1E]ずオラ[1E]ずごリ[1E]ずぞリ[1E]ず・リ[1E]ずマリ[1E]ず5ル[1E]ず:ル[1E]ずこル[1E]ずてル[1E]ずイル[1E]ずホル[1E]ずモル[1E]ずもレ[1E]ずりレ[1E]ずゥレ[1E]ずイレ[1E]ずエワ[1E]ずスワ[1E]ずソン[1E]ずネン[1E]ずをガ[1E]ずぉガ[1E]ず[1F]<CMD 1E>ず(<CMD 1E>ずゆ<CMD 1E>ずャ<CMD 1E>ずア<CMD 1E>ずホ<CMD 1E>ずモ<CMD 1E>ずい[E1][1E]ずへ[E1][1E]ずよ[E1][1E]ず
+#### 1EFF7C:250 @1EFF79 term=FF
+　　　ヤコ[1E]ずルコ[1E]ずぷサ[1E]ず*サ[1E]ず/サ[1E]ずはサ[1E]ず[E3]サ[1E]ず(シ[1E]ずRシ[1E]ずイシ[1E]ずンシ[1E]ずびス[1E]ずゔス[1E]ずるス[1E]ず「ス[1E]ずソス[1E]ずトス[1E]ずぱセ[1E]ず[1E]セ[1E]ずゆセ[1E]ずれセ[1E]ずスセ[1E]ずニセ[1E]ずしソ[1E]ずなソ[1E]ずぺタ[1E]ず‾タ[1E]ずDタ[1E]ずMタ[1E]ずツタ[1E]ずラタ[1E]ず<CMD C0 1E 08 90>チ[1E]ずぅチ[1E]ずIツ[1E]ずNツ[1E]ずなツ[1E]ずほツ[1E]ず!テ[1E]ず&テ[1E]ずチテ[1E]ずユテ[1E]ずあト[1E]ずこト[1E]ず3ナ[1E]ず[3C]ナ[1E]ずまナ[1E]ずやナ[1E]ず‥ニ[1E]ず[E9]ニ[1E]ず{K2C6}[1E]ずろヌ[1E]ず[90]ヌ[1E]ず[40]ネ[1E]ずぇネ[1E]ず[A3]ネ[1E]ず+ノ[1E]ずPノ[1E]ずめノ[1E]ずをノ[1E]ずっノ[1E]ずほハ[1E]ずらハ[1E]ず[ED]ハ[1E]ず<F6>ハ[1E]ずαヒ[1E]ずえヒ[1E]ずがフ[1E]ずざフ[1E]ずSフ[1E]ずせフ[1E]ずぬフ[1E]ず:ヘ[1E]ずUヘ[1E]ずδヘ[1E]ず、マ[1E]ず1マ[1E]ず[40]マ[1E]ずIマ[1E]ずぽム[1E]ず[1E]ム[1E]ず<F6>ム[1E]ず<wait>
+ム[1E]ずみモ[1E]ずぁモ[1E]ずゃモ[1E]ずシモ[1E]ずてヨ[1E]ずふヨ[1E]ずウヨ[1E]ずトヨ[1E]ず[B0]ラ[1E]ずオラ[1E]ずごリ[1E]ずぞリ[1E]ず・リ[1E]ずマリ[1E]ず5ル[1E]ず:ル[1E]ずこル[1E]ずてル[1E]ずイル[1E]ずホル[1E]ずモル[1E]ずもレ[1E]ずりレ[1E]ずゥレ[1E]ずイレ[1E]ずエワ[1E]ずスワ[1E]ずソン[1E]ずネン[1E]ずをガ[1E]ずぉガ[1E]ず[1F]<CMD 1E>ず(<CMD 1E>ずゆ<CMD 1E>ずャ<CMD 1E>ずア<CMD 1E>ずホ<CMD 1E>ずモ<CMD 1E>ずい[E1][1E]ずへ[E1][1E]ずよ[E1][1E]ず
+#### 1EFF7C:251 @1EFF79 term=FF
+　　　ヤコ[1E]ずルコ[1E]ずぷサ[1E]ず*サ[1E]ず/サ[1E]ずはサ[1E]ず[E3]サ[1E]ず(シ[1E]ずRシ[1E]ずイシ[1E]ずンシ[1E]ずびス[1E]ずゔス[1E]ずるス[1E]ず「ス[1E]ずソス[1E]ずトス[1E]ずぱセ[1E]ず[1E]セ[1E]ずゆセ[1E]ずれセ[1E]ずスセ[1E]ずニセ[1E]ずしソ[1E]ずなソ[1E]ずぺタ[1E]ず‾タ[1E]ずDタ[1E]ずMタ[1E]ずツタ[1E]ずラタ[1E]ず<CMD C0 1E 08 90>チ[1E]ずぅチ[1E]ずIツ[1E]ずNツ[1E]ずなツ[1E]ずほツ[1E]ず!テ[1E]ず&テ[1E]ずチテ[1E]ずユテ[1E]ずあト[1E]ずこト[1E]ず3ナ[1E]ず[3C]ナ[1E]ずまナ[1E]ずやナ[1E]ず‥ニ[1E]ず[E9]ニ[1E]ず{K2C6}[1E]ずろヌ[1E]ず[90]ヌ[1E]ず[40]ネ[1E]ずぇネ[1E]ず[A3]ネ[1E]ず+ノ[1E]ずPノ[1E]ずめノ[1E]ずをノ[1E]ずっノ[1E]ずほハ[1E]ずらハ[1E]ず[ED]ハ[1E]ず<F6>ハ[1E]ずαヒ[1E]ずえヒ[1E]ずがフ[1E]ずざフ[1E]ずSフ[1E]ずせフ[1E]ずぬフ[1E]ず:ヘ[1E]ずUヘ[1E]ずδヘ[1E]ず、マ[1E]ず1マ[1E]ず[40]マ[1E]ずIマ[1E]ずぽム[1E]ず[1E]ム[1E]ず<F6>ム[1E]ず<wait>
+ム[1E]ずみモ[1E]ずぁモ[1E]ずゃモ[1E]ずシモ[1E]ずてヨ[1E]ずふヨ[1E]ずウヨ[1E]ずトヨ[1E]ず[B0]ラ[1E]ずオラ[1E]ずごリ[1E]ずぞリ[1E]ず・リ[1E]ずマリ[1E]ず5ル[1E]ず:ル[1E]ずこル[1E]ずてル[1E]ずイル[1E]ずホル[1E]ずモル[1E]ずもレ[1E]ずりレ[1E]ずゥレ[1E]ずイレ[1E]ずエワ[1E]ずスワ[1E]ずソン[1E]ずネン[1E]ずをガ[1E]ずぉガ[1E]ず[1F]<CMD 1E>ず(<CMD 1E>ずゆ<CMD 1E>ずャ<CMD 1E>ずア<CMD 1E>ずホ<CMD 1E>ずモ<CMD 1E>ずい[E1][1E]ずへ[E1][1E]ずよ[E1][1E]ず
+#### 1EFF7C:252 @1EFF79 term=FF
+　　　ヤコ[1E]ずルコ[1E]ずぷサ[1E]ず*サ[1E]ず/サ[1E]ずはサ[1E]ず[E3]サ[1E]ず(シ[1E]ずRシ[1E]ずイシ[1E]ずンシ[1E]ずびス[1E]ずゔス[1E]ずるス[1E]ず「ス[1E]ずソス[1E]ずトス[1E]ずぱセ[1E]ず[1E]セ[1E]ずゆセ[1E]ずれセ[1E]ずスセ[1E]ずニセ[1E]ずしソ[1E]ずなソ[1E]ずぺタ[1E]ず‾タ[1E]ずDタ[1E]ずMタ[1E]ずツタ[1E]ずラタ[1E]ず<CMD C0 1E 08 90>チ[1E]ずぅチ[1E]ずIツ[1E]ずNツ[1E]ずなツ[1E]ずほツ[1E]ず!テ[1E]ず&テ[1E]ずチテ[1E]ずユテ[1E]ずあト[1E]ずこト[1E]ず3ナ[1E]ず[3C]ナ[1E]ずまナ[1E]ずやナ[1E]ず‥ニ[1E]ず[E9]ニ[1E]ず{K2C6}[1E]ずろヌ[1E]ず[90]ヌ[1E]ず[40]ネ[1E]ずぇネ[1E]ず[A3]ネ[1E]ず+ノ[1E]ずPノ[1E]ずめノ[1E]ずをノ[1E]ずっノ[1E]ずほハ[1E]ずらハ[1E]ず[ED]ハ[1E]ず<F6>ハ[1E]ずαヒ[1E]ずえヒ[1E]ずがフ[1E]ずざフ[1E]ずSフ[1E]ずせフ[1E]ずぬフ[1E]ず:ヘ[1E]ずUヘ[1E]ずδヘ[1E]ず、マ[1E]ず1マ[1E]ず[40]マ[1E]ずIマ[1E]ずぽム[1E]ず[1E]ム[1E]ず<F6>ム[1E]ず<wait>
+ム[1E]ずみモ[1E]ずぁモ[1E]ずゃモ[1E]ずシモ[1E]ずてヨ[1E]ずふヨ[1E]ずウヨ[1E]ずトヨ[1E]ず[B0]ラ[1E]ずオラ[1E]ずごリ[1E]ずぞリ[1E]ず・リ[1E]ずマリ[1E]ず5ル[1E]ず:ル[1E]ずこル[1E]ずてル[1E]ずイル[1E]ずホル[1E]ずモル[1E]ずもレ[1E]ずりレ[1E]ずゥレ[1E]ずイレ[1E]ずエワ[1E]ずスワ[1E]ずソン[1E]ずネン[1E]ずをガ[1E]ずぉガ[1E]ず[1F]<CMD 1E>ず(<CMD 1E>ずゆ<CMD 1E>ずャ<CMD 1E>ずア<CMD 1E>ずホ<CMD 1E>ずモ<CMD 1E>ずい[E1][1E]ずへ[E1][1E]ずよ[E1][1E]ず
+#### 1EFF7C:253 @1EFF79 term=FF
+　　　ヤコ[1E]ずルコ[1E]ずぷサ[1E]ず*サ[1E]ず/サ[1E]ずはサ[1E]ず[E3]サ[1E]ず(シ[1E]ずRシ[1E]ずイシ[1E]ずンシ[1E]ずびス[1E]ずゔス[1E]ずるス[1E]ず「ス[1E]ずソス[1E]ずトス[1E]ずぱセ[1E]ず[1E]セ[1E]ずゆセ[1E]ずれセ[1E]ずスセ[1E]ずニセ[1E]ずしソ[1E]ずなソ[1E]ずぺタ[1E]ず‾タ[1E]ずDタ[1E]ずMタ[1E]ずツタ[1E]ずラタ[1E]ず<CMD C0 1E 08 90>チ[1E]ずぅチ[1E]ずIツ[1E]ずNツ[1E]ずなツ[1E]ずほツ[1E]ず!テ[1E]ず&テ[1E]ずチテ[1E]ずユテ[1E]ずあト[1E]ずこト[1E]ず3ナ[1E]ず[3C]ナ[1E]ずまナ[1E]ずやナ[1E]ず‥ニ[1E]ず[E9]ニ[1E]ず{K2C6}[1E]ずろヌ[1E]ず[90]ヌ[1E]ず[40]ネ[1E]ずぇネ[1E]ず[A3]ネ[1E]ず+ノ[1E]ずPノ[1E]ずめノ[1E]ずをノ[1E]ずっノ[1E]ずほハ[1E]ずらハ[1E]ず[ED]ハ[1E]ず<F6>ハ[1E]ずαヒ[1E]ずえヒ[1E]ずがフ[1E]ずざフ[1E]ずSフ[1E]ずせフ[1E]ずぬフ[1E]ず:ヘ[1E]ずUヘ[1E]ずδヘ[1E]ず、マ[1E]ず1マ[1E]ず[40]マ[1E]ずIマ[1E]ずぽム[1E]ず[1E]ム[1E]ず<F6>ム[1E]ず<wait>
+ム[1E]ずみモ[1E]ずぁモ[1E]ずゃモ[1E]ずシモ[1E]ずてヨ[1E]ずふヨ[1E]ずウヨ[1E]ずトヨ[1E]ず[B0]ラ[1E]ずオラ[1E]ずごリ[1E]ずぞリ[1E]ず・リ[1E]ずマリ[1E]ず5ル[1E]ず:ル[1E]ずこル[1E]ずてル[1E]ずイル[1E]ずホル[1E]ずモル[1E]ずもレ[1E]ずりレ[1E]ずゥレ[1E]ずイレ[1E]ずエワ[1E]ずスワ[1E]ずソン[1E]ずネン[1E]ずをガ[1E]ずぉガ[1E]ず[1F]<CMD 1E>ず(<CMD 1E>ずゆ<CMD 1E>ずャ<CMD 1E>ずア<CMD 1E>ずホ<CMD 1E>ずモ<CMD 1E>ずい[E1][1E]ずへ[E1][1E]ずよ[E1][1E]ず
+#### 1EFF7C:254 @1EFF79 term=FF
+　　　ヤコ[1E]ずルコ[1E]ずぷサ[1E]ず*サ[1E]ず/サ[1E]ずはサ[1E]ず[E3]サ[1E]ず(シ[1E]ずRシ[1E]ずイシ[1E]ずンシ[1E]ずびス[1E]ずゔス[1E]ずるス[1E]ず「ス[1E]ずソス[1E]ずトス[1E]ずぱセ[1E]ず[1E]セ[1E]ずゆセ[1E]ずれセ[1E]ずスセ[1E]ずニセ[1E]ずしソ[1E]ずなソ[1E]ずぺタ[1E]ず‾タ[1E]ずDタ[1E]ずMタ[1E]ずツタ[1E]ずラタ[1E]ず<CMD C0 1E 08 90>チ[1E]ずぅチ[1E]ずIツ[1E]ずNツ[1E]ずなツ[1E]ずほツ[1E]ず!テ[1E]ず&テ[1E]ずチテ[1E]ずユテ[1E]ずあト[1E]ずこト[1E]ず3ナ[1E]ず[3C]ナ[1E]ずまナ[1E]ずやナ[1E]ず‥ニ[1E]ず[E9]ニ[1E]ず{K2C6}[1E]ずろヌ[1E]ず[90]ヌ[1E]ず[40]ネ[1E]ずぇネ[1E]ず[A3]ネ[1E]ず+ノ[1E]ずPノ[1E]ずめノ[1E]ずをノ[1E]ずっノ[1E]ずほハ[1E]ずらハ[1E]ず[ED]ハ[1E]ず<F6>ハ[1E]ずαヒ[1E]ずえヒ[1E]ずがフ[1E]ずざフ[1E]ずSフ[1E]ずせフ[1E]ずぬフ[1E]ず:ヘ[1E]ずUヘ[1E]ずδヘ[1E]ず、マ[1E]ず1マ[1E]ず[40]マ[1E]ずIマ[1E]ずぽム[1E]ず[1E]ム[1E]ず<F6>ム[1E]ず<wait>
+ム[1E]ずみモ[1E]ずぁモ[1E]ずゃモ[1E]ずシモ[1E]ずてヨ[1E]ずふヨ[1E]ずウヨ[1E]ずトヨ[1E]ず[B0]ラ[1E]ずオラ[1E]ずごリ[1E]ずぞリ[1E]ず・リ[1E]ずマリ[1E]ず5ル[1E]ず:ル[1E]ずこル[1E]ずてル[1E]ずイル[1E]ずホル[1E]ずモル[1E]ずもレ[1E]ずりレ[1E]ずゥレ[1E]ずイレ[1E]ずエワ[1E]ずスワ[1E]ずソン[1E]ずネン[1E]ずをガ[1E]ずぉガ[1E]ず[1F]<CMD 1E>ず(<CMD 1E>ずゆ<CMD 1E>ずャ<CMD 1E>ずア<CMD 1E>ずホ<CMD 1E>ずモ<CMD 1E>ずい[E1][1E]ずへ[E1][1E]ずよ[E1][1E]ず
+#### 1EFF7C:255 @1EFF79 term=FF
+　　　ヤコ[1E]ずルコ[1E]ずぷサ[1E]ず*サ[1E]ず/サ[1E]ずはサ[1E]ず[E3]サ[1E]ず(シ[1E]ずRシ[1E]ずイシ[1E]ずンシ[1E]ずびス[1E]ずゔス[1E]ずるス[1E]ず「ス[1E]ずソス[1E]ずトス[1E]ずぱセ[1E]ず[1E]セ[1E]ずゆセ[1E]ずれセ[1E]ずスセ[1E]ずニセ[1E]ずしソ[1E]ずなソ[1E]ずぺタ[1E]ず‾タ[1E]ずDタ[1E]ずMタ[1E]ずツタ[1E]ずラタ[1E]ず<CMD C0 1E 08 90>チ[1E]ずぅチ[1E]ずIツ[1E]ずNツ[1E]ずなツ[1E]ずほツ[1E]ず!テ[1E]ず&テ[1E]ずチテ[1E]ずユテ[1E]ずあト[1E]ずこト[1E]ず3ナ[1E]ず[3C]ナ[1E]ずまナ[1E]ずやナ[1E]ず‥ニ[1E]ず[E9]ニ[1E]ず{K2C6}[1E]ずろヌ[1E]ず[90]ヌ[1E]ず[40]ネ[1E]ずぇネ[1E]ず[A3]ネ[1E]ず+ノ[1E]ずPノ[1E]ずめノ[1E]ずをノ[1E]ずっノ[1E]ずほハ[1E]ずらハ[1E]ず[ED]ハ[1E]ず<F6>ハ[1E]ずαヒ[1E]ずえヒ[1E]ずがフ[1E]ずざフ[1E]ずSフ[1E]ずせフ[1E]ずぬフ[1E]ず:ヘ[1E]ずUヘ[1E]ずδヘ[1E]ず、マ[1E]ず1マ[1E]ず[40]マ[1E]ずIマ[1E]ずぽム[1E]ず[1E]ム[1E]ず<F6>ム[1E]ず<wait>
+ム[1E]ずみモ[1E]ずぁモ[1E]ずゃモ[1E]ずシモ[1E]ずてヨ[1E]ずふヨ[1E]ずウヨ[1E]ずトヨ[1E]ず[B0]ラ[1E]ずオラ[1E]ずごリ[1E]ずぞリ[1E]ず・リ[1E]ずマリ[1E]ず5ル[1E]ず:ル[1E]ずこル[1E]ずてル[1E]ずイル[1E]ずホル[1E]ずモル[1E]ずもレ[1E]ずりレ[1E]ずゥレ[1E]ずイレ[1E]ずエワ[1E]ずスワ[1E]ずソン[1E]ずネン[1E]ずをガ[1E]ずぉガ[1E]ず[1F]<CMD 1E>ず(<CMD 1E>ずゆ<CMD 1E>ずャ<CMD 1E>ずア<CMD 1E>ずホ<CMD 1E>ずモ<CMD 1E>ずい[E1][1E]ずへ[E1][1E]ずよ[E1][1E]ず

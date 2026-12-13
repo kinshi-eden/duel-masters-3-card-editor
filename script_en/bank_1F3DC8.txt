@@ -1,0 +1,1398 @@
+#### 1F3DC8:000 @1F037C term=FC
+<CMD 0D 55 01><CMD 0E 64 0E>
+#### 1F3DC8:001 @1F0385 term=FC
+<CMD 0F 03 00><CMD 0A>,
+I heard you won the Arena again!<wait>
+Congrats!
+But you beat Lord Hakuoh<wait>
+AND Shobu? That's amazing!
+I was totally shocked!<wait>
+<CMD 0F 02 00>Heh heh heh!
+Even I was surprised!<wait>
+But... I kinda feel like those
+guys weren't going all out...<wait>
+<CMD 0F 03 00>Maybe they go easy on you
+since you're younger?<wait>
+Oh! About Lord Hakuoh...
+I heard a weird rumor lately.<wait>
+They say he suddenly
+challenges people to duels<wait>
+and takes the cards of
+whoever he beats...<wait>
+<CMD 0F 02 00>What's that supposed to mean?<wait>
+When I fought him, he didn't seem
+like the type to do that...<wait>
+<CMD 0F 03 00>It's getting dangerous around here.
+We'd better be careful too!<wait>
+<CMD 0F 01 00><CMD 0D 20 00><CMD 0E 30 00>
+#### 1F3DC8:002 @1F04F4 term=FC
+<CMD 0D 55 01><CMD 0E 64 0C>
+#### 1F3DC8:003 @1F04FD term=FC
+<CMD 0F 03 00>Oh, <CMD 0A>!
+Hi there!<wait>
+I hear you won the
+Battle Arena again?<wait>
+<CMD 0F 02 00>Yeah!
+I even beat Shobu Kirifuda!<wait>
+<CMD 0F 03 00>Wow... By the way, you're
+collecting Puzzle Cards too, right?<wait>
+Actually, I know where
+one is... Wanna hear?<wait>
+<CMD 0F 02 00>Seriously!?
+Please, tell me!<wait>
+<CMD 0F 03 00>Well then~ If you can
+beat me, I'll tell you!<wait>
+<CMD 0D 10 00>
+#### 1F3DC8:004 @1F05CC term=FC
+<CMD 0D 41 01>
+#### 1F3DC8:005 @1F05D1 term=FC
+<CMD 0F 02 00>A duel, huh!
+Bring it on!<wait>
+<CMD 0F 01 00><CMD 0D 20 00><CMD 0E 30 00>
+#### 1F3DC8:006 @1F05F8 term=FC
+<CMD 0D 53 01><CMD 0E 64 0C>
+#### 1F3DC8:007 @1F0601 term=FC
+<CMD 0F 03 00>Ufufufu,
+I win!<wait>
+<CMD 0F 02 00>Dang it!<wait>
+<CMD 0F 03 00>Wanna know about the Puzzle Card?
+Try again as often as you like~<wait>
+See you later~<wait>
+<CMD 0F 01 00><CMD 0D 20 00><CMD 0E 30 00>
+#### 1F3DC8:008 @1F0662 term=FC
+<CMD 0D 51 01><CMD 0E 63 0C>
+#### 1F3DC8:009 @1F066B term=FC
+<CMD 0F 02 00>How's that!
+I win!<wait>
+<CMD 0F 03 00>Waaaaah~~~
+I losht~<wait>
+<CMD 0F 02 00>Huh, wha, hey...
+No need to cry about it...<wait>
+<CMD 0F 03 00>It'sh not fair~~~
+Big Shishterrr~~~!<wait>
+<CMD 0F 01 00><CMD 0E 30 00>
+#### 1F3DC8:010 @1F06D1 term=FC
+<CMD 0E 61 05>
+#### 1F3DC8:011 @1F06D6 term=FC
+<CMD 0F 03 00>My, my. Who's the naughty boy
+who made a lady cry?<wait>
+<CMD 0D 10 00>
+#### 1F3DC8:012 @1F06FA term=FC
+<CMD 0D 53 0C>
+#### 1F3DC8:013 @1F06FF term=FC
+<CMD 0F 02 00>Big Sisterrr~!<wait>
+<CMD 0A> was
+picking on me~<wait>
+<CMD 0F 01 00><CMD 0D 30 00>
+#### 1F3DC8:014 @1F0723 term=FC
+<CMD 0D 54 01>
+#### 1F3DC8:015 @1F0728 term=F8
+<CMD 0F 03 00>So you're <CMD 0A>.<wait>
+Making the little sister of
+Mimi Tasogare cry...<wait>
+You've got some nerve.
+I hope you're prepared?<wait>
+<CMD 0F 02 00>Uh, no, I wasn't
+picking on her or anything...<wait>
+<CMD 0F 03 00>Ufufu.
+No excuses♡
+#### 1F3DC8:016 @1F079D term=FC
+<CMD 0D 54 01><CMD 0E 61 05>
+#### 1F3DC8:017 @1F07A6 term=FC
+<CMD 0F 03 00>My, not bad at all. No wonder
+you beat Lord Hakuoh.<wait>
+<CMD 0E 10 00>
+#### 1F3DC8:018 @1F07CE term=FC
+<CMD 0E 44 05>
+#### 1F3DC8:019 @1F07D3 term=FC
+But don't think you can beat
+Mimi Tasogare and just walk away.<wait>
+Fufufu... Are you ready?<wait>
+<CMD 0F 02 00>Awawawawawa...<wait>
+<CMD 0E 10 00>
+#### 1F3DC8:020 @1F0816 term=FC
+<CMD 0E 41 05>
+#### 1F3DC8:021 @1F081B term=FC
+<CMD 0F 03 00>Just kidding!
+It was a joke, a joke!<wait>
+You've got real promise.
+Next time I'll fight you for real.<wait>
+Oh, right.
+About where the Puzzle Card is...<wait>
+Seems like Mikuni or
+Master Aizen has it.<wait>
+Go to the Temple and
+you should meet them both.<wait>
+Hey, Nana!
+Stop crying already!<wait>
+When we get home,
+it's more special training!<wait>
+<CMD 0F 01 00><CMD 0E 30 00>
+#### 1F3DC8:022 @1F08DB term=FC
+<CMD 0E 64 0C>
+#### 1F3DC8:023 @1F08E0 term=FC
+<CMD 0F 03 00><CMD 0A>,
+bye-bye!<wait>
+<CMD 0F 01 00><CMD 0D 20 00><CMD 0E 30 00>
+#### 1F3DC8:024 @1F08FB term=FC
+<CMD 0D 53 01><CMD 0E 61 05>
+#### 1F3DC8:025 @1F0904 term=FC
+<CMD 0F 03 00>My, you're nothing special.
+Beating Lord Hakuoh was luck?<wait>
+<CMD 0F 02 00>D-dang it...<wait>
+<CMD 0F 03 00>Beat me, and I'll tell you
+about the Puzzle Card.<wait>
+If it bugs you, come at me
+as many times as you like.<wait>
+Come on, Nana!
+Stop crying already!<wait>
+When we get home,
+it's more special training!<wait>
+<CMD 0F 01 00><CMD 0E 30 00>
+#### 1F3DC8:026 @1F09A6 term=FC
+<CMD 0E 64 0C>
+#### 1F3DC8:027 @1F09AB term=FC
+<CMD 0F 03 00><CMD 0A>,
+bye-bye!<wait>
+<CMD 0F 01 00><CMD 0D 20 00><CMD 0E 30 00>
+#### 1F3DC8:028 @1F09C6 term=FC
+<CMD 0D 54 01>
+#### 1F3DC8:029 @1F09CB term=FC
+<CMD 0F 02 00>Ah! That's...!<wait>
+<CMD 0F 01 00><CMD 0D 20 00>
+#### 1F3DC8:030 @1F09DF term=FC
+<CMD 0D 54 10><CMD 0E 61 17>
+#### 1F3DC8:031 @1F09E8 term=FC
+<CMD 0F 02 00>Ngh!<wait>
+<CMD 0F 03 00>NOW, HAND OVER
+THAT PUZZLE CARD.<wait>
+AND GIVE ME ALL OF
+YOUR RARE CARDS TOO!<wait>
+<CMD 0F 01 00><CMD 0D 20 00>
+#### 1F3DC8:032 @1F0A3A term=FC
+<CMD 0D 54 11>
+#### 1F3DC8:033 @1F0A3F term=FC
+<CMD 0F 02 00>P-please stop,
+Lord Hakuoh!<wait>
+<CMD 0F 03 00>NO WAY. SMALL FRY
+DO NOT TALK BACK TO ME!<wait>
+ANYWAY, I WILL BE HOLDING
+ON TO THIS PUZZLE CARD.<wait>
+<CMD 0D 20 00>
+#### 1F3DC8:034 @1F0AA3 term=FC
+<CMD 0D 54 10>
+#### 1F3DC8:035 @1F0AA8 term=FC
+<CMD 0F 02 00>Lord Hakuoh!
+What has come over you!?<wait>
+<CMD 0F 01 00><CMD 0D 10 00>
+#### 1F3DC8:036 @1F0ACC term=FC
+<CMD 0D 54 01>
+#### 1F3DC8:037 @1F0AD1 term=FC
+<CMD 0F 02 00>Hold it right there!<wait>
+<CMD 0F 01 00><CMD 0D 10 00>
+#### 1F3DC8:038 @1F0AE6 term=FC
+<CMD 0D 54 11>
+#### 1F3DC8:039 @1F0AEB term=FC
+<CMD 0F 02 00>Ah, you there!
+It's dangerous, stay back!<wait>
+<CMD 0F 03 00>GEGEGEGEGEGE!
+PREY SPOTTED!<wait>
+<CMD 0D 20 00>
+#### 1F3DC8:040 @1F0B25 term=FC
+<CMD 0D 51 01>
+#### 1F3DC8:041 @1F0B2A term=F8
+<CMD 0F 02 00>So now it's a fake Hakuoh!
+I'll knock you flat!
+#### 1F3DC8:042 @1F0B4E term=FC
+<CMD 0D 54 01><CMD 0E 63 17>
+#### 1F3DC8:043 @1F0B57 term=FC
+<CMD 0F 02 00>Hah! A fake is just a fake!
+The real one was way stronger!<wait>
+<CMD 0F 03 00>GEGEGEGEGE...
+CURSE YOU...<wait>
+THE PUZZLE CARD I WORKED
+SO HARD TO GET...<wait>
+<CMD 0F 02 00>Now come quietly!<wait>
+I'm taking you
+to the Doc!<wait>
+<CMD 0F 03 00>GH! YOU WILL PAY FOR THIS!
+GEGEGE!<wait>
+<CMD 0E 30 00>
+#### 1F3DC8:044 @1F0BF1 term=FC
+<CMD 0F 02 00>Ah, hold it!<wait>
+Dang it, every one of these
+guys runs away so fast...<wait>
+<CMD 0E 61 10>
+#### 1F3DC8:045 @1F0C20 term=FC
+<CMD 0F 03 00>That was...
+a fake of Lord Hakuoh!?<wait>
+<CMD 0F 02 00>Wait, you didn't
+notice until now?<wait>
+<CMD 0F 03 00>I did sense that something
+about him was different...<wait>
+Hm? And who might you be?<wait>
+<CMD 0D 10 00>
+#### 1F3DC8:046 @1F0C84 term=FC
+<CMD 0D 41 01>
+#### 1F3DC8:047 @1F0C89 term=FC
+<CMD 0F 02 00>I'm <CMD 0A>!<wait>
+<CMD 0E 30 00>
+#### 1F3DC8:048 @1F0C9A term=FC
+<CMD 0E 61 11>
+#### 1F3DC8:049 @1F0C9F term=FC
+<CMD 0F 03 00>So you're <CMD 0A>.
+I've heard the rumors.<wait>
+Thank you for saving us.<wait>
+<CMD 0F 02 00>Oh, right!
+I got the Puzzle Card back!<wait>
+<CMD 0F 03 00>Ah, thank you.
+But it belongs to you now.<wait>
+<CMD 0F 02 00>Huh!?
+Seriously, that's okay!?<wait>
+<CMD 0E 30 00>
+#### 1F3DC8:050 @1F0D1D term=FC
+<CMD 0E 61 10>
+#### 1F3DC8:051 @1F0D22 term=F8
+<CMD 0F 03 00>Indeed. The strong shall hold it.
+That is the law of this world.<wait>
+You are worthy of holding
+that Puzzle Card.<wait>
+Take it with your head held high.
+#### 1F3DC8:052 @1F0D6C term=FC
+<CMD 0F 02 00>Alright!
+Puzzle Card number 4, get!<wait>
+<CMD 0E 30 00>
+#### 1F3DC8:053 @1F0D93 term=FC
+<CMD 0E 61 06>
+#### 1F3DC8:054 @1F0D98 term=FC
+<CMD 0F 03 00>Well, well, everybody's here.
+What're you all up to~?<wait>
+<CMD 0D 20 00>
+#### 1F3DC8:055 @1F0DBF term=FC
+<CMD 0D 51 10>
+#### 1F3DC8:056 @1F0DC4 term=FC
+<CMD 0F 02 00>Lord... Gyujiro...<wait>
+<CMD 0F 03 00>The way you got trounced back
+there was a real riot.<wait>
+If that little boy hadn't shown up,
+who knows what would've happened?<wait>
+<CMD 0F 02 00>Ngh!<wait>
+<CMD 0F 01 00><CMD 0D 20 00>
+#### 1F3DC8:057 @1F0E1D term=FC
+<CMD 0D 54 01>
+#### 1F3DC8:058 @1F0E22 term=FC
+<CMD 0F 02 00>Hey, you light-bulb head!<wait>
+If you were watching, why
+didn't you come help them!?<wait>
+<CMD 0E 10 00>
+#### 1F3DC8:059 @1F0E54 term=FC
+<CMD 0E 43 06>
+#### 1F3DC8:060 @1F0E59 term=FC
+<CMD 0F 03 00>L-l-l-light-bulb head...
+You've got some nerve.<wait>
+What happens to these guys has
+nothing to do with the great Gyu!<wait>
+More importantly, YOU!
+Watch your back out there alone!<wait>
+Mocking the great Gyu is a big crime!
+So long, idiots!<wait>
+<CMD 0E 30 00>
+#### 1F3DC8:061 @1F0EDD term=FC
+<CMD 0F 02 00>What's his deal...?<wait>
+<CMD 0F 01 00><CMD 0D 20 00>
+#### 1F3DC8:062 @1F0EF2 term=FC
+<CMD 0D 54 01><CMD 0E 61 17>
+#### 1F3DC8:063 @1F0EFB term=FC
+<CMD 0F 03 00>HMPH. WEAK, WEAK!
+SO BORING, I AM YAWNING.<wait>
+<CMD 0F 02 00>Dang it!<wait>
+<CMD 0F 03 00>SMALL FRY LIKE YOU,
+GET LOST ALREADY!<wait>
+<CMD 0F 01 00><CMD 0D 20 00><CMD 0E 30 00>
+#### 1F3DC8:064 @1F0F58 term=FC
+<CMD 0D 51 01><CMD 0E 64 0E>
+#### 1F3DC8:065 @1F0F61 term=FC
+<CMD 0F 03 00>Ah, <CMD 0A>!<wait>
+Fighting Spirit Set 3 expansion
+packs just came in at Koron-Koron!<wait>
+Rumor says the new packs
+are full of dragons!<wait>
+Apparently there are dragons in
+civilizations besides Fire too!<wait>
+Ahh, I wonder what kinds
+of creatures are inside...<wait>
+<CMD 0F 02 00>Heh heh... A new pack always
+gets my heart pounding!<wait>
+<CMD 0F 03 00>Ahh, I can't wait anymore!
+I'll go on ahead,<wait>
+so come to Koron-Koron
+too, <CMD 0A>!<wait>
+<CMD 0F 01 00><CMD 0D 20 00><CMD 0E 30 00>
+#### 1F3DC8:066 @1F1064 term=FC
+<CMD 0D 55 01><CMD 0E 65 1A>
+#### 1F3DC8:067 @1F106D term=FC
+<CMD 0F 03 00>Hey, welcome! Fighting Spirit
+Set 3 just came in!<wait>
+The big highlight this time is
+the new "Turbo Rush" ability!<wait>
+<CMD 0F 02 00>What kind of ability is it?<wait>
+<CMD 0F 03 00>When another of your creatures
+breaks your opponent's shields,<wait>
+it switches on for
+the rest of that turn!<wait>
+Creatures with Turbo Rush
+are all really powerful,<wait>
+so they're sure to power up
+your deck!<wait>
+<CMD 0F 02 00>Whoa! So blockers are more
+important than ever, huh!<wait>
+<CMD 0F 03 00>Exactly!<wait>
+Oh, yes, and to celebrate the
+release of the new pack,<wait>
+I've decided to hold another
+new mini-tournament.<wait>
+It's called the...
+Seasonal Challenge!<wait>
+<CMD 0F 02 00>Seasonal?<wait>
+<CMD 0F 03 00>Once every 3 months, you fight
+with your badges on the line!<wait>
+Like the Monthly Cup, you have
+to win 3 matches in a row,<wait>
+but to enter the Seasonal
+Challenge, you need 3 badges.<wait>
+If you lose along the way,
+you get nothing,<wait>
+but if you win it all, you get
+a whole bunch of badges at once!<wait>
+The badges you need to enter
+the Seasonal Challenge<wait>
+can be won in free duels too!<wait>
+<CMD 0F 02 00>Whoa!
+Sounds like fun!<wait>
+<CMD 0F 03 00>Tune up your deck with
+Fighting Spirit Set 3 cards<wait>
+and take on the
+Seasonal Challenge!<wait>
+<CMD 0F 01 00><CMD 0D 20 00><CMD 0E 30 00>
+#### 1F3DC8:068 @1F1315 term=FC
+<CMD 0D 52 01><CMD 0E 65 1A>
+#### 1F3DC8:069 @1F131E term=FC
+<CMD 0F 03 00>Congratulations! To our
+splendid champion, <CMD 0A>,<wait>
+I present 100 badges!<wait>
+<CMD 0F 01 00>
+#### 1F3DC8:070 @1F1350 term=FC
+<CMD 0F 06 02><CMD 0A>
+got 100 badges!<wait>
+<CMD 0F 02 00>Alright!<wait>
+<CMD 0F 03 00>And now...
+ta-daaa!<wait>
+As a special prize, this time's
+champion gets a Puzzle Card!<wait>
+<CMD 0F 01 00><CMD 0D 10 00>
+#### 1F3DC8:071 @1F13BC term=FC
+<CMD 0D 51 18>
+#### 1F3DC8:072 @1F13C1 term=FC
+<CMD 0D 30 00><CMD 0F 06 01>
+#### 1F3DC8:073 @1F13CA term=FC
+<CMD 0F 03 00>Whoa!
+The Puzzle Card!<wait>
+<CMD 0D 54 01>
+#### 1F3DC8:074 @1F13E4 term=FC
+<CMD 0F 02 00>Who's there!?<wait>
+<CMD 0E 10 00>
+#### 1F3DC8:075 @1F13F4 term=FC
+<CMD 0E 61 18>
+#### 1F3DC8:076 @1F13F9 term=FC
+<CMD 0F 03 00>KIKIKIKIKI!
+GOT IT! GOT IT!<wait>
+IF YOU ARE MAD,
+TRY AND TAKE IT BACK!<wait>
+<CMD 0E 30 00>
+#### 1F3DC8:077 @1F142D term=FC
+<CMD 0F 02 00>Dang it! That thing is...!<wait>
+<CMD 0F 01 00><CMD 0D 20 00>
+#### 1F3DC8:078 @1F1445 term=FC
+<CMD 0D 51 0C>
+#### 1F3DC8:079 @1F144A term=FC
+<CMD 0F 02 00>Big Sister!?
+Why!?<wait>
+<CMD 0E 64 05>
+#### 1F3DC8:080 @1F1462 term=FC
+<CMD 0F 03 00>Don't be silly! Since when do I
+have a weird face like that!?<wait>
+<CMD 0F 02 00>There are... two
+Big Sisters!?<wait>
+<CMD 0F 03 00>...Want a knuckle sandwich?<wait>
+<CMD 0D 10 00>
+#### 1F3DC8:081 @1F14B5 term=FC
+<CMD 0D 43 0C>
+#### 1F3DC8:082 @1F14BA term=FC
+<CMD 0F 02 00>I'm sorry...<wait>
+<CMD 0F 01 00><CMD 0D 20 00>
+#### 1F3DC8:083 @1F14D0 term=FC
+<CMD 0D 54 01>
+#### 1F3DC8:084 @1F14D5 term=FC
+<CMD 0F 02 00>This is no time to goof around!
+We have to go after it!<wait>
+<CMD 0F 03 00>Everyone!
+Let's split up and search!<wait>
+<CMD 0F 01 00><CMD 0D 20 00><CMD 0E 30 00>
+#### 1F3DC8:085 @1F1515 term=FC
+<CMD 0D 54 01><CMD 0E 61 18>
+#### 1F3DC8:086 @1F151E term=FC
+<CMD 0F 02 00>There you are, robot!
+Give back the Puzzle Card!<wait>
+<CMD 0F 03 00>TCH!<wait>
+<CMD 0F 01 00><CMD 0E 30 00>
+#### 1F3DC8:087 @1F154E term=FC
+<CMD 0E 64 13>
+#### 1F3DC8:088 @1F1553 term=FC
+<CMD 0F 03 00>So you're <CMD 0A>.<wait>
+I hear you've gotten in Mecha
+Shobu's way time and again.<wait>
+<CMD 0F 02 00>Who are you!?<wait>
+<CMD 0F 03 00>I am Doctor Sign.
+A humble scientist.<wait>
+<CMD 0F 02 00>So you're behind all this!
+Why are you doing this!?<wait>
+<CMD 0F 03 00>Kukuku...
+Why, you ask?<wait>
+To build a Mecha Duelist
+that can never be beaten!<wait>
+Gather the thought patterns and
+deck data of the best duelists,<wait>
+and you get the strongest duelist!<wait>
+Unlike humans, a machine
+never makes a mistake!<wait>
+These kids I borrowed from Root
+are the tests for that plan.<wait>
+And if I give the strongest Mecha
+Duelist the strongest card,<wait>
+I can rule the dueling world!<wait>
+<CMD 0E 10 00>
+#### 1F3DC8:089 @1F16B5 term=FC
+<CMD 0E 45 13>
+#### 1F3DC8:090 @1F16BA term=FC
+I will!
+I will be the one who rules!<wait>
+Over the duelists who mocked me!
+I'll show Doctor Root!<wait>
+<CMD 0F 02 00>What a guy...<wait>
+<CMD 0F 03 00>Kukuku...
+It seems you don't know yet...<wait>
+The secret of that Puzzle Card!<wait>
+<CMD 0F 02 00>What!?
+A secret?<wait>
+<CMD 0F 03 00>Carelessly handing out
+Puzzle Cards to children...<wait>
+How very like Doctor Root.<wait>
+<CMD 0F 02 00>What's that supposed to mean!?<wait>
+<CMD 0F 03 00>Ahahahahaha!
+I'm not telling!<wait>
+Enough chatter.
+Now, Mecha Mimi!<wait>
+Defeat him and take the
+rest of his Puzzle Cards!<wait>
+<CMD 0F 01 00><CMD 0E 30 00>
+#### 1F3DC8:091 @1F17E5 term=FC
+<CMD 0E 61 18>
+#### 1F3DC8:092 @1F17EA term=F8
+<CMD 0F 03 00>YES, DOCTOR SIGN.
+#### 1F3DC8:093 @1F17FB term=FC
+<CMD 0D 54 01><CMD 0E 63 18>
+#### 1F3DC8:094 @1F1804 term=FC
+<CMD 0F 02 00>How's that!
+I'm taking the Puzzle Card back!<wait>
+<CMD 0F 03 00>GH... DOCTOR SIGN,
+I AM TERRIBLY SORRY.<wait>
+<CMD 0F 01 00><CMD 0E 30 00>
+#### 1F3DC8:095 @1F184B term=FC
+<CMD 0E 64 13>
+#### 1F3DC8:096 @1F1850 term=FC
+<CMD 0F 03 00>Oh, my sweet
+Mecha Mimi...<wait>
+It's all right. You are still
+incomplete. With the data<wait>
+you gathered, I'll simply build
+a complete Mecha Duelist.<wait>
+That duel gave me good data too.
+That will do for today.<wait>
+I'll come back for the
+Puzzle Cards another time.<wait>
+In any case, those aren't toys
+for a brat like you!<wait>
+Farewell!<wait>
+<CMD 0F 01 00><CMD 0E 30 00>
+#### 1F3DC8:097 @1F1923 term=FC
+<CMD 0F 02 00>Ah! Hold it!<wait>
+...Dang it!
+He got away...<wait>
+<CMD 0E 61 05>
+#### 1F3DC8:098 @1F1948 term=FC
+<CMD 0F 03 00><CMD 0A>,
+did you find the fake?<wait>
+<CMD 0F 02 00>Yeah, somehow. I got
+the Puzzle Card back,<wait>
+but that guy got away.<wait>
+<CMD 0F 03 00>Well, it can't be helped.<wait>
+For now, let's go report
+this to the Doc.<wait>
+The Doc's lab is north
+of Koron-Koron.<wait>
+<CMD 0F 01 00><CMD 0D 20 00><CMD 0E 30 00>
+#### 1F3DC8:099 @1F19E1 term=FC
+<CMD 0D 54 01><CMD 0E 61 18>
+#### 1F3DC8:100 @1F19EA term=FC
+<CMD 0F 02 00>Ngh!<wait>
+<CMD 0F 03 00>KIKIKIKI!
+THIS ONE IS WEAK!<wait>
+DID MECHA SHOBU REALLY
+LOSE TO THIS GUY?<wait>
+<CMD 0F 01 00><CMD 0E 30 00>
+#### 1F3DC8:101 @1F1A2F term=FC
+<CMD 0E 64 13>
+#### 1F3DC8:102 @1F1A34 term=FC
+<CMD 0F 03 00>Now, I'll have you hand
+over your Puzzle Cards...<wait>
+<CMD 0D 10 00>
+#### 1F3DC8:103 @1F1A5A term=FC
+<CMD 0D 54 05>
+#### 1F3DC8:104 @1F1A5F term=FC
+<CMD 0F 02 00>Hold it right there!<wait>
+<CMD 0F 03 00>Tch! Here comes trouble.
+That will do for today.<wait>
+But I'll be coming for those
+Puzzle Cards very soon.<wait>
+Farewell!<wait>
+<CMD 0F 01 00><CMD 0E 30 00>
+#### 1F3DC8:105 @1F1ABE term=FC
+<CMD 0F 02 00>Ah!
+Wait!<wait>
+<CMD 0F 01 00><CMD 0D 30 00>
+#### 1F3DC8:106 @1F1AD7 term=FC
+<CMD 0D 54 01><CMD 0E 64 13>
+#### 1F3DC8:107 @1F1AE0 term=FC
+<CMD 0F 02 00>Found you!<wait>
+<CMD 0F 03 00>Well, well, back again?
+You certainly have guts.<wait>
+Mecha Mimi!
+Deal with him.<wait>
+<CMD 0F 01 00><CMD 0E 30 00>
+#### 1F3DC8:108 @1F1B28 term=FC
+<CMD 0E 61 18>
+#### 1F3DC8:109 @1F1B2D term=FC
+<CMD 0F 03 00>THIS TIME I WILL TAKE
+YOUR PUZZLE CARDS!<wait>
+<CMD 0F 01 00><CMD 0D 20 00><CMD 0E 30 00>
+#### 1F3DC8:110 @1F1B5C term=FC
+<CMD 0D 51 01><CMD 0E 64 12>
+#### 1F3DC8:111 @1F1B65 term=FC
+<CMD 0F 03 00>What's that? That man called
+himself Doctor Sign?<wait>
+<CMD 0F 02 00>Doc, you know him?<wait>
+<CMD 0F 03 00>Hmm... Long ago, he was
+a duelist who trained<wait>
+under me...<wait>
+<CMD 0F 02 00>Then why...<wait>
+<CMD 0F 03 00>Sadly, he had no
+talent for dueling,<wait>
+and he just couldn't improve...<wait>
+But just when a little more
+training would've made him strong,<wait>
+he grew sick of dueling
+and left me behind...<wait>
+<CMD 0F 02 00>He was your student, Doc...<wait>
+<CMD 0F 03 00>He was a duelist, and a
+brilliant scientist as well,<wait>
+but to think he would use
+his science for that...<wait>
+Please... Stop his rampage
+for me...<wait>
+<CMD 0F 02 00>Yeah, leave it to me!
+By the way, Sign said something<wait>
+about the Puzzle Cards' secret.
+What's that about?<wait>
+<CMD 0E 10 00>
+#### 1F3DC8:112 @1F1D0A term=FC
+<CMD 0E 41 12>
+#### 1F3DC8:113 @1F1D0F term=FC
+<CMD 0F 03 00>Hyo hyo hyo!<wait>
+No need to rush. You'll find out
+once you collect all 9 Puzzle Cards.<wait>
+<CMD 0F 02 00>Hmm...<wait>
+<CMD 0F 03 00>Well, if anything comes up,
+come see me here again.<wait>
+You may use the Card Changer,
+which trades your spare cards<wait>
+for other cards,
+as much as you like!<wait>
+Oh, yes, and from now on,
+along with Fighting Spirit cards,<wait>
+you may put Extra Pack
+cards in your deck too.<wait>
+The Extra Pack is a special set
+of 60 choice cards picked<wait>
+from the packs of
+Sets 1 through 5.<wait>
+I'll trade you Extra Packs
+for badges, too!<wait>
+<CMD 0F 01 00><CMD 0D 20 00><CMD 0E 30 00>
+#### 1F3DC8:114 @1F1E53 term=FC
+<CMD 0D 55 09><CMD 0E 61 17>
+#### 1F3DC8:115 @1F1E5C term=FC
+<CMD 0F 02 00>Waaaaaaah!<wait>
+<CMD 0F 03 00>AHAHAHAHAHAHA!
+WEAK! WAY TOO WEAK!<wait>
+<CMD 0F 02 00>M-Lord Hakuoh,
+why are you doing this...?<wait>
+<CMD 0F 03 00>GIMME CARDS! GIMME CARDS!
+IN HERE? IN HERE?<wait>
+<CMD 0F 02 00>S-stop iiiiit!<wait>
+<CMD 0F 01 00><CMD 0D 10 00>
+#### 1F3DC8:116 @1F1ED9 term=FC
+<CMD 0D 54 01>
+#### 1F3DC8:117 @1F1EDE term=FC
+<CMD 0F 02 00>Stop it!<wait>
+<CMD 0F 03 00>DUELIST SPOTTED!
+MATCHING DATA...<wait>
+<CMD 0F 01 00><CMD 0E 30 00>
+#### 1F3DC8:118 @1F1F13 term=FC
+<CMD 0E 61 06>
+#### 1F3DC8:119 @1F1F18 term=FC
+<CMD 0F 03 00>Stop, Mecha Hakuoh. The great
+Gyu will crush this guy himself!<wait>
+<CMD 0F 02 00>Ah! You're that guy from before!
+You were in on it too!?<wait>
+<CMD 0F 03 00>Kukuku... This Mecha Hakuoh
+is the great Gyu's toy.<wait>
+Hakuoh doing whatever I say...
+Isn't that just wonderful?<wait>
+<CMD 0F 02 00>Why, you light-bulb head!<wait>
+<CMD 0E 10 00>
+#### 1F3DC8:120 @1F1FB9 term=FC
+<CMD 0E 43 06>
+#### 1F3DC8:121 @1F1FBE term=F8
+<CMD 0F 03 00>Wh-wh-wh-why you...
+Not once, but TWICE...!<wait>
+You, I'll NEVER forgive!
+I'll wipe the floor with you~!
+#### 1F3DC8:122 @1F2003 term=FC
+<CMD 0D 51 01><CMD 0E 63 06>
+#### 1F3DC8:123 @1F200C term=FC
+<CMD 0F 03 00>D-dang iiit...
+I got careless...<wait>
+<CMD 0F 02 00>Now, come quietly!<wait>
+<CMD 0F 03 00>Hah! Like the great Gyujiro
+would ever do what YOU say!<wait>
+Stupid, stupid!
+So long!<wait>
+<CMD 0F 01 00><CMD 0E 30 00>
+#### 1F3DC8:124 @1F207D term=FC
+<CMD 0F 02 00>Ah!<wait>
+Dang it!
+He got away again!<wait>
+<CMD 0F 01 00><CMD 0D 20 00>
+#### 1F3DC8:125 @1F20A0 term=FC
+<CMD 0D 54 01><CMD 0E 62 06>
+#### 1F3DC8:126 @1F20A9 term=FC
+<CMD 0F 03 00>You're totally hopeless!
+Way too weak!<wait>
+Then again, the great Gyujiro
+is just way too strong!<wait>
+<CMD 0F 02 00>Dang it!<wait>
+<CMD 0F 03 00>Well then, I'll go stir up some
+more trouble with Mecha Hakuoh!<wait>
+Bye-bye~!<wait>
+<CMD 0F 01 00><CMD 0E 30 00>
+#### 1F3DC8:127 @1F2126 term=FC
+<CMD 0F 02 00>Dang it!<wait>
+<CMD 0F 01 00><CMD 0D 20 00>
+#### 1F3DC8:128 @1F2139 term=FC
+<CMD 0D 54 01><CMD 0E 61 04>
+#### 1F3DC8:129 @1F2142 term=F8
+<CMD 0F 03 00>Hold it!<wait>
+<CMD 0F 02 00>Ah!
+It's you!<wait>
+<CMD 0F 03 00>You've gotten a lot
+stronger since last time...<wait>
+You've got the look of a fighter.
+The Grim Reaper will take you on.<wait>
+Now, set your deck!
+#### 1F3DC8:130 @1F21AD term=FC
+<CMD 0D 54 01><CMD 0E 61 04>
+#### 1F3DC8:131 @1F21B6 term=F8
+<CMD 0F 02 00>Whew...
+That was way too close...<wait>
+<CMD 0F 03 00>Tch! Not bad.
+I got careless.<wait>
+Damn it!
+If I'd known it'd be like this,<wait>
+I would've brought
+my real deck!<wait>
+<CMD 0F 02 00>Th-that wasn't
+his serious deck...?<wait>
+<CMD 0F 03 00>Whatever the reason, I'll admit
+that you beat me...<wait>
+Take this!
+#### 1F3DC8:132 @1F225F term=FC
+<CMD 0F 03 00>I'll pay you back for this,
+count on it. Later!<wait>
+<CMD 0F 01 00><CMD 0D 20 00><CMD 0E 30 00>
+#### 1F3DC8:133 @1F2286 term=FC
+<CMD 0D 54 01><CMD 0E 61 04>
+#### 1F3DC8:134 @1F228F term=FC
+<CMD 0F 02 00>Ngh!
+I couldn't lay a finger on him!<wait>
+<CMD 0F 03 00>Hyahahahaha!
+You're weak!<wait>
+Frankly, you're small fry.
+Getting my hopes up for nothing!<wait>
+Just looking at weaklings
+makes me sick!<wait>
+<CMD 0F 02 00>Dang it!<wait>
+<CMD 0F 03 00>Get out of my sight!
+Beat it!<wait>
+<CMD 0F 01 00><CMD 0D 20 00><CMD 0E 30 00>
+#### 1F3DC8:135 @1F231F term=FC
+<CMD 0D 54 01><CMD 0E 64 13>
+#### 1F3DC8:136 @1F2328 term=FC
+<CMD 0F 02 00>Ah!
+It's you!<wait>
+<CMD 0F 03 00>Well, well, if it
+isn't <CMD 0A>.<wait>
+<CMD 0F 02 00>Stop doing
+all this already!<wait>
+<CMD 0F 03 00>Hmph. Your kind could never
+understand the pain<wait>
+of being mocked just for
+being bad at dueling...<wait>
+Ah, that's right.
+Let me tell you something nice.<wait>
+It seems the Battle Arena champion
+gets a Puzzle Card again...<wait>
+Honestly...
+Doctor Root is so generous.<wait>
+Shouldn't you be in a hurry?
+If you don't rush, my precious<wait>
+Mecha George will win and
+take that Puzzle Card, you know?<wait>
+<CMD 0E 10 00>
+#### 1F3DC8:137 @1F2443 term=FC
+<CMD 0E 45 13>
+#### 1F3DC8:138 @1F2448 term=FC
+Hahahahahahahaha!<wait>
+<CMD 0F 02 00>Wh-what!? You sent Mecha
+George into the Battle Arena!?<wait>
+<CMD 0F 03 00>That's not a bad thing, is it?
+As an ordinary player,<wait>
+it's just taking on the Arena
+and collecting the prize.<wait>
+Though, since I've input the data
+of nearly every duelist<wait>
+in this town, it might have
+a slight advantage.<wait>
+Kukuku...
+Well then, I'll just<wait>
+wait for the good news
+from Mecha George.<wait>
+<CMD 0F 02 00>Dang it!
+The Battle Arena!<wait>
+<CMD 0F 01 00><CMD 0D 20 00><CMD 0E 30 00>
+#### 1F3DC8:139 @1F2554 term=FC
+<CMD 0D 52 01><CMD 0E 65 1B>
+#### 1F3DC8:140 @1F255D term=F8
+<CMD 0F 02 00>Alright!<wait>
+<CMD 0F 03 00>This tournament's champion
+is <CMD 0A>!<wait>
+Congratulations on your victory!<wait>
+As prize money, the champion
+receives <CMD 07> DP!
+#### 1F3DC8:141 @1F25AC term=F8
+<CMD 0F 03 00>Plus a prize pack with rare cards!
+Pick whichever pack you like!
+#### 1F3DC8:142 @1F25DC term=FC
+<CMD 0D 51 01><CMD 0E 65 1B>
+#### 1F3DC8:143 @1F25E5 term=F8
+<CMD 0F 03 00>And this time, the champion
+also gets a Puzzle Card!
+#### 1F3DC8:144 @1F2611 term=FC
+<CMD 0E 63 19>
+#### 1F3DC8:145 @1F2616 term=FC
+<CMD 0D 44 01>
+#### 1F3DC8:146 @1F261B term=FC
+<CMD 0F 03 00>P... PUZZLE CARD...
+GIMME... IT...<wait>
+<CMD 0F 02 00>Wh-why you!<wait>
+<CMD 0F 03 00>PUZ... PU...
+BEEEEEEEEEEEEEEEP<wait>
+<CMD 0F 02 00>......?
+Wh-what's wrong with it?<wait>
+<CMD 0E 30 00>
+#### 1F3DC8:147 @1F267C term=FC
+<CMD 0E 61 12>
+#### 1F3DC8:148 @1F2681 term=FC
+<CMD 0F 03 00>Looks like it's run
+out of energy.<wait>
+<CMD 0F 02 00>Doc!<wait>
+<CMD 0F 03 00>I never built these things
+to be able to move<wait>
+for very long to begin with.<wait>
+And the Arena is
+6 duels in a row...<wait>
+No wonder it ran
+out of energy.<wait>
+But... I don't recall ever
+inputting a human-like heart<wait>
+like this into them...
+How strange...<wait>
+<CMD 0D 10 00>
+#### 1F3DC8:149 @1F273F term=FC
+<CMD 0D 41 01>
+#### 1F3DC8:150 @1F2744 term=FC
+<CMD 0F 02 00>Well, I guess that means
+one of them's taken care of.<wait>
+I'll beat the
+other 3 too!<wait>
+<CMD 0F 01 00><CMD 0D 20 00><CMD 0E 30 00>
+#### 1F3DC8:151 @1F2780 term=FC
+<CMD 0D 51 16><CMD 0E 64 13>
+#### 1F3DC8:152 @1F2789 term=F8
+<CMD 0F 03 00>Losing Mecha George
+was quite a blow...<wait>
+<CMD 0F 02 00>DOCTOR SIGN,
+DO NOT WORRY.<wait>
+WE ALONE CAN HANDLE
+THIS TOWN'S DUELISTS!<wait>
+<CMD 0F 03 00>Fufufu...<wait>
+You are my only allies.
+I'm counting on you.<wait>
+But...
+Mecha Hakuoh went scouting<wait>
+and never came back.
+Where could he have gone...?
+#### 1F3DC8:153 @1F2840 term=FC
+<CMD 0D 54 01><CMD 0E 61 06>
+#### 1F3DC8:154 @1F2849 term=FC
+<CMD 0F 03 00>Whoa there!
+You're not getting past here!<wait>
+<CMD 0F 02 00>Ngh!
+You again!?<wait>
+<CMD 0F 03 00>Hmph. My grudge for you
+mocking me won't go away<wait>
+until I've beaten you
+to a pulp!<wait>
+C'mon! My Hakuoh!
+Get him!<wait>
+<CMD 0F 01 00><CMD 0E 30 00>
+#### 1F3DC8:155 @1F28C1 term=FC
+<CMD 0E 61 17>
+#### 1F3DC8:156 @1F28C6 term=F8
+<CMD 0F 03 00>AGIGIGIGIGIGI!
+LET'S DO THIIIS~!<wait>
+<CMD 0F 02 00>Bring it on!
+I'll turn you into scrap!
+#### 1F3DC8:157 @1F28F8 term=FC
+<CMD 0D 53 01><CMD 0E 61 17>
+#### 1F3DC8:158 @1F2901 term=FC
+<CMD 0F 02 00>Ngh!<wait>
+<CMD 0F 03 00>GIKYAKYAKYA!
+WEAK! WEAK!<wait>
+<CMD 0F 01 00><CMD 0E 30 00>
+#### 1F3DC8:159 @1F2929 term=FC
+<CMD 0E 62 06>
+#### 1F3DC8:160 @1F292E term=FC
+<CMD 0F 03 00>What a lovely way to lose!<wait>
+But y'know, that's nowhere near
+enough to satisfy the great Gyu.<wait>
+I'm gonna keep hounding you!
+Ahyahyahyahya!<wait>
+<CMD 0F 01 00><CMD 0D 20 00><CMD 0E 30 00>
+#### 1F3DC8:161 @1F298C term=FC
+<CMD 0D 51 01><CMD 0E 63 17>
+#### 1F3DC8:162 @1F2995 term=FC
+<CMD 0F 03 00>AGI... GIGI...<wait>
+MASTER GYUJIRO...
+I AM SO SOR...<wait>
+<CMD 0F 02 00>Hah! A piece of junk like
+that is no match for me!<wait>
+<CMD 0F 01 00><CMD 0E 30 00>
+#### 1F3DC8:163 @1F29DF term=FC
+<CMD 0E 63 06>
+#### 1F3DC8:164 @1F29E4 term=F8
+<CMD 0F 03 00>Then the great Gyu will
+cook you up himself!
+#### 1F3DC8:165 @1F2A09 term=FC
+<CMD 0D 54 01><CMD 0E 62 06>
+#### 1F3DC8:166 @1F2A12 term=FC
+<CMD 0F 02 00>Ngh!
+S-so strong...<wait>
+<CMD 0F 03 00>Hmph. In the great Gyu's hands,
+you're a piece of cake!<wait>
+But y'know, that's nowhere near
+enough to satisfy the great Gyu.<wait>
+I'm gonna keep hounding you!
+Ahyahyahyahya!<wait>
+<CMD 0F 02 00>D...
+Dang it...<wait>
+<CMD 0F 01 00><CMD 0D 20 00><CMD 0E 30 00>
+#### 1F3DC8:167 @1F2AA4 term=FC
+<CMD 0D 51 01><CMD 0E 63 06>
+#### 1F3DC8:168 @1F2AAD term=FC
+<CMD 0F 02 00>Alright!
+How do you like that!<wait>
+<CMD 0F 03 00>Mugigigigigi...<wait>
+I just happened to be
+off my game this time!<wait>
+Next time won't go like this!
+We're leaving, Mecha Hakuoh!<wait>
+<CMD 0D 10 00>
+#### 1F3DC8:169 @1F2B06 term=FC
+<CMD 0D 53 17>
+#### 1F3DC8:170 @1F2B0B term=FC
+<CMD 0F 02 00>........<wait>
+<CMD 0F 03 00>What's wrong? We're going back
+to the hideout! Mecha Hakuoh!<wait>
+<CMD 0F 02 00>........<wait>
+<CMD 0F 03 00>........?
+......Huh?<wait>
+<CMD 0D 20 00>
+#### 1F3DC8:171 @1F2B5E term=FC
+<CMD 0D 51 01>
+#### 1F3DC8:172 @1F2B63 term=F8
+<CMD 0F 02 00>Looks like it's
+out of energy!<wait>
+Didn't Sign tell you they
+can't move for very long?<wait>
+<CMD 0F 03 00>Sign? Who's that?
+Never heard of him!<wait>
+<CMD 0F 02 00>Don't play dumb!
+Siding with a guy like him!<wait>
+<CMD 0F 03 00>Huh? Quit talking
+nonsense!<wait>
+This junk is disposable anyway!
+Here, take this!
+#### 1F3DC8:173 @1F2C15 term=FC
+<CMD 0F 03 00>Later! Pbbbbt!<wait>
+<CMD 0F 01 00><CMD 0D 20 00><CMD 0E 30 00>
+#### 1F3DC8:174 @1F2C34 term=FC
+<CMD 0D 51 01><CMD 0E 61 12>
+#### 1F3DC8:175 @1F2C3D term=FC
+<CMD 0F 02 00>Doc!
+I beat Mecha Hakuoh!<wait>
+<CMD 0F 03 00>Ohh, well done!
+I'll go collect it later, then.<wait>
+That leaves Mecha Mimi and
+Mecha Shobu as the last ones...<wait>
+<CMD 0F 02 00>I'll take care of those
+two in no time too!<wait>
+<CMD 0F 03 00>But to think Gyujiro had
+become Sign's underling...<wait>
+With his personality, I can't see
+him taking orders from anyone...<wait>
+Well, in any case,
+be very careful!<wait>
+<CMD 0F 01 00><CMD 0D 20 00><CMD 0E 30 00>
+#### 1F3DC8:176 @1F2D33 term=FC
+<CMD 0D 55 01><CMD 0E 64 0E>
+#### 1F3DC8:177 @1F2D3C term=FC
+<CMD 0F 03 00>Ah, <CMD 0A>!<wait>
+<CMD 0F 02 00>"Fighting Spirit Set 4 just
+ came in at Koron-Koron," right?<wait>
+<CMD 0F 03 00>Ugh! You beat me to it...
+How did you know?<wait>
+<CMD 0F 02 00>When Megakichi looks this happy,
+it's usually a new pack's release!<wait>
+<CMD 0F 03 00>Ehehehe! Hey, let's go
+to Koron-Koron right now!<wait>
+<CMD 0F 02 00>Alright!
+Let's go check it out!<wait>
+<CMD 0F 01 00><CMD 0D 30 00><CMD 0E 30 00>
+#### 1F3DC8:178 @1F2E03 term=FC
+<CMD 0D 55 01><CMD 0E 65 1A>
+#### 1F3DC8:179 @1F2E0C term=FC
+<CMD 0F 03 00>Hey, welcome! You came quick!
+What you're after just came in!<wait>
+This pack's theme is races!<wait>
+<CMD 0F 02 00>Races?<wait>
+<CMD 0F 03 00>Like spells where you pick a race
+and they only work on that race...<wait>
+Well, anyway, buy some
+and see for yourself!<wait>
+Oh, yes, it looks like a new
+tournament is starting at the<wait>
+Duel Dome. Go check out
+the Dome later!<wait>
+<CMD 0F 01 00><CMD 0D 20 00><CMD 0E 30 00>
+#### 1F3DC8:180 @1F2EE5 term=FC
+<CMD 0D 55 01><CMD 0E 65 1B>
+#### 1F3DC8:181 @1F2EEE term=FC
+<CMD 0F 03 00>Hey, everybody!
+Are you fired up!?<wait>
+With Fighting Spirit Set 4
+on sale,<wait>
+Duel Masters is heating up
+more than ever!<wait>
+To celebrate the new pack,
+we're holding a new tournament!<wait>
+It's called the Limited Battle!<wait>
+Basically, it's 4 rounds in a row
+using a single deck!<wait>
+But unlike the Arena, you
+can't use a normal deck!<wait>
+The Limited Battle has
+4 kinds of deck rules,<wait>
+and you can only use a deck
+that fits each rule!<wait>
+<CMD 0F 02 00>Whoa, battles with special decks!
+Sounds like fun!<wait>
+<CMD 0F 03 00>Ask me about the Limited Battle
+rules before the tournament!<wait>
+The Limited Battle is held once
+every 3 months, in week 4!<wait>
+Be sure to check the
+Duel Dome often!<wait>
+And now...
+Good news for everyone<wait>
+collecting Puzzle Cards to
+become the strongest duelist!<wait>
+The Limited Battle champion
+gets a Puzzle Card!<wait>
+Alright, everyone, do your
+best and aim for the title!<wait>
+<CMD 0F 01 00><CMD 0D 20 00><CMD 0E 30 00>
+#### 1F3DC8:182 @1F3118 term=FC
+<CMD 0D 55 01><CMD 0E 65 02>
+#### 1F3DC8:183 @1F3121 term=FC
+<CMD 0F 02 00>Ah!
+Shobu Kirifuda!<wait>
+<CMD 0F 03 00>Yo!<wait>
+I hear you beat Gyujiro
+and Mecha Hakuoh!<wait>
+<CMD 0F 02 00>I've gotten way stronger!<wait>
+So come on,
+duel with me right now!<wait>
+<CMD 0F 03 00>Alright, let's do this!<wait>
+I'll see for myself if
+that strength is the real deal!<wait>
+<CMD 0F 02 00>Don't go easy on me like last time!<wait>
+<CMD 0F 01 00><CMD 0D 20 00><CMD 0E 30 00>
+#### 1F3DC8:184 @1F31D6 term=FC
+<CMD 0D 52 01><CMD 0E 65 02>
+#### 1F3DC8:185 @1F31DF term=F8
+<CMD 0F 02 00>Yes!
+I beat Shobu Kirifuda!<wait>
+<CMD 0F 03 00>Whoa, not bad at all!
+I was pretty serious, too...<wait>
+Never thought you'd push
+right through like that!<wait>
+<CMD 0F 02 00>Heh heh!
+How about that!<wait>
+<CMD 0F 03 00>You keep getting stronger!
+Oh, I know, take this!
+#### 1F3DC8:186 @1F3269 term=FC
+<CMD 0F 03 00>B-"Big Bro," huh...
+Well, whatever.<wait>
+I won't lose next time!
+Let's duel again sometime!<wait>
+<CMD 0F 01 00><CMD 0D 20 00><CMD 0E 30 00>
+#### 1F3DC8:187 @1F32A9 term=FC
+<CMD 0D 53 01><CMD 0E 62 02>
+#### 1F3DC8:188 @1F32B2 term=FC
+<CMD 0F 03 00>Alright!<wait>
+<CMD 0F 02 00>I lost!
+I thought I had it, too...<wait>
+<CMD 0F 03 00>Heh heh!
+You're still no match for me!<wait>
+But compared to before,
+you've gotten way stronger!<wait>
+<CMD 0D 10 00>
+#### 1F3DC8:189 @1F3313 term=FC
+<CMD 0D 55 01>
+#### 1F3DC8:190 @1F3318 term=FC
+<CMD 0F 02 00>Phew, nobody's here...<wait>
+<CMD 0E 61 06>
+#### 1F3DC8:191 @1F332F term=FC
+<CMD 0F 03 00>Except for you
+and the great Gyu...<wait>
+<CMD 0D 10 00>
+#### 1F3DC8:192 @1F334C term=FC
+<CMD 0D 44 01>
+#### 1F3DC8:193 @1F3351 term=FC
+<CMD 0F 02 00>Ngh!
+You just don't give up!<wait>
+<CMD 0F 03 00>Hee hee hee...
+Didn't I tell you?<wait>
+Mocking the great Gyu
+is a big crime!<wait>
+I'm gonna hound you for life,
+until I've had enough!<wait>
+<CMD 0F 02 00>Mecha Hakuoh's gone now.
+You're no match for me!<wait>
+<CMD 0E 10 00>
+#### 1F3DC8:194 @1F33DE term=FC
+<CMD 0E 43 06>
+#### 1F3DC8:195 @1F33E3 term=F8
+<CMD 0F 03 00>Shut up!
+Let's go, then!
+#### 1F3DC8:196 @1F33F6 term=FC
+<CMD 0D 54 01><CMD 0E 62 06>
+#### 1F3DC8:197 @1F33FF term=FC
+<CMD 0F 02 00>Ngh... Dang it!<wait>
+<CMD 0F 03 00>Hee hee hee hee...
+Picking on the weak is the BEST♡<wait>
+But y'know, I'm still
+not gonna forgive you~<wait>
+I'm gonna keep on
+hounding you from now on~!<wait>
+Gihyahyahyahya!<wait>
+<CMD 0F 02 00>Dang it... dang it...<wait>
+<CMD 0F 01 00><CMD 0D 20 00><CMD 0E 30 00>
+#### 1F3DC8:198 @1F3482 term=FC
+<CMD 0D 54 01><CMD 0E 63 06>
+#### 1F3DC8:199 @1F348B term=FC
+<CMD 0F 02 00>No matter how many times you come,
+I'm never gonna lose to you!<wait>
+<CMD 0F 03 00>D-dang it!
+Not yet! I'm not giving up!<wait>
+<CMD 0D 20 00>
+#### 1F3DC8:200 @1F34D3 term=FC
+<CMD 0D 54 02>
+#### 1F3DC8:201 @1F34D8 term=FC
+<CMD 0F 02 00>That's enough!<wait>
+<CMD 0F 01 00><CMD 0D 20 00>
+#### 1F3DC8:202 @1F34EC term=FC
+<CMD 0D 54 05>
+#### 1F3DC8:203 @1F34F1 term=FC
+<CMD 0F 02 00>Give it up already!<wait>
+<CMD 0F 03 00>Gah!
+You guys!<wait>
+<CMD 0D 20 00>
+#### 1F3DC8:204 @1F3519 term=FC
+<CMD 0D 54 03>
+#### 1F3DC8:205 @1F351E term=FC
+<CMD 0D 54 05>
+#### 1F3DC8:206 @1F3523 term=FC
+<CMD 0F 02 00>I thought you were just
+a guy with a rotten attitude,<wait>
+but siding with Sign? That's the
+lowest! I won't forgive you!<wait>
+<CMD 0F 01 00><CMD 0D 20 00>
+#### 1F3DC8:207 @1F356B term=FC
+<CMD 0D 54 02>
+#### 1F3DC8:208 @1F3570 term=FC
+<CMD 0F 02 00>I never thought you'd
+team up with Sign!<wait>
+<CMD 0F 03 00>Huh?
+I told you, who IS Sign?<wait>
+Quit talking
+nonsense!<wait>
+The great Gyu is
+a lone wolf, got it!?<wait>
+<CMD 0D 20 00>
+#### 1F3DC8:209 @1F35DF term=FC
+<CMD 0D 54 05>
+#### 1F3DC8:210 @1F35E4 term=F8
+<CMD 0F 02 00>No excuses!
+Ta~so~ga~re~<wait>
+<CMD 0F 03 00>Whoa, wh-wh-wh-wait, stop!<wait>
+<CMD 0F 01 00>HELL FIST!!<CMD 0D 30 00><CMD 0E 30 00>
+#### 1F3DC8:211 @1F3624 term=FC
+<CMD 0D 54 01>
+#### 1F3DC8:212 @1F3629 term=FC
+<CMD 0F 02 00>Yikes...<wait>
+<CMD 0F 01 00><CMD 0D 20 00>
+#### 1F3DC8:213 @1F363C term=FC
+<CMD 0D 54 05>
+#### 1F3DC8:214 @1F3641 term=FC
+<CMD 0F 02 00>Now spill it! Sign gave you
+Mecha Hakuoh, didn't he!?<wait>
+<CMD 0F 01 00><CMD 0E 63 06>
+#### 1F3DC8:215 @1F3672 term=FC
+<CMD 0F 03 00>Aga... agagagaga...
+That Mecha Hakuoh...<wait>
+I caught it wandering around alone
+and rebuilt it myself!<wait>
+I really don't know
+anybody named Sign...<wait>
+<CMD 0D 20 00>
+#### 1F3DC8:216 @1F36D5 term=FC
+<CMD 0D 51 03>
+#### 1F3DC8:217 @1F36DA term=FC
+<CMD 0F 02 00>...It seems he's telling the truth.
+Which means Gyujiro<wait>
+had nothing to do
+with Doctor Sign...<wait>
+<CMD 0F 03 00>That's what I said from the start!
+I won't forgive you guys!<wait>
+<CMD 0D 20 00>
+#### 1F3DC8:218 @1F3744 term=FC
+<CMD 0D 54 05>
+#### 1F3DC8:219 @1F3749 term=FC
+<CMD 0F 02 00>What are you talking about!?
+Sign or no Sign,<wait>
+you still used Mecha Hakuoh to
+attack Mikuni and Master Aizen!<wait>
+<CMD 0F 03 00>Shut up! I'll never forget
+this grudge, ever!<wait>
+Stupid, stupid!<wait>
+<CMD 0F 01 00><CMD 0E 30 00>
+#### 1F3DC8:220 @1F37C3 term=FC
+<CMD 0E 61 01>
+#### 1F3DC8:221 @1F37C8 term=FC
+<CMD 0F 03 00>I kinda feel bad for him...<wait>
+<CMD 0F 02 00>You're too soft, <CMD 0A>.<wait>
+Sign or no Sign, he was
+still doing bad things!<wait>
+<CMD 0F 01 00><CMD 0D 20 00>
+#### 1F3DC8:222 @1F381F term=FC
+<CMD 0D 51 02>
+#### 1F3DC8:223 @1F3824 term=FC
+<CMD 0F 02 00>Now, let's split up and find
+the remaining Mecha Duelists!<wait>
+<CMD 0F 03 00>Right!<wait>
+<CMD 0F 01 00><CMD 0D 20 00><CMD 0E 30 00>
+#### 1F3DC8:224 @1F385D term=FC
+<CMD 0D 51 01><CMD 0E 61 0F>
+#### 1F3DC8:225 @1F3866 term=F8
+<CMD 0F 03 00>So you're
+<CMD 0A>!<wait>
+<CMD 0F 02 00>Hm?
+Who are you?<wait>
+<CMD 0F 03 00>I'm Yuki! Big Bro George's
+number one student!<wait>
+Big Bro George says he
+acknowledges your skill.<wait>
+Let me see just how
+good you really are!<wait>
+<CMD 0F 02 00>Alright! Bring it on!
+#### 1F3DC8:226 @1F38ED term=FC
+<CMD 0D 53 01><CMD 0E 62 0F>
+#### 1F3DC8:227 @1F38F6 term=FC
+<CMD 0F 02 00>Dang it...
+I can't believe I lost...<wait>
+<CMD 0F 03 00>What...
+You're nothing special...<wait>
+What a letdown.<wait>
+<CMD 0F 01 00><CMD 0D 20 00><CMD 0E 30 00>
+#### 1F3DC8:228 @1F393D term=FC
+<CMD 0D 51 01><CMD 0E 61 0F>
+#### 1F3DC8:229 @1F3946 term=FC
+<CMD 0F 02 00>Alright!
+How's that!<wait>
+<CMD 0F 03 00>No wonder Big Bro George
+acknowledges you.<wait>
+I lost fair and square...<wait>
+<CMD 0F 01 00><CMD 0E 30 00>
+#### 1F3DC8:230 @1F3989 term=FC
+<CMD 0E 61 0A>
+#### 1F3DC8:231 @1F398E term=F8
+<CMD 0F 03 00>What's this?
+Looks like you're having fun.<wait>
+<CMD 0F 02 00>George!<wait>
+<CMD 0F 03 00>I'll avenge
+Yuki myself.<wait>
+Now, <CMD 0A>,
+set your deck!<wait>
+<CMD 0F 02 00>Bring it on!
+#### 1F3DC8:232 @1F39EB term=FC
+<CMD 0D 53 01><CMD 0E 61 0A>
+#### 1F3DC8:233 @1F39F4 term=FC
+<CMD 0F 02 00>I can't believe I lost...<wait>
+<CMD 0F 03 00>"He's just a baby." Dropping your
+guard like that was your mistake.<wait>
+<CMD 0F 02 00>Ngh...
+I did underestimate you...<wait>
+<CMD 0F 03 00>Like that, you'll never
+beat those guys...<wait>
+If it bugs you,
+come at me anytime.<wait>
+Now, Yuki!
+Time for our training too!<wait>
+<CMD 0D 20 00>
+#### 1F3DC8:234 @1F3A92 term=FC
+<CMD 0D 51 0F>
+#### 1F3DC8:235 @1F3A97 term=FC
+<CMD 0F 02 00>Yes, sir!<wait>
+<CMD 0F 01 00><CMD 0D 30 00><CMD 0E 30 00>
+#### 1F3DC8:236 @1F3AAC term=FC
+<CMD 0D 51 01><CMD 0E 61 0A>
+#### 1F3DC8:237 @1F3AB5 term=F8
+<CMD 0F 03 00>Impressive,
+<CMD 0A>!<wait>
+<CMD 0F 02 00>All those tournaments
+toughened me up!<wait>
+<CMD 0F 03 00>Take this with you!
+I bet you can master it.
+#### 1F3DC8:238 @1F3AFE term=FC
+<CMD 0F 02 00>Thanks, George!<wait>
+<CMD 0F 03 00>Yuki, let's go!
+Time for our training too!<wait>
+<CMD 0D 20 00>
+#### 1F3DC8:239 @1F3B30 term=FC
+<CMD 0D 51 0F>
+#### 1F3DC8:240 @1F3B35 term=FC
+<CMD 0F 02 00>Yes, Big Bro!<wait>
+<CMD 0F 01 00><CMD 0D 30 00><CMD 0E 30 00>
+#### 1F3DC8:241 @1F3B4F term=FC
+<CMD 0D 51 01><CMD 0E 61 0A>
+#### 1F3DC8:242 @1F3B58 term=F8
+<CMD 0F 03 00>Not quitting till you win...
+I kinda like that guts.<wait>
+<CMD 0F 02 00>Let's duel!
+#### 1F3DC8:243 @1F3B83 term=FC
+<CMD 0D 51 01><CMD 0E 61 0C>
+#### 1F3DC8:244 @1F3B8C term=F8
+<CMD 0F 03 00>Oh my, you're back again?<wait>
+<CMD 0F 02 00>I'm not losing this time!
+Let's duel!
+#### 1F3DC8:245 @1F3BB2 term=FC
+<CMD 0D 51 01><CMD 0E 61 05>
+#### 1F3DC8:246 @1F3BBB term=F8
+<CMD 0F 02 00>One more duel!<wait>
+<CMD 0F 03 00>My, you came back
+without giving up.<wait>
+<CMD 0F 02 00>I'm never giving up until I hear
+where that Puzzle Card is!<wait>
+<CMD 0F 03 00>You've got quite
+the fighting spirit.<wait>
+Come and get me!
+#### 1F3DC8:247 @1F3C2F term=FC
+<CMD 0D 54 01><CMD 0E 61 17>
+#### 1F3DC8:248 @1F3C38 term=FC
+<CMD 0F 03 00>YOU AGAIN!?
+WHAT A PEST!<wait>
+<CMD 0F 02 00>Today won't go like
+last time!<wait>
+I'm taking that
+Puzzle Card back!<wait>
+<CMD 0F 03 00>WHAT A FOOL!
+I WILL CRUSH YOU AGAIN!<wait>
+<CMD 0F 01 00><CMD 0D 20 00><CMD 0E 30 00>
+#### 1F3DC8:249 @1F3CA9 term=FC
+<CMD 0F 02 00>Alright!
+Puzzle Card number 6, get!<wait>
+<CMD 0E 10 00>
+#### 1F3DC8:250 @1F3CCF term=FC
+<CMD 0F 02 00>That's enough, Gyujiro!<wait>
+<CMD 0F 01 00><CMD 0D 20 00>
+#### 1F3DC8:251 @1F3CEE term=FC
+<CMD 0E 10 00>
+#### 1F3DC8:252 @1F3CF3 term=FC
+<CMD 0D 55 01><CMD 0E 61 12>
+#### 1F3DC8:253 @1F3CFC term=FC
+<CMD 0F 02 00>So this is the Legendary Card...<wait>
+<CMD 0F 03 00>It seems this time, the Legendary
+Card has taken the form of a dragon.<wait>
+Hmm, hmm... So it gains various
+abilities at random...<wait>
+Seems like a tricky card
+to know when to use.<wait>
+<CMD 0F 02 00>No problem!
+I'll master it, just watch!<wait>
+<CMD 0F 01 00><CMD 0D 20 00><CMD 0E 30 00>
+#### 1F3DC8:254 @1F3DA8 term=F8
+<CMD 0F 02 00>Yes!
+Thanks, Big Bro Shobu!
+#### 1F3DC8:255 @1F3DC2 term=FC
+<CMD 0D 10 00>

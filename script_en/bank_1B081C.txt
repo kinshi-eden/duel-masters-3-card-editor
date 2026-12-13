@@ -1,0 +1,98 @@
+#### 1B081C:000 @1B0614 term=FC
+　King Aquakamui
+#### 1B081C:001 @1B0620 term=FC
+　 Astral Reef
+#### 1B081C:002 @1B062A term=FC
+　  Smile Angler
+#### 1B081C:003 @1B0636 term=FC
+　　　 Aquan
+#### 1B081C:004 @1B063E term=FC
+  Hydro Hurricane
+#### 1B081C:005 @1B064A term=FC
+　Hunter Cluster
+#### 1B081C:006 @1B0655 term=FC
+　 Sunlit Keeper
+#### 1B081C:007 @1B0660 term=FC
+　  Aqua Jolter
+#### 1B081C:008 @1B066C term=FC
+　 Marine Flower
+#### 1B081C:009 @1B0676 term=FC
+　Clone Factory
+#### 1B081C:010 @1B0681 term=FC
+　　  Ballom
+#### 1B081C:011 @1B0689 term=FC
+　　　Trox
+#### 1B081C:012 @1B0691 term=FC
+　　Gregoria
+#### 1B081C:013 @1B069B term=FC
+　　 Photocide
+#### 1B081C:014 @1B06A6 term=FC
+Chains of Sacrifice
+#### 1B081C:015 @1B06B0 term=FC
+  Volcano Smog
+#### 1B081C:016 @1B06B9 term=FC
+　Mongrel Man
+#### 1B081C:017 @1B06C1 term=FC
+　  Locomotiver
+#### 1B081C:018 @1B06CA term=FC
+　  Gigabolver
+#### 1B081C:019 @1B06D4 term=FC
+　　 Soul Gulp
+#### 1B081C:020 @1B06DE term=FC
+ Gregorian Worm
+#### 1B081C:021 @1B06EA term=FC
+　 Shadow Moon
+#### 1B081C:022 @1B06F5 term=FC
+ Skeleton Thief
+#### 1B081C:023 @1B06FF term=FC
+　Purple Piercer
+#### 1B081C:024 @1B070C term=FC
+　　 Darkpact
+#### 1B081C:025 @1B0716 term=FC
+  Galklife Dragon
+#### 1B081C:026 @1B0723 term=FC
+　Doboulgyser
+#### 1B081C:027 @1B072F term=FC
+Chaotic Skyterror
+#### 1B081C:028 @1B0739 term=FC
+　　 Magmarex
+#### 1B081C:029 @1B0744 term=FC
+  Mega Detonator
+#### 1B081C:030 @1B074F term=FC
+　 Missile Boy
+#### 1B081C:031 @1B0759 term=FC
+ Malevolent Sword
+#### 1B081C:032 @1B0765 term=FC
+　 Pippie Kuppie
+#### 1B081C:033 @1B0772 term=FC
+　　  Blasto
+#### 1B081C:034 @1B077E term=FC
+　　 Kamikaze
+#### 1B081C:035 @1B0787 term=FC
+　　　 Niofa
+#### 1B081C:036 @1B078F term=FC
+  Supporting Tulip
+#### 1B081C:037 @1B079B term=FC
+　 Ancient Giant
+#### 1B081C:038 @1B07A5 term=FC
+Mystic Inscription
+#### 1B081C:039 @1B07B0 term=FC
+Benevolent Sword
+#### 1B081C:040 @1B07BB term=FC
+3-Eyed Dragonfly
+#### 1B081C:041 @1B07C6 term=FC
+  Dew Mushroom
+#### 1B081C:042 @1B07CF term=FC
+　 Cannon Shell
+#### 1B081C:043 @1B07D9 term=FC
+ Exploding Cactus
+#### 1B081C:044 @1B07E4 term=FC
+　　 Torcon
+#### 1B081C:045 @1B07EF term=FC
+　　  Valborg
+#### 1B081C:046 @1B07FB term=FC
+　  Your shields
+#### 1B081C:047 @1B0806 term=FC
+Opponent's shields
+#### 1B081C:048 @1B0811 term=FC
+Opponent's hand

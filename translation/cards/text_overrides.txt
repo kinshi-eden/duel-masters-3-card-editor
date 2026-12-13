@@ -1,0 +1,54 @@
+# Card rules text written by hand: cards whose in-game text differs from the printed card, or that are
+# not on the wiki. Official English wording is kept wherever the game's text means the same thing.
+# "## English card name" (all sets) or "## Name@C" / "@B" / "@kana" (one set), then the lines in game format:
+# a line that does not start with a full-width space starts an ability; its leading icon is replaced by the
+# icon the game uses for that ability in each set when the number of abilities matches.
+# Lines are wrapped by gen_cardtext.py, so each ability can be written on one line.
+
+## Rumble Gate
+・Each of your creatures in the battle zone gets +1000 power and can attack untapped creatures this turn.
+
+## Boomerang Comet
+{K27F}Shield trigger
+・Put this spell into your mana zone instead of your graveyard. Then return a card from your mana zone to your hand.
+
+## Eldritch Poison
+{K27F}Shield trigger
+・You can't cast this spell unless you destroy one of your darkness creatures in the battle zone.
+・Return a creature from your mana zone to your hand.
+
+## Blaze Cannon
+・If all the cards in your mana zone are fire cards, each of your creatures in the battle zone gets "double breaker" and "power attacker +4000" until the end of the turn.
+
+## Gulan Rias, Speed Guardian
+・This creature can't be attacked or blocked by darkness creatures.
+
+## Purple Piercer
+・This creature can't be attacked or blocked by light creatures.
+
+## Siri, Glory Elemental
+{K279}Double breaker
+・While you have no shields, this creature has "blocker".
+・At the end of each of your turns, if you have no shields, you may untap this creature.
+
+## Headlong Giant
+{K27A}Triple breaker
+・This creature can't be blocked by any creature that has power 4000 or less.
+・This creature can't attack unless you discard a card from your hand.
+
+## Überdragon Baham
+・Evolution: Put on one of your Armored Dragons.
+{K27B}Crew breaker: Dragonoid
+
+## Hakanage, Shadow of Transience
+・Even if this creature wins a battle, it may be destroyed at random after the battle.
+
+## Calamity Dragon
+ヽSpeed attacker
+・Power attacker +1000 to +10000 at random
+・At the end of your turn, this creature may return to your hand at random.
+・While this creature has power 6000 or more, it has "double breaker".
+・While this creature has power 12000 or more, it has "triple breaker".
+
+## Cocco Lupia
+・Your creatures that have Dragon in their race each cost 2 less to summon. They can't cost less than 1.

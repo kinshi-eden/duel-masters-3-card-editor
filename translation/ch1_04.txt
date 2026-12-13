@@ -1,0 +1,191 @@
+#### 1EFF7C:111
+<CMD 0F 03 00>Oh my, so you're the arena
+champion everyone's talking about.<wait>
+<CMD 0F 02 00>Hm?
+Who are you?<wait>
+<CMD 0F 03 00>Nice to meet you!
+I'm Nana. Pleased to meet you♡<wait>
+Say, Nana would love to see
+what the arena champ can do♡<wait>
+<CMD 0F 02 00>If it's a duel you want,
+I'll take you on anytime!<wait>
+<CMD 0F 03 00>At the Monthly Cup that's
+starting here at this shop,<wait>
+Nana wants to fight you♡
+I'll be waiting at the Monthly Cup!<wait>
+<CMD 0F 01 00><CMD 0E 30 00>
+#### 1EFF7C:113
+<CMD 0F 03 00>Hey, <CMD 0A>!
+Congrats on winning the arena!<wait>
+You only just started
+dueling the other day,<wait>
+and you've already won.
+You sure learn fast!<wait>
+I wish my Rekuta would
+follow your example.<wait>
+<CMD 0F 02 00>Mister, I hear you're holding
+a tournament here too?<wait>
+<CMD 0F 03 00>Oh, yes, yes! To celebrate the
+release of Fighting Spirit Set 2,<wait>
+my shop is holding a little
+elimination tournament too.<wait>
+It's single matches, and you
+have to win three in a row.<wait>
+Entry is free, and the
+champion gets a prize,<wait>
+so think of it as arena practice
+and come join in!<wait>
+The Monthly Cup is held once
+a month, in week 2.<wait>
+Power up your deck with the new
+Fighting Spirit Set 2 and try it!<wait>
+<CMD 0F 01 00><CMD 0D 20 00><CMD 0E 30 00>
+#### 1EFF7C:115
+<CMD 0F 02 00>Alright!
+I'm the champion!<wait>
+<CMD 0F 03 00><CMD 0A>,
+congratulations!<wait>
+As the champion's prize,
+I'll give you one card.<wait>
+Choose the pack and civilization
+of the card you want.
+#### 1EFF7C:116
+<CMD 0F 03 00>Keep it up and do your
+best at the Battle Arena too!<wait>
+<CMD 0F 01 00><CMD 0E 30 00>
+#### 1EFF7C:118
+<CMD 0F 03 00>Ngh!
+I almost had you...<wait>
+<CMD 0D 10 00>
+#### 1EFF7C:120
+<CMD 0F 02 00>Heh heh, sorry!<wait>
+Even if my opponent's a girl,
+I go all out!<wait>
+<CMD 0F 03 00>And here I was, putting on
+my best ladylike act...<wait>
+<CMD 0F 02 00>......Huh?<wait>
+<CMD 0F 03 00>I demand a rematch!
+I'll be waiting in the park!<wait>
+Prepare yourself and
+come to the park!<wait>
+<CMD 0F 01 00><CMD 0E 30 00>
+#### 1EFF7C:121
+<CMD 0F 02 00>Wh...
+What's HER problem!?<wait>
+<CMD 0F 01 00><CMD 0D 20 00>
+#### 1EFF7C:123
+<CMD 0F 03 00>So you didn't run away...
+I'll give you credit for guts.<wait>
+<CMD 0F 02 00>Hmph, sounds like losing
+really got to you!<wait>
+A rematch, huh...
+Fine! I'll take you on anytime!<wait>
+<CMD 0F 03 00>This time I'm serious.
+Let's duel!
+#### 1EFF7C:125
+<CMD 0F 02 00>Heh heh!
+I win!<wait>
+<CMD 0F 03 00>It hurts, but I lost fair and square.
+I thought if I beat the arena champ,<wait>
+my big sister would finally
+acknowledge me...<wait>
+<CMD 0F 02 00>Then let's get stronger together
+and show your sister!<wait>
+<CMD 0F 03 00>Together?<wait>
+<CMD 0F 02 00>Yeah! Dueling together with
+everyone is more fun,<wait>
+and we'll get stronger for sure!<wait>
+<CMD 0F 03 00>Really!?<wait>
+<CMD 0F 02 00>Of course! Once you've dueled,
+you're friends, right?<wait>
+<CMD 0F 03 00>Thank you!<wait>
+<CMD 0F 01 00><CMD 0D 20 00><CMD 0E 30 00>
+#### 1EFF7C:127
+<CMD 0F 03 00>Oh, please. Battle Arena
+champion or not,<wait>
+you're not that impressive.<wait>
+<CMD 0F 02 00>Ngh! That was a fluke!
+If I got serious...<wait>
+<CMD 0F 03 00>Oh my, getting worked up!
+Then come at me seriously next time.<wait>
+I'll take you on anytime!<wait>
+<CMD 0F 02 00>Dang it!
+Just you wait!<wait>
+<CMD 0F 01 00><CMD 0D 20 00><CMD 0E 30 00>
+#### 1EFF7C:129
+<CMD 0F 02 00>Alright, let's duel!
+I won't lose this time!<wait>
+<CMD 0F 03 00>You never learn, do you?
+Back for another beating!<wait>
+I'm going to crush you
+again this time!<wait>
+<CMD 0F 01 00><CMD 0D 20 00><CMD 0E 30 00>
+#### 1EFF7C:131
+<CMD 0F 02 00>Ah!<wait>
+<CMD 0F 01 00><CMD 0D 20 00>
+#### 1EFF7C:133
+<CMD 0F 02 00>Waaaaah!<wait>
+<CMD 0F 03 00>BZZT BZZT...<wait>
+DUELIST HUNTING
+IS SO MUCH FUN!<wait>
+<CMD 0F 02 00>Sh... Shobu...
+Why are you doing this...<wait>
+<CMD 0F 03 00>BZZZZZZZZT!
+WHERE ARE THE RARES?<wait>
+HERE?
+OR MAYBE HERE?<wait>
+<CMD 0F 02 00>Eeek!
+S-stop it!<wait>
+<CMD 0F 01 00><CMD 0D 20 00>
+#### 1EFF7C:135
+<CMD 0F 02 00>Stop it!<wait>
+<CMD 0F 01 00><CMD 0D 10 00>
+#### 1EFF7C:137
+<CMD 0F 02 00>Hold it, Kirifuda!
+What the hell are you do...<wait>
+...Hm? No, you're not him.
+Just what are you!?<wait>
+<CMD 0F 03 00>BZZT!
+DUELIST DETECTED!<wait>
+CHECKING DATA...
+KYOSHIRO KOKUJO!<wait>
+<CMD 0F 02 00>Fakes of him going around?
+He's gotten pretty famous.<wait>
+Hey, junk heap!
+The Grim Reaper will smash you!<wait>
+<CMD 0F 03 00>GISHAAAA!<wait>
+<CMD 0F 01 00><CMD 0D 20 00><CMD 0E 30 00>
+#### 1EFF7C:139
+<CMD 0F 03 00>BZZT...<wait>
+<CMD 0F 02 00>Heh! Weak!
+Guess you only copied his looks?<wait>
+Now to finish you off...
+Ah! Get back here!<wait>
+<CMD 0E 30 00>
+#### 1EFF7C:140
+Tch!
+It got away.<wait>
+<CMD 0E 61 09>
+#### 1EFF7C:141
+<CMD 0F 03 00>U-um...
+Thank you...<wait>
+<CMD 0F 02 00>Hmph. It's not like
+I did it to help you!<wait>
+More importantly...
+Hey, you! The shrimp watching!<wait>
+<CMD 0E 30 00>
+#### 1EFF7C:143
+<CMD 0F 03 00>Don't call me shrimp!<wait>
+<CMD 0F 02 00>You were about to go after
+that weird thing too.<wait>
+A duelist, huh.
+I'll give you credit for guts.<wait>
+Once you're a skilled duelist,
+the Grim Reaper will crush you.<wait>
+<CMD 0F 01 00><CMD 0D 20 00>
+#### 1EFF7C:145
+<CMD 0F 02 00>Ah, you're <CMD 0A>.
+You'd better be careful too.<wait>
+...But why would there be
+a fake Shobu...<wait>
+<CMD 0F 01 00><CMD 0D 20 00><CMD 0E 30 00>

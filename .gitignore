@@ -1,0 +1,31 @@
+# game data: never commit ROMs, saves or savestates
+*.gba
+*.sav
+*.ss[0-9]
+*.ss
+*.svs
+*.bps
+script_jp/
+
+# build output (only the banner cache is tracked)
+build/*
+!build/banner_masks.json
+
+# local tools and analysis output
+tools/armips/armips.exe
+tools/mgba/
+tools/mgba-dev/
+tools/psp/
+emu/
+__pycache__/
+*.pyc
+
+# your own card pictures and the editor's working files
+newcards/wiki_art/
+newcards/custom_art/
+newcards/work/
+newcards/save_pending.json
+newcards/*.tmp
+
+# working notes (kept locally)
+NOTES.md

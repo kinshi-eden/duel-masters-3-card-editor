@@ -1,0 +1,695 @@
+#### 1E8C90:000 @1E77A8 term=FC
+I'm going all out!
+#### 1E8C90:001 @1E77B3 term=FC
+<CMD 0A>,
+you're way too strong!
+#### 1E8C90:002 @1E77C0 term=FC
+Heh heh, how about that!
+Bet you're impressed now, huh?
+#### 1E8C90:003 @1E77DA term=FC
+Alright!
+Let's have a little match!
+#### 1E8C90:004 @1E77EC term=FC
+I-I couldn't win...
+You've gotten strong, <CMD 0A>.
+#### 1E8C90:005 @1E7804 term=FC
+Yes!
+That's my win!
+#### 1E8C90:006 @1E7814 term=FC
+I'm taking the win today.
+Now, let's begin!
+#### 1E8C90:007 @1E782E term=FC
+Hmm, you really are strong...
+But I won't lose next time!
+#### 1E8C90:008 @1E784D term=FC
+Phew, that was close!
+But the win is mine!
+#### 1E8C90:009 @1E7866 term=FC
+Shall we begin?
+I won't hold back!
+#### 1E8C90:010 @1E787D term=FC
+I never thought I'd lose...
+You've gotten strong!
+#### 1E8C90:011 @1E789A term=FC
+What's wrong? What's wrong?
+Is that all you've got?
+#### 1E8C90:012 @1E78B5 term=FC
+Today's the day I
+crush you flat!
+#### 1E8C90:013 @1E78CD term=FC
+Tch... couldn't win, huh...
+Remember this! Next time I win!
+#### 1E8C90:014 @1E78F2 term=FC
+Ha ha ha ha! How's that!
+This is my power!
+#### 1E8C90:015 @1E790D term=FC
+I'll show you hell!
+#### 1E8C90:016 @1E791C term=FC
+Damn! I got careless!
+Losing to a little chick like you!
+#### 1E8C90:017 @1E793E term=FC
+Heh! What a total
+pushover!
+#### 1E8C90:018 @1E7956 term=FC
+Let's get started!
+I'll show you my real power!
+#### 1E8C90:019 @1E7975 term=FC
+You really are strong.
+I'm so jealous!
+#### 1E8C90:020 @1E798A term=FC
+Hee hee!
+This time I win!
+#### 1E8C90:021 @1E799D term=FC
+Come on, bring it!
+Think you can beat me?
+#### 1E8C90:022 @1E79B6 term=FC
+Oh my, I lost!
+And I was sure I'd win!
+#### 1E8C90:023 @1E79D2 term=FC
+I win!
+You were pretty strong, too!
+#### 1E8C90:024 @1E79EC term=FC
+If the great Gyu gets serious,
+you're done in two seconds flat!
+#### 1E8C90:025 @1E7A0D term=FC
+Gr... grrrrgh...
+You'll pay for this!
+#### 1E8C90:026 @1E7A22 term=FC
+Ahyahyahya!
+C'mon, c'mon, say "I'm sorry"!
+#### 1E8C90:027 @1E7A3E term=FC
+What? You think you can beat
+the great Gyu?<wait>
+So naive!
+So naive it makes me sick!
+#### 1E8C90:028 @1E7A68 term=FC
+I-I-I won't f-forgive this!
+Next time I'll tear you apart!
+#### 1E8C90:029 @1E7A8C term=FC
+Nihihi! Well, that's that.
+Scram, little weakling!
+#### 1E8C90:030 @1E7AAE term=FC
+Alright! The great Jamira
+will give you a lesson! Hsss!
+#### 1E8C90:031 @1E7ACF term=FC
+Nyoro...
+Y-you've gotten strong...
+#### 1E8C90:032 @1E7AE3 term=FC
+I win!
+Yahoo! Nyororororo!
+#### 1E8C90:033 @1E7AFD term=FC
+Behold the power
+of the great me!
+#### 1E8C90:034 @1E7B14 term=FC
+Fgyah!
+N-not bad...
+#### 1E8C90:035 @1E7B27 term=FC
+See that?
+That's the power of the great me!
+#### 1E8C90:036 @1E7B3E term=FC
+I've lost to you too many times.
+Today the win is mine!
+#### 1E8C90:037 @1E7B63 term=FC
+Tch!
+Strong as ever...
+#### 1E8C90:038 @1E7B72 term=FC
+Phew, I managed it.
+A win by a hair, I'd say.
+#### 1E8C90:039 @1E7B88 term=FC
+Let me test out
+my new deck on you!
+#### 1E8C90:040 @1E7BA2 term=FC
+Boo hoo...
+This deck's no good...
+#### 1E8C90:041 @1E7BB7 term=FC
+Yes! It's got some punch!
+With this I can aim for the title.
+#### 1E8C90:042 @1E7BD9 term=FC
+I'm not very confident,
+but I'll try my best!
+#### 1E8C90:043 @1E7BF5 term=FC
+Waaah!
+I lost, just like I thought!
+#### 1E8C90:044 @1E7C07 term=FC
+I-I won!?
+Yaaay! I did it!
+#### 1E8C90:045 @1E7C24 term=FC
+I won't lose!
+#### 1E8C90:046 @1E7C2C term=FC
+Ahh...
+I lost...
+#### 1E8C90:047 @1E7C3D term=FC
+I-I-I win!
+#### 1E8C90:048 @1E7C50 term=FC
+Well, time for a real match.
+Let's get going!
+#### 1E8C90:049 @1E7C69 term=FC
+Impressive...
+I couldn't do a thing.
+#### 1E8C90:050 @1E7C7F term=FC
+What's up?
+Getting rusty, are we?
+#### 1E8C90:051 @1E7C96 term=FC
+Take me lightly and
+you're gonna get hurt!
+#### 1E8C90:052 @1E7CAF term=FC
+Tch! Not bad!
+#### 1E8C90:053 @1E7CBC term=FC
+If this were an OMT Deathmatch...
+you'd be in your undies by now!
+#### 1E8C90:054 @1E7CE5 term=FC
+You're not the only one
+who's gotten stronger.<wait>
+It won't go like last time!
+#### 1E8C90:055 @1E7D0B term=FC
+Impressive!
+#### 1E8C90:056 @1E7D12 term=FC
+Phew, I somehow won...
+But you're as strong as ever.
+#### 1E8C90:057 @1E7D32 term=FC
+Shall we begin?
+#### 1E8C90:058 @1E7D3D term=FC
+Whoops, I lost.
+Maybe I was too laid-back?
+#### 1E8C90:059 @1E7D5D term=FC
+Well, that's about it.
+#### 1E8C90:060 @1E7D67 term=FC
+Today Nana's gonna win!
+Get ready!
+#### 1E8C90:061 @1E7D82 term=FC
+Waah, I lost again...
+You're way too strong!
+#### 1E8C90:062 @1E7D9C term=FC
+I actually won!
+I'm so happyyyyyyy!
+#### 1E8C90:063 @1E7DB9 term=FC
+Don't go easy on me
+just 'cause I'm a girl!
+#### 1E8C90:064 @1E7DCF term=FC
+Ugh!
+Why can't I win!?
+#### 1E8C90:065 @1E7DE1 term=FC
+Hee hee, Nana wins♡
+Nana wins♡ Yay!
+#### 1E8C90:066 @1E7DFC term=FC
+Gaining confidence is fine,
+but beware of carelessness!
+#### 1E8C90:067 @1E7E1A term=FC
+Ngh!
+I am utterly defeated...
+#### 1E8C90:068 @1E7E27 term=FC
+Losing to the likes of me?
+You need more training!
+#### 1E8C90:069 @1E7E44 term=FC
+Behold the power I forged
+in harsh duel training!
+#### 1E8C90:070 @1E7E6A term=FC
+Ngh... It seems my training
+is still lacking...
+#### 1E8C90:071 @1E7E86 term=FC
+KAAAAAAAATSU!
+You need more training!
+#### 1E8C90:072 @1E7E9D term=FC
+Feels like I haven't won in
+forever, but I'll do my best!
+#### 1E8C90:073 @1E7EBB term=FC
+Bwaaaaaaah!
+I lost agaaaaaain!
+#### 1E8C90:074 @1E7ED3 term=FC
+Huh!? I won!?
+Really? Really? Hooray!
+#### 1E8C90:075 @1E7EF1 term=FC
+I've gotten a little
+stronger too! Let's duel!
+#### 1E8C90:076 @1E7F10 term=FC
+Bweeeeeh!
+Why can't I win!?
+#### 1E8C90:077 @1E7F26 term=FC
+Hooray!
+I finally won again!
+#### 1E8C90:078 @1E7F3A term=FC
+I won't lose today!
+#### 1E8C90:079 @1E7F49 term=FC
+Ngh!
+Strong, as expected!
+#### 1E8C90:080 @1E7F56 term=FC
+Making a mistake like that?
+That's not like you.
+#### 1E8C90:081 @1E7F70 term=FC
+Don't underestimate me
+just because I'm a baby.
+#### 1E8C90:082 @1E7F8E term=FC
+Ngh! Not bad...
+But next time won't go so well!
+#### 1E8C90:083 @1E7FAD term=FC
+Heh...
+You got careless.
+#### 1E8C90:084 @1E7FBB term=FC
+I shall be your opponent!
+#### 1E8C90:085 @1E7FC8 term=FC
+Before I knew it, you had
+grown far stronger than I...
+#### 1E8C90:086 @1E7FE8 term=FC
+What's wrong? Surely that's
+not all your power?
+#### 1E8C90:087 @1E8005 term=FC
+The White Knight, Mikuni the
+Swift, here I come!
+#### 1E8C90:088 @1E801C term=FC
+Ngh! So small, yet
+so very skilled!
+#### 1E8C90:089 @1E8031 term=FC
+I, Mikuni, cannot afford
+to lose so easily!
+#### 1E8C90:090 @1E804F term=FC
+Come, let me feel it!
+The strength of your love!
+#### 1E8C90:091 @1E8069 term=FC
+I've truly seen your
+love for dueling.
+#### 1E8C90:092 @1E8089 term=FC
+What's the matter?
+Is that all your love amounts to?
+#### 1E8C90:093 @1E80A4 term=FC
+Behold!
+My fiercely burning love!
+#### 1E8C90:094 @1E80BD term=FC
+Ngh!
+Not bad at all!
+#### 1E8C90:095 @1E80CA term=FC
+Hmph...
+So that's your limit.
+#### 1E8C90:096 @1E80DC term=FC
+Now then, show this old
+man how strong you've become.
+#### 1E8C90:097 @1E80F8 term=FC
+O-ohh!?
+I was... kinda serious there!
+#### 1E8C90:098 @1E8114 term=FC
+Hyohhohho!
+Well, you did quite well!
+#### 1E8C90:099 @1E812C term=FC
+Hyohhohhooo!
+Think you can beat me?
+#### 1E8C90:100 @1E8143 term=FC
+Hmm, not bad.
+I look forward to your future.
+#### 1E8C90:101 @1E815D term=FC
+Oh dear, still a long way to go...
+#### 1E8C90:102 @1E816D term=FC
+Dueling you always
+gets my heart racing!
+#### 1E8C90:103 @1E8187 term=FC
+Splendid!
+I'm utterly beaten.
+#### 1E8C90:104 @1E8194 term=FC
+I suppose that means I've
+gotten a little stronger?
+#### 1E8C90:105 @1E81AC term=FC
+I'll give it everything I've got!
+#### 1E8C90:106 @1E81BD term=FC
+Heh heh... I lost the duel, yet
+it was fun. What a strange feeling.
+#### 1E8C90:107 @1E81E3 term=FC
+Thank you. I gathered some
+quite good battle data.
+#### 1E8C90:108 @1E81FF term=FC
+Let's get started, ota!
+#### 1E8C90:109 @1E820A term=FC
+Y-you're strong, ota...
+#### 1E8C90:110 @1E8215 term=FC
+Somehow I won, ota!
+#### 1E8C90:111 @1E8222 term=FC
+Are you ready, ota?
+#### 1E8C90:112 @1E822C term=FC
+I couldn't win, ota...
+#### 1E8C90:113 @1E8238 term=FC
+That was easy, ota!
+#### 1E8C90:114 @1E8243 term=FC
+Now, let us begin.
+#### 1E8C90:115 @1E824E term=FC
+You're better than I thought...
+#### 1E8C90:116 @1E825D term=FC
+Well, that's about it.
+#### 1E8C90:117 @1E8268 term=FC
+Now, let us begin.
+#### 1E8C90:118 @1E8273 term=FC
+You're better than I thought...
+#### 1E8C90:119 @1E8282 term=FC
+Well, that's about it.
+#### 1E8C90:120 @1E828D term=F8
+Got <CMD 07> DP and
+<CMD 08> badges!
+#### 1E8C90:121 @1E82A5 term=FC
+Data saved.
+#### 1E8C90:122 @1E82B4 term=FC
+Sorry, but the great Jamira
+is taking the title! Hsss!
+#### 1E8C90:123 @1E82D5 term=FC
+Gyagyagyah!
+To think you'd beat me...
+#### 1E8C90:124 @1E82F0 term=FC
+Beat your master? You're
+a hundred years too early!
+#### 1E8C90:125 @1E830A term=FC
+It may be a small tournament,
+but I won't hold back!
+#### 1E8C90:126 @1E8327 term=FC
+Not bad!
+That was a good duel.
+#### 1E8C90:127 @1E8339 term=FC
+Heh...
+Well, that's about it.
+#### 1E8C90:128 @1E8348 term=FC
+Today I'm seriously
+going for the title!
+#### 1E8C90:129 @1E8362 term=FC
+Boo hoo hoo...
+No good after all...
+#### 1E8C90:130 @1E8375 term=FC
+Hooray!
+I might just win the whole thing!
+#### 1E8C90:131 @1E838D term=FC
+Reaching the final only to face
+me? Tough luck, kid.
+#### 1E8C90:132 @1E83AD term=FC
+N-not bad at all!
+#### 1E8C90:133 @1E83B9 term=FC
+You're still wet behind the ears.
+#### 1E8C90:134 @1E83C6 term=FC
+I won't let you take the title!
+#### 1E8C90:135 @1E83D5 term=FC
+And I was sure I'd wiiin!
+#### 1E8C90:136 @1E83E6 term=FC
+Hee hee hee!
+The title is mine!
+#### 1E8C90:137 @1E83F9 term=FC
+To warm up for the Arena,
+I'll take the title here first!
+#### 1E8C90:138 @1E841E term=FC
+Kuh!
+My training was lacking...
+#### 1E8C90:139 @1E8434 term=FC
+And now the title is mine!
+#### 1E8C90:140 @1E8447 term=FC
+I'm feeling confident today!
+I won't lose!
+#### 1E8C90:141 @1E8460 term=FC
+Huh...?
+But I was so confident...
+#### 1E8C90:142 @1E8477 term=FC
+N-n-no way!
+I actually won!
+#### 1E8C90:143 @1E848A term=FC
+I'll win here... and surpass
+my big bro George!
+#### 1E8C90:144 @1E84AD term=FC
+Ngh!
+I hate it, but I've lost...
+#### 1E8C90:145 @1E84C3 term=FC
+This time, I win.
+And the title will be mine, too.
+#### 1E8C90:146 @1E84E6 term=FC
+You, in the very first round...?
+This is gonna be rough.
+#### 1E8C90:147 @1E8502 term=FC
+I lose...
+Limited sure is tough.
+#### 1E8C90:148 @1E851F term=FC
+Phew, that was close, close.
+An unfamiliar deck is hard work.
+#### 1E8C90:149 @1E853E term=FC
+I'm your next opponent!
+And I won't lose!
+#### 1E8C90:150 @1E8557 term=FC
+Shoot! I thought I could
+push through and win...
+#### 1E8C90:151 @1E8576 term=FC
+Yay! At this rate,
+the title is all mine!
+#### 1E8C90:152 @1E8590 term=FC
+Heh heh heh... Having trouble
+with an unfamiliar deck?
+#### 1E8C90:153 @1E85AC term=FC
+Hmm! You're quite good!
+#### 1E8C90:154 @1E85B9 term=FC
+Handling any deck at all...
+that is true strength!
+#### 1E8C90:155 @1E85DD term=FC
+Now let us begin!
+A Limited Battle of love!
+#### 1E8C90:156 @1E85F8 term=FC
+I've truly received
+your love for your deck.
+#### 1E8C90:157 @1E8611 term=FC
+It seems you still lack
+love for dueling.
+#### 1E8C90:158 @1E8631 term=FC
+About Attack Trigger
+abilities.
+#### 1E8C90:159 @1E864A term=FC
+About Crew Breaker
+abilities.
+#### 1E8C90:160 @1E8664 term=FC
+About combos.
+#### 1E8C90:161 @1E8675 term=FC
+About Survivors.
+#### 1E8C90:162 @1E8689 term=FC
+About shield breaks.
+#### 1E8C90:163 @1E86A0 term=FC
+About summoning sickness.
+#### 1E8C90:164 @1E86B4 term=FC
+About evolution creatures.
+#### 1E8C90:165 @1E86CD term=FC
+About Stealth abilities.
+#### 1E8C90:166 @1E86E2 term=FC
+About Speed Attacker
+abilities.
+#### 1E8C90:167 @1E86FE term=FC
+About Slayer abilities.
+#### 1E8C90:168 @1E8714 term=FC
+About Turbo Rush
+abilities.
+#### 1E8C90:169 @1E872D term=FC
+About ↺abilities.
+#### 1E8C90:170 @1E8740 term=FC
+About Chargers.
+#### 1E8C90:171 @1E8754 term=FC
+About deck balance.
+#### 1E8C90:172 @1E876B term=FC
+About Power Attacker
+abilities.
+#### 1E8C90:173 @1E8785 term=FC
+About Hunter abilities.
+#### 1E8C90:174 @1E879A term=FC
+About Blocker abilities.
+#### 1E8C90:175 @1E87B1 term=FC
+About Shield Triggers.
+#### 1E8C90:176 @1E87C4 term=FC
+About Triple Breaker
+abilities.
+#### 1E8C90:177 @1E87DC term=FC
+About Double Breaker
+abilities.
+#### 1E8C90:178 @1E87F4 term=FC
+Shobu
+#### 1E8C90:179 @1E87F9 term=FC
+Hakuoh
+#### 1E8C90:180 @1E87FE term=FC
+Kokujo
+#### 1E8C90:181 @1E8804 term=FC
+Mimi
+#### 1E8C90:182 @1E8807 term=FC
+Gyujiro
+#### 1E8C90:183 @1E880E term=FC
+Jamira
+#### 1E8C90:184 @1E8813 term=FC
+Toru
+#### 1E8C90:185 @1E8817 term=FC
+Rekuta
+#### 1E8C90:186 @1E881B term=FC
+George
+#### 1E8C90:187 @1E8822 term=FC
+Bucketman
+#### 1E8C90:188 @1E8829 term=FC
+Nana
+#### 1E8C90:189 @1E882C term=FC
+Pokunen
+#### 1E8C90:190 @1E8831 term=FC
+Megakichi
+#### 1E8C90:191 @1E8836 term=FC
+Yuki
+#### 1E8C90:192 @1E883A term=FC
+Mikuni
+#### 1E8C90:193 @1E883E term=FC
+Aizen
+#### 1E8C90:194 @1E8843 term=FC
+Root
+#### 1E8C90:195 @1E8847 term=FC
+Sign
+#### 1E8C90:196 @1E884B term=FC
+Ota Q
+#### 1E8C90:197 @1E8850 term=FC
+P-chan
+#### 1E8C90:198 @1E8855 term=FC
+Mecha Shobu
+#### 1E8C90:199 @1E885C term=FC
+Mecha Hakuoh
+#### 1E8C90:200 @1E8863 term=FC
+Mecha Mimi
+#### 1E8C90:201 @1E8868 term=FC
+Mecha George
+#### 1E8C90:202 @1E8871 term=F8
+The Battle Arena begins!
+#### 1E8C90:203 @1E8880 term=F8
+Round 1
+VS <CMD 0A> - Start!
+#### 1E8C90:204 @1E8894 term=F8
+Round 1
+Beat <CMD 0A>!
+#### 1E8C90:205 @1E88A6 term=F8
+Round 2
+VS <CMD 0A> - Start!
+#### 1E8C90:206 @1E88BA term=F8
+Round 1
+Lost to <CMD 0A>!<wait>
+<CMD 0B>
+got <CMD 07> DP!
+#### 1E8C90:207 @1E88DD term=F8
+Round 2
+Beat <CMD 0A>!
+#### 1E8C90:208 @1E88EF term=F8
+Round 3
+VS <CMD 0A> - Start!
+#### 1E8C90:209 @1E8903 term=F8
+Round 2
+Lost to <CMD 0A>!<wait>
+<CMD 0B>
+got <CMD 07> DP!
+#### 1E8C90:210 @1E8926 term=F8
+Round 3
+Beat <CMD 0A>!
+#### 1E8C90:211 @1E8938 term=F8
+Round 4
+VS <CMD 0A> - Start!
+#### 1E8C90:212 @1E894C term=F8
+Round 3
+Lost to <CMD 0A>!<wait>
+<CMD 0B>
+got <CMD 07> DP!
+#### 1E8C90:213 @1E896F term=F8
+Round 4
+Beat <CMD 0A>!
+#### 1E8C90:214 @1E8981 term=F8
+Semifinal
+VS <CMD 0A> - Start!
+#### 1E8C90:215 @1E8994 term=F8
+Round 4
+Lost to <CMD 0A>!<wait>
+<CMD 0B>
+got <CMD 07> DP!
+#### 1E8C90:216 @1E89B7 term=F8
+Semifinal
+Beat <CMD 0A>!
+#### 1E8C90:217 @1E89C8 term=F8
+Final
+VS <CMD 0A> - Start!
+#### 1E8C90:218 @1E89DB term=F8
+Semifinal
+Lost to <CMD 0A>!<wait>
+<CMD 0B>
+got <CMD 07> DP!
+#### 1E8C90:219 @1E89FD term=F8
+Final
+Beat <CMD 0A>!
+#### 1E8C90:220 @1E8A0E term=F8
+The Monthly Cup begins!
+#### 1E8C90:221 @1E8A1F term=F8
+The Spring Challenge begins!
+#### 1E8C90:222 @1E8A34 term=F8
+The Summer Challenge begins!
+#### 1E8C90:223 @1E8A45 term=F8
+The Autumn Challenge begins!
+#### 1E8C90:224 @1E8A57 term=F8
+The Winter Challenge begins!
+#### 1E8C90:225 @1E8A6A term=F8
+The Limited Battle begins!
+#### 1E8C90:226 @1E8A7C term=F8
+Too bad! Lost to <CMD 0A>
+in round 1!
+#### 1E8C90:227 @1E8A95 term=F8
+Too bad! Lost to <CMD 0A>
+in round 2!
+#### 1E8C90:228 @1E8AAE term=F8
+Too bad! Lost to <CMD 0A>
+in round 3!
+#### 1E8C90:229 @1E8AC7 term=F8
+Too bad! Lost to <CMD 0A>
+in the final!
+#### 1E8C90:230 @1E8ADF term=FC
+Set 6 cards
+#### 1E8C90:231 @1E8AEA term=FC
+Set 7 cards
+#### 1E8C90:232 @1E8AF5 term=FC
+Set 8 cards
+#### 1E8C90:233 @1E8B00 term=FC
+Set 9 cards
+#### 1E8C90:234 @1E8B0B term=FC
+Extra pack cards
+#### 1E8C90:235 @1E8B1A term=FC
+A record of the friends you've
+fought by link cable!
+#### 1E8C90:236 @1E8B35 term=F8
+Final
+Lost to <CMD 0A>!<wait>
+<CMD 0B>
+got <CMD 07> DP!
+#### 1E8C90:237 @1E8B57 term=FC
+Back to the entrance!
+#### 1E8C90:238 @1E8B64 term=FC
+Want to hear about
+the keywords?
+#### 1E8C90:239 @1E8B79 term=F8
+<CMD 0A> got
+Fighting Spirit Set 1 cards!
+#### 1E8C90:240 @1E8B97 term=F8
+<CMD 0A> got Fighting Spirit
+Set 1 cards and a secret card!
+#### 1E8C90:241 @1E8BBC term=F8
+<CMD 0A>
+got a secret card!
+#### 1E8C90:242 @1E8BD4 term=F8
+<CMD 0A> got
+Fighting Spirit Set 1 cards!
+#### 1E8C90:243 @1E8BF2 term=F8
+<CMD 0A> got
+Fighting Spirit Set 2 cards!
+#### 1E8C90:244 @1E8C10 term=F8
+<CMD 0A> got
+Fighting Spirit Set 3 cards!
+#### 1E8C90:245 @1E8C2E term=F8
+<CMD 0A> got
+Fighting Spirit Set 4 cards!
+#### 1E8C90:246 @1E8C4C term=F8
+<CMD 0A>
+got 5000 DP!
+#### 1E8C90:247 @1E8C5F term=F8
+<CMD 0A>
+got 100 badges!
+#### 1E8C90:248 @1E8C76 term=F8
+Too bad! Lost to <CMD 0A>
+in the semifinal!
+#### 1E8C90:249 @1E8C8E term=FD
+　　ィぬ[1E]ずウぬ[1E]ずタぬ[1E]ずレぬ[1E]ず[EC]ぬ[1E]ずげね[1E]ずぼね[1E]ず.ね[1E]ずMね[1E]ずかね[1E]ずへね[1E]ずぇね[1E]ずオね[1E]ずヘね[1E]ず{K278}[1E]ずづの[1E]ず_の[1E]ず~の[1E]ずVの[1E]ずなの[1E]ずれの[1E]ずゅの[1E]ずカの[1E]ずメの[1E]ず[EC]の[1E]ずづは[1E]ず"は[1E]ず~は[1E]ずくは[1E]ずわは[1E]ずョは[1E]ずマは[1E]ず[E3]は[1E]ず
+#### 1E8C90:250 @1E8C8E term=FD
+　　ィぬ[1E]ずウぬ[1E]ずタぬ[1E]ずレぬ[1E]ず[EC]ぬ[1E]ずげね[1E]ずぼね[1E]ず.ね[1E]ずMね[1E]ずかね[1E]ずへね[1E]ずぇね[1E]ずオね[1E]ずヘね[1E]ず{K278}[1E]ずづの[1E]ず_の[1E]ず~の[1E]ずVの[1E]ずなの[1E]ずれの[1E]ずゅの[1E]ずカの[1E]ずメの[1E]ず[EC]の[1E]ずづは[1E]ず"は[1E]ず~は[1E]ずくは[1E]ずわは[1E]ずョは[1E]ずマは[1E]ず[E3]は[1E]ず
+#### 1E8C90:251 @1E8C8E term=FD
+　　ィぬ[1E]ずウぬ[1E]ずタぬ[1E]ずレぬ[1E]ず[EC]ぬ[1E]ずげね[1E]ずぼね[1E]ず.ね[1E]ずMね[1E]ずかね[1E]ずへね[1E]ずぇね[1E]ずオね[1E]ずヘね[1E]ず{K278}[1E]ずづの[1E]ず_の[1E]ず~の[1E]ずVの[1E]ずなの[1E]ずれの[1E]ずゅの[1E]ずカの[1E]ずメの[1E]ず[EC]の[1E]ずづは[1E]ず"は[1E]ず~は[1E]ずくは[1E]ずわは[1E]ずョは[1E]ずマは[1E]ず[E3]は[1E]ず
+#### 1E8C90:252 @1E8C8E term=FD
+　　ィぬ[1E]ずウぬ[1E]ずタぬ[1E]ずレぬ[1E]ず[EC]ぬ[1E]ずげね[1E]ずぼね[1E]ず.ね[1E]ずMね[1E]ずかね[1E]ずへね[1E]ずぇね[1E]ずオね[1E]ずヘね[1E]ず{K278}[1E]ずづの[1E]ず_の[1E]ず~の[1E]ずVの[1E]ずなの[1E]ずれの[1E]ずゅの[1E]ずカの[1E]ずメの[1E]ず[EC]の[1E]ずづは[1E]ず"は[1E]ず~は[1E]ずくは[1E]ずわは[1E]ずョは[1E]ずマは[1E]ず[E3]は[1E]ず
+#### 1E8C90:253 @1E8C8E term=FD
+　　ィぬ[1E]ずウぬ[1E]ずタぬ[1E]ずレぬ[1E]ず[EC]ぬ[1E]ずげね[1E]ずぼね[1E]ず.ね[1E]ずMね[1E]ずかね[1E]ずへね[1E]ずぇね[1E]ずオね[1E]ずヘね[1E]ず{K278}[1E]ずづの[1E]ず_の[1E]ず~の[1E]ずVの[1E]ずなの[1E]ずれの[1E]ずゅの[1E]ずカの[1E]ずメの[1E]ず[EC]の[1E]ずづは[1E]ず"は[1E]ず~は[1E]ずくは[1E]ずわは[1E]ずョは[1E]ずマは[1E]ず[E3]は[1E]ず
+#### 1E8C90:254 @1E8C8E term=FD
+　　ィぬ[1E]ずウぬ[1E]ずタぬ[1E]ずレぬ[1E]ず[EC]ぬ[1E]ずげね[1E]ずぼね[1E]ず.ね[1E]ずMね[1E]ずかね[1E]ずへね[1E]ずぇね[1E]ずオね[1E]ずヘね[1E]ず{K278}[1E]ずづの[1E]ず_の[1E]ず~の[1E]ずVの[1E]ずなの[1E]ずれの[1E]ずゅの[1E]ずカの[1E]ずメの[1E]ず[EC]の[1E]ずづは[1E]ず"は[1E]ず~は[1E]ずくは[1E]ずわは[1E]ずョは[1E]ずマは[1E]ず[E3]は[1E]ず
+#### 1E8C90:255 @1E8C8E term=FD
+　　ィぬ[1E]ずウぬ[1E]ずタぬ[1E]ずレぬ[1E]ず[EC]ぬ[1E]ずげね[1E]ずぼね[1E]ず.ね[1E]ずMね[1E]ずかね[1E]ずへね[1E]ずぇね[1E]ずオね[1E]ずヘね[1E]ず{K278}[1E]ずづの[1E]ず_の[1E]ず~の[1E]ずVの[1E]ずなの[1E]ずれの[1E]ずゅの[1E]ずカの[1E]ずメの[1E]ず[EC]の[1E]ずづは[1E]ず"は[1E]ず~は[1E]ずくは[1E]ずわは[1E]ずョは[1E]ずマは[1E]ず[E3]は[1E]ず

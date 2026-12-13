@@ -1,0 +1,868 @@
+#### 1EB6D4:000 @1E9090 term=FC
+Angel Command
+#### 1EB6D4:001 @1E909D term=FC
+Starlight Tree
+#### 1EB6D4:002 @1E90A8 term=FC
+Initiate
+#### 1EB6D4:003 @1E90AF term=FC
+Berserker
+#### 1EB6D4:004 @1E90B7 term=FC
+Guardian
+#### 1EB6D4:005 @1E90BF term=FC
+Light Bringer
+#### 1EB6D4:006 @1E90C9 term=FC
+Mecha Thunder
+#### 1EB6D4:007 @1E90D1 term=FC
+Leviathan
+#### 1EB6D4:008 @1E90DA term=FC
+Cyber Virus
+#### 1EB6D4:009 @1E90E5 term=FC
+Liquid People
+#### 1EB6D4:010 @1E90F2 term=FC
+Gel Fish
+#### 1EB6D4:011 @1E90FC term=FC
+Fish
+#### 1EB6D4:012 @1E9102 term=FC
+Cyber Lord
+#### 1EB6D4:013 @1E910C term=FC
+Cyber Cluster
+#### 1EB6D4:014 @1E9118 term=FC
+Demon Command
+#### 1EB6D4:015 @1E9124 term=FC
+Living Dead
+#### 1EB6D4:016 @1E9131 term=FC
+Ghost
+#### 1EB6D4:017 @1E9137 term=FC
+Parasite Worm
+#### 1EB6D4:018 @1E9141 term=FC
+Dark Lord
+#### 1EB6D4:019 @1E914A term=FC
+Chimera
+#### 1EB6D4:020 @1E914F term=FC
+Brain Jacker
+#### 1EB6D4:021 @1E915B term=FC
+Hedrian
+#### 1EB6D4:022 @1E9162 term=FC
+Armored Dragon
+#### 1EB6D4:023 @1E916B term=FC
+Armored Wyvern
+#### 1EB6D4:024 @1E9174 term=FC
+Dragonoid
+#### 1EB6D4:025 @1E917E term=FC
+Human
+#### 1EB6D4:026 @1E9187 term=FC
+Armorloid
+#### 1EB6D4:027 @1E918F term=FC
+Rock Beast
+#### 1EB6D4:028 @1E9199 term=FC
+Machine Eater
+#### 1EB6D4:029 @1E91A2 term=FC
+Fire Bird
+#### 1EB6D4:030 @1E91AE term=FC
+Horned Beast
+#### 1EB6D4:031 @1E91B8 term=FC
+Giant Insect
+#### 1EB6D4:032 @1E91C0 term=FC
+Beast Folk
+#### 1EB6D4:033 @1E91CA term=FC
+Colony Beetle
+#### 1EB6D4:034 @1E91D5 term=FC
+Balloon Mushroom
+#### 1EB6D4:035 @1E91DF term=FC
+Tree Folk
+#### 1EB6D4:036 @1E91E7 term=FC
+Giant
+#### 1EB6D4:037 @1E91EF term=FC
+Rainbow Phantom
+#### 1EB6D4:038 @1E91F7 term=FC
+Gladiator
+#### 1EB6D4:039 @1E9202 term=FC
+Sea Hacker
+#### 1EB6D4:040 @1E920A term=FC
+Earth Eater
+#### 1EB6D4:041 @1E9212 term=FC
+Devil Mask
+#### 1EB6D4:042 @1E921B term=FC
+Death Puppet
+#### 1EB6D4:043 @1E9225 term=FC
+Dune Gecko
+#### 1EB6D4:044 @1E9230 term=FC
+Xenoparts
+#### 1EB6D4:045 @1E9238 term=FC
+Mystery Totem
+#### 1EB6D4:046 @1E9243 term=FC
+Snow Faerie
+#### 1EB6D4:047 @1E924C term=FC
+Survivor
+#### 1EB6D4:048 @1E9254 term=FC
+Mecha Del Sol
+#### 1EB6D4:049 @1E925E term=FC
+Zombie Dragon
+#### 1EB6D4:050 @1E926B term=FC
+Volcano Dragon
+#### 1EB6D4:051 @1E9279 term=FC
+Earth Dragon
+#### 1EB6D4:052 @1E9284 term=FC
+Savage Beat
+#### 1EB6D4:053 @1E9290 term=FC
+Terminate
+#### 1EB6D4:054 @1E9297 term=FC
+Dominator
+#### 1EB6D4:055 @1E929F term=FC
+Halo
+#### 1EB6D4:056 @1E92A4 term=FC
+Sunglasses
+#### 1EB6D4:057 @1E92AB term=FC
+Let's Go BSD
+#### 1EB6D4:058 @1E92B5 term=FC
+Kick & Dragon
+#### 1EB6D4:059 @1E92C0 term=FC
+Raging Red
+#### 1EB6D4:060 @1E92CC term=FC
+Dragon Fire
+#### 1EB6D4:061 @1E92D7 term=FC
+The Aegis
+#### 1EB6D4:062 @1E92E0 term=FC
+Snow Siri
+#### 1EB6D4:063 @1E92E9 term=FC
+Turbo Siri
+#### 1EB6D4:064 @1E92F3 term=FC
+Angel Road
+#### 1EB6D4:065 @1E92FE term=FC
+Ghost House
+#### 1EB6D4:066 @1E9308 term=FC
+Dark Knight
+#### 1EB6D4:067 @1E9311 term=FC
+Black Dragon
+#### 1EB6D4:068 @1E931D term=FC
+Abyss Knight
+#### 1EB6D4:069 @1E9326 term=FC
+Aqua Survivor
+#### 1EB6D4:070 @1E9331 term=FC
+Aqua Fairy
+#### 1EB6D4:071 @1E933A term=FC
+Fairyland
+#### 1EB6D4:072 @1E9344 term=FC
+Fairy Tale
+#### 1EB6D4:073 @1E934D term=FC
+Kauadeis
+#### 1EB6D4:074 @1E9355 term=FC
+Skull King
+#### 1EB6D4:075 @1E935D term=FC
+Rascal
+#### 1EB6D4:076 @1E9362 term=FC
+Trickster
+#### 1EB6D4:077 @1E936A term=FC
+Tiger Snake
+#### 1EB6D4:078 @1E9373 term=FC
+Hararax
+#### 1EB6D4:079 @1E9379 term=FC
+Gaboon Viper
+#### 1EB6D4:080 @1E9385 term=FC
+Hundred Pacer
+#### 1EB6D4:081 @1E938D term=FC
+Soul Slash
+#### 1EB6D4:082 @1E9396 term=FC
+Double Slash
+#### 1EB6D4:083 @1E93A1 term=FC
+Nariel Lock
+#### 1EB6D4:084 @1E93AA term=FC
+Lost Slash
+#### 1EB6D4:085 @1E93B3 term=FC
+Rekuta Gear
+#### 1EB6D4:086 @1E93BA term=FC
+Hyper Rekuta
+#### 1EB6D4:087 @1E93C4 term=FC
+Rekuta Tune
+#### 1EB6D4:088 @1E93CD term=FC
+Rekuta Special
+#### 1EB6D4:089 @1E93D7 term=FC
+Aqua Baby
+#### 1EB6D4:090 @1E93E2 term=FC
+Aqua Kids
+#### 1EB6D4:091 @1E93EB term=FC
+Aqua Boy
+#### 1EB6D4:092 @1E93F4 term=FC
+Aqua Cub
+#### 1EB6D4:093 @1E93FC term=FC
+Agni
+#### 1EB6D4:094 @1E9401 term=FC
+Ushas
+#### 1EB6D4:095 @1E9406 term=FC
+Sarasvati
+#### 1EB6D4:096 @1E940F term=FC
+Apsaras
+#### 1EB6D4:097 @1E9416 term=FC
+Death Angel
+#### 1EB6D4:098 @1E941E term=FC
+Death Cap
+#### 1EB6D4:099 @1E9427 term=FC
+Liberty Cap
+#### 1EB6D4:100 @1E9432 term=FC
+Funeral Bell
+#### 1EB6D4:101 @1E943C term=FC
+Lumbini
+#### 1EB6D4:102 @1E9442 term=FC
+Bodh Gaya
+#### 1EB6D4:103 @1E944A term=FC
+Sarnath
+#### 1EB6D4:104 @1E9451 term=FC
+Kushinagar
+#### 1EB6D4:105 @1E9457 term=FC
+Longinus
+#### 1EB6D4:106 @1E945D term=FC
+Florian
+#### 1EB6D4:107 @1E9464 term=FC
+Georgius
+#### 1EB6D4:108 @1E946C term=FC
+Christianus
+#### 1EB6D4:109 @1E9475 term=FC
+Yakovlev
+#### 1EB6D4:110 @1E947C term=FC
+Spitfire
+#### 1EB6D4:111 @1E9486 term=FC
+Focke-Wulf
+#### 1EB6D4:112 @1E948E term=FC
+Mustang
+#### 1EB6D4:113 @1E9495 term=FC
+Killer Machine
+#### 1EB6D4:114 @1E949C term=FC
+Stealth Red
+#### 1EB6D4:115 @1E94A6 term=FC
+Drago Rush
+#### 1EB6D4:116 @1E94B1 term=FC
+Innocent Red
+#### 1EB6D4:117 @1E94BB term=FC
+Heat Wave
+#### 1EB6D4:118 @1E94C5 term=FC
+Initiator
+#### 1EB6D4:119 @1E94CD term=FC
+Judgment
+#### 1EB6D4:120 @1E94D7 term=FC
+Justice
+#### 1EB6D4:121 @1E94DF term=FC
+Heraclitus
+#### 1EB6D4:122 @1E94E7 term=FC
+Parmenides
+#### 1EB6D4:123 @1E94F0 term=FC
+Democritus
+#### 1EB6D4:124 @1E94F8 term=FC
+Augustine
+#### 1EB6D4:125 @1E9502 term=FC
+Euler
+#### 1EB6D4:126 @1E9507 term=FC
+Diophantus
+#### 1EB6D4:127 @1E9510 term=FC
+Euclid
+#### 1EB6D4:128 @1E9518 term=FC
+Laplace
+#### 1EB6D4:129 @1E951E term=FC
+:ー)
+#### 1EB6D4:130 @1E9522 term=FC
+Bー(
+#### 1EB6D4:131 @1E9526 term=FC
+:ーP
+#### 1EB6D4:132 @1E952A term=FC
+(ー♪ー)
+#### 1EB6D4:133 @1E9530 term=FC
+Tart
+#### 1EB6D4:134 @1E9534 term=FC
+Flan
+#### 1EB6D4:135 @1E9538 term=FC
+Pound Cake
+#### 1EB6D4:136 @1E953F term=FC
+Mille-Feuille
+#### 1EB6D4:137 @1E9546 term=FC
+Advantage
+#### 1EB6D4:138 @1E9551 term=FC
+Tropical Land
+#### 1EB6D4:139 @1E955C term=FC
+Wildfire
+#### 1EB6D4:140 @1E9566 term=FC
+Blessed Light
+#### 1EB6D4:141 @1E9570 term=FC
+George HL
+#### 1EB6D4:142 @1E957A term=FC
+Mimi HL
+#### 1EB6D4:143 @1E9580 term=FC
+Mikuni HL
+#### 1EB6D4:144 @1E9587 term=FC
+Aizen HL
+#### 1EB6D4:145 @1E958F term=FC
+Sequins
+#### 1EB6D4:146 @1E9597 term=FC
+Hell Forge
+#### 1EB6D4:147 @1E95A0 term=FC
+Sly Red
+#### 1EB6D4:148 @1E95A9 term=FC
+Sun Boon
+#### 1EB6D4:149 @1E95B1 term=FC
+Erosion
+#### 1EB6D4:150 @1E95B9 term=FC
+Smash Dance
+#### 1EB6D4:151 @1E95C3 term=FC
+Savage Bite
+#### 1EB6D4:152 @1E95CF term=FC
+Heatstroke
+#### 1EB6D4:153 @1E95D8 term=FC
+Day of Dragon
+#### 1EB6D4:154 @1E95E5 term=FC
+Death Road
+#### 1EB6D4:155 @1E95ED term=FC
+EVO
+#### 1EB6D4:156 @1E95F1 term=FC
+Dream
+#### 1EB6D4:157 @1E95F7 term=FC
+Dragon
+#### 1EB6D4:158 @1E95FE term=FC
+Early on, defend with blockers
+and Trench Scarab while you
+charge mana with nature's boosts
+and water's draw. Finish with
+Bolmeteus Steel Dragon so your
+foe's hand won't grow!
+#### 1EB6D4:159 @1E9669 term=FC
+Early on, take out your foe's
+creatures with spells and
+Cutthroat Skyterror!
+Finish with Bolmeteus Steel
+Dragon, which sends shields to the
+graveyard, or Naglu, which enemy
+creatures can't attack!
+#### 1EB6D4:160 @1E96E8 term=FC
+Destroy your foe's blockers with
+Comet Missile and Rikabu's
+Screwdriver, then set off Ultimo's
+and Galback's Turbo Rush!
+#### 1EB6D4:161 @1E973D term=FC
+Destroy enemy creatures with
+Blizzard of Spears, Terror Pit,
+Storm Javelin Wyvern and more!
+Once the table is clear, just
+let your dragons run wild!
+#### 1EB6D4:162 @1E97A8 term=FC
+Boost mana with Faerie Life and
+Mystic Treasure Chest, then
+summon Laveil fast!
+#### 1EB6D4:163 @1E97DC term=FC
+Siri powers up when
+you're in a pinch!
+Chargers and Popple
+speed it up even more!
+#### 1EB6D4:164 @1E9823 term=FC
+More Charger spells for
+even more speed!
+Grow mana with Chargers and
+power up Sol Galla!
+#### 1EB6D4:165 @1E986C term=FC
+Build mana fast and summon
+evolution creatures!
+Get back used-up spells
+with Phal Eega's ability!
+#### 1EB6D4:166 @1E98B1 term=FC
+Summon Frost Specter, and
+your Ghosts get Slayer!
+Get creatures back from the
+graveyard with Grim Soul's
+↺ability and reuse them!
+#### 1EB6D4:167 @1E9919 term=FC
+Boost mana steadily early on.
+Then chain big creatures and
+creature-destroying spells
+to win in one go!
+#### 1EB6D4:168 @1E996D term=FC
+A darkness/nature dragon deck!
+Build mana and fire off dragons!
+Once creatures pile up in your
+graveyard, summon Abzo Dolba!
+#### 1EB6D4:169 @1E99C1 term=FC
+Squeeze your foe's hand with
+Horrid Worm and Skeleton Vice,
+boost mana, and summon Ballom!
+#### 1EB6D4:170 @1E9A00 term=FC
+Hold off attacks with blockers
+while you summon Survivors!
+Pull the creatures you need
+with Charmilia.
+Finish with Q-tronic Hypermind!
+#### 1EB6D4:171 @1E9A57 term=FC
+Boost mana and quickly summon
+Mystery Totems!
+If you need cards you put into
+mana early on, get them back
+into your hand with
+Thrash Crawler's ability.
+#### 1EB6D4:172 @1E9AB3 term=FC
+Charger spells add
+even more speed!
+At the end, chip away
+with Aqua Ranger.
+#### 1EB6D4:173 @1E9AEC term=FC
+Defend with blockers, boost
+mana, and summon evolution
+creatures fast!
+#### 1EB6D4:174 @1E9B1E term=FC
+Early on, defend with blockers
+and Trench Scarab while you
+charge mana with nature's boosts
+and water's draw. Then finish
+with Ultra Mantis or
+Cantankerous Giant!
+#### 1EB6D4:175 @1E9B87 term=FC
+A water/darkness speed deck!
+Grow your hand with water's draw
+and summon creatures like crazy!
+#### 1EB6D4:176 @1E9BC9 term=FC
+Move pesky blockers out of
+the way with Spiral Gate and
+Wave Lance, then set off
+Gachack's and Vikorakys's
+Turbo Rush!
+#### 1EB6D4:177 @1E9C14 term=FC
+Just keep bouncing your foe's
+creatures back to their hand!
+If it clicks, you can win without
+letting your foe do a thing!
+#### 1EB6D4:178 @1E9C5A term=FC
+A super-nasty darkness/fire deck!
+It wrecks enemy creatures!
+With few fire creatures in it,
+Gestuchar has a good chance
+to power up!
+#### 1EB6D4:179 @1E9CBF term=FC
+Just destroy enemy creatures!
+Don't attack your foe's shields
+until all their creatures are gone!
+And when it comes to it, you
+can win by decking your foe too!
+#### 1EB6D4:180 @1E9D24 term=FC
+Destroy both your foe's
+creatures and hand!
+Once your Turbo Rush creatures
+get going, victory is near!
+#### 1EB6D4:181 @1E9D6E term=FC
+With Terror Pit added, it has
+no blind spots at all!
+Use creature-destroying spells
+to set off your Turbo Rush
+abilities!
+#### 1EB6D4:182 @1E9DBD term=FC
+Keep stopping your foe's attacks
+with blockers.
+At 8 mana, use Hell Slash to
+pull dangerous cards out of
+your foe's deck!
+#### 1EB6D4:183 @1E9E0D term=FC
+Hold off attacks with blockers
+and creature-destroying spells!
+When your shields are gone,
+it's Siri's turn!
+#### 1EB6D4:184 @1E9E57 term=FC
+On top of creature-destroying
+spells and blockers, Nariel's
+ability shuts out your foe's
+attacks!
+If Nariel goes down, get her
+back with Corpse Charger.
+#### 1EB6D4:185 @1E9EB6 term=FC
+As before, hold out with
+blockers and aim to run
+your foe's deck out.
+If your foe starts hoarding cards,
+let them have a Lost Soul!
+#### 1EB6D4:186 @1E9F0B term=FC
+Stop attacks with blockers while
+Dimension Gate pulls creatures
+from your deck.
+Later, if your foe's hand is big,
+the Schuka and Dava Torey combo
+gets you a huge advantage!
+#### 1EB6D4:187 @1E9F8C term=FC
+Bigger is better!
+Grow mana with Charger spells
+and quickly summon Giants
+and Mystery Totems.
+Then just smash away!
+#### 1EB6D4:188 @1E9FE0 term=FC
+Totto Pipicchi gives your
+dragons speed attacker, so
+rush with cheap dragons!
+#### 1EB6D4:189 @1EA015 term=FC
+A deck of strong cards
+can't be weak!
+Strong cards gathered from
+every civilization!
+Will it run well? That's all...
+up to your draws!
+#### 1EB6D4:190 @1EA06D term=FC
+Defend with blockers while
+Survivor creatures build
+card advantage, then finish
+with Crystal Jouster!
+#### 1EB6D4:191 @1EA0B5 term=FC
+Defend with blockers while
+Survivor creatures build
+advantage. Don't summon
+Promephius Q until other
+Survivors come out.
+Save it as long as you can.
+#### 1EB6D4:192 @1EA117 term=FC
+Use unblockable creatures
+to set off Turbo Rush
+every time!
+#### 1EB6D4:193 @1EA149 term=FC
+Bounce and draw, water's
+specialties, plus a dash
+of darkness spice!
+Finish with Crystal Lancer!
+#### 1EB6D4:194 @1EA187 term=FC
+A fire/darkness removal deck!
+Use Slayers and creature-
+destroying spells to wipe out
+every enemy creature!
+#### 1EB6D4:195 @1EA1D7 term=FC
+Craze Valkyrie and Lightning
+Charger stand in for removal.
+Once Chargers and Faerie Life
+build your mana, go for the win
+with evolution creatures!
+#### 1EB6D4:196 @1EA23C term=FC
+Overwhelm your foe with
+tons of draw cards.
+The key is how much advantage
+Aqua Grappler can get you!
+#### 1EB6D4:197 @1EA281 term=FC
+Use Aquan's draw to line up
+lots of creatures!
+Buy time with Nariel, then
+send your foe's cards back to
+their hand with Hydro Hurricane
+and finish them off!
+#### 1EB6D4:198 @1EA2E7 term=FC
+Early on, hold out with
+blockers and charge mana.
+With enough mana, use Thrash
+Crawler to get Ultra Mantis back
+from mana and summon it!
+#### 1EB6D4:199 @1EA346 term=FC
+Mana boost + heavy creature deck.
+Early on, just charge mana.
+With enough mana, use Thrash
+Crawler to get big creatures back
+from mana and summon them!
+#### 1EB6D4:200 @1EA3B4 term=FC
+Mana boost + heavy creature deck.
+Charger spells and TR creatures
+make it even faster!
+#### 1EB6D4:201 @1EA3FD term=FC
+Mana boost + heavy creature deck.
+Attack all at once with
+creatures powered up
+by Vreemah's ability!
+#### 1EB6D4:202 @1EA44A term=FC
+A nature/darkness Totem deck!
+Boost mana and summon
+Mystery Totems!
+With enough mana, hit your
+foe with Invincible Abyss!
+#### 1EB6D4:203 @1EA4A0 term=FC
+A nature/darkness Totem deck!
+Boost mana and summon
+Mystery Totems!
+Cheap Slayers stay useful
+even late in the game!
+#### 1EB6D4:204 @1EA4ED term=FC
+A nature/darkness Totem deck!
+You can even win with a rush
+of cheap creatures: Garabon,
+Swine Snout, Gachack and
+Propeller Mutant!
+#### 1EB6D4:205 @1EA540 term=FC
+Early on, attack fast with
+Beast Folk evolutions!
+Later, overwhelm your foe
+with Mystery Totems!
+#### 1EB6D4:206 @1EA580 term=FC
+A light/water defense deck
+plus fire creatures.
+With enough mana, attack
+with Crystal Jouster, which
+comes back again and again!
+#### 1EB6D4:207 @1EA5D5 term=FC
+A basic light/water defense deck.
+Kizar Basiku is an all-round
+creature, great on offense
+and defense alike!
+#### 1EB6D4:208 @1EA61C term=FC
+A light/water anti-dragon deck!
+Build mana fast with
+3 kinds of Charger spells
+and summon Sasha!
+#### 1EB6D4:209 @1EA65E term=FC
+A light/water Alcadeias deck.
+Bounce enemy creatures with
+Aqua Surfer and Unicorn Fish
+to buy time for Alcadeias!
+#### 1EB6D4:210 @1EA6B2 term=FC
+A Razorpine Tree deck!
+Protect your shields with
+blockers, so Razorpine Tree's
+power doesn't drop.
+If your shields get broken,
+restore them: Sphere of Wonder!
+#### 1EB6D4:211 @1EA723 term=FC
+Tap enemy creatures with
+Geoshine, Rom's ability and
+Lightning Charger, and destroy
+them one by one!
+#### 1EB6D4:212 @1EA769 term=FC
+A light/nature small creature
+speed deck! Watch your timing
+when you use spells to
+power up Sol Galla!
+#### 1EB6D4:213 @1EA7B4 term=FC
+A Diamond Cutter deck.
+Early in the duel, line up
+big creatures that can't
+attack players.
+Once your creatures are set,
+cast Diamond Cutter and
+attack all at once!
+#### 1EB6D4:214 @1EA82F term=FC
+A manly pure fire deck!
+Land a smooth beatdown
+with cheap creatures!
+#### 1EB6D4:215 @1EA867 term=FC
+This is fire civilization!
+Just attack with creatures!
+If your foe lines up blockers,
+punch through with Stealth!
+#### 1EB6D4:216 @1EA8AF term=FC
+Turbo Rush powers up
+a fire speed deck!
+Use Spastic Missile and Comet
+Missile to set off Turbo Rush!
+#### 1EB6D4:217 @1EA8FF term=FC
+A fire speed deck.
+Attack hard with cheap creatures!
+It wins fast and loses fast.
+Watch out for Burst Shot!
+#### 1EB6D4:218 @1EA94D term=FC
+An aggressive light/fire deck!
+Tap enemy creatures with
+your effects, then destroy
+them one by one!
+#### 1EB6D4:219 @1EA995 term=FC
+An aggressive light/fire deck!
+Destroy enemy creatures with
+fire cards and build up to
+Initiate evolutions!
+#### 1EB6D4:220 @1EA9DD term=FC
+An aggressive light/fire deck!
+Destroy enemy creatures with
+fire cards and build up to
+Initiate evolutions!
+Tap enemy creatures, set off
+Galback's Turbo Rush, and
+victory is near!
+#### 1EB6D4:221 @1EAA5F term=FC
+An aggressive light/fire deck!
+Rush early with small creatures,
+then win with Initiate
+evolutions once you have mana!
+#### 1EB6D4:222 @1EAAB0 term=FC
+A light Aquan deck.
+Draw tons with Aquan and
+charge mana every turn.
+With enough mana, finish
+with Alcadeias or
+Ladia Bale!
+#### 1EB6D4:223 @1EAB14 term=FC
+The Initiate version of
+the light Aquan deck.
+Draw with Aquan while you
+line up small Initiates.
+Tap enemy creatures with Craze
+Valkyrie's ability to finish!
+#### 1EB6D4:224 @1EAB7F term=FC
+A water bounce deck.
+Corner your foe with creatures
+that bounce theirs, while
+refilling your own hand.
+Finish with Liquid People
+evolutions that ignore blockers!
+#### 1EB6D4:225 @1EAC00 term=FC
+A fire/darkness/light removal
+deck. First take the battle zone
+with spells and big creatures,
+then finish with Bolmeteus
+Steel Dragon! Sometimes you can
+even win by decking your foe!
+#### 1EB6D4:226 @1EAC77 term=FC
+A darkness Aquan deck.
+Rely on Aquan's draw and
+rush with creatures.
+If your foe lines up creatures,
+use Hydro Hurricane!
+#### 1EB6D4:227 @1EACD0 term=FC
+A combo deck with Dark Hydra.
+Reuse Rothus to destroy
+enemy creatures. With Grash
+in the battle zone, you can
+destroy mana too!
+#### 1EB6D4:228 @1EAD35 term=FC
+A water bounce deck.
+Corner your foe with creatures
+that bounce theirs, while
+refilling your own hand.
+Once Aeropica gets going,
+your foe can't do a thing!
+#### 1EB6D4:229 @1EADAE term=FC
+A fire/darkness removal deck.
+Keep crushing your foe's
+creatures! Your finisher is
+Hell Slash. Don't attack
+their shields. Go only
+for their creatures!
+#### 1EB6D4:230 @1EAE1C term=FC
+A creature & mana removal deck.
+Destroy enemy creatures while
+summoning dragons. Evolve
+into Bajula, and victory
+is near!
+#### 1EB6D4:231 @1EAE74 term=FC
+Power up your Beast Folk
+with Vreemah's ability!
+With Magnus out, you can
+use Vreemah's ability
+every turn!
+#### 1EB6D4:232 @1EAED7 term=FC
+A Nariel speed deck!
+Rush your foe with cheap
+creatures and speed attackers.
+Shut out their attacks
+with Nariel!
+#### 1EB6D4:233 @1EAF2F term=FC
+A Liquid People evolution deck.
+Defend with cheap blockers,
+then attack with 2 big evolutions:
+Crystal Lancer and Paladin!
+#### 1EB6D4:234 @1EAF7D term=FC
+A Death Puppet deck!
+Power up your darkness
+creatures with Shadow Moon.
+Destroy blockers with spells,
+then rip enemy creatures apart
+with Gachack and Trixo!
+#### 1EB6D4:235 @1EAFE6 term=FC
+Boost mana over and over
+with Charger spells and
+creatures, up to Balesk Baj!
+#### 1EB6D4:236 @1EB025 term=FC
+A fire/nature Fire Bird deck.
+With the Fire Birds' help,
+let your dragons run wild!
+#### 1EB6D4:237 @1EB066 term=FC
+A Cyber Lord/Death Puppet deck
+that builds advantage with Aquan
+and Corile, then wins
+with sheer numbers!
+#### 1EB6D4:238 @1EB0AE term=FC
+A card advantage deck that
+destroys your foe's hand
+and creatures while growing
+your own hand!
+#### 1EB6D4:239 @1EB0F3 term=FC
+Move enemy blockers with Spiral
+Gate and Corile, then set off
+Senia's Turbo Rush! Later, get
+cards back from your mana zone
+with Sniper Mosquito!
+#### 1EB6D4:240 @1EB158 term=FC
+If your foe's deck is Full Common
+too, big creatures are rare, so
+you can destroy most creatures
+with Crimson Hammer or
+Phantom Dragon's Flame!
+#### 1EB6D4:241 @1EB1B0 term=FC
+Control the battle zone with
+light creatures and finish
+with Gestuchar!
+#### 1EB6D4:242 @1EB1E3 term=FC
+A water/darkness/fire
+Highlander deck. With only 1 copy
+of each card, spells like Hell
+Slash and Slash Charger that pull
+specific cards from your foe's
+deck are super strong!
+#### 1EB6D4:243 @1EB262 term=FC
+A water/light/nature Highlander
+deck. Under Highlander rules,
+getting cards back from mana
+or the graveyard is vital!
+Then you can use 1 strong
+card again and again!
+#### 1EB6D4:244 @1EB2E5 term=FC
+A fire/nature/darkness
+Highlander deck. In Highlander,
+there are very few cards that
+destroy enemy blockers!
+Pick your moment carefully
+before using spells!
+#### 1EB6D4:245 @1EB349 term=FC
+A light/darkness/fire
+Highlander deck. In Highlander,
+huge creatures are very hard
+to destroy. Sometimes 1 huge
+creature is all it takes to win!
+#### 1EB6D4:246 @1EB3AF term=FC
+Grow your hand with Aquan and
+finish with Guardian and
+Initiate evolutions!
+#### 1EB6D4:247 @1EB3E4 term=FC
+Boost mana and build up to
+Bazagazeal Dragon! Sweep away
+pesky small fry with
+Blizzard of Spears!
+#### 1EB6D4:248 @1EB42F term=FC
+The key is how well you use
+the Turbo Rush of both
+Galback and Ultimo!
+#### 1EB6D4:249 @1EB45C term=FC
+Until your creatures line up,
+tap enemy creatures and take
+them out one at a time.
+Once your creatures are set,
+Shield Trigger Holy Awe into
+Diamond Cutter turns it around!
+#### 1EB6D4:250 @1EB4DF term=FC
+With no spells, the bigger
+creature wins!
+Power up darkness creatures
+with Shadow Moon!
+#### 1EB6D4:251 @1EB523 term=FC
+Rush with 2 evolutions: Crystal
+Paladin and Barkwhip! With
+Shield Trigger creatures too,
+it holds up against speed decks!
+#### 1EB6D4:252 @1EB580 term=FC
+Rush with evolutions of 2 races:
+Humanoid and Beast Folk!
+Send pesky enemy creatures
+to the graveyard with Rothus
+and Valkaizer!
+#### 1EB6D4:253 @1EB5E3 term=FC
+No creature-destroying spells,
+but it's packed with abilities
+that tap enemy creatures!
+#### 1EB6D4:254 @1EB628 term=FC
+A dream deck of nothing but
+Fire Birds and dragons!
+A turn-3 Cocco Lupia kicks
+off the dragon festival!
+#### 1EB6D4:255 @1EB676 term=FC
+Give creatures Slayer with
+Frost Specter and Megaria!
+Keep trading creatures while
+you refill your hand with
+Bat Doctor and Aquan!

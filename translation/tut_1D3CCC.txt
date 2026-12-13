@@ -1,0 +1,49 @@
+#### 1D3CCC:069
+First, let me explain
+the duel table.<wait>
+#### 1D3CCC:070
+At the very bottom is your hand.
+Each player starts the game<wait>
+with a hand
+of 5 cards.<wait>
+Only you can see
+your own hand.<F6>
+#### 1D3CCC:071
+This is your mana zone,<wait>
+where you make mana, the energy
+for using cards.<wait>
+Cards here are placed
+upside down.<F6>
+#### 1D3CCC:072
+These face-down cards are the
+shields that protect you.<wait>
+You can't look inside shields,
+not even your own.<wait>
+You start with
+5 shields.<wait>
+Once they're all broken, a direct
+attack on you means you lose!<F6>
+#### 1D3CCC:073
+This is the battle zone, the
+stage for creature battles!<wait>
+Creatures are summoned here
+and fight for you!<wait>
+Opposing creatures go at the top,
+your creatures at the bottom.<F6>
+#### 1D3CCC:074
+These are your opponent's shields.
+Break all of them<wait>
+and attack your opponent
+directly to win!<F6>
+#### 1D3CCC:075
+This is your opponent's mana zone.<F6>
+#### 1D3CCC:076
+And this is your opponent's hand.
+Of course, you can't see inside.<F6>
+#### 1D3CCC:077
+The current step
+is shown here.<wait>
+When the panel is red,
+it's your opponent's turn.<wait>
+When the panel is blue,
+it's your turn.<F6>

@@ -1,0 +1,1204 @@
+#### 1E1728:000 @1DD700 term=FC
+・When you put this creature into
+　the battle zone, you may return
+　all Angel Commands and all
+　Demon Commands from your
+　graveyard to your hand.
+・Angel Commands and Demon
+　Commands in the battle zone
+　each get +2000 power.
+#### 1E1728:001 @1DD79A term=FC
+・Evolution: Put on one of your
+　Cyber Virus creatures.
+・When you put this creature into
+　the battle zone, you may draw 3
+　cards.
+#### 1E1728:002 @1DD7D8 term=FC
+・Whenever this creature attacks,
+　you may choose a card in your
+　opponent's mana zone and return
+　it to his hand.
+#### 1E1728:003 @1DD819 term=FC
+・When you put this creature into
+　the battle zone, you may reveal
+　the top 5 cards of your deck.
+　Put all light and darkness cards
+　from among them into your hand,
+　and put the rest into your
+　graveyard.
+#### 1E1728:004 @1DD892 term=FC
+・For each darkness creature you
+　have in the battle zone, you may
+　choose one of your opponent's
+　creatures and return it to his
+　hand.
+・For each light creature you have
+　in the battle zone, you may
+　choose a card in your opponent's
+　mana zone and return it to his
+　hand.
+#### 1E1728:005 @1DD93C term=FC
+{K27F} Shield trigger
+{K278} Blocker
+#### 1E1728:006 @1DD94E term=FC
+・Light and darkness creatures in
+　the battle zone each get +1000
+　power.
+#### 1E1728:007 @1DD984 term=FC
+{K27F} Shield trigger
+#### 1E1728:008 @1DD98D term=FC
+{K278} Blocker
+・This creature can't attack.
+#### 1E1728:009 @1DD9AC term=FC
+・Return up to 2 cards from your
+　mana zone to your hand.
+#### 1E1728:010 @1DD9D6 term=FC
+・Evolution: Put on one of your
+　Demon Commands.
+{K279} Double breaker
+・When you put this creature into
+　the battle zone, destroy all
+　creatures except darkness
+　creatures.
+#### 1E1728:011 @1DDA39 term=FC
+{K279} Double breaker
+・When you put this creature into
+　the battle zone, your opponent
+　discards a card at random from
+　his hand for each other darkness
+　creature you have in the battle
+　zone.
+#### 1E1728:012 @1DDA9F term=FC
+・Each Demon Command in the
+　battle zone gets +2000 power
+　and has "blocker".
+#### 1E1728:013 @1DDAD6 term=FC
+・This creature can attack
+　untapped light creatures.
+・This creature can't attack
+　players.
+#### 1E1728:014 @1DDB26 term=FC
+・Destroy up to 2 of your
+　opponent's creatures.
+・Destroy one of your creatures.
+#### 1E1728:015 @1DDB8E term=FC
+・Each light creature costs 2
+　more to summon and each light
+　spell costs 2 more to cast.
+#### 1E1728:016 @1DDBE0 term=FC
+・Whenever another creature is
+　destroyed, you may draw a card.
+#### 1E1728:017 @1DDC18 term=FC
+{K27F} Shield trigger
+・When you put this creature into
+　the battle zone, your opponent
+　discards a card at random from
+　his hand.
+#### 1E1728:018 @1DDC65 term=FC
+・Players can't use the "shield
+　trigger" abilities of light cards.
+#### 1E1728:019 @1DDC9D term=FC
+・Your opponent chooses and
+　discards a card from his hand for
+　each light creature he has in the
+　battle zone.
+#### 1E1728:020 @1DDCF2 term=FC
+{K27F} Shield trigger
+#### 1E1728:021 @1DDCFB term=FC
+・Each other darkness creature in
+　the battle zone gets +2000
+　power.
+#### 1E1728:022 @1DDD46 term=FC
+・When you put this creature into
+　the battle zone, you may return a
+　Living Dead from your graveyard
+　to your hand.
+#### 1E1728:023 @1DDD92 term=FC
+・This creature can't be attacked
+　or blocked by light creatures.
+#### 1E1728:024 @1DDDBF term=FC
+・Put any number of cards from
+　your mana zone into your
+　graveyard. Then draw that many
+　cards.
+#### 1E1728:025 @1DDE07 term=FC
+{K279} Double breaker
+・When you put this creature into
+　the battle zone, destroy all light
+　creatures that have power
+　4000 or less.
+#### 1E1728:026 @1DDE5D term=FC
+・Evolution: Put on one of your
+　Rock Beasts.
+{K279} Double breaker
+・When you put this creature into
+　the battle zone, you may destroy
+　one of your opponent's creatures
+　that has power 3000 or less.
+#### 1E1728:027 @1DDECF term=FC
+・Each Demon Command in the
+　battle zone has "power attacker
+　+4000" and "double breaker."
+#### 1E1728:028 @1DDF27 term=FC
+{K27F} Shield trigger
+・When you put this creature into
+　the battle zone, destroy all
+　creatures that have power
+　1000.
+#### 1E1728:029 @1DDF7A term=FC
+・Discard any number of cards
+　from your hand. Then choose the
+　same number of your creatures in
+　the battle zone. Each of those
+　creatures gets "double breaker"
+　until the end of the turn.
+#### 1E1728:030 @1DDFEB term=FC
+・Each light creature costs 1 more
+　to summon and each light spell
+　costs 1 more to cast.
+#### 1E1728:031 @1DE03D term=FC
+・Until the end of the turn, each of
+　your creatures in the battle zone
+　gets "While attacking, this
+　creature gets +1000 power for
+　each darkness card in your mana
+　zone."
+#### 1E1728:032 @1DE09C term=FC
+・Each Armored Dragon in the
+　battle zone gets +1000 power.
+#### 1E1728:033 @1DE0E9 term=FC
+・While you have a darkness
+　creature in the battle zone, this
+　creature gets +2000 power.
+#### 1E1728:034 @1DE128 term=FC
+{K27F} Shield trigger
+#### 1E1728:035 @1DE131 term=FC
+・Evolution: Put on one of your
+　Horned Beasts.
+{K279} Double breaker
+・When you put this creature into
+　the battle zone, search your
+　deck. You may take a nature
+　creature from your deck, show
+　that creature to your opponent,
+　and put it into your hand. Then
+　shuffle your deck.
+#### 1E1728:036 @1DE1C0 term=FC
+・Each Angel Command in the
+　battle zone gets "power attacker
+　+4000."
+#### 1E1728:037 @1DE20F term=FC
+{K279} Double breaker
+・This creature can't be blocked by
+　darkness creatures.
+#### 1E1728:038 @1DE23D term=FC
+・Add the top card of your deck to
+　your shields face down.
+#### 1E1728:039 @1DE26A term=FC
+・Each of your creatures in the
+　battle zone gets +1000 power
+　until the end of the turn for each
+　light creature you have in the
+　battle zone.
+#### 1E1728:040 @1DE2C5 term=FC
+・Whenever this creature attacks,
+　you may destroy one of your
+　other creatures. If you do, this
+　creature gets +2000 power and
+　"double breaker" until the end of
+　the turn.
+#### 1E1728:041 @1DE346 term=FC
+・Each darkness creature costs 1
+　more to summon and each
+　darkness spell costs 1 more to
+　cast.
+#### 1E1728:042 @1DE398 term=FC
+{K27F} Shield trigger
+・This creature gets +1000 power
+　for each shield you have.
+#### 1E1728:043 @1DE3EC term=FC
+・While you have a light creature in
+　the battle zone, this creature
+　gets +2000 power.
+#### 1E1728:044 @1DE42A term=FC
+{K27F} Shield trigger
+#### 1E1728:045 @1DE433 term=FC
+{K27A} Triple breaker
+{K278} Blocker
+#### 1E1728:046 @1DE446 term=FC
+{K278} Blocker
+・Whenever this creature blocks,
+　untap it after it battles.
+#### 1E1728:047 @1DE479 term=FC
+{K279} Double breaker
+{K278} Blocker
+・When you put this creature into
+　the battle zone, you may return a
+　spell from your mana zone to
+　your hand.
+#### 1E1728:048 @1DE4D3 term=FC
+{K278} Blocker
+・This creature can't attack
+　players.
+・Whenever your opponent causes
+　a card to be put into your
+　graveyard from your mana zone,
+　you may return that card to your
+　mana zone.
+#### 1E1728:049 @1DE55D term=FC
+{K27F} Shield trigger
+・If your opponent has more cards
+　in his mana zone than you have in
+　yours, put the top 2 cards of
+　your deck into your mana zone.
+#### 1E1728:050 @1DE5B4 term=FC
+{K279} Double breaker
+#### 1E1728:051 @1DE5BE term=FC
+☺ At the end of each of your
+　turns, untap this creature.
+#### 1E1728:052 @1DE5F8 term=FC
+・For each water creature you
+　have in the battle zone, you may
+　choose one of your opponent's
+　creatures in the battle zone and
+　tap it.
+#### 1E1728:053 @1DE64A term=FC
+☺{K278} Blocker
+#### 1E1728:054 @1DE655 term=FC
+・When you put this creature into
+　the battle zone, if your opponent
+　has more cards in his mana zone
+　than you have in yours, put the
+　top card of your deck into your
+　mana zone.
+#### 1E1728:055 @1DE6BF term=FC
+・This creature can't be blocked by
+　creatures that have power
+　4000 or more.
+#### 1E1728:056 @1DE6F0 term=FC
+・Whenever this creature attacks,
+　you may choose a darkness or
+　fire creature in the battle zone
+　and tap it.
+#### 1E1728:057 @1DE736 term=FC
+{K27A} Triple breaker
+・When you put this creature into
+　the battle zone, return all other
+　creatures from the battle zone
+　to their owners' hands.
+#### 1E1728:058 @1DE784 term=FC
+{K279} Double breaker
+・When you put this creature into
+　the battle zone, you may choose
+　a creature in the battle zone and
+　return it to its owner's hand.
+#### 1E1728:059 @1DE7D5 term=FC
+{K278} Blocker
+・This creature can't be blocked.
+#### 1E1728:060 @1DE7F5 term=FC
+・Whenever your opponent uses
+　the "shield trigger" ability of a
+　shield broken by this creature,
+　you may untap this creature.
+#### 1E1728:061 @1DE840 term=FC
+・Each player returns all cards
+　from his mana zone to his hand.
+#### 1E1728:062 @1DE87B term=FC
+{K27F} Shield trigger
+・When you put this creature into
+　the battle zone, you may choose
+　a creature in the battle zone and
+　return it to its owner's hand.
+#### 1E1728:063 @1DE8CB term=FC
+☺ Whenever this creature attacks,
+　you may draw a card.
+#### 1E1728:064 @1DE8F3 term=FC
+・Whenever any of your creatures
+　finishes attacking this turn, you
+　may draw 2 cards for each shield
+　it broke.
+#### 1E1728:065 @1DE92D term=FC
+{K278} Fire and nature blocker
+#### 1E1728:066 @1DE93D term=FC
+☺ This creature can't be blocked.
+#### 1E1728:067 @1DE955 term=FC
+・This creature can't be attacked
+　by fire or nature creatures.
+#### 1E1728:068 @1DE97E term=FC
+・When you put this creature into
+　the battle zone, return a card
+　from your mana zone to your
+　hand.
+#### 1E1728:069 @1DE9C2 term=FC
+{K27A} Triple breaker
+・When you put this creature into
+　the battle zone, destroy all your
+　other creatures.
+#### 1E1728:070 @1DEA15 term=FC
+・When this creature is destroyed,
+　destroy all creatures that have
+　power 3000 or less.
+#### 1E1728:071 @1DEA68 term=FC
+{K279} Double breaker
+・While your opponent has no
+　shields, this creature can't
+　attack.
+#### 1E1728:072 @1DEA9E term=FC
+☺ Whenever this creature attacks,
+　your opponent chooses and
+　discards a card from his hand.
+#### 1E1728:073 @1DEAE8 term=FC
+・During your opponent's next
+　turn, each of his creatures
+　attacks if able.
+#### 1E1728:074 @1DEB21 term=FC
+{K27C} Nature and light slayer
+#### 1E1728:075 @1DEB30 term=FC
+・Each nature creature costs 1
+　more to summon, and each nature
+　spell costs 1 more to cast.
+#### 1E1728:076 @1DEB86 term=FC
+・Look at your opponent's hand and
+　choose a card from it. Your
+　opponent discards that card.
+#### 1E1728:077 @1DEBB2 term=FC
+☺{K27C} Slayer
+#### 1E1728:078 @1DEBBC term=FC
+・While your opponent has no
+　shields, this creature can't
+　attack.
+#### 1E1728:079 @1DEBE8 term=FC
+{K27C} Nature and light slayer
+#### 1E1728:080 @1DEBF7 term=FC
+・When this creature is destroyed,
+　you may choose one of your
+　shields and put it into your hand.
+　You can't use the "shield trigger"
+　ability of that shield.
+#### 1E1728:081 @1DEC46 term=FC
+{K27A} Triple breaker
+#### 1E1728:082 @1DEC50 term=FC
+☺{K279} Double breaker
+#### 1E1728:083 @1DEC5C term=FC
+{K279} Double breaker
+ヽ Speed attacker
+#### 1E1728:084 @1DEC74 term=FC
+{K27F} Shield trigger
+・This creature can't attack
+　players.
+#### 1E1728:085 @1DECA0 term=FC
+・For each nature creature you
+　have in the battle zone, you may
+　choose a card in your opponent's
+　mana zone and put it into his
+　graveyard.
+#### 1E1728:086 @1DECE9 term=FC
+{K27A} Triple breaker
+・Power attacker +8000
+#### 1E1728:087 @1DED03 term=FC
+ヽ Speed attacker
+#### 1E1728:088 @1DED11 term=FC
+{K27F} Shield trigger
+・Each player counts the cards in
+　his hand, shuffles those cards
+　into his deck, then draws that
+　many cards.
+#### 1E1728:089 @1DED64 term=FC
+・This creature can't attack
+　players.
+・This creature can attack
+　untapped light or water
+　creatures.
+#### 1E1728:090 @1DEDB8 term=FC
+ヽ Speed attacker
+#### 1E1728:091 @1DEDC6 term=FC
+・When one of your Armored
+　Dragons would be destroyed, you
+　may destroy this creature
+　instead.
+#### 1E1728:092 @1DEDDB term=FC
+☺ Power attacker +1000
+#### 1E1728:093 @1DEDEC term=FC
+{K279} Double breaker
+・This creature can't attack
+　creatures.
+・Whenever this creature becomes
+　blocked, it breaks one of your
+　opponent's shields.
+#### 1E1728:094 @1DEE57 term=FC
+{K279} Double breaker
+・Power attacker +3000
+・When this creature is destroyed,
+　you may put an Obsidian Scarab
+　from your mana zone into the
+　battle zone.
+#### 1E1728:095 @1DEECF term=FC
+{K27A} Triple breaker
+・Power attacker +7000
+・This creature can't attack
+　creatures.
+#### 1E1728:096 @1DEF0A term=FC
+{K279} Double breaker
+・Whenever this creature attacks,
+　return 2 creatures from your
+　mana zone to your hand.
+#### 1E1728:097 @1DEF6C term=FC
+・At the end of this turn, search
+　your deck. For each of your
+　opponent's shields your
+　creatures broke this turn, you
+　may take a creature from your
+　deck, show it to your opponent,
+　and put it into your hand. Then
+　shuffle your deck.
+#### 1E1728:098 @1DEFDD term=FC
+{K279} Double breaker
+・This creature gets +1000 power
+　for each water creature and
+　darkness creature your opponent
+　has in the battle zone.
+#### 1E1728:099 @1DF02E term=FC
+☺ When this creature would be
+　destroyed, put it into your mana
+　zone instead.
+#### 1E1728:100 @1DF067 term=FC
+・Put up to 2 creatures from your
+　graveyard into your mana zone.
+#### 1E1728:101 @1DF094 term=FC
+・When you put this creature into
+　the battle zone, search your
+　deck. You may take a Giant
+　Insect from your deck, show that
+　Giant Insect to your opponent,
+　and put it into your hand. Then
+　shuffle your deck.
+#### 1E1728:102 @1DF110 term=FC
+・Power attacker +3000
+・When this creature is destroyed,
+　you may choose an Ambush
+　Scorpion in your mana zone and
+　put it into the battle zone.
+#### 1E1728:103 @1DF17C term=FC
+☺ This creature gets +1000
+　power.
+#### 1E1728:104 @1DF19A term=FC
+・This creature gets +1000 power
+　for each water creature and
+　darkness creature your opponent
+　has in the battle zone.
+#### 1E1728:105 @1DF1E1 term=FC
+・Evolution: Put on one of your
+　Initiates.
+{K279} Double breaker
+・When you put this creature into
+　the battle zone, choose up to 2
+　of your opponent's creatures in
+　the battle zone and tap them.
+#### 1E1728:106 @1DF243 term=FC
+{K279} Double breaker
+{K278} Blocker
+・At the end of each of your turns,
+　you may untap this creature.
+#### 1E1728:107 @1DF278 term=FC
+{K278} Blocker
+・This creature can't attack
+　players.
+・Evolution creatures are put into
+　the battle zone tapped.
+#### 1E1728:108 @1DF2E6 term=FC
+・Add up to 3 cards from the top
+　of your deck to your shields face
+　down.
+#### 1E1728:109 @1DF30E term=FC
+・Evolution: Put on one of your
+　Guardians.
+・Each of your light creatures may
+　tap instead of attacking to use
+　this creature's ↺ability.
+↺ Choose one of your opponent's
+　creatures in the battle zone and
+　tap it.
+#### 1E1728:110 @1DF38F term=FC
+☺ When you put this creature into
+　the battle zone, search your
+　deck. You may take a spell from
+　your deck, show that spell to
+　your opponent, and put it into
+　your hand. Then shuffle your
+　deck.
+#### 1E1728:111 @1DF3FC term=FC
+{K279} Double breaker
+・You can summon this creature
+　only if you have cast a spell this
+　turn.
+#### 1E1728:112 @1DF42C term=FC
+↺ Return a spell from your mana
+　zone to your hand.
+#### 1E1728:113 @1DF455 term=FC
+{K278} Blocker
+・This creature can't attack
+　players.
+・When you put this creature into
+　the battle zone, you may look at
+　your shields. Then put them back
+　where they were.
+#### 1E1728:114 @1DF4C4 term=FC
+{K27F} Shield trigger
+・Tap all creatures in the battle
+　zone that don't have "blocker."
+#### 1E1728:115 @1DF4FB term=FC
+・During your opponent's turn, if
+　this creature would be discarded
+　from your hand, put it into the
+　battle zone instead.
+#### 1E1728:116 @1DF540 term=FC
+・This creature gets +2000
+　power for each shield you have.
+#### 1E1728:117 @1DF570 term=FC
+↺ Choose a shield and look at it.
+　Then put it back where it was.
+#### 1E1728:118 @1DF595 term=FC
+・You can summon this creature
+　only if you have cast a spell this
+　turn.
+#### 1E1728:119 @1DF5BB term=FC
+・Look at your opponent's hand.
+　He discards all darkness spells
+　from it.
+#### 1E1728:120 @1DF5ED term=FC
+{K27F} Shield trigger
+・One of your creatures in the
+　battle zone that has "blocker"
+　gets +4000 power until the end
+　of the turn.
+#### 1E1728:121 @1DF64F term=FC
+↺ Choose one of your opponent's
+　creatures in the battle zone and
+　tap it.
+#### 1E1728:122 @1DF67B term=FC
+{K278} Blocker
+・This creature can't attack.
+・Whenever this creature blocks,
+　no battle happens. (Both
+　creatures stay tapped.)
+#### 1E1728:123 @1DF6C0 term=FC
+{K278} Blocker
+・This creature can't attack
+　players.
+#### 1E1728:124 @1DF6EC term=FC
+
+#### 1E1728:125 @1DF6ED term=FC
+
+#### 1E1728:126 @1DF6EE term=FC
+・You can summon this creature
+　only if you have cast a spell this
+　turn.
+#### 1E1728:127 @1DF714 term=FC
+{K278} Blocker
+・This creature can't attack
+　players.
+#### 1E1728:128 @1DF740 term=FC
+・If your opponent has more
+　shields than you do, add the top
+　card of your deck to your shields
+　face down.
+#### 1E1728:129 @1DF786 term=FC
+・Evolution: Put on one of your
+　Survivors.
+{K279} Double breaker
+・When you put this creature into
+　the battle zone, you may draw a
+　card for each Survivor in the
+　battle zone.
+#### 1E1728:130 @1DF7E7 term=FC
+・Evolution: Put on one of your
+　Liquid People.
+{K279} Double breaker
+・When this creature would be
+　destroyed, return it to your hand
+　instead.
+#### 1E1728:131 @1DF83E term=FC
+↺ Choose a creature in the battle
+　zone and return it to its owner's
+　hand.
+#### 1E1728:132 @1DF867 term=FC
+・Search your deck. You may take
+　any number of cards from your
+　deck, show those cards to your
+　opponent, and put them into your
+　hand. Then shuffle your deck.
+#### 1E1728:133 @1DF8BD term=FC
+・Evolution: Put on one of your
+　Cyber Clusters.
+・Each of your water creatures
+　may tap instead of attacking to
+　use this creature's ↺ability.
+↺ Draw a card.
+#### 1E1728:134 @1DF925 term=FC
+{K279} Double breaker
+・Whenever your opponent
+　summons a creature or casts a
+　spell, this creature gets
+　"blocker" until the end of the
+　turn.
+#### 1E1728:135 @1DF97C term=FC
+{K279} Double breaker
+・When you put this creature into
+　the battle zone, choose a card in
+　your opponent's mana zone and
+　return it to his hand.
+#### 1E1728:136 @1DF9CA term=FC
+・When you put this creature into
+　the battle zone, count the cards
+　in your hand, shuffle those cards
+　into your deck, then draw that
+　many cards.
+#### 1E1728:137 @1DFA17 term=FC
+・Whenever an opponent's creature
+　would break a shield, you choose
+　the shield instead of your
+　opponent.
+#### 1E1728:138 @1DFA73 term=FC
+☺ When you put this creature into
+　the battle zone, you may choose
+　one of your opponent's creatures
+　in the battle zone and tap it.
+#### 1E1728:139 @1DFABD term=FC
+↺ Draw 2 cards.
+#### 1E1728:140 @1DFACC term=FC
+{K278} Blocker
+・This creature can't attack.
+#### 1E1728:141 @1DFAEB term=FC
+・Whenever your opponent
+　summons a creature or casts a
+　spell, this creature gets
+　"blocker" until the end of the
+　turn.
+#### 1E1728:142 @1DFB38 term=FC
+{K278} Blocker
+・This creature can't attack.
+・When you put this creature into
+　the battle zone, return a card
+　from your mana zone to your
+　hand.
+#### 1E1728:143 @1DFB9B term=FC
+・Return any number of your
+　creatures from the battle zone
+　to your hand. Then you may
+　choose that many of your
+　opponent's creatures in the
+　battle zone and return them to
+　your opponent's hand.
+#### 1E1728:144 @1DFC03 term=FC
+{K27F} Shield trigger
+・Return up to 3 cards from your
+　mana zone to your hand.
+#### 1E1728:145 @1DFC36 term=FC
+↺ Choose one of your creatures in
+　the battle zone. It can't be
+　blocked this turn.
+#### 1E1728:146 @1DFC7F term=FC
+・Whenever your opponent
+　summons a creature or casts a
+　spell, this creature gets
+　"blocker" until the end of the
+　turn.
+#### 1E1728:147 @1DFCCC term=FC
+
+#### 1E1728:148 @1DFCCD term=FC
+{K278} Blocker
+・This creature can't attack.
+#### 1E1728:149 @1DFCEC term=FC
+
+#### 1E1728:150 @1DFCED term=FC
+{K278} Blocker
+・This creature can't attack.
+#### 1E1728:151 @1DFD0C term=FC
+・Draw 2 cards.
+#### 1E1728:152 @1DFD1A term=FC
+{K27F} Shield trigger
+・Choose a creature in the battle
+　zone and return it to its owner's
+　hand.
+#### 1E1728:153 @1DFD4B term=FC
+・Evolution: Put on one of your
+　Chimeras.
+・Each of your darkness creatures
+　may tap instead of attacking to
+　use this creature's ↺ability.
+↺ Your opponent discards a card
+　at random from his hand.
+#### 1E1728:154 @1DFDC6 term=FC
+{K279} Double breaker
+・Whenever this creature attacks,
+　destroy one of your creatures.
+#### 1E1728:155 @1DFE16 term=FC
+↺ Your opponent chooses one of
+　his creatures in the battle zone
+　and destroys it.
+#### 1E1728:156 @1DFE4F term=FC
+・Destroy all your opponent's
+　creatures.
+#### 1E1728:157 @1DFE78 term=FC
+・Evolution: Put on one of your
+　Ghosts.
+・Each of your Ghosts in the
+　battle zone has "slayer."
+#### 1E1728:158 @1DFEC7 term=FC
+{K279} Double breaker
+・At the end of each of your turns,
+　if this is your only creature in
+　the battle zone, destroy it.
+#### 1E1728:159 @1DFF0F term=FC
+・When this creature is destroyed,
+　each player discards his hand.
+#### 1E1728:160 @1DFF57 term=FC
+☺ When you put this creature into
+　the battle zone, you may return a
+　Survivor from your graveyard to
+　your hand.
+#### 1E1728:161 @1DFF9F term=FC
+{K279} Double breaker
+・This creature can't attack
+　creatures.
+・When this creature battles,
+　destroy it after the battle.
+#### 1E1728:162 @1DFFF5 term=FC
+{K27F} Shield trigger
+・Destroy any number of your
+　creatures. Then draw 2 cards
+　for each creature destroyed this
+　way.
+#### 1E1728:163 @1E0053 term=FC
+{K27C} Slayer
+{K278} Blocker
+・This creature can't attack.
+#### 1E1728:164 @1E007A term=FC
+・This creature can attack only
+　creatures that have "blocker."
+・This creature can't attack
+　players.
+#### 1E1728:165 @1E00C9 term=FC
+・At the end of each of your turns,
+　if this is your only creature in
+　the battle zone, destroy it.
+#### 1E1728:166 @1E0107 term=FC
+↺ One of your creatures in the
+　battle zone gets "slayer" until
+　the end of the turn.
+#### 1E1728:167 @1E014F term=FC
+・Search your opponent's deck.
+　Take up to 3 cards from their
+　deck and put them into their
+　graveyard. Then your opponent
+　shuffles their deck.
+#### 1E1728:168 @1E018C term=FC
+{K27F} Shield trigger
+・Your opponent chooses one of
+　his creatures in the battle zone
+　and destroys it.
+#### 1E1728:169 @1E01CD term=FC
+{K278} Blocker
+・This creature can't attack.
+・When this creature battles,
+　destroy it after the battle.
+#### 1E1728:170 @1E020F term=FC
+↺ Return a darkness creature
+　from your graveyard to your
+　hand.
+#### 1E1728:171 @1E023A term=FC
+
+#### 1E1728:172 @1E023B term=FC
+{K27C} Slayer
+{K278} Blocker
+・This creature can't attack.
+#### 1E1728:173 @1E0262 term=FC
+{K27C} Slayer
+#### 1E1728:174 @1E026A term=FC
+
+#### 1E1728:175 @1E026B term=FC
+・At the end of each of your turns,
+　if this is your only creature in
+　the battle zone, destroy it.
+#### 1E1728:176 @1E02A9 term=FC
+・Destroy one of your opponent's
+　untapped creatures.
+#### 1E1728:177 @1E02E1 term=FC
+・Evolution: Put on one of your
+　Dragonoids.
+・Each of your fire creatures may
+　tap instead of attacking to use
+　this creature's ↺ability.
+↺ One of your fire creatures in
+　the battle zone gets +3000
+　power until the end of the turn.
+#### 1E1728:178 @1E0389 term=FC
+{K279} Double breaker
+・Whenever this creature would
+　break a shield, your opponent
+　puts that shield into his
+　graveyard instead.
+#### 1E1728:179 @1E03C4 term=FC
+・This creature can attack
+　untapped creatures.
+・Power attacker +3000
+#### 1E1728:180 @1E03FF term=FC
+・Choose up to 3 of your
+　opponent's shields and put them
+　into his graveyard.
+#### 1E1728:181 @1E0426 term=FC
+・Evolution: Put on one of your
+　Survivors.
+{K27B} Crew breaker: Survivor
+#### 1E1728:182 @1E0448 term=FC
+・Evolution: Put on one of your
+　Humans.
+・When you put this creature into
+　the battle zone, you may destroy
+　one of your opponent's creatures
+　that has power 4000 or less.
+#### 1E1728:183 @1E04AF term=FC
+{K279} Double breaker
+ヽ Speed attacker
+・This creature can attack
+　untapped creatures.
+・At the end of your turn, return
+　this creature to your hand.
+#### 1E1728:184 @1E0527 term=FC
+・Power attacker +3000
+・Whenever this creature becomes
+　blocked, no battle happens.
+　(Both creatures stay tapped.)
+#### 1E1728:185 @1E055E term=FC
+↺ Destroy one of your opponent's
+　creatures that has "blocker."
+#### 1E1728:186 @1E0593 term=FC
+{K27F} Shield trigger
+・Your opponent chooses one of
+　his creatures in the battle zone
+　or a card in his mana zone and
+　puts it into his graveyard.
+#### 1E1728:187 @1E05D8 term=FC
+☺ヽ Speed attacker
+#### 1E1728:188 @1E05E8 term=FC
+ヽ Speed attacker
+・This creature can't attack
+　players.
+・At the end of your turn, return
+　this creature to your hand.
+#### 1E1728:189 @1E064E term=FC
+↺ One of your fire creatures in
+　the battle zone gets "double
+　breaker" until the end of the
+　turn.
+#### 1E1728:190 @1E069A term=FC
+・Your creatures that have
+　Dragon in their race each cost 2
+　less to summon. They can't cost
+　less than 1.
+#### 1E1728:191 @1E06F3 term=FC
+・Destroy one of your opponent's
+　creatures that has power 3000
+　or less.
+#### 1E1728:192 @1E072B term=FC
+{K27F} Shield trigger
+・Destroy one of your opponent's
+　creatures that has "blocker" and
+　power 6000 or less.
+#### 1E1728:193 @1E0775 term=FC
+ヽ Speed attacker
+↺ One of your creatures in the
+　battle zone gets "speed
+　attacker" until the end of the
+　turn.
+#### 1E1728:194 @1E07CB term=FC
+・While you have no other fire
+　creatures in the battle zone, this
+　creature has "power attacker
+　+3000" and "double breaker."
+#### 1E1728:195 @1E081F term=FC
+・This creature attacks each turn
+　if able.
+#### 1E1728:196 @1E084D term=FC
+ヽ Speed attacker
+・At the end of your turn, return
+　this creature to your hand.
+#### 1E1728:197 @1E0890 term=FC
+・While you have at least one other
+　fire creature in the battle zone,
+　this creature has "Power
+　attacker +3000."
+#### 1E1728:198 @1E08DC term=FC
+
+#### 1E1728:199 @1E08DD term=FC
+・Power attacker +1000
+・Whenever this creature becomes
+　blocked, no battle happens.
+　(Both creatures stay tapped.)
+#### 1E1728:200 @1E0914 term=FC
+{K27F} Shield trigger
+・Destroy one of your opponent's
+　creatures that has power 2000
+　or less.
+#### 1E1728:201 @1E0955 term=FC
+・Evolution: Put on one of your
+　Giant Insects.
+{K279} Double breaker
+・This creature can't be blocked by
+　any creature that has power
+　8000 or less.
+#### 1E1728:202 @1E09A2 term=FC
+{K279} Double breaker
+・While you have any other
+　untapped creatures in the battle
+　zone, this creature can't attack.
+#### 1E1728:203 @1E09F6 term=FC
+{K279} Double breaker
+・Power attacker +3000
+・Whenever this creature becomes
+　blocked, it breaks one of your
+　opponent's shields.
+#### 1E1728:204 @1E0A50 term=FC
+・Each of your creatures in the
+　battle zone gets +8000 power
+　and "triple breaker" until the end
+　of the turn.
+#### 1E1728:205 @1E0A90 term=FC
+・Evolution: Put on one of your
+　Colony Beetles.
+・Each of your nature creatures
+　may tap instead of attacking to
+　use this creature's ↺ability.
+↺ Put the top card of your deck
+　into your mana zone.
+#### 1E1728:206 @1E0B0E term=FC
+{K279} Double breaker
+・Power attacker +2000
+・This creature can't be blocked by
+　any creature that has power
+　5000 or less.
+#### 1E1728:207 @1E0B57 term=FC
+☺ When you put this creature into
+　the battle zone, search your
+　deck. You may take a Survivor
+　from your deck, show that
+　Survivor to your opponent, and
+　put it into your hand. Then
+　shuffle your deck.
+#### 1E1728:208 @1E0BC5 term=FC
+・Your opponent's attacking
+　creatures attack Mystery
+　Totems if able.
+#### 1E1728:209 @1E0C13 term=FC
+↺ Search your deck. You may take
+　a creature from your deck, show
+　that creature to your opponent,
+　and put it into your hand. Then
+　shuffle your deck.
+#### 1E1728:210 @1E0C6B term=FC
+・Search your deck. You may take
+　a non-nature card from your deck
+　and put it into your mana zone.
+　Then shuffle your deck.
+#### 1E1728:211 @1E0CBB term=FC
+{K279} Double breaker
+#### 1E1728:212 @1E0CC5 term=FC
+↺ Put up to 3 cards from your
+　graveyard into your mana zone.
+#### 1E1728:213 @1E0CEF term=FC
+
+#### 1E1728:214 @1E0CF0 term=FC
+・Power attacker +2000
+#### 1E1728:215 @1E0D00 term=FC
+・You can put an evolution
+　creature of any race on this
+　creature.
+#### 1E1728:216 @1E0D2F term=FC
+{K27F} Shield trigger
+・Choose one of your opponent's
+　evolution creatures in the battle
+　zone and put the top card of that
+　creature into your opponent's
+　mana zone.
+#### 1E1728:217 @1E0D86 term=FC
+・Power attacker +4000
+・This creature can't attack
+　players.
+#### 1E1728:218 @1E0DB9 term=FC
+
+#### 1E1728:219 @1E0DBA term=FC
+・Power attacker +3000
+#### 1E1728:220 @1E0DCA term=FC
+↺ One of your creatures in the
+　battle zone gets +5000 power
+　until the end of the turn.
+#### 1E1728:221 @1E0E12 term=FC
+
+#### 1E1728:222 @1E0E13 term=FC
+・Power attacker +2000
+#### 1E1728:223 @1E0E23 term=FC
+{K27F} Shield trigger
+・Search your deck. You may take
+　a creature from your deck, show
+　that creature to your opponent,
+　and put it into your hand. Then
+　shuffle your deck.
+#### 1E1728:224 @1E0E79 term=FC
+{K27F} Shield trigger
+・Put the top card of your deck
+　into your mana zone.
+#### 1E1728:225 @1E0EA5 term=FC
+{K279} Double breaker
+・While you have no shields, this
+　creature has "blocker".
+・At the end of each of your turns,
+　if you have no shields, you may
+　untap this creature.
+#### 1E1728:226 @1E0F27 term=FC
+{K279} Double breaker
+↺ At the end of the turn, untap all
+　your light creatures.
+#### 1E1728:227 @1E0F5D term=FC
+・Evolution: Put on one of your
+　Initiates.
+{K279} Double breaker
+{K278} Blocker
+・Fire stealth
+#### 1E1728:228 @1E0F85 term=FC
+・When one of your shields would
+　be broken, you may destroy this
+　creature instead.
+#### 1E1728:229 @1E0FBE term=FC
+・Tap all darkness creatures in the
+　battle zone, or tap all fire
+　creatures in the battle zone.
+#### 1E1728:230 @1E0FF3 term=FC
+↺ Add one of your creatures from
+　the battle zone to your shields
+　face down.
+#### 1E1728:231 @1E1032 term=FC
+・Whenever this creature attacks,
+　you may choose a darkness or
+　fire creature in the battle zone
+　and tap it.
+#### 1E1728:232 @1E1078 term=FC
+・Charger
+・Choose one of your opponent's
+　creatures in the battle zone and
+　tap it.
+#### 1E1728:233 @1E10AC term=FC
+・Darkness stealth
+#### 1E1728:234 @1E10B4 term=FC
+・When you put this creature into
+　the battle zone, you may choose
+　one of your opponent's creatures
+　in the battle zone and tap it.
+#### 1E1728:235 @1E10FC term=FC
+・While you have no shields, this
+　creature has "Blocker."
+#### 1E1728:236 @1E1129 term=FC
+・Choose one of your creatures in
+　the battle zone. This turn, it
+　can't be blocked and you ignore
+　any effects that would prevent
+　that creature from attacking
+　your opponent.
+#### 1E1728:237 @1E11E0 term=FC
+・Evolution: Put on one of your
+　Cyber Viruses.
+・Whenever you draw the card at
+　the start of your turn, you may
+　draw an extra card.
+#### 1E1728:238 @1E1222 term=FC
+{K279} Double breaker
+↺ Each of your water creatures
+　gets "This creature can't be
+　blocked" until the end of the
+　turn.
+#### 1E1728:239 @1E1267 term=FC
+・When you put this creature into
+　the battle zone, you may add up
+　to 2 cards from your hand to
+　your shields face down. If you do,
+　choose the same number of your
+　shields and put them into your
+　hand. You can't use the "shield
+　trigger" ability of those shields.
+#### 1E1728:240 @1E12EE term=FC
+↺ Choose a card in your
+　opponent's mana zone and return
+　it to his hand.
+#### 1E1728:241 @1E1316 term=FC
+{K278} Blocker
+↺ Choose one of your creatures in
+　the battle zone. It can't be
+　blocked this turn.
+#### 1E1728:242 @1E1361 term=FC
+・When you put this creature into
+　the battle zone, return a card
+　from your mana zone to your
+　hand.
+・This creature can't be blocked.
+#### 1E1728:243 @1E13BE term=FC
+・Whenever this creature attacks,
+　you may look at one of your
+　opponent's shields. Then put it
+　back where it was.
+#### 1E1728:244 @1E1401 term=FC
+・Charger
+・Choose a creature in the battle
+　zone and return it to its owner's
+　hand.
+#### 1E1728:245 @1E1432 term=FC
+・Water stealth
+・When this creature would be
+　destroyed, you may return it to
+　your hand instead.
+#### 1E1728:246 @1E1477 term=FC
+{K278} Blocker
+・This creature can't be attacked.
+・This creature can't attack.
+#### 1E1728:247 @1E14AC term=FC
+↺ Look at the top 3 cards of your
+　deck. Then put them back in any
+　order.
+#### 1E1728:248 @1E14E5 term=FC
+・When this creature is destroyed,
+　you may draw a card.
+#### 1E1728:249 @1E150F term=FC
+↺ Your opponent discards 2 cards
+　at random from his hand.
+#### 1E1728:250 @1E1555 term=FC
+↺ Until the end of the turn, each
+　of your darkness creatures in the
+　battle zone gets +4000 power
+　and "double breaker." Whenever
+　any of those creatures battles
+　this turn, destroy it after the
+　battle.
+#### 1E1728:251 @1E15E0 term=FC
+・Evolution: Put on one of your
+　Chimeras.
+{K279} Double breaker
+・Light stealth
+#### 1E1728:252 @1E15FD term=FC
+{K278} Blocker
+・When you put this creature into
+　the battle zone, choose one of
+　your shields and put it into your
+　hand. You can't use the "shield
+　trigger" ability of that shield.
+・This creature can't attack.
+#### 1E1728:253 @1E1673 term=FC
+・Destroy one of your opponent's
+　creatures.
+#### 1E1728:254 @1E169F term=FC
+・When you put this creature into
+　the battle zone, choose one of
+　your shields and put it into your
+　hand. You can't use the "shield
+　trigger" ability of that shield.
+#### 1E1728:255 @1E16F6 term=FC
+・Whenever this creature is
+　attacked, it gets "slayer" until
+　the end of the turn.

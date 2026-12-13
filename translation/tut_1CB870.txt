@@ -1,0 +1,699 @@
+#### 1CB870:000
+Duel Masters is a trading card game
+where two players each bring<wait>
+their own deck
+and battle it out!<wait>
+#### 1CB870:001
+A deck is 40 cards you pick
+from all the cards you own.<wait>
+During a duel, it becomes
+your draw pile.<wait>
+There are 2 rules
+for building a deck!<wait>
+A deck must have exactly 40 cards.
+No more, no less!<wait>
+And you can't put more than 4 cards
+with the same name in your deck.<wait>
+Follow these 2 rules and build
+any deck you like!<wait>
+#### 1CB870:002
+In a duel, you and your opponent
+take turns playing.<wait>
+Each of those is called a turn.<wait>
+Basically, you can only use
+cards during your own turn.<wait>
+Use creatures and spells
+to attack your opponent,<wait>
+#### 1CB870:003
+break all their shields, then
+hit them with an attack to win!
+#### 1CB870:004
+Let me explain how to read
+Duel Masters cards.<wait>
+There are 2 kinds of cards:
+creatures and spells.<wait>
+#### 1CB870:005
+The stars of any duel are,
+of course, the creatures!<wait>
+Once summoned they stay in the
+battle zone and fight for you!<wait>
+#### 1CB870:006
+Their art frame is square, and
+their power is in the lower left.<wait>
+In a battle between creatures,
+the one with more power wins.<wait>
+If both have the same power,
+both go to the graveyard.<wait>
+#### 1CB870:007
+These spell cards
+support you in a duel.<wait>
+Every spell has a
+powerful effect,<wait>
+but after its effect, it goes to
+the graveyard. One use only.<wait>
+#### 1CB870:008
+Spell cards have an art frame
+with a rounded top.<wait>
+#### 1CB870:009
+You pay a cost to use both
+creatures and spells.<wait>
+#### 1CB870:010
+The cost is written here,
+in the card's upper left.<wait>
+To use a card, tap as much mana
+as this number<wait>
+to pay its mana cost.<wait>
+At least 1 of the mana you pay must
+be the same civilization as the card<wait>
+you're using.
+Use your mana wisely!<wait>
+#### 1CB870:011
+Some special abilities
+are shown as icons.<wait>
+You can check the details in
+the keyword explanations.<wait>
+#### 1CB870:012
+In a game, put the cursor
+on a card<wait>
+and press L to see
+the card's information.<wait>
+#### 1CB870:013
+Check a card's detailed
+abilities on this screen.<wait>
+#### 1CB870:014
+First, at the very top
+is the card's name.<wait>
+#### 1CB870:015
+For creature cards,
+their power is shown here.<wait>
+#### 1CB870:016
+The mana cost
+is shown here.<wait>
+#### 1CB870:017
+For creature cards,
+their race is shown here.<wait>
+#### 1CB870:018
+This shows the
+card's rarity.<wait>
+It tells you how rare
+the card is.<wait>
+#### 1CB870:019
+Which set the card is from and its
+number in that set are shown here.<wait>
+#### 1CB870:020
+The card's detailed abilities
+are shown here.<wait>
+Read the explanation carefully
+before you use a card.
+#### 1CB870:021
+Cards have 2 states:
+tapped and untapped.<wait>
+#### 1CB870:022
+When a card is upright,
+it's untapped.<wait>
+That means the card
+can be used this turn.<wait>
+#### 1CB870:023
+When a card is turned sideways,
+it's tapped.<wait>
+Mana cards tapped to pay a cost,
+and creatures that attacked<wait>
+or blocked, end up
+in this state.<wait>
+A card that's already tapped
+can't be used again that turn<wait>
+for mana, attacking
+or blocking.<wait>
+#### 1CB870:024
+At the start of your turn,
+all your tapped cards<wait>
+get untapped and can
+be used again.
+#### 1CB870:025
+When your turn begins,
+first comes the untap step.<F6>
+#### 1CB870:026
+Untap all of your
+tapped cards.<F6>
+#### 1CB870:027
+Next comes the draw step.
+"Draw" means take a card.<wait>
+Draw 1 card from
+the top of your deck.<F6>
+#### 1CB870:028
+A player whose deck runs
+out loses the game.<wait>
+Be careful not to
+draw too many cards.<wait>
+Also, the player who goes first
+can't draw on their first turn.<wait>
+It's a penalty for having
+the advantage of going first.<wait>
+The second player can draw
+from their first turn.<F6>
+#### 1CB870:029
+In the mana charge step,
+you can put 1 card from your hand<wait>
+into the mana zone.
+This is called charging mana.<F6>
+#### 1CB870:030
+To play a card from your hand,
+tap cards in your mana zone<wait>
+to play creatures
+and spells.<wait>
+Without mana, you can't summon
+powerful creatures!<F6>
+#### 1CB870:031
+Once a card is in the mana zone,
+it's treated as mana.<wait>
+You can't battle with it
+or cast it as a spell anymore.<wait>
+Think carefully about which
+card you charge.<wait>
+If you don't want to charge,
+just pass this step.<F6>
+#### 1CB870:032
+In the main step, you can play
+as many cards from hand as you like.<F6>
+#### 1CB870:033
+The number in the card's
+upper left is its cost.<wait>
+Tap that much mana
+to play the card.<wait>
+The mana you tap must include
+at least 1 mana of the same<wait>
+civilization as the
+card you're playing.<F6>
+#### 1CB870:034
+For example, to play this card,
+out of the 4 mana,<wait>
+at least 1 must be
+Nature mana.<F6>
+#### 1CB870:035
+With cards and mana, you can play
+as many cards a turn as you like.<wait>
+Of course, you can also pass
+without playing any.<wait>
+When you have nothing left to play,
+go on to the next step.<F6>
+#### 1CB870:036
+This is the step where your
+creatures attack your opponent.<wait>
+Creatures attack one at
+a time, in turn.<wait>
+First, choose 1 creature in your
+battle zone to attack with.<F6>
+#### 1CB870:037
+Only creatures without summoning
+sickness can attack,<wait>
+and they must also
+be untapped.<F6>
+#### 1CB870:038
+Next, choose the
+target of the attack.<F6>
+#### 1CB870:039
+You can attack your
+opponent (their shields)<F6>
+#### 1CB870:040
+or 1 of their tapped creatures
+in the battle zone.<F6>
+#### 1CB870:041
+First, let's try attacking
+this opposing creature.<F6>
+#### 1CB870:042
+A creature that attacked is
+tapped to show it attacked.<F6>
+#### 1CB870:043
+When an opposing creature attacks,<wait>
+if you have a creature with Blocker
+in the battle zone,<F6>
+#### 1CB870:046
+you can use that blocker
+to block the attack.<wait>
+When you block,
+the attacking creature<wait>
+and the blocking creature
+battle each other.<F6>
+#### 1CB870:077
+The blocking creature is also
+tapped as a sign it blocked.<wait>
+Now, it's a battle
+between creatures!<F6>
+#### 1CB870:078
+On the battle screen, the attacking
+creature is at the upper left,<F6>
+#### 1CB870:079
+and the creature being attacked
+is at the lower right.<F6>
+#### 1CB870:080
+A battle between creatures
+is a contest of power!<wait>
+The bigger power wins.
+Same power: both are destroyed.
+#### 1CB870:081
+The creature that loses
+goes to the graveyard.<wait>
+If they tie, both creatures
+go to the graveyard.<F6>
+#### 1CB870:082
+As long as you have creatures that
+can attack, you can keep attacking.<F6>
+#### 1CB870:083
+Now let's try attacking
+your opponent's shields.<F6>
+#### 1CB870:084
+First, declare an attack on
+your opponent's shields.<wait>
+After your opponent decides
+not to block,<wait>
+choose which shield
+to break.<F6>
+#### 1CB870:085
+A broken shield goes into
+its owner's hand.<wait>
+So being attacked gives you more
+cards: a chance to strike back!<wait>
+And if a broken shield
+that goes to the hand<wait>
+is a Shield Trigger card,
+without paying its mana cost<wait>
+you can use it
+right then and there.
+#### 1CB870:086
+Cards you'd normally only use
+in your main step<wait>
+can be used for free. Shield
+Triggers can turn the duel around!<wait>
+Think carefully about which
+shield to break!<F6>
+#### 1CB870:087
+After breaking all
+of their shields,<F6>
+#### 1CB870:089
+the player who hits the opponent
+directly wins!<F6>
+#### 1CB870:090
+If you start a new game, when
+your data is saved,<wait>
+your old save data
+will be erased.<wait>
+Start a new game?
+{@}Yes{@}No<CMD 18 03 02 0C 02>
+#### 1CB870:092
+<CMD 0F 03 00>So you're the strongest duelist
+in this town, <CMD 0A>, ota?<wait>
+<CMD 0F 02 00>Ugh... another weirdo...
+Wh-who are you?<wait>
+<CMD 0F 03 00>How rude
+of you, ota.<wait>
+Well, that doesn't
+matter, ota!<wait>
+Just hand over that
+legendary card, ota!<wait>
+<CMD 0F 02 00>Ngh! A bad guy!<wait>
+<CMD 0F 03 00>Even if you say no,
+I'll take it by force, ota!<wait>
+Now set your deck, ota!
+{@}Yes{@}No<CMD 05 03 02 0C 02>
+#### 1CB870:093
+<CMD 0F 02 00>No idea what's going on,
+but I won't lose!
+#### 1CB870:094
+<CMD 0F 02 00>Y-you're kinda scary, so I'll pass!
+#### 1CB870:096
+<CMD 0F 03 00>Ah! Hey!
+Wait, ota!<wait>
+<CMD 0F 01 00><CMD 0E 30 00>
+#### 1CB870:098
+<CMD 0F 02 00>How's that!<wait>
+<CMD 0F 03 00>You live up to your
+"strongest" title, ota.<wait>
+Well, that was just
+a greeting, ota.<wait>
+Next time I'm serious, ota!<wait>
+<CMD 0D 10 00>
+#### 1CB870:100
+<CMD 0F 02 00>That's enough!<wait>
+<CMD 0F 03 00>Drat!
+A troublesome guy showed up, ota!<wait>
+That's it for
+today, ota!<wait>
+<CMD 0F 01 00><CMD 0E 30 00>
+#### 1CB870:101
+<CMD 0F 02 00>Ah!
+Get back here!<wait>
+He got away...<wait>
+<CMD 0E 61 01>
+#### 1CB870:102
+<CMD 0F 03 00>Big Bro Shobu!<wait>
+<CMD 0F 02 00>Are you alright,
+<CMD 0A>?<wait>
+<CMD 0F 03 00>Heh heh!
+I wiped the floor with him!<wait>
+<CMD 0F 02 00>That's <CMD 0A> for you.<wait>
+<CMD 0F 03 00>Big Bro Shobu, do you
+know that guy?<wait>
+<CMD 0F 02 00>"Know" him? He's an enemy.
+You be careful too, <CMD 0A>!<wait>
+<CMD 0F 03 00>Yeah!
+#### 1CB870:104
+<CMD 0F 02 00>Ngh!
+This guy's strong!<wait>
+<CMD 0F 03 00>Gufufufufufufu!<wait>
+Strongest duelist or not,
+you're still just a kid, ota!<wait>
+Now hand over that
+legendary card, ota!<wait>
+<CMD 0F 01 00><CMD 0D 10 00>
+#### 1CB870:106
+<CMD 0F 02 00>That's enough!<wait>
+<CMD 0F 03 00>Ngh!
+A troublesome guy showed up, ota!<wait>
+That's it for
+today, ota!<wait>
+<CMD 0F 01 00><CMD 0E 30 00>
+#### 1CB870:108
+<CMD 0F 03 00>Big Bro Shobu!<wait>
+<CMD 0F 02 00>Are you alright,
+<CMD 0A>?<wait>
+<CMD 0F 03 00>Thanks, you saved me!<wait>
+Big Bro Shobu, do you
+know that guy?<wait>
+<CMD 0F 02 00>"Know" him? He's an enemy.
+You be careful too, <CMD 0A>!<wait>
+<CMD 0F 03 00>Yeah!
+#### 1CB870:110
+<CMD 0F 03 00>Gufufufufu,
+found you, ota♡<wait>
+<CMD 0F 02 00>Ah! It's you!<wait>
+<CMD 0F 03 00>Today you'll hand over
+the legendary card, ota!<wait>
+Now, prepare yourself, ota!
+{@}Yes{@}No<CMD 05 03 02 0C 02>
+#### 1CB870:111
+<CMD 0F 02 00>Bring it on!
+#### 1CB870:112
+<CMD 0F 02 00>Best not to mess
+with dangerous types!<wait>
+<CMD 0F 01 00><CMD 0D 20 00>
+#### 1CB870:115
+<CMD 0F 02 00>How's that!<wait>
+<CMD 0F 03 00>Ngh!
+You've gotten better, ota.<wait>
+<CMD 0F 02 00>I won't lose
+to bad guys!<wait>
+<CMD 0F 03 00>I'll pay you back for this, ota!
+Remember that, otaaa!
+#### 1CB870:117
+<CMD 0F 02 00>Dang it!
+I let my guard down!<wait>
+<CMD 0F 03 00>Doofufufufu!
+That was easy, ota!<wait>
+Now hand over the legend card, ota!<wait>
+<CMD 0F 01 00><CMD 0D 10 00>
+#### 1CB870:119
+<CMD 0F 02 00>That's enough!<wait>
+<CMD 0F 03 00>Another troublesome guy, ota!<wait>
+I'll come back for the
+legendary card another time, ota!<wait>
+<CMD 0F 01 00><CMD 0E 30 00>
+#### 1CB870:120
+<CMD 0F 02 00>Get back here!<wait>
+<CMD 0F 01 00><CMD 0D 30 00>
+#### 1CB870:122
+<CMD 0F 02 00>He's gone...<wait>
+<CMD 0F 01 00><CMD 0D 20 00>
+#### 1CB870:124
+<CMD 0F 03 00>Doofufufufu!
+You're alone today, ota!<wait>
+<CMD 0F 02 00>You again!<wait>
+<CMD 0F 03 00>If I don't bring back the
+legendary card today,<wait>
+Lord Zakira will be furious, ota!<wait>
+<CMD 0F 02 00>Like I care!
+I'm not handing this card over!<wait>
+<CMD 0F 03 00>Then we settle it in a duel, ota!
+{@}Yes{@}No<CMD 05 03 02 0C 02>
+#### 1CB870:125
+<CMD 0F 02 00>I won't lose to anyone!
+#### 1CB870:126
+<CMD 0F 02 00>Hah!
+I'm not messing with weirdos!<wait>
+<CMD 0F 01 00><CMD 0D 20 00>
+#### 1CB870:129
+<CMD 0F 02 00>How's that!<wait>
+<CMD 0F 03 00>Ngh!
+I couldn't win, ota...<wait>
+<CMD 0F 02 00>I won't lose
+to bad guys!<wait>
+<CMD 0F 03 00>If I go back like this,
+Lord Zakira will be furious, ota...
+#### 1CB870:131
+<CMD 0F 02 00>Dang it!<wait>
+<CMD 0F 03 00>Doofufufufu!
+That was easy, ota!<wait>
+Now hand over the legend card, ota!<wait>
+<CMD 0F 01 00><CMD 0D 10 00>
+#### 1CB870:134
+<CMD 0F 02 00>Get back here!<wait>
+<CMD 0F 01 00><CMD 0D 20 00>
+#### 1CB870:138
+<CMD 0F 03 00>Hello there!<wait>
+<CMD 0F 02 00>Oh!
+Hel... lo?<wait>
+<CMD 0F 03 00>Nice to meet you. You must
+be <CMD 0A>, right?<wait>
+<CMD 0F 02 00>Yeah...
+Who are you?<wait>
+<CMD 0F 03 00>I'm P-chan!<wait>
+<CMD 0A>, you're
+the strongest duelist, right?<wait>
+<CMD 0F 02 00>Heh heh... I guess!<wait>
+<CMD 0F 03 00>Wow, that's amazing!<wait>
+<CMD 0A>,
+will you duel with me?<wait>
+<CMD 0F 02 00>Sure!
+I'll take on any duel!<wait>
+<CMD 0F 03 00>But... I have
+one little request...<wait>
+<CMD 0F 02 00>What?<wait>
+<CMD 0F 03 00>If I win...<wait>
+<CMD 0F 02 00>Uh-huh, uh-huh.<wait>
+<CMD 0F 03 00>Please give me the legendary card♪<wait>
+<CMD 0D 10 00>
+#### 1CB870:140
+<CMD 0F 02 00>Wh-WHAT!?<wait>
+<CMD 0F 03 00>Now, I'll beat you up fast
+and take the legendary card home!<wait>
+Now, please set your deck.
+{@}Yes{@}No<CMD 05 03 02 0C 02>
+#### 1CB870:141
+<CMD 0F 02 00>You're with that
+Q guy, aren't you!<wait>
+I'll take you down!
+#### 1CB870:142
+<CMD 0F 02 00>You're with that
+Q guy, aren't you!<wait>
+<CMD 0F 03 00>And what if I am?<wait>
+You slowpoke, hurry up
+and set your deck!<wait>
+<CMD 0F 02 00>Hah! No way!<wait>
+I'm not doing what
+you people want!<wait>
+<CMD 0F 01 00><CMD 0D 20 00>
+#### 1CB870:143
+<CMD 0F 03 00>Ah! Hey!
+Wait right there!<wait>
+<CMD 0F 01 00><CMD 0E 30 00>
+#### 1CB870:145
+<CMD 0F 02 00>How's that!<wait>
+<CMD 0F 03 00>Ngh!
+You're quite good.<wait>
+<CMD 0F 02 00>Things won't go
+the way you people want!<wait>
+<CMD 0F 03 00>No choice, then.
+I'll just take it by force...<wait>
+<CMD 0F 01 00><CMD 0D 20 00>
+#### 1CB870:147
+<CMD 0F 02 00>That's enough!<wait>
+<CMD 0F 03 00>Tch!
+A troublesome one showed up.<wait>
+Well, I suppose that's
+enough for today.<wait>
+But next time, I will take
+that legendary card!<wait>
+<CMD 0F 01 00><CMD 0E 30 00>
+#### 1CB870:148
+<CMD 0F 02 00>Ah!
+Get back here!<wait>
+...He got away.<wait>
+<CMD 0F 01 00><CMD 0E 61 01>
+#### 1CB870:149
+<CMD 0F 03 00>Big Bro Shobu!<wait>
+<CMD 0F 02 00>Are you alright,
+<CMD 0A>?<wait>
+<CMD 0F 03 00>Heh heh!
+I scattered 'em easily!<wait>
+<CMD 0F 02 00>Nice one!
+But be careful.<wait>
+They may not look it, but
+they're very skilled.<wait>
+<CMD 0F 03 00>Those guys can come all they want.
+They're no match for me!
+#### 1CB870:151
+<CMD 0F 02 00>I lost...<wait>
+<CMD 0F 03 00>My my, so that's all the
+"strongest duelist" has?<wait>
+Not much at all.
+Frankly, you're small fry.<wait>
+<CMD 0F 02 00>Dang it!<wait>
+<CMD 0F 03 00>Now, I'll have you hand
+over the legendary card.<wait>
+<CMD 0F 01 00><CMD 0D 10 00>
+#### 1CB870:155
+<CMD 0F 03 00>Big Bro Shobu!<wait>
+<CMD 0F 02 00>Are you alright,
+<CMD 0A>?<wait>
+<CMD 0F 03 00>Thanks, you saved me!<wait>
+Was that one with that
+Ota Q guy too?<wait>
+<CMD 0F 02 00>Yeah... They may not look it,
+but they're very skilled.<wait>
+You be careful too, <CMD 0A>!<wait>
+<CMD 0F 03 00>Got it!
+#### 1CB870:157
+<CMD 0F 03 00>Hello there!
+We meet again.<wait>
+<CMD 0F 02 00>Ngh!
+You!<wait>
+<CMD 0F 03 00>You got away last time,<wait>
+but today you'll hand over
+the legendary card.<wait>
+If you give me that card,<wait>
+I'll give you lots of rare cards
+you've never even seen.<wait>
+How about it?
+Not a bad deal, I think.<wait>
+<CMD 0F 02 00>Rare cards I've never seen!?
+Whoa... I want 'em...<wait>
+But no way!<wait>
+<CMD 0F 03 00>Oh dear. If words won't work,
+I'll just have to take it by force.<wait>
+Hurry up and set your deck.
+{@}Yes{@}No<CMD 05 03 02 0C 02>
+#### 1CB870:158
+<CMD 0F 02 00>You people aren't
+getting this card!
+#### 1CB870:159
+<CMD 0F 02 00>No way!<wait>
+<CMD 0F 03 00>No confidence you can win?
+What a chicken.<wait>
+Some "strongest duelist"
+you are.<wait>
+<CMD 0F 02 00>I'm not falling for that!
+See ya!<wait>
+<CMD 0F 01 00><CMD 0D 20 00>
+#### 1CB870:160
+<CMD 0F 03 00>Ah!
+Wait!<wait>
+<CMD 0F 01 00><CMD 0E 30 00>
+#### 1CB870:162
+<CMD 0F 02 00>How's that!
+I win!<wait>
+<CMD 0F 03 00>As expected of the
+"strongest duelist," I suppose.<wait>
+<CMD 0F 02 00>Things won't go
+the way you people want!<wait>
+<CMD 0F 03 00>Well, I suppose that's
+enough for today.<wait>
+But next time we meet,
+it won't go like this!<wait>
+<CMD 0F 02 00>Come as often as you like!
+I'll beat you every time!
+#### 1CB870:164
+<CMD 0F 02 00>I lost...<wait>
+<CMD 0F 03 00>My my, so that's all the
+"strongest duelist" has?<wait>
+Not much at all.
+Frankly, you're small fry.<wait>
+<CMD 0F 02 00>Dang it!<wait>
+<CMD 0F 03 00>That card is far too good
+for small fry like you.<wait>
+Now, I'll have you hand
+over the legendary card.<wait>
+<CMD 0F 01 00><CMD 0D 10 00>
+#### 1CB870:166
+<CMD 0F 02 00>That's enough!<wait>
+<CMD 0F 03 00>Tch!
+Interrupted at the best part...<wait>
+No choice. That's all for today.<wait>
+But next time, I will take
+that legendary card!<wait>
+<CMD 0F 01 00><CMD 0E 30 00>
+#### 1CB870:167
+<CMD 0F 02 00>Wait!<wait>
+<CMD 0F 01 00><CMD 0D 30 00>
+#### 1CB870:169
+<CMD 0F 03 00>I found you.<wait>
+<CMD 0F 02 00>You again!<wait>
+<CMD 0F 03 00>Would you please hand
+that card over...<wait>
+If I don't bring that card
+back today,<wait>
+Lord Zakira will
+scold me...<wait>
+<CMD 0F 02 00>Like I care!<wait>
+Either way, you people
+aren't getting this card!<wait>
+<CMD 0F 03 00>No choice, then.
+If asking this nicely fails,<wait>
+I'll just have to crush
+you in a duel...<wait>
+Now, let's duel!
+{@}Yes{@}No<CMD 05 03 02 0C 02>
+#### 1CB870:174
+<CMD 0F 02 00>How's that!
+Coming back is pointless!<wait>
+<CMD 0F 03 00>Lord Zakira...
+Lord Zakira will scold me...<wait>
+<CMD 0F 02 00>I won't lose to anyone!
+#### 1CB870:176
+<CMD 0F 02 00>Ngh!<wait>
+<CMD 0F 03 00>Phew, you do live up
+to the "strongest" name.<wait>
+Even so, you're no
+match for us.<wait>
+<CMD 0F 02 00>I can't believe I lost...<wait>
+<CMD 0F 03 00>Now, as promised, I'll
+take the legendary card.<wait>
+<CMD 0F 02 00>S-stop it!<wait>
+<CMD 0F 01 00><CMD 0D 10 00>
+#### 1CB870:178
+<CMD 0F 02 00>Hold it right there!<wait>
+<CMD 0F 03 00>You're Kyoshiro Kokujo!<wait>
+<CMD 0F 02 00>You...
+who the hell are you!<wait>
+<CMD 0F 03 00>No choice. I'll leave
+it at that for today.<wait>
+<CMD 0F 02 00>Get back here!<wait>
+<CMD 0F 01 00><CMD 0E 30 00>
+#### 1CB870:179
+<CMD 0F 02 00>Tch!
+He got away...<wait>
+<CMD 0F 01 00><CMD 0E 64 01>
+#### 1CB870:180
+<CMD 0F 03 00>Th... thanks...<wait>
+<CMD 0F 02 00>What the hell were you
+doing, losing to a guy like that!<wait>
+Back to being a weak,
+small-fry duelist?<wait>
+<CMD 0F 03 00>Ngh!<wait>
+<CMD 0F 02 00>You're the one who beat
+this Grim Reaper before.<wait>
+Someone like that shouldn't be
+making a pathetic show of himself!<wait>
+<CMD 0F 03 00>I-I hate it, but
+I can't argue...<wait>
+<CMD 0F 02 00>Hmph. If it bugs you,
+get a lot better!<wait>
+See ya!

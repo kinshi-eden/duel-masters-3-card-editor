@@ -1,0 +1,1293 @@
+#### 1E5234:000 @1E1B28 term=FC
+・Charger
+・One of your creatures in the
+　battle zone gets "slayer" until
+　the end of the turn.
+#### 1E5234:001 @1E1B78 term=FC
+・When this creature would be
+　destroyed, you may return it to
+　your hand instead. If you do, put
+　a card from your hand into your
+　graveyard.
+#### 1E5234:002 @1E1BD1 term=FC
+・Nature stealth
+#### 1E5234:003 @1E1BDB term=FC
+・When this creature is destroyed,
+　your opponent discards a card at
+　random from his hand.
+#### 1E5234:004 @1E1C1C term=FC
+{K27F} Shield trigger
+・Destroy one of your opponent's
+　untapped light or untapped
+　nature creatures.
+#### 1E5234:005 @1E1C69 term=FC
+↺ Each player puts a card from his
+　mana zone into his graveyard.
+#### 1E5234:006 @1E1CA2 term=FC
+↺ Each of your fire creatures
+　gets "This creature can attack
+　untapped creatures" until the end
+　of the turn.
+#### 1E5234:007 @1E1CF2 term=FC
+・Evolution: Put on one of your
+　Rock Beasts.
+{K279} Double breaker
+・Water stealth
+#### 1E5234:008 @1E1D14 term=FC
+↺ Destroy one of your opponent's
+　creatures that has power 2000
+　or less.
+#### 1E5234:009 @1E1D4A term=FC
+・Destroy any number of your
+　opponent's creatures that have
+　total power 8000 or less.
+#### 1E5234:010 @1E1D91 term=FC
+{K279} Double breaker
+・Power attacker +3000
+・This creature can't be attacked.
+#### 1E5234:011 @1E1DC1 term=FC
+・While you have no shields, this
+　creature can attack untapped
+　creatures and has "Power
+　attacker +3000."
+#### 1E5234:012 @1E1E15 term=FC
+・Charger
+・One of your creatures gets
+　+2000 power until the end of
+　the turn.
+#### 1E5234:013 @1E1E6A term=FC
+・While you have no shields, this
+　creature gets +4000 power and
+　has "double breaker."
+#### 1E5234:014 @1E1EA6 term=FC
+・While you have no other
+　creatures in the battle zone, this
+　creature has "Power attacker
+　+4000" and "Double breaker."
+#### 1E5234:015 @1E1EF2 term=FC
+・Power attacker +1000
+・Light stealth
+#### 1E5234:016 @1E1F0A term=FC
+・This creature can't be attacked.
+#### 1E5234:017 @1E1F20 term=FC
+{K27A} Triple breaker
+・This creature can't be blocked by
+　any creature that has power
+　4000 or less.
+・This creature can't attack
+　unless you discard a card from
+　your hand.
+#### 1E5234:018 @1E1F8C term=FC
+↺ This turn, whenever any of your
+　nature creatures is attacking
+　your opponent and becomes
+　blocked, it breaks one of his
+　shields.
+#### 1E5234:019 @1E1FF5 term=FC
+・Evolution: Put on one of your
+　Tree Folk.
+{K279} Double breaker
+・Darkness stealth
+・Power attacker +2000
+#### 1E5234:020 @1E2025 term=FC
+{K279} Double breaker
+・Your opponent can't use the
+　"shield trigger" abilities of their
+　shields.
+#### 1E5234:021 @1E2043 term=FC
+↺ Put up to 3 cards from your
+　hand into your mana zone.
+#### 1E5234:022 @1E2072 term=FC
+↺ Return a creature from your
+　mana zone to your hand.
+#### 1E5234:023 @1E20A4 term=FC
+{K27F} Shield trigger
+・Whenever any of your creatures
+　would be destroyed this turn, put
+　it into your mana zone instead.
+#### 1E5234:024 @1E20FA term=FC
+・Charger
+・Put one of your creatures from
+　the battle zone into your mana
+　zone.
+#### 1E5234:025 @1E2138 term=FC
+・Power attacker +1000
+・Water stealth
+#### 1E5234:026 @1E2150 term=FC
+↺ Put the top card of your deck
+　into your mana zone.
+#### 1E5234:027 @1E217A term=FC
+・While attacking, this creature
+　gets +1000 power for each
+　other creature you have in the
+　battle zone.
+#### 1E5234:028 @1E21C4 term=FC
+・Choose one of your opponent's
+　water or darkness creatures in
+　the battle zone. Your opponent
+　puts that creature into his mana
+　zone.
+#### 1E5234:029 @1E21FE term=FC
+{K279} Double breaker
+・When one of your shields would
+　be broken, you may destroy this
+　creature instead.
+#### 1E5234:030 @1E2241 term=FC
+・Evolution: Put on one of your
+　Mecha Thunders.
+{K278} Blocker
+・This creature can't attack
+　players.
+・Whenever this creature blocks,
+　untap it after it battles.
+#### 1E5234:031 @1E22A5 term=FC
+{K279} Double breaker
+{K278} Dragon blocker
+・While battling a creature that
+　has Dragon in its race, this
+　creature gets +6000 power.
+#### 1E5234:032 @1E22EE term=FC
+・Whenever any of your creatures
+　attacks, you may choose one of
+　your opponent's creatures in the
+　battle zone and tap it.
+#### 1E5234:033 @1E2334 term=FC
+・Creatures that have power
+　3000 or more can't attack.
+#### 1E5234:034 @1E2357 term=FC
+👁 Whenever this creature is
+　attacking your opponent and isn't
+　blocked, untap all your creatures
+　in the battle zone except Solar
+　Grasses.
+#### 1E5234:035 @1E23C0 term=FC
+・Choose one of your opponent's
+　creatures in the battle zone and
+　tap it. Then you may choose one
+　of your creatures in the battle
+　zone. If you do, it can't be
+　blocked this turn.
+#### 1E5234:036 @1E2436 term=FC
+{K27F} Shield trigger
+・Choose one of your opponent's
+　creatures in the battle zone and
+　tap it. If it has Dragon in its
+　race, add the top card of your
+　deck to your shields face down.
+#### 1E5234:037 @1E24A4 term=FC
+・This creature can't be attacked
+　by any creature that has Dragon
+　in its race.
+#### 1E5234:038 @1E24C3 term=FC
+👁 Whenever this creature attacks,
+　you may look at 2 of your
+　opponent's shields. Then put
+　them back where they were.
+#### 1E5234:039 @1E2507 term=FC
+{K278} Blocker
+・Whenever a player casts a spell,
+　this creature gets +3000 power
+　until the end of the turn.
+#### 1E5234:040 @1E254D term=FC
+・Charger
+・Choose up to 2 of your
+　creatures in the battle zone. At
+　the end of the turn, you may
+　untap them.
+#### 1E5234:041 @1E259F term=FC
+・Evolution: Put on one of your
+　Cyber Lords.
+{K278} Blocker
+・Whenever your opponent uses
+　the "shield trigger" ability of one
+　of his shields, draw up to 2
+　cards.
+#### 1E5234:042 @1E25DE term=FC
+・This creature can't be blocked.
+・When this creature would be
+　destroyed, put it into your hand
+　instead.
+#### 1E5234:043 @1E2622 term=FC
+・Whenever this creature attacks,
+　you may draw a card for each
+　other tapped creature you have
+　in the battle zone.
+#### 1E5234:044 @1E2677 term=FC
+👁 When this creature attacks,
+　search your deck. You may take a
+　card from your deck and put it
+　into your hand. Then shuffle
+　your deck.
+#### 1E5234:045 @1E26D6 term=FC
+・Your creatures in the battle
+　zone can't be blocked this turn.
+#### 1E5234:046 @1E26F7 term=FC
+・Whenever this creature attacks,
+　you may look at your opponent's
+　hand and at the top card of his
+　deck.
+#### 1E5234:047 @1E2735 term=FC
+{K278} Blocker
+#### 1E5234:048 @1E273E term=FC
+・Choose a creature in the battle
+　zone and return it to its owner's
+　hand. If it has Dragon in its race,
+　you may draw a card.
+#### 1E5234:049 @1E2786 term=FC
+👁 This creature can't be blocked.
+#### 1E5234:050 @1E279E term=FC
+・This creature can't be blocked.
+#### 1E5234:051 @1E27B5 term=FC
+・When you put this creature into
+　the battle zone, look at your
+　opponent's hand.
+#### 1E5234:052 @1E27DF term=FC
+・Charger
+・Draw a card.
+#### 1E5234:053 @1E27F5 term=FC
+・Evolution: Put on one of your
+　creatures that has Dragon in its
+　race.
+{K27A} Triple breaker
+・This creature gets +2000
+　power for each creature in your
+　graveyard.
+#### 1E5234:054 @1E2846 term=FC
+・Each creature in the battle zone
+　has "slayer."
+#### 1E5234:055 @1E285F term=FC
+{K279} Double breaker
+・Whenever this creature attacks,
+　choose one of your shields and
+　put it into your graveyard.
+#### 1E5234:056 @1E28AE term=FC
+・Whenever you put a Dragonoid or
+　a creature that has Dragon in its
+　race into the battle zone,
+　destroy the creature that has
+　the least power in the battle
+　zone. If there's a tie, you choose
+　from among the tied creatures.
+#### 1E5234:057 @1E290C term=FC
+・Your opponent discards 2 cards
+　at random from their hand.
+#### 1E5234:058 @1E294B term=FC
+{K278} Blocker
+・This creature can't attack.
+・When you put another creature
+　into the battle zone, destroy this
+　creature.
+#### 1E5234:059 @1E29A2 term=FC
+👁 Whenever this creature is
+　attacking your opponent and isn't
+　blocked, you may destroy a
+　creature.
+#### 1E5234:060 @1E29FA term=FC
+・When you put this creature into
+　the battle zone, you may return
+　all creatures that have Dragon in
+　their race from your graveyard
+　to your hand.
+#### 1E5234:061 @1E2A41 term=FC
+👁 Whenever this creature attacks,
+　your opponent discards his hand.
+#### 1E5234:062 @1E2A6F term=FC
+{K279} Double breaker
+・When this creature battles,
+　destroy it after the battle.
+#### 1E5234:063 @1E2AA4 term=FC
+・When you put another creature
+　into the battle zone, destroy this
+　creature.
+#### 1E5234:064 @1E2ADC term=FC
+・Charger
+・Put a creature from your
+　graveyard into your hand.
+#### 1E5234:065 @1E2B0D term=FC
+・Evolution: Put on one of your
+　creatures that has Dragon in its
+　race.
+{K27A} Triple breaker
+・Whenever this creature attacks,
+　choose up to 2 cards in your
+　opponent's mana zone. Your
+　opponent puts those cards into
+　his graveyard.
+#### 1E5234:066 @1E2B63 term=FC
+{K279} Double breaker
+👁 Each of your creatures in the
+　battle zone has "speed attacker."
+#### 1E5234:067 @1E2B92 term=FC
+・When this creature is destroyed,
+　you may put a creature that has
+　Dragon in its race from your
+　hand into the battle zone.
+#### 1E5234:068 @1E2BD7 term=FC
+👁 Whenever this creature attacks,
+　you may destroy one of your
+　opponent's creatures that has
+　power 4000 or less.
+#### 1E5234:069 @1E2C28 term=FC
+・Until the end of the turn, each of
+　your Dragonoids in the battle
+　zone is an Armored Dragon in
+　addition to its other races, gets
+　+4000 power, and has "Double
+　breaker."
+#### 1E5234:070 @1E2C7C term=FC
+・When this creature is destroyed,
+　choose one of your shields and
+　put it into your graveyard.
+#### 1E5234:071 @1E2CC2 term=FC
+・This creature can't be attacked.
+・This creature can't attack
+　players.
+・Power attacker +1000
+#### 1E5234:072 @1E2D0B term=FC
+・Charger
+・Destroy one of your opponent's
+　creatures that has power 2000
+　or less.
+#### 1E5234:073 @1E2D49 term=FC
+・While attacking, this creature
+　gets +2000 power for each
+　other tapped creature you have
+　in the battle zone.
+#### 1E5234:074 @1E2D9C term=FC
+
+#### 1E5234:075 @1E2D9D term=FC
+👁 This creature can attack
+　untapped creatures and has
+　"Power attacker +4000."
+#### 1E5234:076 @1E2DDA term=FC
+・Each creature in the battle zone
+　that has Dragon in its race has
+　"speed attacker."
+#### 1E5234:077 @1E2DF7 term=FC
+・Evolution: Put on one of your
+　creatures that has Dragon in its
+　race.
+{K279} Double breaker
+・After you cast a spell by using
+　its "shield trigger" ability, put it
+　into your hand instead of your
+　graveyard.
+#### 1E5234:078 @1E2E52 term=FC
+↺ Search your deck. You may take
+　a creature that has Dragon in its
+　race from your deck and put it
+　into the battle zone. Then
+　shuffle your deck. That creature
+　has "speed attacker." At the end
+　of the turn, destroy it.
+#### 1E5234:079 @1E2ED6 term=FC
+{K279} Double breaker
+・When you put this creature into
+　the battle zone, your opponent
+　may choose a creature in his hand
+　and put it into the battle zone.
+#### 1E5234:080 @1E2F33 term=FC
+👁 Whenever this creature is
+　attacking your opponent and
+　becomes blocked, it breaks one of
+　your opponent's shields.
+#### 1E5234:081 @1E2F8B term=FC
+・Charger
+・Whenever any of your creatures
+　would be destroyed this turn, put
+　it into your mana zone instead.
+#### 1E5234:082 @1E2FCE term=FC
+・Whenever this creature becomes
+　blocked, you may put the top card
+　of your deck into your mana zone.
+#### 1E5234:083 @1E3012 term=FC
+・When this creature would be
+　destroyed, if you have a creature
+　that has Dragon in its race in
+　your mana zone, put this
+　creature into your mana zone
+　instead of destroying it. Then
+　return a creature that has
+　Dragon in its race from your
+　mana zone to your hand.
+#### 1E5234:084 @1E30A1 term=FC
+・Charger
+・Each of your creatures in the
+　battle zone gets +3000 power
+　until the end of the turn.
+#### 1E5234:085 @1E30DA term=FC
+{K279} Double breaker
+・Power attacker +3000
+#### 1E5234:086 @1E30F4 term=FC
+👁 This creature gets +5000
+　power and has "double breaker."
+#### 1E5234:087 @1E311B term=FC
+・Whenever you put a Dragonoid or
+　a creature that has Dragon in its
+　race into the battle zone, put the
+　top card of your deck into your
+　mana zone.
+#### 1E5234:088 @1E316A term=FC
+・Whenever another creature is
+　put into the battle zone, this
+　creature gets +3000 power
+　until the end of the turn.
+#### 1E5234:089 @1E31AF term=FC
+・When you put this creature into
+　the battle zone, choose a race
+　other than Mecha Del Sol. Each
+　creature of that race gets
+　+4000 power.
+・Whenever your opponent would
+　choose a creature in the battle
+　zone, he can't choose this one.
+#### 1E5234:090 @1E3233 term=FC
+・Evolution: Put on one of your
+　Guardians.
+{K279} Double breaker
+・Whenever your opponent uses
+　the "shield trigger" ability of one
+　of his shields, you may add the
+　top card of your deck to your
+　shields face down.
+#### 1E5234:091 @1E328D term=FC
+・Whenever another creature
+　would be destroyed, it stays in
+　the battle zone instead.
+#### 1E5234:092 @1E32D1 term=FC
+・Whenever you put a Guardian
+　into the battle zone, you may
+　choose one of your opponent's
+　creatures in the battle zone and
+　tap it.
+#### 1E5234:093 @1E330F term=FC
+・Charger
+・Add a card from your hand to
+　your shields face down.
+#### 1E5234:094 @1E3345 term=FC
+↺ Choose a race. At the end of
+　this turn, untap all creatures of
+　that race in the battle zone.
+#### 1E5234:095 @1E338A term=FC
+{K278} Blocker
+・This creature can't attack
+　players.
+・At the end of each of your turns,
+　you may untap this creature.
+#### 1E5234:096 @1E33DD term=FC
+{K27F} Shield trigger
+・Choose a race. Until the start of
+　your next turn, each of your
+　creatures in the battle zone of
+　that race gets "Blocker."
+#### 1E5234:097 @1E3428 term=FC
+・Whenever this creature is
+　attacking your opponent and isn't
+　blocked, search your deck. You
+　may take a spell from your deck,
+　show that spell to your opponent,
+　and put it into your hand. Then
+　shuffle your deck.
+#### 1E5234:098 @1E34AC term=FC
+{K278} Blocker
+・This creature can't attack
+　players.
+・When this creature is destroyed,
+　choose up to 2 of your
+　opponent's creatures in the
+　battle zone and tap them.
+#### 1E5234:099 @1E351D term=FC
+・When this creature would be
+　destroyed, if another Kalute,
+　Vizier of Eternity is in the battle
+　zone, return this creature to
+　your hand instead.
+#### 1E5234:100 @1E3578 term=FC
+・Choose one of your creatures in
+　the battle zone. It can't be
+　blocked this turn.
+#### 1E5234:101 @1E35B8 term=FC
+・Whenever this creature is
+　attacking your opponent and isn't
+　blocked, choose one of your
+　opponent's shields and turn it
+　face up.
+#### 1E5234:102 @1E360C term=FC
+・Whenever you put another
+　creature that has Cyber in its
+　race into the battle zone, you
+　may draw a card.
+#### 1E5234:103 @1E3646 term=FC
+・Evolution: Put on one of your
+　Cyber Lords.
+・Whenever you put another
+　creature into the battle zone,
+　return this creature to your
+　hand.
+・Whenever this creature becomes
+　blocked, return the blocking
+　creature to its owner's hand.
+　(This creature stays tapped.)
+#### 1E5234:104 @1E36D4 term=FC
+{K278} Blocker
+・This creature can't attack.
+・Whenever this creature blocks,
+　look at the top 4 cards of your
+　deck. Put one of them into your
+　hand, and put the rest on the
+　bottom of your deck in any order.
+#### 1E5234:105 @1E376B term=FC
+・Charger
+・Choose up to 2 creatures in the
+　battle zone and return them to
+　their owners' hands.
+#### 1E5234:106 @1E379E term=FC
+・When you put this creature into
+　the battle zone, look at your
+　opponent's shields. Then put
+　them back where they were.
+#### 1E5234:107 @1E37E4 term=FC
+↺ Choose a race. Whenever one of
+　your creatures of that race
+　would be destroyed this turn,
+　return it to your hand instead.
+#### 1E5234:108 @1E382B term=FC
+{K27F} Shield trigger
+・Look at the top 4 cards of your
+　deck. Put one of them into your
+　hand, and put the rest on the
+　bottom of your deck in any order.
+#### 1E5234:109 @1E3895 term=FC
+・Whenever this creature is
+　attacking your opponent and isn't
+　blocked, you may choose a
+　creature in the battle zone and
+　return it to its owner's hand.
+#### 1E5234:110 @1E38EF term=FC
+{K278} Blocker
+・Whenever you put another
+　creature into the battle zone,
+　return this creature from the
+　battle zone to your hand.
+#### 1E5234:111 @1E3931 term=FC
+{K278} Blocker
+・This creature can't attack.
+・Whenever this creature blocks,
+　look at the top 4 cards of your
+　deck. Put one of them into your
+　hand, and put the rest on the
+　bottom of your deck in any order.
+#### 1E5234:112 @1E39C8 term=FC
+・Choose a race. Creatures of
+　that race can't be blocked this
+　turn.
+#### 1E5234:113 @1E39F7 term=FC
+{K279} Double breaker
+・When this creature is destroyed,
+　destroy all creatures.
+#### 1E5234:114 @1E3A3D term=FC
+・Evolution: Put on one of your
+　Dark Lords.
+{K279} Double breaker
+・Whenever you put a Ghost into
+　the battle zone, you may destroy
+　one of your opponent's untapped
+　creatures.
+#### 1E5234:115 @1E3AAA term=FC
+・Each creature attacks each turn
+　if able.
+#### 1E5234:116 @1E3ACD term=FC
+・Whenever your opponent casts a
+　spell, he chooses and discards a
+　card from his hand, then chooses
+　a card in his mana zone and puts
+　it into his graveyard.
+#### 1E5234:117 @1E3B37 term=FC
+・Charger
+・Search a player's deck. You may
+　take a card from that deck and
+　put it into that player's
+　graveyard. Then the player
+　shuffles his deck.
+#### 1E5234:118 @1E3B8A term=FC
+・This creature gets +2000
+　power for each darkness
+　creature in your graveyard.
+・While this creature has power
+　6000 or more, it has "Double
+　breaker."
+#### 1E5234:119 @1E3BEF term=FC
+↺ Choose a race. Each creature
+　of that race gets "slayer" until
+　the end of the turn.
+#### 1E5234:120 @1E3C25 term=FC
+・Your opponent chooses one of
+　his creatures in the battle zone
+　or one of his shields and puts it
+　into his graveyard.
+#### 1E5234:121 @1E3C70 term=FC
+{K278} Blocker
+・This creature can't attack.
+{K27C} Slayer
+#### 1E5234:122 @1E3C97 term=FC
+・Whenever this creature is
+　attacking your opponent and isn't
+　blocked, your opponent chooses
+　one of his creatures and
+　destroys it.
+#### 1E5234:123 @1E3CFC term=FC
+・When this creature is destroyed,
+　you may return another creature
+　from your graveyard to your
+　hand.
+#### 1E5234:124 @1E3D43 term=FC
+{K27F} Shield trigger
+・Choose a race. Return up to 3
+　creatures of that race from your
+　graveyard to your hand.
+#### 1E5234:125 @1E3D89 term=FC
+・This creature gets +3000
+　power for each card in your hand.
+・While this creature has power
+　6000 or more, it has "Double
+　breaker."
+・While this creature has power
+　15000 or more, it has "Triple
+　breaker" instead of "double
+　breaker."
+#### 1E5234:126 @1E3E0A term=FC
+・Evolution: Put on one of your
+　Armored Wyverns.
+{K279} Double breaker
+・Whenever this creature is
+　attacking your opponent and isn't
+　blocked, take an extra turn after
+　this one.
+・At the end of your turn, return
+　this creature to your hand.
+#### 1E5234:127 @1E3E99 term=FC
+ヽ Speed attacker
+・Whenever this creature is
+　attacking your opponent and isn't
+　blocked, you may destroy one of
+　your opponent's creatures that
+　has power 3000 or less.
+#### 1E5234:128 @1E3F10 term=FC
+・Whenever one of your Armorloids
+　is destroyed, your opponent
+　chooses a card in his mana zone
+　and puts it into his graveyard.
+#### 1E5234:129 @1E3F5C term=FC
+・Destroy all creatures that have
+　power 4000 or less.
+#### 1E5234:130 @1E3F8A term=FC
+・While attacking a creature, this
+　creature can't be blocked.
+・Power attacker +3000
+#### 1E5234:131 @1E3FC5 term=FC
+↺ Choose a race. Each creature
+　of that race attacks this turn if
+　able and gets "power attacker
+　+4000" until the end of the
+　turn.
+#### 1E5234:132 @1E400B term=FC
+・Choose one of your creatures in
+　the battle zone. Whenever that
+　creature wins a battle this turn,
+　untap it.
+#### 1E5234:133 @1E4060 term=FC
+・Whenever this creature is
+　attacking your opponent and isn't
+　blocked, your opponent chooses a
+　card in his mana zone and puts it
+　into his graveyard.
+#### 1E5234:134 @1E40BF term=FC
+・Whenever this creature attacks,
+　choose one of your shields and
+　put it into your graveyard.
+#### 1E5234:135 @1E4101 term=FC
+・While attacking a creature, this
+　creature can't be blocked.
+・Power attacker +3000
+#### 1E5234:136 @1E413C term=FC
+・Choose a race. This turn, each
+　creature of that race can attack
+　untapped creatures and can't be
+　blocked while attacking a
+　creature.
+#### 1E5234:137 @1E419A term=FC
+{K27A} Triple breaker
+・When you put this creature into
+　the battle zone, your opponent
+　chooses up to 2 creatures in his
+　hand and puts them into the
+　battle zone.
+#### 1E5234:138 @1E41FA term=FC
+・Whenever you put another
+　creature into the battle zone,
+　each Beast Folk in the battle
+　zone gets +2000 power and
+　"double breaker" until the end of
+　the turn.
+#### 1E5234:139 @1E4260 term=FC
+・Evolution: Put on one of your
+　Beast Folk.
+・Whenever this creature attacks,
+　you may choose one of your
+　opponent's untapped creatures
+　that has "blocker." This turn,
+　that creature blocks this
+　creature if able and this creature
+　can't be blocked by other
+　creatures.
+・Whenever this creature becomes
+　blocked, it gets +3000 power
+　until the end of the turn.
+#### 1E5234:140 @1E4344 term=FC
+・This creature gets +2000
+　power for each of your other
+　nature creatures in the battle
+　zone.
+・While this creature has power
+　6000 or more, it has "double
+　breaker."
+#### 1E5234:141 @1E43B5 term=FC
+・For each card in your mana zone,
+　put a card from the top of your
+　deck into your mana zone tapped.
+#### 1E5234:142 @1E4403 term=FC
+↺ Choose a race. Creatures of
+　that race can't be blocked by
+　creatures that have power
+　3000 or less this turn.
+#### 1E5234:143 @1E4449 term=FC
+・When you put this creature into
+　the battle zone, search your
+　deck. You may take a Whispering
+　Totem from your deck, show that
+　creature to your opponent, and
+　put it into your hand. Then
+　shuffle your deck.
+#### 1E5234:144 @1E44B6 term=FC
+・Charger
+・Your opponent chooses one of
+　his creatures in the battle zone
+　and puts it into his mana zone.
+#### 1E5234:145 @1E44F8 term=FC
+・When this creature would be
+　destroyed, put it into your mana
+　zone instead.
+#### 1E5234:146 @1E4523 term=FC
+{K27F} Shield trigger
+・Power attacker +3000
+#### 1E5234:147 @1E453C term=FC
+・Whenever this creature is
+　attacking your opponent and isn't
+　blocked, search your deck. You
+　may take a creature from your
+　deck, show that creature to your
+　opponent, and put it into your
+　hand. Then shuffle your deck.
+#### 1E5234:148 @1E45BC term=FC
+・Choose a race. You may put any
+　number of creatures of that race
+　from your hand into your mana
+　zone.
+#### 1E5234:149 @1E4603 term=FC
+・Evolution: Put on one of your
+　Humans.
+{K279} Double breaker
+・While attacking, this creature
+　gets +1000 power for each
+　other fire creature in the battle
+　zone.
+#### 1E5234:150 @1E4663 term=FC
+・Evolution: Put on one of your
+　Armored Dragons.
+{K27B} Crew breaker: Armored Dragon
+#### 1E5234:151 @1E4687 term=FC
+{K278} Light blocker
+・Whenever this creature loses a
+　battle against a light creature,
+　this creature isn't destroyed.
+#### 1E5234:152 @1E46C3 term=FC
+{K278} Darkness blocker
+・When this creature loses a battle
+　against a darkness creature, this
+　creature isn't destroyed.
+#### 1E5234:153 @1E46FF term=FC
+{K279} Double breaker
+・Whenever one of your creatures
+　is destroyed, you may untap this
+　creature.
+#### 1E5234:154 @1E4765 term=FC
+{K279} Double breaker
+・When you put this creature into
+　the battle zone, search your
+　deck. You may take an Armored
+　Dragon from your deck, show
+　that Armored Dragon to your
+　opponent, and put it into your
+　hand. Then shuffle your deck.
+#### 1E5234:155 @1E47DD term=FC
+{K27B} Crew breaker: Dragon
+・This creature gets +5000
+　power for each of your other
+　creatures in the battle zone that
+　has Dragon in its race.
+#### 1E5234:156 @1E482E term=FC
+・Instead of having this creature
+　attack, you may tap this creature
+　to use the ↺ability of
+　another creature in the battle
+　zone.
+#### 1E5234:157 @1E4876 term=FC
+・Evolution: Put on one of your
+　Armored Dragons.
+{K27B} Crew breaker: Dragonoid
+#### 1E5234:158 @1E489B term=FC
+・Evolution: Put on one of your
+　Giant Insects.
+{K279} Double breaker
+・Each of your other creatures in
+　the battle zone that has power
+　5000 or more breaks one more
+　shield.
+#### 1E5234:159 @1E490B term=FC
+{K279} Double breaker
+・Whenever you put a creature,
+　you may return a creature that
+　has the same race as that
+　creature from your graveyard to
+　your hand.
+#### 1E5234:160 @1E496C term=FC
+・Each of your non-Dragon
+　creatures gets "power attacker
+　+4000".
+#### 1E5234:161 @1E49AB term=FC
+・Evolution: Put on one of your
+　Cyber Viruses.
+・When you put this creature into
+　the battle zone, draw up to 3
+　cards.
+#### 1E5234:162 @1E49E7 term=FC
+・Power attacker +1000
+・Whenever this creature attacks,
+　you may reveal the top card of
+　your deck. If it's a Dragon, put
+　it. Otherwise, put it into your
+　graveyard.
+#### 1E5234:163 @1E4A6C term=FC
+・This creature gets +1000 power
+　for each light card in your
+　graveyard.
+#### 1E5234:164 @1E4AA4 term=FC
+{K278} Blocker
+・Human hunter
+・This creature can't attack
+　players.
+#### 1E5234:165 @1E4ADF term=FC
+{K278} Blocker
+・This creature can't attack
+　players.
+・When you put this creature into
+　the battle zone, each player puts
+　the top 2 cards of their deck into
+　their shield zone face down.
+#### 1E5234:166 @1E4B88 term=FC
+・Beast Folk hunter
+・This creature can't be blocked.
+#### 1E5234:167 @1E4BAF term=FC
+・Evolution: Put on one of your
+　Cyber Lords.
+・When you put this creature into
+　the battle zone, you may add a
+　number of cards from your hand
+　to your shields face down. If you
+　do, put the same number of cards
+　from your shields into your hand.
+#### 1E5234:168 @1E4C53 term=FC
+・Guardian hunter
+・When you put this creature into
+　the battle zone, your opponent
+　discards a card.
+#### 1E5234:169 @1E4CAA term=FC
+↺ Search your opponent's deck for
+　a card and put it into their
+　graveyard. Then shuffle their
+　deck.
+#### 1E5234:170 @1E4CE9 term=FC
+・Liquid People hunter
+ヽ Speed attacker
+・At the end of your turn, return
+　this creature to your hand.
+#### 1E5234:171 @1E4D3F term=FC
+{K279} Double breaker
+ヽ Speed attacker
+・While your opponent has a light
+　creature, at the end of each of
+　your turns, you may untap this
+　creature.
+・While your opponent has a water
+　creature, this creature can't be
+　blocked.
+・While your opponent has a
+　darkness creature, this creature
+　gets "slayer".
+・When you put this creature into
+　the battle zone, if your opponent
+　has a nature creature, put the
+　top card of your deck into your
+　mana zone.
+#### 1E5234:172 @1E4E52 term=FC
+・Ghost hunter
+・Power attacker +2000
+#### 1E5234:173 @1E4E6E term=FC
+・When you put this creature into
+　the battle zone, choose up to 3
+　cards from a player's graveyard.
+　That player adds those cards to
+　their deck and shuffles it.
+#### 1E5234:174 @1E4ECF term=FC
+・Whenever a player casts a spell,
+　tap one of your opponent's
+　creatures at random.
+#### 1E5234:175 @1E4F0E term=FC
+↺ Randomly choose a spell in your
+　mana zone and return it to your
+　hand.
+・Your spells cost 3 less to cast.
+#### 1E5234:176 @1E4F74 term=FC
+・When you put this creature into
+　the battle zone, draw a card.
+・At the end of your turn, return a
+　creature to its owner's hand at
+　random.
+#### 1E5234:177 @1E4FF4 term=FC
+{K278} Blocker
+・This creature can't attack.
+・When this creature is destroyed,
+　draw one to three cards at
+　random.
+#### 1E5234:178 @1E5042 term=FC
+↺ Destroy one of your opponent's
+　creatures at random.
+#### 1E5234:179 @1E5072 term=FC
+・Even if this creature wins a
+　battle, it may be destroyed at
+　random after the battle.
+#### 1E5234:180 @1E50A5 term=FC
+ヽ Speed attacker
+・Power attacker +1000 to
+　+10000 at random
+・At the end of your turn, this
+　creature may return to your hand
+　at random.
+・While this creature has power
+　6000 or more, it has "double
+　breaker".
+・While this creature has power
+　12000 or more, it has "triple
+　breaker".
+#### 1E5234:181 @1E514C term=FC
+・When you put this creature into
+　the battle zone, choose a power
+　from 3000~6000 at random,
+　and destroy all creatures that
+　have that power or more.
+#### 1E5234:182 @1E51B7 term=FC
+{K279} Double breaker
+・After this creature attacks, this
+　creature may randomly untap.
+#### 1E5234:183 @1E51F5 term=FC
+・At the end of your turn, put a
+　creature in the battle zone into
+　its owner's mana zone at random.
+#### 1E5234:184 @1E5232 term=FC
+　　(♪[1E]ずね♪[1E]ずム♪[1E]ずロ♪[1E]ず__[1E]ずけ_[1E]ず[A2]_[1E]ず{K21C}[1E]ずぼ‾[1E]ずJ‾[1E]ず[91]‾[1E]ずチ‾[1E]ずぱ[1E][1E]ずこ[1E][1E]ずヲ[1E][1E]ず{K21E}[1E]ずぞ[1F][1E]ず [1F][1E]ずわ[1F][1E]ず[F5][1F][1E]ず% [1E]ずC [1E]ずつ [1E]ず‥ [1E]ず
+ [1E]ず8![1E]ずP![1E]ずは![1E]ずト![1E]ず[FE]![1E]ずA"[1E]ず・"[1E]ず[EE]"[1E]ず4▼[1E]ずW▼[1E]ずタ▼[1E]ず6♡[1E]ず‥♡[1E]ずテ♡[1E]ずじ%[1E]ずM%[1E]ずっ%[1E]ずガ%[1E]ず"&[1E]ずぬ&[1E]ずヨ&[1E]ず<F7>&[1E]ず5'[1E]ず~'[1E]ずよ'[1E]ずょ'[1E]ずオ'[1E]ずギ'[1E]ず[F5]'[1E]ずF([1E]ず[5F]([1E]ずョ([1E]ずぢ)[1E]ずK)[1E]ず[A2])[1E]ず
+)[1E]ずA*[1E]ずそ*[1E]ず‥*[1E]ずワ*[1E]ずづ+[1E]ずう+[1E]ず[92]+[1E]ずラ+[1E]ず(、[1E]ずふ、[1E]ずツ、[1E]ずだー[1E]ずIー[1E]ずゃー[1E]ずゅー[1E]ずレー[1E]ず<F7>ー[1E]ずR.[1E]ずヨ.[1E]ず3/[1E]ずろ/[1E]ずホ/[1E]ずぶ0[1E]ず[A1]0[1E]ずレ0[1E]ず[F4]0[1E]ず♪1[1E]ずこ1[1E]ずッ1[1E]ず32[1E]ずん2[1E]ずム2[1E]ずど3[1E]ずE3[1E]ずれ3[1E]ずン3[1E]ず(4[1E]ずャ4[1E]ず‾5[1E]ずね5[1E]ずク5[1E]ずぢ6[1E]ずF6[1E]ずヤ6[1E]ずさ7[1E]ずょ7[1E]ず[E4]7[1E]ず+8[1E]ず[95]8[1E]ず[EF]8[1E]ず19[1E]ずネ9[1E]ず<F7>9[1E]ず=:[1E]ずェ:[1E]ずヘ:[1E]ず7▶[1E]ずれ▶[1E]ず[EF]▶[1E]ず%[3C][1E]ずた[3C][1E]ずぁ[3C][1E]ず
+#### 1E5234:185 @1E5232 term=FC
+　　(♪[1E]ずね♪[1E]ずム♪[1E]ずロ♪[1E]ず__[1E]ずけ_[1E]ず[A2]_[1E]ず{K21C}[1E]ずぼ‾[1E]ずJ‾[1E]ず[91]‾[1E]ずチ‾[1E]ずぱ[1E][1E]ずこ[1E][1E]ずヲ[1E][1E]ず{K21E}[1E]ずぞ[1F][1E]ず [1F][1E]ずわ[1F][1E]ず[F5][1F][1E]ず% [1E]ずC [1E]ずつ [1E]ず‥ [1E]ず
+ [1E]ず8![1E]ずP![1E]ずは![1E]ずト![1E]ず[FE]![1E]ずA"[1E]ず・"[1E]ず[EE]"[1E]ず4▼[1E]ずW▼[1E]ずタ▼[1E]ず6♡[1E]ず‥♡[1E]ずテ♡[1E]ずじ%[1E]ずM%[1E]ずっ%[1E]ずガ%[1E]ず"&[1E]ずぬ&[1E]ずヨ&[1E]ず<F7>&[1E]ず5'[1E]ず~'[1E]ずよ'[1E]ずょ'[1E]ずオ'[1E]ずギ'[1E]ず[F5]'[1E]ずF([1E]ず[5F]([1E]ずョ([1E]ずぢ)[1E]ずK)[1E]ず[A2])[1E]ず
+)[1E]ずA*[1E]ずそ*[1E]ず‥*[1E]ずワ*[1E]ずづ+[1E]ずう+[1E]ず[92]+[1E]ずラ+[1E]ず(、[1E]ずふ、[1E]ずツ、[1E]ずだー[1E]ずIー[1E]ずゃー[1E]ずゅー[1E]ずレー[1E]ず<F7>ー[1E]ずR.[1E]ずヨ.[1E]ず3/[1E]ずろ/[1E]ずホ/[1E]ずぶ0[1E]ず[A1]0[1E]ずレ0[1E]ず[F4]0[1E]ず♪1[1E]ずこ1[1E]ずッ1[1E]ず32[1E]ずん2[1E]ずム2[1E]ずど3[1E]ずE3[1E]ずれ3[1E]ずン3[1E]ず(4[1E]ずャ4[1E]ず‾5[1E]ずね5[1E]ずク5[1E]ずぢ6[1E]ずF6[1E]ずヤ6[1E]ずさ7[1E]ずょ7[1E]ず[E4]7[1E]ず+8[1E]ず[95]8[1E]ず[EF]8[1E]ず19[1E]ずネ9[1E]ず<F7>9[1E]ず=:[1E]ずェ:[1E]ずヘ:[1E]ず7▶[1E]ずれ▶[1E]ず[EF]▶[1E]ず%[3C][1E]ずた[3C][1E]ずぁ[3C][1E]ず
+#### 1E5234:186 @1E5232 term=FC
+　　(♪[1E]ずね♪[1E]ずム♪[1E]ずロ♪[1E]ず__[1E]ずけ_[1E]ず[A2]_[1E]ず{K21C}[1E]ずぼ‾[1E]ずJ‾[1E]ず[91]‾[1E]ずチ‾[1E]ずぱ[1E][1E]ずこ[1E][1E]ずヲ[1E][1E]ず{K21E}[1E]ずぞ[1F][1E]ず [1F][1E]ずわ[1F][1E]ず[F5][1F][1E]ず% [1E]ずC [1E]ずつ [1E]ず‥ [1E]ず
+ [1E]ず8![1E]ずP![1E]ずは![1E]ずト![1E]ず[FE]![1E]ずA"[1E]ず・"[1E]ず[EE]"[1E]ず4▼[1E]ずW▼[1E]ずタ▼[1E]ず6♡[1E]ず‥♡[1E]ずテ♡[1E]ずじ%[1E]ずM%[1E]ずっ%[1E]ずガ%[1E]ず"&[1E]ずぬ&[1E]ずヨ&[1E]ず<F7>&[1E]ず5'[1E]ず~'[1E]ずよ'[1E]ずょ'[1E]ずオ'[1E]ずギ'[1E]ず[F5]'[1E]ずF([1E]ず[5F]([1E]ずョ([1E]ずぢ)[1E]ずK)[1E]ず[A2])[1E]ず
+)[1E]ずA*[1E]ずそ*[1E]ず‥*[1E]ずワ*[1E]ずづ+[1E]ずう+[1E]ず[92]+[1E]ずラ+[1E]ず(、[1E]ずふ、[1E]ずツ、[1E]ずだー[1E]ずIー[1E]ずゃー[1E]ずゅー[1E]ずレー[1E]ず<F7>ー[1E]ずR.[1E]ずヨ.[1E]ず3/[1E]ずろ/[1E]ずホ/[1E]ずぶ0[1E]ず[A1]0[1E]ずレ0[1E]ず[F4]0[1E]ず♪1[1E]ずこ1[1E]ずッ1[1E]ず32[1E]ずん2[1E]ずム2[1E]ずど3[1E]ずE3[1E]ずれ3[1E]ずン3[1E]ず(4[1E]ずャ4[1E]ず‾5[1E]ずね5[1E]ずク5[1E]ずぢ6[1E]ずF6[1E]ずヤ6[1E]ずさ7[1E]ずょ7[1E]ず[E4]7[1E]ず+8[1E]ず[95]8[1E]ず[EF]8[1E]ず19[1E]ずネ9[1E]ず<F7>9[1E]ず=:[1E]ずェ:[1E]ずヘ:[1E]ず7▶[1E]ずれ▶[1E]ず[EF]▶[1E]ず%[3C][1E]ずた[3C][1E]ずぁ[3C][1E]ず
+#### 1E5234:187 @1E5232 term=FC
+　　(♪[1E]ずね♪[1E]ずム♪[1E]ずロ♪[1E]ず__[1E]ずけ_[1E]ず[A2]_[1E]ず{K21C}[1E]ずぼ‾[1E]ずJ‾[1E]ず[91]‾[1E]ずチ‾[1E]ずぱ[1E][1E]ずこ[1E][1E]ずヲ[1E][1E]ず{K21E}[1E]ずぞ[1F][1E]ず [1F][1E]ずわ[1F][1E]ず[F5][1F][1E]ず% [1E]ずC [1E]ずつ [1E]ず‥ [1E]ず
+ [1E]ず8![1E]ずP![1E]ずは![1E]ずト![1E]ず[FE]![1E]ずA"[1E]ず・"[1E]ず[EE]"[1E]ず4▼[1E]ずW▼[1E]ずタ▼[1E]ず6♡[1E]ず‥♡[1E]ずテ♡[1E]ずじ%[1E]ずM%[1E]ずっ%[1E]ずガ%[1E]ず"&[1E]ずぬ&[1E]ずヨ&[1E]ず<F7>&[1E]ず5'[1E]ず~'[1E]ずよ'[1E]ずょ'[1E]ずオ'[1E]ずギ'[1E]ず[F5]'[1E]ずF([1E]ず[5F]([1E]ずョ([1E]ずぢ)[1E]ずK)[1E]ず[A2])[1E]ず
+)[1E]ずA*[1E]ずそ*[1E]ず‥*[1E]ずワ*[1E]ずづ+[1E]ずう+[1E]ず[92]+[1E]ずラ+[1E]ず(、[1E]ずふ、[1E]ずツ、[1E]ずだー[1E]ずIー[1E]ずゃー[1E]ずゅー[1E]ずレー[1E]ず<F7>ー[1E]ずR.[1E]ずヨ.[1E]ず3/[1E]ずろ/[1E]ずホ/[1E]ずぶ0[1E]ず[A1]0[1E]ずレ0[1E]ず[F4]0[1E]ず♪1[1E]ずこ1[1E]ずッ1[1E]ず32[1E]ずん2[1E]ずム2[1E]ずど3[1E]ずE3[1E]ずれ3[1E]ずン3[1E]ず(4[1E]ずャ4[1E]ず‾5[1E]ずね5[1E]ずク5[1E]ずぢ6[1E]ずF6[1E]ずヤ6[1E]ずさ7[1E]ずょ7[1E]ず[E4]7[1E]ず+8[1E]ず[95]8[1E]ず[EF]8[1E]ず19[1E]ずネ9[1E]ず<F7>9[1E]ず=:[1E]ずェ:[1E]ずヘ:[1E]ず7▶[1E]ずれ▶[1E]ず[EF]▶[1E]ず%[3C][1E]ずた[3C][1E]ずぁ[3C][1E]ず
+#### 1E5234:188 @1E5232 term=FC
+　　(♪[1E]ずね♪[1E]ずム♪[1E]ずロ♪[1E]ず__[1E]ずけ_[1E]ず[A2]_[1E]ず{K21C}[1E]ずぼ‾[1E]ずJ‾[1E]ず[91]‾[1E]ずチ‾[1E]ずぱ[1E][1E]ずこ[1E][1E]ずヲ[1E][1E]ず{K21E}[1E]ずぞ[1F][1E]ず [1F][1E]ずわ[1F][1E]ず[F5][1F][1E]ず% [1E]ずC [1E]ずつ [1E]ず‥ [1E]ず
+ [1E]ず8![1E]ずP![1E]ずは![1E]ずト![1E]ず[FE]![1E]ずA"[1E]ず・"[1E]ず[EE]"[1E]ず4▼[1E]ずW▼[1E]ずタ▼[1E]ず6♡[1E]ず‥♡[1E]ずテ♡[1E]ずじ%[1E]ずM%[1E]ずっ%[1E]ずガ%[1E]ず"&[1E]ずぬ&[1E]ずヨ&[1E]ず<F7>&[1E]ず5'[1E]ず~'[1E]ずよ'[1E]ずょ'[1E]ずオ'[1E]ずギ'[1E]ず[F5]'[1E]ずF([1E]ず[5F]([1E]ずョ([1E]ずぢ)[1E]ずK)[1E]ず[A2])[1E]ず
+)[1E]ずA*[1E]ずそ*[1E]ず‥*[1E]ずワ*[1E]ずづ+[1E]ずう+[1E]ず[92]+[1E]ずラ+[1E]ず(、[1E]ずふ、[1E]ずツ、[1E]ずだー[1E]ずIー[1E]ずゃー[1E]ずゅー[1E]ずレー[1E]ず<F7>ー[1E]ずR.[1E]ずヨ.[1E]ず3/[1E]ずろ/[1E]ずホ/[1E]ずぶ0[1E]ず[A1]0[1E]ずレ0[1E]ず[F4]0[1E]ず♪1[1E]ずこ1[1E]ずッ1[1E]ず32[1E]ずん2[1E]ずム2[1E]ずど3[1E]ずE3[1E]ずれ3[1E]ずン3[1E]ず(4[1E]ずャ4[1E]ず‾5[1E]ずね5[1E]ずク5[1E]ずぢ6[1E]ずF6[1E]ずヤ6[1E]ずさ7[1E]ずょ7[1E]ず[E4]7[1E]ず+8[1E]ず[95]8[1E]ず[EF]8[1E]ず19[1E]ずネ9[1E]ず<F7>9[1E]ず=:[1E]ずェ:[1E]ずヘ:[1E]ず7▶[1E]ずれ▶[1E]ず[EF]▶[1E]ず%[3C][1E]ずた[3C][1E]ずぁ[3C][1E]ず
+#### 1E5234:189 @1E5232 term=FC
+　　(♪[1E]ずね♪[1E]ずム♪[1E]ずロ♪[1E]ず__[1E]ずけ_[1E]ず[A2]_[1E]ず{K21C}[1E]ずぼ‾[1E]ずJ‾[1E]ず[91]‾[1E]ずチ‾[1E]ずぱ[1E][1E]ずこ[1E][1E]ずヲ[1E][1E]ず{K21E}[1E]ずぞ[1F][1E]ず [1F][1E]ずわ[1F][1E]ず[F5][1F][1E]ず% [1E]ずC [1E]ずつ [1E]ず‥ [1E]ず
+ [1E]ず8![1E]ずP![1E]ずは![1E]ずト![1E]ず[FE]![1E]ずA"[1E]ず・"[1E]ず[EE]"[1E]ず4▼[1E]ずW▼[1E]ずタ▼[1E]ず6♡[1E]ず‥♡[1E]ずテ♡[1E]ずじ%[1E]ずM%[1E]ずっ%[1E]ずガ%[1E]ず"&[1E]ずぬ&[1E]ずヨ&[1E]ず<F7>&[1E]ず5'[1E]ず~'[1E]ずよ'[1E]ずょ'[1E]ずオ'[1E]ずギ'[1E]ず[F5]'[1E]ずF([1E]ず[5F]([1E]ずョ([1E]ずぢ)[1E]ずK)[1E]ず[A2])[1E]ず
+)[1E]ずA*[1E]ずそ*[1E]ず‥*[1E]ずワ*[1E]ずづ+[1E]ずう+[1E]ず[92]+[1E]ずラ+[1E]ず(、[1E]ずふ、[1E]ずツ、[1E]ずだー[1E]ずIー[1E]ずゃー[1E]ずゅー[1E]ずレー[1E]ず<F7>ー[1E]ずR.[1E]ずヨ.[1E]ず3/[1E]ずろ/[1E]ずホ/[1E]ずぶ0[1E]ず[A1]0[1E]ずレ0[1E]ず[F4]0[1E]ず♪1[1E]ずこ1[1E]ずッ1[1E]ず32[1E]ずん2[1E]ずム2[1E]ずど3[1E]ずE3[1E]ずれ3[1E]ずン3[1E]ず(4[1E]ずャ4[1E]ず‾5[1E]ずね5[1E]ずク5[1E]ずぢ6[1E]ずF6[1E]ずヤ6[1E]ずさ7[1E]ずょ7[1E]ず[E4]7[1E]ず+8[1E]ず[95]8[1E]ず[EF]8[1E]ず19[1E]ずネ9[1E]ず<F7>9[1E]ず=:[1E]ずェ:[1E]ずヘ:[1E]ず7▶[1E]ずれ▶[1E]ず[EF]▶[1E]ず%[3C][1E]ずた[3C][1E]ずぁ[3C][1E]ず
+#### 1E5234:190 @1E5232 term=FC
+　　(♪[1E]ずね♪[1E]ずム♪[1E]ずロ♪[1E]ず__[1E]ずけ_[1E]ず[A2]_[1E]ず{K21C}[1E]ずぼ‾[1E]ずJ‾[1E]ず[91]‾[1E]ずチ‾[1E]ずぱ[1E][1E]ずこ[1E][1E]ずヲ[1E][1E]ず{K21E}[1E]ずぞ[1F][1E]ず [1F][1E]ずわ[1F][1E]ず[F5][1F][1E]ず% [1E]ずC [1E]ずつ [1E]ず‥ [1E]ず
+ [1E]ず8![1E]ずP![1E]ずは![1E]ずト![1E]ず[FE]![1E]ずA"[1E]ず・"[1E]ず[EE]"[1E]ず4▼[1E]ずW▼[1E]ずタ▼[1E]ず6♡[1E]ず‥♡[1E]ずテ♡[1E]ずじ%[1E]ずM%[1E]ずっ%[1E]ずガ%[1E]ず"&[1E]ずぬ&[1E]ずヨ&[1E]ず<F7>&[1E]ず5'[1E]ず~'[1E]ずよ'[1E]ずょ'[1E]ずオ'[1E]ずギ'[1E]ず[F5]'[1E]ずF([1E]ず[5F]([1E]ずョ([1E]ずぢ)[1E]ずK)[1E]ず[A2])[1E]ず
+)[1E]ずA*[1E]ずそ*[1E]ず‥*[1E]ずワ*[1E]ずづ+[1E]ずう+[1E]ず[92]+[1E]ずラ+[1E]ず(、[1E]ずふ、[1E]ずツ、[1E]ずだー[1E]ずIー[1E]ずゃー[1E]ずゅー[1E]ずレー[1E]ず<F7>ー[1E]ずR.[1E]ずヨ.[1E]ず3/[1E]ずろ/[1E]ずホ/[1E]ずぶ0[1E]ず[A1]0[1E]ずレ0[1E]ず[F4]0[1E]ず♪1[1E]ずこ1[1E]ずッ1[1E]ず32[1E]ずん2[1E]ずム2[1E]ずど3[1E]ずE3[1E]ずれ3[1E]ずン3[1E]ず(4[1E]ずャ4[1E]ず‾5[1E]ずね5[1E]ずク5[1E]ずぢ6[1E]ずF6[1E]ずヤ6[1E]ずさ7[1E]ずょ7[1E]ず[E4]7[1E]ず+8[1E]ず[95]8[1E]ず[EF]8[1E]ず19[1E]ずネ9[1E]ず<F7>9[1E]ず=:[1E]ずェ:[1E]ずヘ:[1E]ず7▶[1E]ずれ▶[1E]ず[EF]▶[1E]ず%[3C][1E]ずた[3C][1E]ずぁ[3C][1E]ず
+#### 1E5234:191 @1E5232 term=FC
+　　(♪[1E]ずね♪[1E]ずム♪[1E]ずロ♪[1E]ず__[1E]ずけ_[1E]ず[A2]_[1E]ず{K21C}[1E]ずぼ‾[1E]ずJ‾[1E]ず[91]‾[1E]ずチ‾[1E]ずぱ[1E][1E]ずこ[1E][1E]ずヲ[1E][1E]ず{K21E}[1E]ずぞ[1F][1E]ず [1F][1E]ずわ[1F][1E]ず[F5][1F][1E]ず% [1E]ずC [1E]ずつ [1E]ず‥ [1E]ず
+ [1E]ず8![1E]ずP![1E]ずは![1E]ずト![1E]ず[FE]![1E]ずA"[1E]ず・"[1E]ず[EE]"[1E]ず4▼[1E]ずW▼[1E]ずタ▼[1E]ず6♡[1E]ず‥♡[1E]ずテ♡[1E]ずじ%[1E]ずM%[1E]ずっ%[1E]ずガ%[1E]ず"&[1E]ずぬ&[1E]ずヨ&[1E]ず<F7>&[1E]ず5'[1E]ず~'[1E]ずよ'[1E]ずょ'[1E]ずオ'[1E]ずギ'[1E]ず[F5]'[1E]ずF([1E]ず[5F]([1E]ずョ([1E]ずぢ)[1E]ずK)[1E]ず[A2])[1E]ず
+)[1E]ずA*[1E]ずそ*[1E]ず‥*[1E]ずワ*[1E]ずづ+[1E]ずう+[1E]ず[92]+[1E]ずラ+[1E]ず(、[1E]ずふ、[1E]ずツ、[1E]ずだー[1E]ずIー[1E]ずゃー[1E]ずゅー[1E]ずレー[1E]ず<F7>ー[1E]ずR.[1E]ずヨ.[1E]ず3/[1E]ずろ/[1E]ずホ/[1E]ずぶ0[1E]ず[A1]0[1E]ずレ0[1E]ず[F4]0[1E]ず♪1[1E]ずこ1[1E]ずッ1[1E]ず32[1E]ずん2[1E]ずム2[1E]ずど3[1E]ずE3[1E]ずれ3[1E]ずン3[1E]ず(4[1E]ずャ4[1E]ず‾5[1E]ずね5[1E]ずク5[1E]ずぢ6[1E]ずF6[1E]ずヤ6[1E]ずさ7[1E]ずょ7[1E]ず[E4]7[1E]ず+8[1E]ず[95]8[1E]ず[EF]8[1E]ず19[1E]ずネ9[1E]ず<F7>9[1E]ず=:[1E]ずェ:[1E]ずヘ:[1E]ず7▶[1E]ずれ▶[1E]ず[EF]▶[1E]ず%[3C][1E]ずた[3C][1E]ずぁ[3C][1E]ず
+#### 1E5234:192 @1E5232 term=FC
+　　(♪[1E]ずね♪[1E]ずム♪[1E]ずロ♪[1E]ず__[1E]ずけ_[1E]ず[A2]_[1E]ず{K21C}[1E]ずぼ‾[1E]ずJ‾[1E]ず[91]‾[1E]ずチ‾[1E]ずぱ[1E][1E]ずこ[1E][1E]ずヲ[1E][1E]ず{K21E}[1E]ずぞ[1F][1E]ず [1F][1E]ずわ[1F][1E]ず[F5][1F][1E]ず% [1E]ずC [1E]ずつ [1E]ず‥ [1E]ず
+ [1E]ず8![1E]ずP![1E]ずは![1E]ずト![1E]ず[FE]![1E]ずA"[1E]ず・"[1E]ず[EE]"[1E]ず4▼[1E]ずW▼[1E]ずタ▼[1E]ず6♡[1E]ず‥♡[1E]ずテ♡[1E]ずじ%[1E]ずM%[1E]ずっ%[1E]ずガ%[1E]ず"&[1E]ずぬ&[1E]ずヨ&[1E]ず<F7>&[1E]ず5'[1E]ず~'[1E]ずよ'[1E]ずょ'[1E]ずオ'[1E]ずギ'[1E]ず[F5]'[1E]ずF([1E]ず[5F]([1E]ずョ([1E]ずぢ)[1E]ずK)[1E]ず[A2])[1E]ず
+)[1E]ずA*[1E]ずそ*[1E]ず‥*[1E]ずワ*[1E]ずづ+[1E]ずう+[1E]ず[92]+[1E]ずラ+[1E]ず(、[1E]ずふ、[1E]ずツ、[1E]ずだー[1E]ずIー[1E]ずゃー[1E]ずゅー[1E]ずレー[1E]ず<F7>ー[1E]ずR.[1E]ずヨ.[1E]ず3/[1E]ずろ/[1E]ずホ/[1E]ずぶ0[1E]ず[A1]0[1E]ずレ0[1E]ず[F4]0[1E]ず♪1[1E]ずこ1[1E]ずッ1[1E]ず32[1E]ずん2[1E]ずム2[1E]ずど3[1E]ずE3[1E]ずれ3[1E]ずン3[1E]ず(4[1E]ずャ4[1E]ず‾5[1E]ずね5[1E]ずク5[1E]ずぢ6[1E]ずF6[1E]ずヤ6[1E]ずさ7[1E]ずょ7[1E]ず[E4]7[1E]ず+8[1E]ず[95]8[1E]ず[EF]8[1E]ず19[1E]ずネ9[1E]ず<F7>9[1E]ず=:[1E]ずェ:[1E]ずヘ:[1E]ず7▶[1E]ずれ▶[1E]ず[EF]▶[1E]ず%[3C][1E]ずた[3C][1E]ずぁ[3C][1E]ず
+#### 1E5234:193 @1E5232 term=FC
+　　(♪[1E]ずね♪[1E]ずム♪[1E]ずロ♪[1E]ず__[1E]ずけ_[1E]ず[A2]_[1E]ず{K21C}[1E]ずぼ‾[1E]ずJ‾[1E]ず[91]‾[1E]ずチ‾[1E]ずぱ[1E][1E]ずこ[1E][1E]ずヲ[1E][1E]ず{K21E}[1E]ずぞ[1F][1E]ず [1F][1E]ずわ[1F][1E]ず[F5][1F][1E]ず% [1E]ずC [1E]ずつ [1E]ず‥ [1E]ず
+ [1E]ず8![1E]ずP![1E]ずは![1E]ずト![1E]ず[FE]![1E]ずA"[1E]ず・"[1E]ず[EE]"[1E]ず4▼[1E]ずW▼[1E]ずタ▼[1E]ず6♡[1E]ず‥♡[1E]ずテ♡[1E]ずじ%[1E]ずM%[1E]ずっ%[1E]ずガ%[1E]ず"&[1E]ずぬ&[1E]ずヨ&[1E]ず<F7>&[1E]ず5'[1E]ず~'[1E]ずよ'[1E]ずょ'[1E]ずオ'[1E]ずギ'[1E]ず[F5]'[1E]ずF([1E]ず[5F]([1E]ずョ([1E]ずぢ)[1E]ずK)[1E]ず[A2])[1E]ず
+)[1E]ずA*[1E]ずそ*[1E]ず‥*[1E]ずワ*[1E]ずづ+[1E]ずう+[1E]ず[92]+[1E]ずラ+[1E]ず(、[1E]ずふ、[1E]ずツ、[1E]ずだー[1E]ずIー[1E]ずゃー[1E]ずゅー[1E]ずレー[1E]ず<F7>ー[1E]ずR.[1E]ずヨ.[1E]ず3/[1E]ずろ/[1E]ずホ/[1E]ずぶ0[1E]ず[A1]0[1E]ずレ0[1E]ず[F4]0[1E]ず♪1[1E]ずこ1[1E]ずッ1[1E]ず32[1E]ずん2[1E]ずム2[1E]ずど3[1E]ずE3[1E]ずれ3[1E]ずン3[1E]ず(4[1E]ずャ4[1E]ず‾5[1E]ずね5[1E]ずク5[1E]ずぢ6[1E]ずF6[1E]ずヤ6[1E]ずさ7[1E]ずょ7[1E]ず[E4]7[1E]ず+8[1E]ず[95]8[1E]ず[EF]8[1E]ず19[1E]ずネ9[1E]ず<F7>9[1E]ず=:[1E]ずェ:[1E]ずヘ:[1E]ず7▶[1E]ずれ▶[1E]ず[EF]▶[1E]ず%[3C][1E]ずた[3C][1E]ずぁ[3C][1E]ず
+#### 1E5234:194 @1E5232 term=FC
+　　(♪[1E]ずね♪[1E]ずム♪[1E]ずロ♪[1E]ず__[1E]ずけ_[1E]ず[A2]_[1E]ず{K21C}[1E]ずぼ‾[1E]ずJ‾[1E]ず[91]‾[1E]ずチ‾[1E]ずぱ[1E][1E]ずこ[1E][1E]ずヲ[1E][1E]ず{K21E}[1E]ずぞ[1F][1E]ず [1F][1E]ずわ[1F][1E]ず[F5][1F][1E]ず% [1E]ずC [1E]ずつ [1E]ず‥ [1E]ず
+ [1E]ず8![1E]ずP![1E]ずは![1E]ずト![1E]ず[FE]![1E]ずA"[1E]ず・"[1E]ず[EE]"[1E]ず4▼[1E]ずW▼[1E]ずタ▼[1E]ず6♡[1E]ず‥♡[1E]ずテ♡[1E]ずじ%[1E]ずM%[1E]ずっ%[1E]ずガ%[1E]ず"&[1E]ずぬ&[1E]ずヨ&[1E]ず<F7>&[1E]ず5'[1E]ず~'[1E]ずよ'[1E]ずょ'[1E]ずオ'[1E]ずギ'[1E]ず[F5]'[1E]ずF([1E]ず[5F]([1E]ずョ([1E]ずぢ)[1E]ずK)[1E]ず[A2])[1E]ず
+)[1E]ずA*[1E]ずそ*[1E]ず‥*[1E]ずワ*[1E]ずづ+[1E]ずう+[1E]ず[92]+[1E]ずラ+[1E]ず(、[1E]ずふ、[1E]ずツ、[1E]ずだー[1E]ずIー[1E]ずゃー[1E]ずゅー[1E]ずレー[1E]ず<F7>ー[1E]ずR.[1E]ずヨ.[1E]ず3/[1E]ずろ/[1E]ずホ/[1E]ずぶ0[1E]ず[A1]0[1E]ずレ0[1E]ず[F4]0[1E]ず♪1[1E]ずこ1[1E]ずッ1[1E]ず32[1E]ずん2[1E]ずム2[1E]ずど3[1E]ずE3[1E]ずれ3[1E]ずン3[1E]ず(4[1E]ずャ4[1E]ず‾5[1E]ずね5[1E]ずク5[1E]ずぢ6[1E]ずF6[1E]ずヤ6[1E]ずさ7[1E]ずょ7[1E]ず[E4]7[1E]ず+8[1E]ず[95]8[1E]ず[EF]8[1E]ず19[1E]ずネ9[1E]ず<F7>9[1E]ず=:[1E]ずェ:[1E]ずヘ:[1E]ず7▶[1E]ずれ▶[1E]ず[EF]▶[1E]ず%[3C][1E]ずた[3C][1E]ずぁ[3C][1E]ず
+#### 1E5234:195 @1E5232 term=FC
+　　(♪[1E]ずね♪[1E]ずム♪[1E]ずロ♪[1E]ず__[1E]ずけ_[1E]ず[A2]_[1E]ず{K21C}[1E]ずぼ‾[1E]ずJ‾[1E]ず[91]‾[1E]ずチ‾[1E]ずぱ[1E][1E]ずこ[1E][1E]ずヲ[1E][1E]ず{K21E}[1E]ずぞ[1F][1E]ず [1F][1E]ずわ[1F][1E]ず[F5][1F][1E]ず% [1E]ずC [1E]ずつ [1E]ず‥ [1E]ず
+ [1E]ず8![1E]ずP![1E]ずは![1E]ずト![1E]ず[FE]![1E]ずA"[1E]ず・"[1E]ず[EE]"[1E]ず4▼[1E]ずW▼[1E]ずタ▼[1E]ず6♡[1E]ず‥♡[1E]ずテ♡[1E]ずじ%[1E]ずM%[1E]ずっ%[1E]ずガ%[1E]ず"&[1E]ずぬ&[1E]ずヨ&[1E]ず<F7>&[1E]ず5'[1E]ず~'[1E]ずよ'[1E]ずょ'[1E]ずオ'[1E]ずギ'[1E]ず[F5]'[1E]ずF([1E]ず[5F]([1E]ずョ([1E]ずぢ)[1E]ずK)[1E]ず[A2])[1E]ず
+)[1E]ずA*[1E]ずそ*[1E]ず‥*[1E]ずワ*[1E]ずづ+[1E]ずう+[1E]ず[92]+[1E]ずラ+[1E]ず(、[1E]ずふ、[1E]ずツ、[1E]ずだー[1E]ずIー[1E]ずゃー[1E]ずゅー[1E]ずレー[1E]ず<F7>ー[1E]ずR.[1E]ずヨ.[1E]ず3/[1E]ずろ/[1E]ずホ/[1E]ずぶ0[1E]ず[A1]0[1E]ずレ0[1E]ず[F4]0[1E]ず♪1[1E]ずこ1[1E]ずッ1[1E]ず32[1E]ずん2[1E]ずム2[1E]ずど3[1E]ずE3[1E]ずれ3[1E]ずン3[1E]ず(4[1E]ずャ4[1E]ず‾5[1E]ずね5[1E]ずク5[1E]ずぢ6[1E]ずF6[1E]ずヤ6[1E]ずさ7[1E]ずょ7[1E]ず[E4]7[1E]ず+8[1E]ず[95]8[1E]ず[EF]8[1E]ず19[1E]ずネ9[1E]ず<F7>9[1E]ず=:[1E]ずェ:[1E]ずヘ:[1E]ず7▶[1E]ずれ▶[1E]ず[EF]▶[1E]ず%[3C][1E]ずた[3C][1E]ずぁ[3C][1E]ず
+#### 1E5234:196 @1E5232 term=FC
+　　(♪[1E]ずね♪[1E]ずム♪[1E]ずロ♪[1E]ず__[1E]ずけ_[1E]ず[A2]_[1E]ず{K21C}[1E]ずぼ‾[1E]ずJ‾[1E]ず[91]‾[1E]ずチ‾[1E]ずぱ[1E][1E]ずこ[1E][1E]ずヲ[1E][1E]ず{K21E}[1E]ずぞ[1F][1E]ず [1F][1E]ずわ[1F][1E]ず[F5][1F][1E]ず% [1E]ずC [1E]ずつ [1E]ず‥ [1E]ず
+ [1E]ず8![1E]ずP![1E]ずは![1E]ずト![1E]ず[FE]![1E]ずA"[1E]ず・"[1E]ず[EE]"[1E]ず4▼[1E]ずW▼[1E]ずタ▼[1E]ず6♡[1E]ず‥♡[1E]ずテ♡[1E]ずじ%[1E]ずM%[1E]ずっ%[1E]ずガ%[1E]ず"&[1E]ずぬ&[1E]ずヨ&[1E]ず<F7>&[1E]ず5'[1E]ず~'[1E]ずよ'[1E]ずょ'[1E]ずオ'[1E]ずギ'[1E]ず[F5]'[1E]ずF([1E]ず[5F]([1E]ずョ([1E]ずぢ)[1E]ずK)[1E]ず[A2])[1E]ず
+)[1E]ずA*[1E]ずそ*[1E]ず‥*[1E]ずワ*[1E]ずづ+[1E]ずう+[1E]ず[92]+[1E]ずラ+[1E]ず(、[1E]ずふ、[1E]ずツ、[1E]ずだー[1E]ずIー[1E]ずゃー[1E]ずゅー[1E]ずレー[1E]ず<F7>ー[1E]ずR.[1E]ずヨ.[1E]ず3/[1E]ずろ/[1E]ずホ/[1E]ずぶ0[1E]ず[A1]0[1E]ずレ0[1E]ず[F4]0[1E]ず♪1[1E]ずこ1[1E]ずッ1[1E]ず32[1E]ずん2[1E]ずム2[1E]ずど3[1E]ずE3[1E]ずれ3[1E]ずン3[1E]ず(4[1E]ずャ4[1E]ず‾5[1E]ずね5[1E]ずク5[1E]ずぢ6[1E]ずF6[1E]ずヤ6[1E]ずさ7[1E]ずょ7[1E]ず[E4]7[1E]ず+8[1E]ず[95]8[1E]ず[EF]8[1E]ず19[1E]ずネ9[1E]ず<F7>9[1E]ず=:[1E]ずェ:[1E]ずヘ:[1E]ず7▶[1E]ずれ▶[1E]ず[EF]▶[1E]ず%[3C][1E]ずた[3C][1E]ずぁ[3C][1E]ず
+#### 1E5234:197 @1E5232 term=FC
+　　(♪[1E]ずね♪[1E]ずム♪[1E]ずロ♪[1E]ず__[1E]ずけ_[1E]ず[A2]_[1E]ず{K21C}[1E]ずぼ‾[1E]ずJ‾[1E]ず[91]‾[1E]ずチ‾[1E]ずぱ[1E][1E]ずこ[1E][1E]ずヲ[1E][1E]ず{K21E}[1E]ずぞ[1F][1E]ず [1F][1E]ずわ[1F][1E]ず[F5][1F][1E]ず% [1E]ずC [1E]ずつ [1E]ず‥ [1E]ず
+ [1E]ず8![1E]ずP![1E]ずは![1E]ずト![1E]ず[FE]![1E]ずA"[1E]ず・"[1E]ず[EE]"[1E]ず4▼[1E]ずW▼[1E]ずタ▼[1E]ず6♡[1E]ず‥♡[1E]ずテ♡[1E]ずじ%[1E]ずM%[1E]ずっ%[1E]ずガ%[1E]ず"&[1E]ずぬ&[1E]ずヨ&[1E]ず<F7>&[1E]ず5'[1E]ず~'[1E]ずよ'[1E]ずょ'[1E]ずオ'[1E]ずギ'[1E]ず[F5]'[1E]ずF([1E]ず[5F]([1E]ずョ([1E]ずぢ)[1E]ずK)[1E]ず[A2])[1E]ず
+)[1E]ずA*[1E]ずそ*[1E]ず‥*[1E]ずワ*[1E]ずづ+[1E]ずう+[1E]ず[92]+[1E]ずラ+[1E]ず(、[1E]ずふ、[1E]ずツ、[1E]ずだー[1E]ずIー[1E]ずゃー[1E]ずゅー[1E]ずレー[1E]ず<F7>ー[1E]ずR.[1E]ずヨ.[1E]ず3/[1E]ずろ/[1E]ずホ/[1E]ずぶ0[1E]ず[A1]0[1E]ずレ0[1E]ず[F4]0[1E]ず♪1[1E]ずこ1[1E]ずッ1[1E]ず32[1E]ずん2[1E]ずム2[1E]ずど3[1E]ずE3[1E]ずれ3[1E]ずン3[1E]ず(4[1E]ずャ4[1E]ず‾5[1E]ずね5[1E]ずク5[1E]ずぢ6[1E]ずF6[1E]ずヤ6[1E]ずさ7[1E]ずょ7[1E]ず[E4]7[1E]ず+8[1E]ず[95]8[1E]ず[EF]8[1E]ず19[1E]ずネ9[1E]ず<F7>9[1E]ず=:[1E]ずェ:[1E]ずヘ:[1E]ず7▶[1E]ずれ▶[1E]ず[EF]▶[1E]ず%[3C][1E]ずた[3C][1E]ずぁ[3C][1E]ず
+#### 1E5234:198 @1E5232 term=FC
+　　(♪[1E]ずね♪[1E]ずム♪[1E]ずロ♪[1E]ず__[1E]ずけ_[1E]ず[A2]_[1E]ず{K21C}[1E]ずぼ‾[1E]ずJ‾[1E]ず[91]‾[1E]ずチ‾[1E]ずぱ[1E][1E]ずこ[1E][1E]ずヲ[1E][1E]ず{K21E}[1E]ずぞ[1F][1E]ず [1F][1E]ずわ[1F][1E]ず[F5][1F][1E]ず% [1E]ずC [1E]ずつ [1E]ず‥ [1E]ず
+ [1E]ず8![1E]ずP![1E]ずは![1E]ずト![1E]ず[FE]![1E]ずA"[1E]ず・"[1E]ず[EE]"[1E]ず4▼[1E]ずW▼[1E]ずタ▼[1E]ず6♡[1E]ず‥♡[1E]ずテ♡[1E]ずじ%[1E]ずM%[1E]ずっ%[1E]ずガ%[1E]ず"&[1E]ずぬ&[1E]ずヨ&[1E]ず<F7>&[1E]ず5'[1E]ず~'[1E]ずよ'[1E]ずょ'[1E]ずオ'[1E]ずギ'[1E]ず[F5]'[1E]ずF([1E]ず[5F]([1E]ずョ([1E]ずぢ)[1E]ずK)[1E]ず[A2])[1E]ず
+)[1E]ずA*[1E]ずそ*[1E]ず‥*[1E]ずワ*[1E]ずづ+[1E]ずう+[1E]ず[92]+[1E]ずラ+[1E]ず(、[1E]ずふ、[1E]ずツ、[1E]ずだー[1E]ずIー[1E]ずゃー[1E]ずゅー[1E]ずレー[1E]ず<F7>ー[1E]ずR.[1E]ずヨ.[1E]ず3/[1E]ずろ/[1E]ずホ/[1E]ずぶ0[1E]ず[A1]0[1E]ずレ0[1E]ず[F4]0[1E]ず♪1[1E]ずこ1[1E]ずッ1[1E]ず32[1E]ずん2[1E]ずム2[1E]ずど3[1E]ずE3[1E]ずれ3[1E]ずン3[1E]ず(4[1E]ずャ4[1E]ず‾5[1E]ずね5[1E]ずク5[1E]ずぢ6[1E]ずF6[1E]ずヤ6[1E]ずさ7[1E]ずょ7[1E]ず[E4]7[1E]ず+8[1E]ず[95]8[1E]ず[EF]8[1E]ず19[1E]ずネ9[1E]ず<F7>9[1E]ず=:[1E]ずェ:[1E]ずヘ:[1E]ず7▶[1E]ずれ▶[1E]ず[EF]▶[1E]ず%[3C][1E]ずた[3C][1E]ずぁ[3C][1E]ず
+#### 1E5234:199 @1E5232 term=FC
+　　(♪[1E]ずね♪[1E]ずム♪[1E]ずロ♪[1E]ず__[1E]ずけ_[1E]ず[A2]_[1E]ず{K21C}[1E]ずぼ‾[1E]ずJ‾[1E]ず[91]‾[1E]ずチ‾[1E]ずぱ[1E][1E]ずこ[1E][1E]ずヲ[1E][1E]ず{K21E}[1E]ずぞ[1F][1E]ず [1F][1E]ずわ[1F][1E]ず[F5][1F][1E]ず% [1E]ずC [1E]ずつ [1E]ず‥ [1E]ず
+ [1E]ず8![1E]ずP![1E]ずは![1E]ずト![1E]ず[FE]![1E]ずA"[1E]ず・"[1E]ず[EE]"[1E]ず4▼[1E]ずW▼[1E]ずタ▼[1E]ず6♡[1E]ず‥♡[1E]ずテ♡[1E]ずじ%[1E]ずM%[1E]ずっ%[1E]ずガ%[1E]ず"&[1E]ずぬ&[1E]ずヨ&[1E]ず<F7>&[1E]ず5'[1E]ず~'[1E]ずよ'[1E]ずょ'[1E]ずオ'[1E]ずギ'[1E]ず[F5]'[1E]ずF([1E]ず[5F]([1E]ずョ([1E]ずぢ)[1E]ずK)[1E]ず[A2])[1E]ず
+)[1E]ずA*[1E]ずそ*[1E]ず‥*[1E]ずワ*[1E]ずづ+[1E]ずう+[1E]ず[92]+[1E]ずラ+[1E]ず(、[1E]ずふ、[1E]ずツ、[1E]ずだー[1E]ずIー[1E]ずゃー[1E]ずゅー[1E]ずレー[1E]ず<F7>ー[1E]ずR.[1E]ずヨ.[1E]ず3/[1E]ずろ/[1E]ずホ/[1E]ずぶ0[1E]ず[A1]0[1E]ずレ0[1E]ず[F4]0[1E]ず♪1[1E]ずこ1[1E]ずッ1[1E]ず32[1E]ずん2[1E]ずム2[1E]ずど3[1E]ずE3[1E]ずれ3[1E]ずン3[1E]ず(4[1E]ずャ4[1E]ず‾5[1E]ずね5[1E]ずク5[1E]ずぢ6[1E]ずF6[1E]ずヤ6[1E]ずさ7[1E]ずょ7[1E]ず[E4]7[1E]ず+8[1E]ず[95]8[1E]ず[EF]8[1E]ず19[1E]ずネ9[1E]ず<F7>9[1E]ず=:[1E]ずェ:[1E]ずヘ:[1E]ず7▶[1E]ずれ▶[1E]ず[EF]▶[1E]ず%[3C][1E]ずた[3C][1E]ずぁ[3C][1E]ず
+#### 1E5234:200 @1E5232 term=FC
+　　(♪[1E]ずね♪[1E]ずム♪[1E]ずロ♪[1E]ず__[1E]ずけ_[1E]ず[A2]_[1E]ず{K21C}[1E]ずぼ‾[1E]ずJ‾[1E]ず[91]‾[1E]ずチ‾[1E]ずぱ[1E][1E]ずこ[1E][1E]ずヲ[1E][1E]ず{K21E}[1E]ずぞ[1F][1E]ず [1F][1E]ずわ[1F][1E]ず[F5][1F][1E]ず% [1E]ずC [1E]ずつ [1E]ず‥ [1E]ず
+ [1E]ず8![1E]ずP![1E]ずは![1E]ずト![1E]ず[FE]![1E]ずA"[1E]ず・"[1E]ず[EE]"[1E]ず4▼[1E]ずW▼[1E]ずタ▼[1E]ず6♡[1E]ず‥♡[1E]ずテ♡[1E]ずじ%[1E]ずM%[1E]ずっ%[1E]ずガ%[1E]ず"&[1E]ずぬ&[1E]ずヨ&[1E]ず<F7>&[1E]ず5'[1E]ず~'[1E]ずよ'[1E]ずょ'[1E]ずオ'[1E]ずギ'[1E]ず[F5]'[1E]ずF([1E]ず[5F]([1E]ずョ([1E]ずぢ)[1E]ずK)[1E]ず[A2])[1E]ず
+)[1E]ずA*[1E]ずそ*[1E]ず‥*[1E]ずワ*[1E]ずづ+[1E]ずう+[1E]ず[92]+[1E]ずラ+[1E]ず(、[1E]ずふ、[1E]ずツ、[1E]ずだー[1E]ずIー[1E]ずゃー[1E]ずゅー[1E]ずレー[1E]ず<F7>ー[1E]ずR.[1E]ずヨ.[1E]ず3/[1E]ずろ/[1E]ずホ/[1E]ずぶ0[1E]ず[A1]0[1E]ずレ0[1E]ず[F4]0[1E]ず♪1[1E]ずこ1[1E]ずッ1[1E]ず32[1E]ずん2[1E]ずム2[1E]ずど3[1E]ずE3[1E]ずれ3[1E]ずン3[1E]ず(4[1E]ずャ4[1E]ず‾5[1E]ずね5[1E]ずク5[1E]ずぢ6[1E]ずF6[1E]ずヤ6[1E]ずさ7[1E]ずょ7[1E]ず[E4]7[1E]ず+8[1E]ず[95]8[1E]ず[EF]8[1E]ず19[1E]ずネ9[1E]ず<F7>9[1E]ず=:[1E]ずェ:[1E]ずヘ:[1E]ず7▶[1E]ずれ▶[1E]ず[EF]▶[1E]ず%[3C][1E]ずた[3C][1E]ずぁ[3C][1E]ず
+#### 1E5234:201 @1E5232 term=FC
+　　(♪[1E]ずね♪[1E]ずム♪[1E]ずロ♪[1E]ず__[1E]ずけ_[1E]ず[A2]_[1E]ず{K21C}[1E]ずぼ‾[1E]ずJ‾[1E]ず[91]‾[1E]ずチ‾[1E]ずぱ[1E][1E]ずこ[1E][1E]ずヲ[1E][1E]ず{K21E}[1E]ずぞ[1F][1E]ず [1F][1E]ずわ[1F][1E]ず[F5][1F][1E]ず% [1E]ずC [1E]ずつ [1E]ず‥ [1E]ず
+ [1E]ず8![1E]ずP![1E]ずは![1E]ずト![1E]ず[FE]![1E]ずA"[1E]ず・"[1E]ず[EE]"[1E]ず4▼[1E]ずW▼[1E]ずタ▼[1E]ず6♡[1E]ず‥♡[1E]ずテ♡[1E]ずじ%[1E]ずM%[1E]ずっ%[1E]ずガ%[1E]ず"&[1E]ずぬ&[1E]ずヨ&[1E]ず<F7>&[1E]ず5'[1E]ず~'[1E]ずよ'[1E]ずょ'[1E]ずオ'[1E]ずギ'[1E]ず[F5]'[1E]ずF([1E]ず[5F]([1E]ずョ([1E]ずぢ)[1E]ずK)[1E]ず[A2])[1E]ず
+)[1E]ずA*[1E]ずそ*[1E]ず‥*[1E]ずワ*[1E]ずづ+[1E]ずう+[1E]ず[92]+[1E]ずラ+[1E]ず(、[1E]ずふ、[1E]ずツ、[1E]ずだー[1E]ずIー[1E]ずゃー[1E]ずゅー[1E]ずレー[1E]ず<F7>ー[1E]ずR.[1E]ずヨ.[1E]ず3/[1E]ずろ/[1E]ずホ/[1E]ずぶ0[1E]ず[A1]0[1E]ずレ0[1E]ず[F4]0[1E]ず♪1[1E]ずこ1[1E]ずッ1[1E]ず32[1E]ずん2[1E]ずム2[1E]ずど3[1E]ずE3[1E]ずれ3[1E]ずン3[1E]ず(4[1E]ずャ4[1E]ず‾5[1E]ずね5[1E]ずク5[1E]ずぢ6[1E]ずF6[1E]ずヤ6[1E]ずさ7[1E]ずょ7[1E]ず[E4]7[1E]ず+8[1E]ず[95]8[1E]ず[EF]8[1E]ず19[1E]ずネ9[1E]ず<F7>9[1E]ず=:[1E]ずェ:[1E]ずヘ:[1E]ず7▶[1E]ずれ▶[1E]ず[EF]▶[1E]ず%[3C][1E]ずた[3C][1E]ずぁ[3C][1E]ず
+#### 1E5234:202 @1E5232 term=FC
+　　(♪[1E]ずね♪[1E]ずム♪[1E]ずロ♪[1E]ず__[1E]ずけ_[1E]ず[A2]_[1E]ず{K21C}[1E]ずぼ‾[1E]ずJ‾[1E]ず[91]‾[1E]ずチ‾[1E]ずぱ[1E][1E]ずこ[1E][1E]ずヲ[1E][1E]ず{K21E}[1E]ずぞ[1F][1E]ず [1F][1E]ずわ[1F][1E]ず[F5][1F][1E]ず% [1E]ずC [1E]ずつ [1E]ず‥ [1E]ず
+ [1E]ず8![1E]ずP![1E]ずは![1E]ずト![1E]ず[FE]![1E]ずA"[1E]ず・"[1E]ず[EE]"[1E]ず4▼[1E]ずW▼[1E]ずタ▼[1E]ず6♡[1E]ず‥♡[1E]ずテ♡[1E]ずじ%[1E]ずM%[1E]ずっ%[1E]ずガ%[1E]ず"&[1E]ずぬ&[1E]ずヨ&[1E]ず<F7>&[1E]ず5'[1E]ず~'[1E]ずよ'[1E]ずょ'[1E]ずオ'[1E]ずギ'[1E]ず[F5]'[1E]ずF([1E]ず[5F]([1E]ずョ([1E]ずぢ)[1E]ずK)[1E]ず[A2])[1E]ず
+)[1E]ずA*[1E]ずそ*[1E]ず‥*[1E]ずワ*[1E]ずづ+[1E]ずう+[1E]ず[92]+[1E]ずラ+[1E]ず(、[1E]ずふ、[1E]ずツ、[1E]ずだー[1E]ずIー[1E]ずゃー[1E]ずゅー[1E]ずレー[1E]ず<F7>ー[1E]ずR.[1E]ずヨ.[1E]ず3/[1E]ずろ/[1E]ずホ/[1E]ずぶ0[1E]ず[A1]0[1E]ずレ0[1E]ず[F4]0[1E]ず♪1[1E]ずこ1[1E]ずッ1[1E]ず32[1E]ずん2[1E]ずム2[1E]ずど3[1E]ずE3[1E]ずれ3[1E]ずン3[1E]ず(4[1E]ずャ4[1E]ず‾5[1E]ずね5[1E]ずク5[1E]ずぢ6[1E]ずF6[1E]ずヤ6[1E]ずさ7[1E]ずょ7[1E]ず[E4]7[1E]ず+8[1E]ず[95]8[1E]ず[EF]8[1E]ず19[1E]ずネ9[1E]ず<F7>9[1E]ず=:[1E]ずェ:[1E]ずヘ:[1E]ず7▶[1E]ずれ▶[1E]ず[EF]▶[1E]ず%[3C][1E]ずた[3C][1E]ずぁ[3C][1E]ず
+#### 1E5234:203 @1E5232 term=FC
+　　(♪[1E]ずね♪[1E]ずム♪[1E]ずロ♪[1E]ず__[1E]ずけ_[1E]ず[A2]_[1E]ず{K21C}[1E]ずぼ‾[1E]ずJ‾[1E]ず[91]‾[1E]ずチ‾[1E]ずぱ[1E][1E]ずこ[1E][1E]ずヲ[1E][1E]ず{K21E}[1E]ずぞ[1F][1E]ず [1F][1E]ずわ[1F][1E]ず[F5][1F][1E]ず% [1E]ずC [1E]ずつ [1E]ず‥ [1E]ず
+ [1E]ず8![1E]ずP![1E]ずは![1E]ずト![1E]ず[FE]![1E]ずA"[1E]ず・"[1E]ず[EE]"[1E]ず4▼[1E]ずW▼[1E]ずタ▼[1E]ず6♡[1E]ず‥♡[1E]ずテ♡[1E]ずじ%[1E]ずM%[1E]ずっ%[1E]ずガ%[1E]ず"&[1E]ずぬ&[1E]ずヨ&[1E]ず<F7>&[1E]ず5'[1E]ず~'[1E]ずよ'[1E]ずょ'[1E]ずオ'[1E]ずギ'[1E]ず[F5]'[1E]ずF([1E]ず[5F]([1E]ずョ([1E]ずぢ)[1E]ずK)[1E]ず[A2])[1E]ず
+)[1E]ずA*[1E]ずそ*[1E]ず‥*[1E]ずワ*[1E]ずづ+[1E]ずう+[1E]ず[92]+[1E]ずラ+[1E]ず(、[1E]ずふ、[1E]ずツ、[1E]ずだー[1E]ずIー[1E]ずゃー[1E]ずゅー[1E]ずレー[1E]ず<F7>ー[1E]ずR.[1E]ずヨ.[1E]ず3/[1E]ずろ/[1E]ずホ/[1E]ずぶ0[1E]ず[A1]0[1E]ずレ0[1E]ず[F4]0[1E]ず♪1[1E]ずこ1[1E]ずッ1[1E]ず32[1E]ずん2[1E]ずム2[1E]ずど3[1E]ずE3[1E]ずれ3[1E]ずン3[1E]ず(4[1E]ずャ4[1E]ず‾5[1E]ずね5[1E]ずク5[1E]ずぢ6[1E]ずF6[1E]ずヤ6[1E]ずさ7[1E]ずょ7[1E]ず[E4]7[1E]ず+8[1E]ず[95]8[1E]ず[EF]8[1E]ず19[1E]ずネ9[1E]ず<F7>9[1E]ず=:[1E]ずェ:[1E]ずヘ:[1E]ず7▶[1E]ずれ▶[1E]ず[EF]▶[1E]ず%[3C][1E]ずた[3C][1E]ずぁ[3C][1E]ず
+#### 1E5234:204 @1E5232 term=FC
+　　(♪[1E]ずね♪[1E]ずム♪[1E]ずロ♪[1E]ず__[1E]ずけ_[1E]ず[A2]_[1E]ず{K21C}[1E]ずぼ‾[1E]ずJ‾[1E]ず[91]‾[1E]ずチ‾[1E]ずぱ[1E][1E]ずこ[1E][1E]ずヲ[1E][1E]ず{K21E}[1E]ずぞ[1F][1E]ず [1F][1E]ずわ[1F][1E]ず[F5][1F][1E]ず% [1E]ずC [1E]ずつ [1E]ず‥ [1E]ず
+ [1E]ず8![1E]ずP![1E]ずは![1E]ずト![1E]ず[FE]![1E]ずA"[1E]ず・"[1E]ず[EE]"[1E]ず4▼[1E]ずW▼[1E]ずタ▼[1E]ず6♡[1E]ず‥♡[1E]ずテ♡[1E]ずじ%[1E]ずM%[1E]ずっ%[1E]ずガ%[1E]ず"&[1E]ずぬ&[1E]ずヨ&[1E]ず<F7>&[1E]ず5'[1E]ず~'[1E]ずよ'[1E]ずょ'[1E]ずオ'[1E]ずギ'[1E]ず[F5]'[1E]ずF([1E]ず[5F]([1E]ずョ([1E]ずぢ)[1E]ずK)[1E]ず[A2])[1E]ず
+)[1E]ずA*[1E]ずそ*[1E]ず‥*[1E]ずワ*[1E]ずづ+[1E]ずう+[1E]ず[92]+[1E]ずラ+[1E]ず(、[1E]ずふ、[1E]ずツ、[1E]ずだー[1E]ずIー[1E]ずゃー[1E]ずゅー[1E]ずレー[1E]ず<F7>ー[1E]ずR.[1E]ずヨ.[1E]ず3/[1E]ずろ/[1E]ずホ/[1E]ずぶ0[1E]ず[A1]0[1E]ずレ0[1E]ず[F4]0[1E]ず♪1[1E]ずこ1[1E]ずッ1[1E]ず32[1E]ずん2[1E]ずム2[1E]ずど3[1E]ずE3[1E]ずれ3[1E]ずン3[1E]ず(4[1E]ずャ4[1E]ず‾5[1E]ずね5[1E]ずク5[1E]ずぢ6[1E]ずF6[1E]ずヤ6[1E]ずさ7[1E]ずょ7[1E]ず[E4]7[1E]ず+8[1E]ず[95]8[1E]ず[EF]8[1E]ず19[1E]ずネ9[1E]ず<F7>9[1E]ず=:[1E]ずェ:[1E]ずヘ:[1E]ず7▶[1E]ずれ▶[1E]ず[EF]▶[1E]ず%[3C][1E]ずた[3C][1E]ずぁ[3C][1E]ず
+#### 1E5234:205 @1E5232 term=FC
+　　(♪[1E]ずね♪[1E]ずム♪[1E]ずロ♪[1E]ず__[1E]ずけ_[1E]ず[A2]_[1E]ず{K21C}[1E]ずぼ‾[1E]ずJ‾[1E]ず[91]‾[1E]ずチ‾[1E]ずぱ[1E][1E]ずこ[1E][1E]ずヲ[1E][1E]ず{K21E}[1E]ずぞ[1F][1E]ず [1F][1E]ずわ[1F][1E]ず[F5][1F][1E]ず% [1E]ずC [1E]ずつ [1E]ず‥ [1E]ず
+ [1E]ず8![1E]ずP![1E]ずは![1E]ずト![1E]ず[FE]![1E]ずA"[1E]ず・"[1E]ず[EE]"[1E]ず4▼[1E]ずW▼[1E]ずタ▼[1E]ず6♡[1E]ず‥♡[1E]ずテ♡[1E]ずじ%[1E]ずM%[1E]ずっ%[1E]ずガ%[1E]ず"&[1E]ずぬ&[1E]ずヨ&[1E]ず<F7>&[1E]ず5'[1E]ず~'[1E]ずよ'[1E]ずょ'[1E]ずオ'[1E]ずギ'[1E]ず[F5]'[1E]ずF([1E]ず[5F]([1E]ずョ([1E]ずぢ)[1E]ずK)[1E]ず[A2])[1E]ず
+)[1E]ずA*[1E]ずそ*[1E]ず‥*[1E]ずワ*[1E]ずづ+[1E]ずう+[1E]ず[92]+[1E]ずラ+[1E]ず(、[1E]ずふ、[1E]ずツ、[1E]ずだー[1E]ずIー[1E]ずゃー[1E]ずゅー[1E]ずレー[1E]ず<F7>ー[1E]ずR.[1E]ずヨ.[1E]ず3/[1E]ずろ/[1E]ずホ/[1E]ずぶ0[1E]ず[A1]0[1E]ずレ0[1E]ず[F4]0[1E]ず♪1[1E]ずこ1[1E]ずッ1[1E]ず32[1E]ずん2[1E]ずム2[1E]ずど3[1E]ずE3[1E]ずれ3[1E]ずン3[1E]ず(4[1E]ずャ4[1E]ず‾5[1E]ずね5[1E]ずク5[1E]ずぢ6[1E]ずF6[1E]ずヤ6[1E]ずさ7[1E]ずょ7[1E]ず[E4]7[1E]ず+8[1E]ず[95]8[1E]ず[EF]8[1E]ず19[1E]ずネ9[1E]ず<F7>9[1E]ず=:[1E]ずェ:[1E]ずヘ:[1E]ず7▶[1E]ずれ▶[1E]ず[EF]▶[1E]ず%[3C][1E]ずた[3C][1E]ずぁ[3C][1E]ず
+#### 1E5234:206 @1E5232 term=FC
+　　(♪[1E]ずね♪[1E]ずム♪[1E]ずロ♪[1E]ず__[1E]ずけ_[1E]ず[A2]_[1E]ず{K21C}[1E]ずぼ‾[1E]ずJ‾[1E]ず[91]‾[1E]ずチ‾[1E]ずぱ[1E][1E]ずこ[1E][1E]ずヲ[1E][1E]ず{K21E}[1E]ずぞ[1F][1E]ず [1F][1E]ずわ[1F][1E]ず[F5][1F][1E]ず% [1E]ずC [1E]ずつ [1E]ず‥ [1E]ず
+ [1E]ず8![1E]ずP![1E]ずは![1E]ずト![1E]ず[FE]![1E]ずA"[1E]ず・"[1E]ず[EE]"[1E]ず4▼[1E]ずW▼[1E]ずタ▼[1E]ず6♡[1E]ず‥♡[1E]ずテ♡[1E]ずじ%[1E]ずM%[1E]ずっ%[1E]ずガ%[1E]ず"&[1E]ずぬ&[1E]ずヨ&[1E]ず<F7>&[1E]ず5'[1E]ず~'[1E]ずよ'[1E]ずょ'[1E]ずオ'[1E]ずギ'[1E]ず[F5]'[1E]ずF([1E]ず[5F]([1E]ずョ([1E]ずぢ)[1E]ずK)[1E]ず[A2])[1E]ず
+)[1E]ずA*[1E]ずそ*[1E]ず‥*[1E]ずワ*[1E]ずづ+[1E]ずう+[1E]ず[92]+[1E]ずラ+[1E]ず(、[1E]ずふ、[1E]ずツ、[1E]ずだー[1E]ずIー[1E]ずゃー[1E]ずゅー[1E]ずレー[1E]ず<F7>ー[1E]ずR.[1E]ずヨ.[1E]ず3/[1E]ずろ/[1E]ずホ/[1E]ずぶ0[1E]ず[A1]0[1E]ずレ0[1E]ず[F4]0[1E]ず♪1[1E]ずこ1[1E]ずッ1[1E]ず32[1E]ずん2[1E]ずム2[1E]ずど3[1E]ずE3[1E]ずれ3[1E]ずン3[1E]ず(4[1E]ずャ4[1E]ず‾5[1E]ずね5[1E]ずク5[1E]ずぢ6[1E]ずF6[1E]ずヤ6[1E]ずさ7[1E]ずょ7[1E]ず[E4]7[1E]ず+8[1E]ず[95]8[1E]ず[EF]8[1E]ず19[1E]ずネ9[1E]ず<F7>9[1E]ず=:[1E]ずェ:[1E]ずヘ:[1E]ず7▶[1E]ずれ▶[1E]ず[EF]▶[1E]ず%[3C][1E]ずた[3C][1E]ずぁ[3C][1E]ず
+#### 1E5234:207 @1E5232 term=FC
+　　(♪[1E]ずね♪[1E]ずム♪[1E]ずロ♪[1E]ず__[1E]ずけ_[1E]ず[A2]_[1E]ず{K21C}[1E]ずぼ‾[1E]ずJ‾[1E]ず[91]‾[1E]ずチ‾[1E]ずぱ[1E][1E]ずこ[1E][1E]ずヲ[1E][1E]ず{K21E}[1E]ずぞ[1F][1E]ず [1F][1E]ずわ[1F][1E]ず[F5][1F][1E]ず% [1E]ずC [1E]ずつ [1E]ず‥ [1E]ず
+ [1E]ず8![1E]ずP![1E]ずは![1E]ずト![1E]ず[FE]![1E]ずA"[1E]ず・"[1E]ず[EE]"[1E]ず4▼[1E]ずW▼[1E]ずタ▼[1E]ず6♡[1E]ず‥♡[1E]ずテ♡[1E]ずじ%[1E]ずM%[1E]ずっ%[1E]ずガ%[1E]ず"&[1E]ずぬ&[1E]ずヨ&[1E]ず<F7>&[1E]ず5'[1E]ず~'[1E]ずよ'[1E]ずょ'[1E]ずオ'[1E]ずギ'[1E]ず[F5]'[1E]ずF([1E]ず[5F]([1E]ずョ([1E]ずぢ)[1E]ずK)[1E]ず[A2])[1E]ず
+)[1E]ずA*[1E]ずそ*[1E]ず‥*[1E]ずワ*[1E]ずづ+[1E]ずう+[1E]ず[92]+[1E]ずラ+[1E]ず(、[1E]ずふ、[1E]ずツ、[1E]ずだー[1E]ずIー[1E]ずゃー[1E]ずゅー[1E]ずレー[1E]ず<F7>ー[1E]ずR.[1E]ずヨ.[1E]ず3/[1E]ずろ/[1E]ずホ/[1E]ずぶ0[1E]ず[A1]0[1E]ずレ0[1E]ず[F4]0[1E]ず♪1[1E]ずこ1[1E]ずッ1[1E]ず32[1E]ずん2[1E]ずム2[1E]ずど3[1E]ずE3[1E]ずれ3[1E]ずン3[1E]ず(4[1E]ずャ4[1E]ず‾5[1E]ずね5[1E]ずク5[1E]ずぢ6[1E]ずF6[1E]ずヤ6[1E]ずさ7[1E]ずょ7[1E]ず[E4]7[1E]ず+8[1E]ず[95]8[1E]ず[EF]8[1E]ず19[1E]ずネ9[1E]ず<F7>9[1E]ず=:[1E]ずェ:[1E]ずヘ:[1E]ず7▶[1E]ずれ▶[1E]ず[EF]▶[1E]ず%[3C][1E]ずた[3C][1E]ずぁ[3C][1E]ず
+#### 1E5234:208 @1E5232 term=FC
+　　(♪[1E]ずね♪[1E]ずム♪[1E]ずロ♪[1E]ず__[1E]ずけ_[1E]ず[A2]_[1E]ず{K21C}[1E]ずぼ‾[1E]ずJ‾[1E]ず[91]‾[1E]ずチ‾[1E]ずぱ[1E][1E]ずこ[1E][1E]ずヲ[1E][1E]ず{K21E}[1E]ずぞ[1F][1E]ず [1F][1E]ずわ[1F][1E]ず[F5][1F][1E]ず% [1E]ずC [1E]ずつ [1E]ず‥ [1E]ず
+ [1E]ず8![1E]ずP![1E]ずは![1E]ずト![1E]ず[FE]![1E]ずA"[1E]ず・"[1E]ず[EE]"[1E]ず4▼[1E]ずW▼[1E]ずタ▼[1E]ず6♡[1E]ず‥♡[1E]ずテ♡[1E]ずじ%[1E]ずM%[1E]ずっ%[1E]ずガ%[1E]ず"&[1E]ずぬ&[1E]ずヨ&[1E]ず<F7>&[1E]ず5'[1E]ず~'[1E]ずよ'[1E]ずょ'[1E]ずオ'[1E]ずギ'[1E]ず[F5]'[1E]ずF([1E]ず[5F]([1E]ずョ([1E]ずぢ)[1E]ずK)[1E]ず[A2])[1E]ず
+)[1E]ずA*[1E]ずそ*[1E]ず‥*[1E]ずワ*[1E]ずづ+[1E]ずう+[1E]ず[92]+[1E]ずラ+[1E]ず(、[1E]ずふ、[1E]ずツ、[1E]ずだー[1E]ずIー[1E]ずゃー[1E]ずゅー[1E]ずレー[1E]ず<F7>ー[1E]ずR.[1E]ずヨ.[1E]ず3/[1E]ずろ/[1E]ずホ/[1E]ずぶ0[1E]ず[A1]0[1E]ずレ0[1E]ず[F4]0[1E]ず♪1[1E]ずこ1[1E]ずッ1[1E]ず32[1E]ずん2[1E]ずム2[1E]ずど3[1E]ずE3[1E]ずれ3[1E]ずン3[1E]ず(4[1E]ずャ4[1E]ず‾5[1E]ずね5[1E]ずク5[1E]ずぢ6[1E]ずF6[1E]ずヤ6[1E]ずさ7[1E]ずょ7[1E]ず[E4]7[1E]ず+8[1E]ず[95]8[1E]ず[EF]8[1E]ず19[1E]ずネ9[1E]ず<F7>9[1E]ず=:[1E]ずェ:[1E]ずヘ:[1E]ず7▶[1E]ずれ▶[1E]ず[EF]▶[1E]ず%[3C][1E]ずた[3C][1E]ずぁ[3C][1E]ず
+#### 1E5234:209 @1E5232 term=FC
+　　(♪[1E]ずね♪[1E]ずム♪[1E]ずロ♪[1E]ず__[1E]ずけ_[1E]ず[A2]_[1E]ず{K21C}[1E]ずぼ‾[1E]ずJ‾[1E]ず[91]‾[1E]ずチ‾[1E]ずぱ[1E][1E]ずこ[1E][1E]ずヲ[1E][1E]ず{K21E}[1E]ずぞ[1F][1E]ず [1F][1E]ずわ[1F][1E]ず[F5][1F][1E]ず% [1E]ずC [1E]ずつ [1E]ず‥ [1E]ず
+ [1E]ず8![1E]ずP![1E]ずは![1E]ずト![1E]ず[FE]![1E]ずA"[1E]ず・"[1E]ず[EE]"[1E]ず4▼[1E]ずW▼[1E]ずタ▼[1E]ず6♡[1E]ず‥♡[1E]ずテ♡[1E]ずじ%[1E]ずM%[1E]ずっ%[1E]ずガ%[1E]ず"&[1E]ずぬ&[1E]ずヨ&[1E]ず<F7>&[1E]ず5'[1E]ず~'[1E]ずよ'[1E]ずょ'[1E]ずオ'[1E]ずギ'[1E]ず[F5]'[1E]ずF([1E]ず[5F]([1E]ずョ([1E]ずぢ)[1E]ずK)[1E]ず[A2])[1E]ず
+)[1E]ずA*[1E]ずそ*[1E]ず‥*[1E]ずワ*[1E]ずづ+[1E]ずう+[1E]ず[92]+[1E]ずラ+[1E]ず(、[1E]ずふ、[1E]ずツ、[1E]ずだー[1E]ずIー[1E]ずゃー[1E]ずゅー[1E]ずレー[1E]ず<F7>ー[1E]ずR.[1E]ずヨ.[1E]ず3/[1E]ずろ/[1E]ずホ/[1E]ずぶ0[1E]ず[A1]0[1E]ずレ0[1E]ず[F4]0[1E]ず♪1[1E]ずこ1[1E]ずッ1[1E]ず32[1E]ずん2[1E]ずム2[1E]ずど3[1E]ずE3[1E]ずれ3[1E]ずン3[1E]ず(4[1E]ずャ4[1E]ず‾5[1E]ずね5[1E]ずク5[1E]ずぢ6[1E]ずF6[1E]ずヤ6[1E]ずさ7[1E]ずょ7[1E]ず[E4]7[1E]ず+8[1E]ず[95]8[1E]ず[EF]8[1E]ず19[1E]ずネ9[1E]ず<F7>9[1E]ず=:[1E]ずェ:[1E]ずヘ:[1E]ず7▶[1E]ずれ▶[1E]ず[EF]▶[1E]ず%[3C][1E]ずた[3C][1E]ずぁ[3C][1E]ず
+#### 1E5234:210 @1E5232 term=FC
+　　(♪[1E]ずね♪[1E]ずム♪[1E]ずロ♪[1E]ず__[1E]ずけ_[1E]ず[A2]_[1E]ず{K21C}[1E]ずぼ‾[1E]ずJ‾[1E]ず[91]‾[1E]ずチ‾[1E]ずぱ[1E][1E]ずこ[1E][1E]ずヲ[1E][1E]ず{K21E}[1E]ずぞ[1F][1E]ず [1F][1E]ずわ[1F][1E]ず[F5][1F][1E]ず% [1E]ずC [1E]ずつ [1E]ず‥ [1E]ず
+ [1E]ず8![1E]ずP![1E]ずは![1E]ずト![1E]ず[FE]![1E]ずA"[1E]ず・"[1E]ず[EE]"[1E]ず4▼[1E]ずW▼[1E]ずタ▼[1E]ず6♡[1E]ず‥♡[1E]ずテ♡[1E]ずじ%[1E]ずM%[1E]ずっ%[1E]ずガ%[1E]ず"&[1E]ずぬ&[1E]ずヨ&[1E]ず<F7>&[1E]ず5'[1E]ず~'[1E]ずよ'[1E]ずょ'[1E]ずオ'[1E]ずギ'[1E]ず[F5]'[1E]ずF([1E]ず[5F]([1E]ずョ([1E]ずぢ)[1E]ずK)[1E]ず[A2])[1E]ず
+)[1E]ずA*[1E]ずそ*[1E]ず‥*[1E]ずワ*[1E]ずづ+[1E]ずう+[1E]ず[92]+[1E]ずラ+[1E]ず(、[1E]ずふ、[1E]ずツ、[1E]ずだー[1E]ずIー[1E]ずゃー[1E]ずゅー[1E]ずレー[1E]ず<F7>ー[1E]ずR.[1E]ずヨ.[1E]ず3/[1E]ずろ/[1E]ずホ/[1E]ずぶ0[1E]ず[A1]0[1E]ずレ0[1E]ず[F4]0[1E]ず♪1[1E]ずこ1[1E]ずッ1[1E]ず32[1E]ずん2[1E]ずム2[1E]ずど3[1E]ずE3[1E]ずれ3[1E]ずン3[1E]ず(4[1E]ずャ4[1E]ず‾5[1E]ずね5[1E]ずク5[1E]ずぢ6[1E]ずF6[1E]ずヤ6[1E]ずさ7[1E]ずょ7[1E]ず[E4]7[1E]ず+8[1E]ず[95]8[1E]ず[EF]8[1E]ず19[1E]ずネ9[1E]ず<F7>9[1E]ず=:[1E]ずェ:[1E]ずヘ:[1E]ず7▶[1E]ずれ▶[1E]ず[EF]▶[1E]ず%[3C][1E]ずた[3C][1E]ずぁ[3C][1E]ず
+#### 1E5234:211 @1E5232 term=FC
+　　(♪[1E]ずね♪[1E]ずム♪[1E]ずロ♪[1E]ず__[1E]ずけ_[1E]ず[A2]_[1E]ず{K21C}[1E]ずぼ‾[1E]ずJ‾[1E]ず[91]‾[1E]ずチ‾[1E]ずぱ[1E][1E]ずこ[1E][1E]ずヲ[1E][1E]ず{K21E}[1E]ずぞ[1F][1E]ず [1F][1E]ずわ[1F][1E]ず[F5][1F][1E]ず% [1E]ずC [1E]ずつ [1E]ず‥ [1E]ず
+ [1E]ず8![1E]ずP![1E]ずは![1E]ずト![1E]ず[FE]![1E]ずA"[1E]ず・"[1E]ず[EE]"[1E]ず4▼[1E]ずW▼[1E]ずタ▼[1E]ず6♡[1E]ず‥♡[1E]ずテ♡[1E]ずじ%[1E]ずM%[1E]ずっ%[1E]ずガ%[1E]ず"&[1E]ずぬ&[1E]ずヨ&[1E]ず<F7>&[1E]ず5'[1E]ず~'[1E]ずよ'[1E]ずょ'[1E]ずオ'[1E]ずギ'[1E]ず[F5]'[1E]ずF([1E]ず[5F]([1E]ずョ([1E]ずぢ)[1E]ずK)[1E]ず[A2])[1E]ず
+)[1E]ずA*[1E]ずそ*[1E]ず‥*[1E]ずワ*[1E]ずづ+[1E]ずう+[1E]ず[92]+[1E]ずラ+[1E]ず(、[1E]ずふ、[1E]ずツ、[1E]ずだー[1E]ずIー[1E]ずゃー[1E]ずゅー[1E]ずレー[1E]ず<F7>ー[1E]ずR.[1E]ずヨ.[1E]ず3/[1E]ずろ/[1E]ずホ/[1E]ずぶ0[1E]ず[A1]0[1E]ずレ0[1E]ず[F4]0[1E]ず♪1[1E]ずこ1[1E]ずッ1[1E]ず32[1E]ずん2[1E]ずム2[1E]ずど3[1E]ずE3[1E]ずれ3[1E]ずン3[1E]ず(4[1E]ずャ4[1E]ず‾5[1E]ずね5[1E]ずク5[1E]ずぢ6[1E]ずF6[1E]ずヤ6[1E]ずさ7[1E]ずょ7[1E]ず[E4]7[1E]ず+8[1E]ず[95]8[1E]ず[EF]8[1E]ず19[1E]ずネ9[1E]ず<F7>9[1E]ず=:[1E]ずェ:[1E]ずヘ:[1E]ず7▶[1E]ずれ▶[1E]ず[EF]▶[1E]ず%[3C][1E]ずた[3C][1E]ずぁ[3C][1E]ず
+#### 1E5234:212 @1E5232 term=FC
+　　(♪[1E]ずね♪[1E]ずム♪[1E]ずロ♪[1E]ず__[1E]ずけ_[1E]ず[A2]_[1E]ず{K21C}[1E]ずぼ‾[1E]ずJ‾[1E]ず[91]‾[1E]ずチ‾[1E]ずぱ[1E][1E]ずこ[1E][1E]ずヲ[1E][1E]ず{K21E}[1E]ずぞ[1F][1E]ず [1F][1E]ずわ[1F][1E]ず[F5][1F][1E]ず% [1E]ずC [1E]ずつ [1E]ず‥ [1E]ず
+ [1E]ず8![1E]ずP![1E]ずは![1E]ずト![1E]ず[FE]![1E]ずA"[1E]ず・"[1E]ず[EE]"[1E]ず4▼[1E]ずW▼[1E]ずタ▼[1E]ず6♡[1E]ず‥♡[1E]ずテ♡[1E]ずじ%[1E]ずM%[1E]ずっ%[1E]ずガ%[1E]ず"&[1E]ずぬ&[1E]ずヨ&[1E]ず<F7>&[1E]ず5'[1E]ず~'[1E]ずよ'[1E]ずょ'[1E]ずオ'[1E]ずギ'[1E]ず[F5]'[1E]ずF([1E]ず[5F]([1E]ずョ([1E]ずぢ)[1E]ずK)[1E]ず[A2])[1E]ず
+)[1E]ずA*[1E]ずそ*[1E]ず‥*[1E]ずワ*[1E]ずづ+[1E]ずう+[1E]ず[92]+[1E]ずラ+[1E]ず(、[1E]ずふ、[1E]ずツ、[1E]ずだー[1E]ずIー[1E]ずゃー[1E]ずゅー[1E]ずレー[1E]ず<F7>ー[1E]ずR.[1E]ずヨ.[1E]ず3/[1E]ずろ/[1E]ずホ/[1E]ずぶ0[1E]ず[A1]0[1E]ずレ0[1E]ず[F4]0[1E]ず♪1[1E]ずこ1[1E]ずッ1[1E]ず32[1E]ずん2[1E]ずム2[1E]ずど3[1E]ずE3[1E]ずれ3[1E]ずン3[1E]ず(4[1E]ずャ4[1E]ず‾5[1E]ずね5[1E]ずク5[1E]ずぢ6[1E]ずF6[1E]ずヤ6[1E]ずさ7[1E]ずょ7[1E]ず[E4]7[1E]ず+8[1E]ず[95]8[1E]ず[EF]8[1E]ず19[1E]ずネ9[1E]ず<F7>9[1E]ず=:[1E]ずェ:[1E]ずヘ:[1E]ず7▶[1E]ずれ▶[1E]ず[EF]▶[1E]ず%[3C][1E]ずた[3C][1E]ずぁ[3C][1E]ず
+#### 1E5234:213 @1E5232 term=FC
+　　(♪[1E]ずね♪[1E]ずム♪[1E]ずロ♪[1E]ず__[1E]ずけ_[1E]ず[A2]_[1E]ず{K21C}[1E]ずぼ‾[1E]ずJ‾[1E]ず[91]‾[1E]ずチ‾[1E]ずぱ[1E][1E]ずこ[1E][1E]ずヲ[1E][1E]ず{K21E}[1E]ずぞ[1F][1E]ず [1F][1E]ずわ[1F][1E]ず[F5][1F][1E]ず% [1E]ずC [1E]ずつ [1E]ず‥ [1E]ず
+ [1E]ず8![1E]ずP![1E]ずは![1E]ずト![1E]ず[FE]![1E]ずA"[1E]ず・"[1E]ず[EE]"[1E]ず4▼[1E]ずW▼[1E]ずタ▼[1E]ず6♡[1E]ず‥♡[1E]ずテ♡[1E]ずじ%[1E]ずM%[1E]ずっ%[1E]ずガ%[1E]ず"&[1E]ずぬ&[1E]ずヨ&[1E]ず<F7>&[1E]ず5'[1E]ず~'[1E]ずよ'[1E]ずょ'[1E]ずオ'[1E]ずギ'[1E]ず[F5]'[1E]ずF([1E]ず[5F]([1E]ずョ([1E]ずぢ)[1E]ずK)[1E]ず[A2])[1E]ず
+)[1E]ずA*[1E]ずそ*[1E]ず‥*[1E]ずワ*[1E]ずづ+[1E]ずう+[1E]ず[92]+[1E]ずラ+[1E]ず(、[1E]ずふ、[1E]ずツ、[1E]ずだー[1E]ずIー[1E]ずゃー[1E]ずゅー[1E]ずレー[1E]ず<F7>ー[1E]ずR.[1E]ずヨ.[1E]ず3/[1E]ずろ/[1E]ずホ/[1E]ずぶ0[1E]ず[A1]0[1E]ずレ0[1E]ず[F4]0[1E]ず♪1[1E]ずこ1[1E]ずッ1[1E]ず32[1E]ずん2[1E]ずム2[1E]ずど3[1E]ずE3[1E]ずれ3[1E]ずン3[1E]ず(4[1E]ずャ4[1E]ず‾5[1E]ずね5[1E]ずク5[1E]ずぢ6[1E]ずF6[1E]ずヤ6[1E]ずさ7[1E]ずょ7[1E]ず[E4]7[1E]ず+8[1E]ず[95]8[1E]ず[EF]8[1E]ず19[1E]ずネ9[1E]ず<F7>9[1E]ず=:[1E]ずェ:[1E]ずヘ:[1E]ず7▶[1E]ずれ▶[1E]ず[EF]▶[1E]ず%[3C][1E]ずた[3C][1E]ずぁ[3C][1E]ず
+#### 1E5234:214 @1E5232 term=FC
+　　(♪[1E]ずね♪[1E]ずム♪[1E]ずロ♪[1E]ず__[1E]ずけ_[1E]ず[A2]_[1E]ず{K21C}[1E]ずぼ‾[1E]ずJ‾[1E]ず[91]‾[1E]ずチ‾[1E]ずぱ[1E][1E]ずこ[1E][1E]ずヲ[1E][1E]ず{K21E}[1E]ずぞ[1F][1E]ず [1F][1E]ずわ[1F][1E]ず[F5][1F][1E]ず% [1E]ずC [1E]ずつ [1E]ず‥ [1E]ず
+ [1E]ず8![1E]ずP![1E]ずは![1E]ずト![1E]ず[FE]![1E]ずA"[1E]ず・"[1E]ず[EE]"[1E]ず4▼[1E]ずW▼[1E]ずタ▼[1E]ず6♡[1E]ず‥♡[1E]ずテ♡[1E]ずじ%[1E]ずM%[1E]ずっ%[1E]ずガ%[1E]ず"&[1E]ずぬ&[1E]ずヨ&[1E]ず<F7>&[1E]ず5'[1E]ず~'[1E]ずよ'[1E]ずょ'[1E]ずオ'[1E]ずギ'[1E]ず[F5]'[1E]ずF([1E]ず[5F]([1E]ずョ([1E]ずぢ)[1E]ずK)[1E]ず[A2])[1E]ず
+)[1E]ずA*[1E]ずそ*[1E]ず‥*[1E]ずワ*[1E]ずづ+[1E]ずう+[1E]ず[92]+[1E]ずラ+[1E]ず(、[1E]ずふ、[1E]ずツ、[1E]ずだー[1E]ずIー[1E]ずゃー[1E]ずゅー[1E]ずレー[1E]ず<F7>ー[1E]ずR.[1E]ずヨ.[1E]ず3/[1E]ずろ/[1E]ずホ/[1E]ずぶ0[1E]ず[A1]0[1E]ずレ0[1E]ず[F4]0[1E]ず♪1[1E]ずこ1[1E]ずッ1[1E]ず32[1E]ずん2[1E]ずム2[1E]ずど3[1E]ずE3[1E]ずれ3[1E]ずン3[1E]ず(4[1E]ずャ4[1E]ず‾5[1E]ずね5[1E]ずク5[1E]ずぢ6[1E]ずF6[1E]ずヤ6[1E]ずさ7[1E]ずょ7[1E]ず[E4]7[1E]ず+8[1E]ず[95]8[1E]ず[EF]8[1E]ず19[1E]ずネ9[1E]ず<F7>9[1E]ず=:[1E]ずェ:[1E]ずヘ:[1E]ず7▶[1E]ずれ▶[1E]ず[EF]▶[1E]ず%[3C][1E]ずた[3C][1E]ずぁ[3C][1E]ず
+#### 1E5234:215 @1E5232 term=FC
+　　(♪[1E]ずね♪[1E]ずム♪[1E]ずロ♪[1E]ず__[1E]ずけ_[1E]ず[A2]_[1E]ず{K21C}[1E]ずぼ‾[1E]ずJ‾[1E]ず[91]‾[1E]ずチ‾[1E]ずぱ[1E][1E]ずこ[1E][1E]ずヲ[1E][1E]ず{K21E}[1E]ずぞ[1F][1E]ず [1F][1E]ずわ[1F][1E]ず[F5][1F][1E]ず% [1E]ずC [1E]ずつ [1E]ず‥ [1E]ず
+ [1E]ず8![1E]ずP![1E]ずは![1E]ずト![1E]ず[FE]![1E]ずA"[1E]ず・"[1E]ず[EE]"[1E]ず4▼[1E]ずW▼[1E]ずタ▼[1E]ず6♡[1E]ず‥♡[1E]ずテ♡[1E]ずじ%[1E]ずM%[1E]ずっ%[1E]ずガ%[1E]ず"&[1E]ずぬ&[1E]ずヨ&[1E]ず<F7>&[1E]ず5'[1E]ず~'[1E]ずよ'[1E]ずょ'[1E]ずオ'[1E]ずギ'[1E]ず[F5]'[1E]ずF([1E]ず[5F]([1E]ずョ([1E]ずぢ)[1E]ずK)[1E]ず[A2])[1E]ず
+)[1E]ずA*[1E]ずそ*[1E]ず‥*[1E]ずワ*[1E]ずづ+[1E]ずう+[1E]ず[92]+[1E]ずラ+[1E]ず(、[1E]ずふ、[1E]ずツ、[1E]ずだー[1E]ずIー[1E]ずゃー[1E]ずゅー[1E]ずレー[1E]ず<F7>ー[1E]ずR.[1E]ずヨ.[1E]ず3/[1E]ずろ/[1E]ずホ/[1E]ずぶ0[1E]ず[A1]0[1E]ずレ0[1E]ず[F4]0[1E]ず♪1[1E]ずこ1[1E]ずッ1[1E]ず32[1E]ずん2[1E]ずム2[1E]ずど3[1E]ずE3[1E]ずれ3[1E]ずン3[1E]ず(4[1E]ずャ4[1E]ず‾5[1E]ずね5[1E]ずク5[1E]ずぢ6[1E]ずF6[1E]ずヤ6[1E]ずさ7[1E]ずょ7[1E]ず[E4]7[1E]ず+8[1E]ず[95]8[1E]ず[EF]8[1E]ず19[1E]ずネ9[1E]ず<F7>9[1E]ず=:[1E]ずェ:[1E]ずヘ:[1E]ず7▶[1E]ずれ▶[1E]ず[EF]▶[1E]ず%[3C][1E]ずた[3C][1E]ずぁ[3C][1E]ず
+#### 1E5234:216 @1E5232 term=FC
+　　(♪[1E]ずね♪[1E]ずム♪[1E]ずロ♪[1E]ず__[1E]ずけ_[1E]ず[A2]_[1E]ず{K21C}[1E]ずぼ‾[1E]ずJ‾[1E]ず[91]‾[1E]ずチ‾[1E]ずぱ[1E][1E]ずこ[1E][1E]ずヲ[1E][1E]ず{K21E}[1E]ずぞ[1F][1E]ず [1F][1E]ずわ[1F][1E]ず[F5][1F][1E]ず% [1E]ずC [1E]ずつ [1E]ず‥ [1E]ず
+ [1E]ず8![1E]ずP![1E]ずは![1E]ずト![1E]ず[FE]![1E]ずA"[1E]ず・"[1E]ず[EE]"[1E]ず4▼[1E]ずW▼[1E]ずタ▼[1E]ず6♡[1E]ず‥♡[1E]ずテ♡[1E]ずじ%[1E]ずM%[1E]ずっ%[1E]ずガ%[1E]ず"&[1E]ずぬ&[1E]ずヨ&[1E]ず<F7>&[1E]ず5'[1E]ず~'[1E]ずよ'[1E]ずょ'[1E]ずオ'[1E]ずギ'[1E]ず[F5]'[1E]ずF([1E]ず[5F]([1E]ずョ([1E]ずぢ)[1E]ずK)[1E]ず[A2])[1E]ず
+)[1E]ずA*[1E]ずそ*[1E]ず‥*[1E]ずワ*[1E]ずづ+[1E]ずう+[1E]ず[92]+[1E]ずラ+[1E]ず(、[1E]ずふ、[1E]ずツ、[1E]ずだー[1E]ずIー[1E]ずゃー[1E]ずゅー[1E]ずレー[1E]ず<F7>ー[1E]ずR.[1E]ずヨ.[1E]ず3/[1E]ずろ/[1E]ずホ/[1E]ずぶ0[1E]ず[A1]0[1E]ずレ0[1E]ず[F4]0[1E]ず♪1[1E]ずこ1[1E]ずッ1[1E]ず32[1E]ずん2[1E]ずム2[1E]ずど3[1E]ずE3[1E]ずれ3[1E]ずン3[1E]ず(4[1E]ずャ4[1E]ず‾5[1E]ずね5[1E]ずク5[1E]ずぢ6[1E]ずF6[1E]ずヤ6[1E]ずさ7[1E]ずょ7[1E]ず[E4]7[1E]ず+8[1E]ず[95]8[1E]ず[EF]8[1E]ず19[1E]ずネ9[1E]ず<F7>9[1E]ず=:[1E]ずェ:[1E]ずヘ:[1E]ず7▶[1E]ずれ▶[1E]ず[EF]▶[1E]ず%[3C][1E]ずた[3C][1E]ずぁ[3C][1E]ず
+#### 1E5234:217 @1E5232 term=FC
+　　(♪[1E]ずね♪[1E]ずム♪[1E]ずロ♪[1E]ず__[1E]ずけ_[1E]ず[A2]_[1E]ず{K21C}[1E]ずぼ‾[1E]ずJ‾[1E]ず[91]‾[1E]ずチ‾[1E]ずぱ[1E][1E]ずこ[1E][1E]ずヲ[1E][1E]ず{K21E}[1E]ずぞ[1F][1E]ず [1F][1E]ずわ[1F][1E]ず[F5][1F][1E]ず% [1E]ずC [1E]ずつ [1E]ず‥ [1E]ず
+ [1E]ず8![1E]ずP![1E]ずは![1E]ずト![1E]ず[FE]![1E]ずA"[1E]ず・"[1E]ず[EE]"[1E]ず4▼[1E]ずW▼[1E]ずタ▼[1E]ず6♡[1E]ず‥♡[1E]ずテ♡[1E]ずじ%[1E]ずM%[1E]ずっ%[1E]ずガ%[1E]ず"&[1E]ずぬ&[1E]ずヨ&[1E]ず<F7>&[1E]ず5'[1E]ず~'[1E]ずよ'[1E]ずょ'[1E]ずオ'[1E]ずギ'[1E]ず[F5]'[1E]ずF([1E]ず[5F]([1E]ずョ([1E]ずぢ)[1E]ずK)[1E]ず[A2])[1E]ず
+)[1E]ずA*[1E]ずそ*[1E]ず‥*[1E]ずワ*[1E]ずづ+[1E]ずう+[1E]ず[92]+[1E]ずラ+[1E]ず(、[1E]ずふ、[1E]ずツ、[1E]ずだー[1E]ずIー[1E]ずゃー[1E]ずゅー[1E]ずレー[1E]ず<F7>ー[1E]ずR.[1E]ずヨ.[1E]ず3/[1E]ずろ/[1E]ずホ/[1E]ずぶ0[1E]ず[A1]0[1E]ずレ0[1E]ず[F4]0[1E]ず♪1[1E]ずこ1[1E]ずッ1[1E]ず32[1E]ずん2[1E]ずム2[1E]ずど3[1E]ずE3[1E]ずれ3[1E]ずン3[1E]ず(4[1E]ずャ4[1E]ず‾5[1E]ずね5[1E]ずク5[1E]ずぢ6[1E]ずF6[1E]ずヤ6[1E]ずさ7[1E]ずょ7[1E]ず[E4]7[1E]ず+8[1E]ず[95]8[1E]ず[EF]8[1E]ず19[1E]ずネ9[1E]ず<F7>9[1E]ず=:[1E]ずェ:[1E]ずヘ:[1E]ず7▶[1E]ずれ▶[1E]ず[EF]▶[1E]ず%[3C][1E]ずた[3C][1E]ずぁ[3C][1E]ず
+#### 1E5234:218 @1E5232 term=FC
+　　(♪[1E]ずね♪[1E]ずム♪[1E]ずロ♪[1E]ず__[1E]ずけ_[1E]ず[A2]_[1E]ず{K21C}[1E]ずぼ‾[1E]ずJ‾[1E]ず[91]‾[1E]ずチ‾[1E]ずぱ[1E][1E]ずこ[1E][1E]ずヲ[1E][1E]ず{K21E}[1E]ずぞ[1F][1E]ず [1F][1E]ずわ[1F][1E]ず[F5][1F][1E]ず% [1E]ずC [1E]ずつ [1E]ず‥ [1E]ず
+ [1E]ず8![1E]ずP![1E]ずは![1E]ずト![1E]ず[FE]![1E]ずA"[1E]ず・"[1E]ず[EE]"[1E]ず4▼[1E]ずW▼[1E]ずタ▼[1E]ず6♡[1E]ず‥♡[1E]ずテ♡[1E]ずじ%[1E]ずM%[1E]ずっ%[1E]ずガ%[1E]ず"&[1E]ずぬ&[1E]ずヨ&[1E]ず<F7>&[1E]ず5'[1E]ず~'[1E]ずよ'[1E]ずょ'[1E]ずオ'[1E]ずギ'[1E]ず[F5]'[1E]ずF([1E]ず[5F]([1E]ずョ([1E]ずぢ)[1E]ずK)[1E]ず[A2])[1E]ず
+)[1E]ずA*[1E]ずそ*[1E]ず‥*[1E]ずワ*[1E]ずづ+[1E]ずう+[1E]ず[92]+[1E]ずラ+[1E]ず(、[1E]ずふ、[1E]ずツ、[1E]ずだー[1E]ずIー[1E]ずゃー[1E]ずゅー[1E]ずレー[1E]ず<F7>ー[1E]ずR.[1E]ずヨ.[1E]ず3/[1E]ずろ/[1E]ずホ/[1E]ずぶ0[1E]ず[A1]0[1E]ずレ0[1E]ず[F4]0[1E]ず♪1[1E]ずこ1[1E]ずッ1[1E]ず32[1E]ずん2[1E]ずム2[1E]ずど3[1E]ずE3[1E]ずれ3[1E]ずン3[1E]ず(4[1E]ずャ4[1E]ず‾5[1E]ずね5[1E]ずク5[1E]ずぢ6[1E]ずF6[1E]ずヤ6[1E]ずさ7[1E]ずょ7[1E]ず[E4]7[1E]ず+8[1E]ず[95]8[1E]ず[EF]8[1E]ず19[1E]ずネ9[1E]ず<F7>9[1E]ず=:[1E]ずェ:[1E]ずヘ:[1E]ず7▶[1E]ずれ▶[1E]ず[EF]▶[1E]ず%[3C][1E]ずた[3C][1E]ずぁ[3C][1E]ず
+#### 1E5234:219 @1E5232 term=FC
+　　(♪[1E]ずね♪[1E]ずム♪[1E]ずロ♪[1E]ず__[1E]ずけ_[1E]ず[A2]_[1E]ず{K21C}[1E]ずぼ‾[1E]ずJ‾[1E]ず[91]‾[1E]ずチ‾[1E]ずぱ[1E][1E]ずこ[1E][1E]ずヲ[1E][1E]ず{K21E}[1E]ずぞ[1F][1E]ず [1F][1E]ずわ[1F][1E]ず[F5][1F][1E]ず% [1E]ずC [1E]ずつ [1E]ず‥ [1E]ず
+ [1E]ず8![1E]ずP![1E]ずは![1E]ずト![1E]ず[FE]![1E]ずA"[1E]ず・"[1E]ず[EE]"[1E]ず4▼[1E]ずW▼[1E]ずタ▼[1E]ず6♡[1E]ず‥♡[1E]ずテ♡[1E]ずじ%[1E]ずM%[1E]ずっ%[1E]ずガ%[1E]ず"&[1E]ずぬ&[1E]ずヨ&[1E]ず<F7>&[1E]ず5'[1E]ず~'[1E]ずよ'[1E]ずょ'[1E]ずオ'[1E]ずギ'[1E]ず[F5]'[1E]ずF([1E]ず[5F]([1E]ずョ([1E]ずぢ)[1E]ずK)[1E]ず[A2])[1E]ず
+)[1E]ずA*[1E]ずそ*[1E]ず‥*[1E]ずワ*[1E]ずづ+[1E]ずう+[1E]ず[92]+[1E]ずラ+[1E]ず(、[1E]ずふ、[1E]ずツ、[1E]ずだー[1E]ずIー[1E]ずゃー[1E]ずゅー[1E]ずレー[1E]ず<F7>ー[1E]ずR.[1E]ずヨ.[1E]ず3/[1E]ずろ/[1E]ずホ/[1E]ずぶ0[1E]ず[A1]0[1E]ずレ0[1E]ず[F4]0[1E]ず♪1[1E]ずこ1[1E]ずッ1[1E]ず32[1E]ずん2[1E]ずム2[1E]ずど3[1E]ずE3[1E]ずれ3[1E]ずン3[1E]ず(4[1E]ずャ4[1E]ず‾5[1E]ずね5[1E]ずク5[1E]ずぢ6[1E]ずF6[1E]ずヤ6[1E]ずさ7[1E]ずょ7[1E]ず[E4]7[1E]ず+8[1E]ず[95]8[1E]ず[EF]8[1E]ず19[1E]ずネ9[1E]ず<F7>9[1E]ず=:[1E]ずェ:[1E]ずヘ:[1E]ず7▶[1E]ずれ▶[1E]ず[EF]▶[1E]ず%[3C][1E]ずた[3C][1E]ずぁ[3C][1E]ず
+#### 1E5234:220 @1E5232 term=FC
+　　(♪[1E]ずね♪[1E]ずム♪[1E]ずロ♪[1E]ず__[1E]ずけ_[1E]ず[A2]_[1E]ず{K21C}[1E]ずぼ‾[1E]ずJ‾[1E]ず[91]‾[1E]ずチ‾[1E]ずぱ[1E][1E]ずこ[1E][1E]ずヲ[1E][1E]ず{K21E}[1E]ずぞ[1F][1E]ず [1F][1E]ずわ[1F][1E]ず[F5][1F][1E]ず% [1E]ずC [1E]ずつ [1E]ず‥ [1E]ず
+ [1E]ず8![1E]ずP![1E]ずは![1E]ずト![1E]ず[FE]![1E]ずA"[1E]ず・"[1E]ず[EE]"[1E]ず4▼[1E]ずW▼[1E]ずタ▼[1E]ず6♡[1E]ず‥♡[1E]ずテ♡[1E]ずじ%[1E]ずM%[1E]ずっ%[1E]ずガ%[1E]ず"&[1E]ずぬ&[1E]ずヨ&[1E]ず<F7>&[1E]ず5'[1E]ず~'[1E]ずよ'[1E]ずょ'[1E]ずオ'[1E]ずギ'[1E]ず[F5]'[1E]ずF([1E]ず[5F]([1E]ずョ([1E]ずぢ)[1E]ずK)[1E]ず[A2])[1E]ず
+)[1E]ずA*[1E]ずそ*[1E]ず‥*[1E]ずワ*[1E]ずづ+[1E]ずう+[1E]ず[92]+[1E]ずラ+[1E]ず(、[1E]ずふ、[1E]ずツ、[1E]ずだー[1E]ずIー[1E]ずゃー[1E]ずゅー[1E]ずレー[1E]ず<F7>ー[1E]ずR.[1E]ずヨ.[1E]ず3/[1E]ずろ/[1E]ずホ/[1E]ずぶ0[1E]ず[A1]0[1E]ずレ0[1E]ず[F4]0[1E]ず♪1[1E]ずこ1[1E]ずッ1[1E]ず32[1E]ずん2[1E]ずム2[1E]ずど3[1E]ずE3[1E]ずれ3[1E]ずン3[1E]ず(4[1E]ずャ4[1E]ず‾5[1E]ずね5[1E]ずク5[1E]ずぢ6[1E]ずF6[1E]ずヤ6[1E]ずさ7[1E]ずょ7[1E]ず[E4]7[1E]ず+8[1E]ず[95]8[1E]ず[EF]8[1E]ず19[1E]ずネ9[1E]ず<F7>9[1E]ず=:[1E]ずェ:[1E]ずヘ:[1E]ず7▶[1E]ずれ▶[1E]ず[EF]▶[1E]ず%[3C][1E]ずた[3C][1E]ずぁ[3C][1E]ず
+#### 1E5234:221 @1E5232 term=FC
+　　(♪[1E]ずね♪[1E]ずム♪[1E]ずロ♪[1E]ず__[1E]ずけ_[1E]ず[A2]_[1E]ず{K21C}[1E]ずぼ‾[1E]ずJ‾[1E]ず[91]‾[1E]ずチ‾[1E]ずぱ[1E][1E]ずこ[1E][1E]ずヲ[1E][1E]ず{K21E}[1E]ずぞ[1F][1E]ず [1F][1E]ずわ[1F][1E]ず[F5][1F][1E]ず% [1E]ずC [1E]ずつ [1E]ず‥ [1E]ず
+ [1E]ず8![1E]ずP![1E]ずは![1E]ずト![1E]ず[FE]![1E]ずA"[1E]ず・"[1E]ず[EE]"[1E]ず4▼[1E]ずW▼[1E]ずタ▼[1E]ず6♡[1E]ず‥♡[1E]ずテ♡[1E]ずじ%[1E]ずM%[1E]ずっ%[1E]ずガ%[1E]ず"&[1E]ずぬ&[1E]ずヨ&[1E]ず<F7>&[1E]ず5'[1E]ず~'[1E]ずよ'[1E]ずょ'[1E]ずオ'[1E]ずギ'[1E]ず[F5]'[1E]ずF([1E]ず[5F]([1E]ずョ([1E]ずぢ)[1E]ずK)[1E]ず[A2])[1E]ず
+)[1E]ずA*[1E]ずそ*[1E]ず‥*[1E]ずワ*[1E]ずづ+[1E]ずう+[1E]ず[92]+[1E]ずラ+[1E]ず(、[1E]ずふ、[1E]ずツ、[1E]ずだー[1E]ずIー[1E]ずゃー[1E]ずゅー[1E]ずレー[1E]ず<F7>ー[1E]ずR.[1E]ずヨ.[1E]ず3/[1E]ずろ/[1E]ずホ/[1E]ずぶ0[1E]ず[A1]0[1E]ずレ0[1E]ず[F4]0[1E]ず♪1[1E]ずこ1[1E]ずッ1[1E]ず32[1E]ずん2[1E]ずム2[1E]ずど3[1E]ずE3[1E]ずれ3[1E]ずン3[1E]ず(4[1E]ずャ4[1E]ず‾5[1E]ずね5[1E]ずク5[1E]ずぢ6[1E]ずF6[1E]ずヤ6[1E]ずさ7[1E]ずょ7[1E]ず[E4]7[1E]ず+8[1E]ず[95]8[1E]ず[EF]8[1E]ず19[1E]ずネ9[1E]ず<F7>9[1E]ず=:[1E]ずェ:[1E]ずヘ:[1E]ず7▶[1E]ずれ▶[1E]ず[EF]▶[1E]ず%[3C][1E]ずた[3C][1E]ずぁ[3C][1E]ず
+#### 1E5234:222 @1E5232 term=FC
+　　(♪[1E]ずね♪[1E]ずム♪[1E]ずロ♪[1E]ず__[1E]ずけ_[1E]ず[A2]_[1E]ず{K21C}[1E]ずぼ‾[1E]ずJ‾[1E]ず[91]‾[1E]ずチ‾[1E]ずぱ[1E][1E]ずこ[1E][1E]ずヲ[1E][1E]ず{K21E}[1E]ずぞ[1F][1E]ず [1F][1E]ずわ[1F][1E]ず[F5][1F][1E]ず% [1E]ずC [1E]ずつ [1E]ず‥ [1E]ず
+ [1E]ず8![1E]ずP![1E]ずは![1E]ずト![1E]ず[FE]![1E]ずA"[1E]ず・"[1E]ず[EE]"[1E]ず4▼[1E]ずW▼[1E]ずタ▼[1E]ず6♡[1E]ず‥♡[1E]ずテ♡[1E]ずじ%[1E]ずM%[1E]ずっ%[1E]ずガ%[1E]ず"&[1E]ずぬ&[1E]ずヨ&[1E]ず<F7>&[1E]ず5'[1E]ず~'[1E]ずよ'[1E]ずょ'[1E]ずオ'[1E]ずギ'[1E]ず[F5]'[1E]ずF([1E]ず[5F]([1E]ずョ([1E]ずぢ)[1E]ずK)[1E]ず[A2])[1E]ず
+)[1E]ずA*[1E]ずそ*[1E]ず‥*[1E]ずワ*[1E]ずづ+[1E]ずう+[1E]ず[92]+[1E]ずラ+[1E]ず(、[1E]ずふ、[1E]ずツ、[1E]ずだー[1E]ずIー[1E]ずゃー[1E]ずゅー[1E]ずレー[1E]ず<F7>ー[1E]ずR.[1E]ずヨ.[1E]ず3/[1E]ずろ/[1E]ずホ/[1E]ずぶ0[1E]ず[A1]0[1E]ずレ0[1E]ず[F4]0[1E]ず♪1[1E]ずこ1[1E]ずッ1[1E]ず32[1E]ずん2[1E]ずム2[1E]ずど3[1E]ずE3[1E]ずれ3[1E]ずン3[1E]ず(4[1E]ずャ4[1E]ず‾5[1E]ずね5[1E]ずク5[1E]ずぢ6[1E]ずF6[1E]ずヤ6[1E]ずさ7[1E]ずょ7[1E]ず[E4]7[1E]ず+8[1E]ず[95]8[1E]ず[EF]8[1E]ず19[1E]ずネ9[1E]ず<F7>9[1E]ず=:[1E]ずェ:[1E]ずヘ:[1E]ず7▶[1E]ずれ▶[1E]ず[EF]▶[1E]ず%[3C][1E]ずた[3C][1E]ずぁ[3C][1E]ず
+#### 1E5234:223 @1E5232 term=FC
+　　(♪[1E]ずね♪[1E]ずム♪[1E]ずロ♪[1E]ず__[1E]ずけ_[1E]ず[A2]_[1E]ず{K21C}[1E]ずぼ‾[1E]ずJ‾[1E]ず[91]‾[1E]ずチ‾[1E]ずぱ[1E][1E]ずこ[1E][1E]ずヲ[1E][1E]ず{K21E}[1E]ずぞ[1F][1E]ず [1F][1E]ずわ[1F][1E]ず[F5][1F][1E]ず% [1E]ずC [1E]ずつ [1E]ず‥ [1E]ず
+ [1E]ず8![1E]ずP![1E]ずは![1E]ずト![1E]ず[FE]![1E]ずA"[1E]ず・"[1E]ず[EE]"[1E]ず4▼[1E]ずW▼[1E]ずタ▼[1E]ず6♡[1E]ず‥♡[1E]ずテ♡[1E]ずじ%[1E]ずM%[1E]ずっ%[1E]ずガ%[1E]ず"&[1E]ずぬ&[1E]ずヨ&[1E]ず<F7>&[1E]ず5'[1E]ず~'[1E]ずよ'[1E]ずょ'[1E]ずオ'[1E]ずギ'[1E]ず[F5]'[1E]ずF([1E]ず[5F]([1E]ずョ([1E]ずぢ)[1E]ずK)[1E]ず[A2])[1E]ず
+)[1E]ずA*[1E]ずそ*[1E]ず‥*[1E]ずワ*[1E]ずづ+[1E]ずう+[1E]ず[92]+[1E]ずラ+[1E]ず(、[1E]ずふ、[1E]ずツ、[1E]ずだー[1E]ずIー[1E]ずゃー[1E]ずゅー[1E]ずレー[1E]ず<F7>ー[1E]ずR.[1E]ずヨ.[1E]ず3/[1E]ずろ/[1E]ずホ/[1E]ずぶ0[1E]ず[A1]0[1E]ずレ0[1E]ず[F4]0[1E]ず♪1[1E]ずこ1[1E]ずッ1[1E]ず32[1E]ずん2[1E]ずム2[1E]ずど3[1E]ずE3[1E]ずれ3[1E]ずン3[1E]ず(4[1E]ずャ4[1E]ず‾5[1E]ずね5[1E]ずク5[1E]ずぢ6[1E]ずF6[1E]ずヤ6[1E]ずさ7[1E]ずょ7[1E]ず[E4]7[1E]ず+8[1E]ず[95]8[1E]ず[EF]8[1E]ず19[1E]ずネ9[1E]ず<F7>9[1E]ず=:[1E]ずェ:[1E]ずヘ:[1E]ず7▶[1E]ずれ▶[1E]ず[EF]▶[1E]ず%[3C][1E]ずた[3C][1E]ずぁ[3C][1E]ず
+#### 1E5234:224 @1E5232 term=FC
+　　(♪[1E]ずね♪[1E]ずム♪[1E]ずロ♪[1E]ず__[1E]ずけ_[1E]ず[A2]_[1E]ず{K21C}[1E]ずぼ‾[1E]ずJ‾[1E]ず[91]‾[1E]ずチ‾[1E]ずぱ[1E][1E]ずこ[1E][1E]ずヲ[1E][1E]ず{K21E}[1E]ずぞ[1F][1E]ず [1F][1E]ずわ[1F][1E]ず[F5][1F][1E]ず% [1E]ずC [1E]ずつ [1E]ず‥ [1E]ず
+ [1E]ず8![1E]ずP![1E]ずは![1E]ずト![1E]ず[FE]![1E]ずA"[1E]ず・"[1E]ず[EE]"[1E]ず4▼[1E]ずW▼[1E]ずタ▼[1E]ず6♡[1E]ず‥♡[1E]ずテ♡[1E]ずじ%[1E]ずM%[1E]ずっ%[1E]ずガ%[1E]ず"&[1E]ずぬ&[1E]ずヨ&[1E]ず<F7>&[1E]ず5'[1E]ず~'[1E]ずよ'[1E]ずょ'[1E]ずオ'[1E]ずギ'[1E]ず[F5]'[1E]ずF([1E]ず[5F]([1E]ずョ([1E]ずぢ)[1E]ずK)[1E]ず[A2])[1E]ず
+)[1E]ずA*[1E]ずそ*[1E]ず‥*[1E]ずワ*[1E]ずづ+[1E]ずう+[1E]ず[92]+[1E]ずラ+[1E]ず(、[1E]ずふ、[1E]ずツ、[1E]ずだー[1E]ずIー[1E]ずゃー[1E]ずゅー[1E]ずレー[1E]ず<F7>ー[1E]ずR.[1E]ずヨ.[1E]ず3/[1E]ずろ/[1E]ずホ/[1E]ずぶ0[1E]ず[A1]0[1E]ずレ0[1E]ず[F4]0[1E]ず♪1[1E]ずこ1[1E]ずッ1[1E]ず32[1E]ずん2[1E]ずム2[1E]ずど3[1E]ずE3[1E]ずれ3[1E]ずン3[1E]ず(4[1E]ずャ4[1E]ず‾5[1E]ずね5[1E]ずク5[1E]ずぢ6[1E]ずF6[1E]ずヤ6[1E]ずさ7[1E]ずょ7[1E]ず[E4]7[1E]ず+8[1E]ず[95]8[1E]ず[EF]8[1E]ず19[1E]ずネ9[1E]ず<F7>9[1E]ず=:[1E]ずェ:[1E]ずヘ:[1E]ず7▶[1E]ずれ▶[1E]ず[EF]▶[1E]ず%[3C][1E]ずた[3C][1E]ずぁ[3C][1E]ず
+#### 1E5234:225 @1E5232 term=FC
+　　(♪[1E]ずね♪[1E]ずム♪[1E]ずロ♪[1E]ず__[1E]ずけ_[1E]ず[A2]_[1E]ず{K21C}[1E]ずぼ‾[1E]ずJ‾[1E]ず[91]‾[1E]ずチ‾[1E]ずぱ[1E][1E]ずこ[1E][1E]ずヲ[1E][1E]ず{K21E}[1E]ずぞ[1F][1E]ず [1F][1E]ずわ[1F][1E]ず[F5][1F][1E]ず% [1E]ずC [1E]ずつ [1E]ず‥ [1E]ず
+ [1E]ず8![1E]ずP![1E]ずは![1E]ずト![1E]ず[FE]![1E]ずA"[1E]ず・"[1E]ず[EE]"[1E]ず4▼[1E]ずW▼[1E]ずタ▼[1E]ず6♡[1E]ず‥♡[1E]ずテ♡[1E]ずじ%[1E]ずM%[1E]ずっ%[1E]ずガ%[1E]ず"&[1E]ずぬ&[1E]ずヨ&[1E]ず<F7>&[1E]ず5'[1E]ず~'[1E]ずよ'[1E]ずょ'[1E]ずオ'[1E]ずギ'[1E]ず[F5]'[1E]ずF([1E]ず[5F]([1E]ずョ([1E]ずぢ)[1E]ずK)[1E]ず[A2])[1E]ず
+)[1E]ずA*[1E]ずそ*[1E]ず‥*[1E]ずワ*[1E]ずづ+[1E]ずう+[1E]ず[92]+[1E]ずラ+[1E]ず(、[1E]ずふ、[1E]ずツ、[1E]ずだー[1E]ずIー[1E]ずゃー[1E]ずゅー[1E]ずレー[1E]ず<F7>ー[1E]ずR.[1E]ずヨ.[1E]ず3/[1E]ずろ/[1E]ずホ/[1E]ずぶ0[1E]ず[A1]0[1E]ずレ0[1E]ず[F4]0[1E]ず♪1[1E]ずこ1[1E]ずッ1[1E]ず32[1E]ずん2[1E]ずム2[1E]ずど3[1E]ずE3[1E]ずれ3[1E]ずン3[1E]ず(4[1E]ずャ4[1E]ず‾5[1E]ずね5[1E]ずク5[1E]ずぢ6[1E]ずF6[1E]ずヤ6[1E]ずさ7[1E]ずょ7[1E]ず[E4]7[1E]ず+8[1E]ず[95]8[1E]ず[EF]8[1E]ず19[1E]ずネ9[1E]ず<F7>9[1E]ず=:[1E]ずェ:[1E]ずヘ:[1E]ず7▶[1E]ずれ▶[1E]ず[EF]▶[1E]ず%[3C][1E]ずた[3C][1E]ずぁ[3C][1E]ず
+#### 1E5234:226 @1E5232 term=FC
+　　(♪[1E]ずね♪[1E]ずム♪[1E]ずロ♪[1E]ず__[1E]ずけ_[1E]ず[A2]_[1E]ず{K21C}[1E]ずぼ‾[1E]ずJ‾[1E]ず[91]‾[1E]ずチ‾[1E]ずぱ[1E][1E]ずこ[1E][1E]ずヲ[1E][1E]ず{K21E}[1E]ずぞ[1F][1E]ず [1F][1E]ずわ[1F][1E]ず[F5][1F][1E]ず% [1E]ずC [1E]ずつ [1E]ず‥ [1E]ず
+ [1E]ず8![1E]ずP![1E]ずは![1E]ずト![1E]ず[FE]![1E]ずA"[1E]ず・"[1E]ず[EE]"[1E]ず4▼[1E]ずW▼[1E]ずタ▼[1E]ず6♡[1E]ず‥♡[1E]ずテ♡[1E]ずじ%[1E]ずM%[1E]ずっ%[1E]ずガ%[1E]ず"&[1E]ずぬ&[1E]ずヨ&[1E]ず<F7>&[1E]ず5'[1E]ず~'[1E]ずよ'[1E]ずょ'[1E]ずオ'[1E]ずギ'[1E]ず[F5]'[1E]ずF([1E]ず[5F]([1E]ずョ([1E]ずぢ)[1E]ずK)[1E]ず[A2])[1E]ず
+)[1E]ずA*[1E]ずそ*[1E]ず‥*[1E]ずワ*[1E]ずづ+[1E]ずう+[1E]ず[92]+[1E]ずラ+[1E]ず(、[1E]ずふ、[1E]ずツ、[1E]ずだー[1E]ずIー[1E]ずゃー[1E]ずゅー[1E]ずレー[1E]ず<F7>ー[1E]ずR.[1E]ずヨ.[1E]ず3/[1E]ずろ/[1E]ずホ/[1E]ずぶ0[1E]ず[A1]0[1E]ずレ0[1E]ず[F4]0[1E]ず♪1[1E]ずこ1[1E]ずッ1[1E]ず32[1E]ずん2[1E]ずム2[1E]ずど3[1E]ずE3[1E]ずれ3[1E]ずン3[1E]ず(4[1E]ずャ4[1E]ず‾5[1E]ずね5[1E]ずク5[1E]ずぢ6[1E]ずF6[1E]ずヤ6[1E]ずさ7[1E]ずょ7[1E]ず[E4]7[1E]ず+8[1E]ず[95]8[1E]ず[EF]8[1E]ず19[1E]ずネ9[1E]ず<F7>9[1E]ず=:[1E]ずェ:[1E]ずヘ:[1E]ず7▶[1E]ずれ▶[1E]ず[EF]▶[1E]ず%[3C][1E]ずた[3C][1E]ずぁ[3C][1E]ず
+#### 1E5234:227 @1E5232 term=FC
+　　(♪[1E]ずね♪[1E]ずム♪[1E]ずロ♪[1E]ず__[1E]ずけ_[1E]ず[A2]_[1E]ず{K21C}[1E]ずぼ‾[1E]ずJ‾[1E]ず[91]‾[1E]ずチ‾[1E]ずぱ[1E][1E]ずこ[1E][1E]ずヲ[1E][1E]ず{K21E}[1E]ずぞ[1F][1E]ず [1F][1E]ずわ[1F][1E]ず[F5][1F][1E]ず% [1E]ずC [1E]ずつ [1E]ず‥ [1E]ず
+ [1E]ず8![1E]ずP![1E]ずは![1E]ずト![1E]ず[FE]![1E]ずA"[1E]ず・"[1E]ず[EE]"[1E]ず4▼[1E]ずW▼[1E]ずタ▼[1E]ず6♡[1E]ず‥♡[1E]ずテ♡[1E]ずじ%[1E]ずM%[1E]ずっ%[1E]ずガ%[1E]ず"&[1E]ずぬ&[1E]ずヨ&[1E]ず<F7>&[1E]ず5'[1E]ず~'[1E]ずよ'[1E]ずょ'[1E]ずオ'[1E]ずギ'[1E]ず[F5]'[1E]ずF([1E]ず[5F]([1E]ずョ([1E]ずぢ)[1E]ずK)[1E]ず[A2])[1E]ず
+)[1E]ずA*[1E]ずそ*[1E]ず‥*[1E]ずワ*[1E]ずづ+[1E]ずう+[1E]ず[92]+[1E]ずラ+[1E]ず(、[1E]ずふ、[1E]ずツ、[1E]ずだー[1E]ずIー[1E]ずゃー[1E]ずゅー[1E]ずレー[1E]ず<F7>ー[1E]ずR.[1E]ずヨ.[1E]ず3/[1E]ずろ/[1E]ずホ/[1E]ずぶ0[1E]ず[A1]0[1E]ずレ0[1E]ず[F4]0[1E]ず♪1[1E]ずこ1[1E]ずッ1[1E]ず32[1E]ずん2[1E]ずム2[1E]ずど3[1E]ずE3[1E]ずれ3[1E]ずン3[1E]ず(4[1E]ずャ4[1E]ず‾5[1E]ずね5[1E]ずク5[1E]ずぢ6[1E]ずF6[1E]ずヤ6[1E]ずさ7[1E]ずょ7[1E]ず[E4]7[1E]ず+8[1E]ず[95]8[1E]ず[EF]8[1E]ず19[1E]ずネ9[1E]ず<F7>9[1E]ず=:[1E]ずェ:[1E]ずヘ:[1E]ず7▶[1E]ずれ▶[1E]ず[EF]▶[1E]ず%[3C][1E]ずた[3C][1E]ずぁ[3C][1E]ず
+#### 1E5234:228 @1E5232 term=FC
+　　(♪[1E]ずね♪[1E]ずム♪[1E]ずロ♪[1E]ず__[1E]ずけ_[1E]ず[A2]_[1E]ず{K21C}[1E]ずぼ‾[1E]ずJ‾[1E]ず[91]‾[1E]ずチ‾[1E]ずぱ[1E][1E]ずこ[1E][1E]ずヲ[1E][1E]ず{K21E}[1E]ずぞ[1F][1E]ず [1F][1E]ずわ[1F][1E]ず[F5][1F][1E]ず% [1E]ずC [1E]ずつ [1E]ず‥ [1E]ず
+ [1E]ず8![1E]ずP![1E]ずは![1E]ずト![1E]ず[FE]![1E]ずA"[1E]ず・"[1E]ず[EE]"[1E]ず4▼[1E]ずW▼[1E]ずタ▼[1E]ず6♡[1E]ず‥♡[1E]ずテ♡[1E]ずじ%[1E]ずM%[1E]ずっ%[1E]ずガ%[1E]ず"&[1E]ずぬ&[1E]ずヨ&[1E]ず<F7>&[1E]ず5'[1E]ず~'[1E]ずよ'[1E]ずょ'[1E]ずオ'[1E]ずギ'[1E]ず[F5]'[1E]ずF([1E]ず[5F]([1E]ずョ([1E]ずぢ)[1E]ずK)[1E]ず[A2])[1E]ず
+)[1E]ずA*[1E]ずそ*[1E]ず‥*[1E]ずワ*[1E]ずづ+[1E]ずう+[1E]ず[92]+[1E]ずラ+[1E]ず(、[1E]ずふ、[1E]ずツ、[1E]ずだー[1E]ずIー[1E]ずゃー[1E]ずゅー[1E]ずレー[1E]ず<F7>ー[1E]ずR.[1E]ずヨ.[1E]ず3/[1E]ずろ/[1E]ずホ/[1E]ずぶ0[1E]ず[A1]0[1E]ずレ0[1E]ず[F4]0[1E]ず♪1[1E]ずこ1[1E]ずッ1[1E]ず32[1E]ずん2[1E]ずム2[1E]ずど3[1E]ずE3[1E]ずれ3[1E]ずン3[1E]ず(4[1E]ずャ4[1E]ず‾5[1E]ずね5[1E]ずク5[1E]ずぢ6[1E]ずF6[1E]ずヤ6[1E]ずさ7[1E]ずょ7[1E]ず[E4]7[1E]ず+8[1E]ず[95]8[1E]ず[EF]8[1E]ず19[1E]ずネ9[1E]ず<F7>9[1E]ず=:[1E]ずェ:[1E]ずヘ:[1E]ず7▶[1E]ずれ▶[1E]ず[EF]▶[1E]ず%[3C][1E]ずた[3C][1E]ずぁ[3C][1E]ず
+#### 1E5234:229 @1E5232 term=FC
+　　(♪[1E]ずね♪[1E]ずム♪[1E]ずロ♪[1E]ず__[1E]ずけ_[1E]ず[A2]_[1E]ず{K21C}[1E]ずぼ‾[1E]ずJ‾[1E]ず[91]‾[1E]ずチ‾[1E]ずぱ[1E][1E]ずこ[1E][1E]ずヲ[1E][1E]ず{K21E}[1E]ずぞ[1F][1E]ず [1F][1E]ずわ[1F][1E]ず[F5][1F][1E]ず% [1E]ずC [1E]ずつ [1E]ず‥ [1E]ず
+ [1E]ず8![1E]ずP![1E]ずは![1E]ずト![1E]ず[FE]![1E]ずA"[1E]ず・"[1E]ず[EE]"[1E]ず4▼[1E]ずW▼[1E]ずタ▼[1E]ず6♡[1E]ず‥♡[1E]ずテ♡[1E]ずじ%[1E]ずM%[1E]ずっ%[1E]ずガ%[1E]ず"&[1E]ずぬ&[1E]ずヨ&[1E]ず<F7>&[1E]ず5'[1E]ず~'[1E]ずよ'[1E]ずょ'[1E]ずオ'[1E]ずギ'[1E]ず[F5]'[1E]ずF([1E]ず[5F]([1E]ずョ([1E]ずぢ)[1E]ずK)[1E]ず[A2])[1E]ず
+)[1E]ずA*[1E]ずそ*[1E]ず‥*[1E]ずワ*[1E]ずづ+[1E]ずう+[1E]ず[92]+[1E]ずラ+[1E]ず(、[1E]ずふ、[1E]ずツ、[1E]ずだー[1E]ずIー[1E]ずゃー[1E]ずゅー[1E]ずレー[1E]ず<F7>ー[1E]ずR.[1E]ずヨ.[1E]ず3/[1E]ずろ/[1E]ずホ/[1E]ずぶ0[1E]ず[A1]0[1E]ずレ0[1E]ず[F4]0[1E]ず♪1[1E]ずこ1[1E]ずッ1[1E]ず32[1E]ずん2[1E]ずム2[1E]ずど3[1E]ずE3[1E]ずれ3[1E]ずン3[1E]ず(4[1E]ずャ4[1E]ず‾5[1E]ずね5[1E]ずク5[1E]ずぢ6[1E]ずF6[1E]ずヤ6[1E]ずさ7[1E]ずょ7[1E]ず[E4]7[1E]ず+8[1E]ず[95]8[1E]ず[EF]8[1E]ず19[1E]ずネ9[1E]ず<F7>9[1E]ず=:[1E]ずェ:[1E]ずヘ:[1E]ず7▶[1E]ずれ▶[1E]ず[EF]▶[1E]ず%[3C][1E]ずた[3C][1E]ずぁ[3C][1E]ず
+#### 1E5234:230 @1E5232 term=FC
+　　(♪[1E]ずね♪[1E]ずム♪[1E]ずロ♪[1E]ず__[1E]ずけ_[1E]ず[A2]_[1E]ず{K21C}[1E]ずぼ‾[1E]ずJ‾[1E]ず[91]‾[1E]ずチ‾[1E]ずぱ[1E][1E]ずこ[1E][1E]ずヲ[1E][1E]ず{K21E}[1E]ずぞ[1F][1E]ず [1F][1E]ずわ[1F][1E]ず[F5][1F][1E]ず% [1E]ずC [1E]ずつ [1E]ず‥ [1E]ず
+ [1E]ず8![1E]ずP![1E]ずは![1E]ずト![1E]ず[FE]![1E]ずA"[1E]ず・"[1E]ず[EE]"[1E]ず4▼[1E]ずW▼[1E]ずタ▼[1E]ず6♡[1E]ず‥♡[1E]ずテ♡[1E]ずじ%[1E]ずM%[1E]ずっ%[1E]ずガ%[1E]ず"&[1E]ずぬ&[1E]ずヨ&[1E]ず<F7>&[1E]ず5'[1E]ず~'[1E]ずよ'[1E]ずょ'[1E]ずオ'[1E]ずギ'[1E]ず[F5]'[1E]ずF([1E]ず[5F]([1E]ずョ([1E]ずぢ)[1E]ずK)[1E]ず[A2])[1E]ず
+)[1E]ずA*[1E]ずそ*[1E]ず‥*[1E]ずワ*[1E]ずづ+[1E]ずう+[1E]ず[92]+[1E]ずラ+[1E]ず(、[1E]ずふ、[1E]ずツ、[1E]ずだー[1E]ずIー[1E]ずゃー[1E]ずゅー[1E]ずレー[1E]ず<F7>ー[1E]ずR.[1E]ずヨ.[1E]ず3/[1E]ずろ/[1E]ずホ/[1E]ずぶ0[1E]ず[A1]0[1E]ずレ0[1E]ず[F4]0[1E]ず♪1[1E]ずこ1[1E]ずッ1[1E]ず32[1E]ずん2[1E]ずム2[1E]ずど3[1E]ずE3[1E]ずれ3[1E]ずン3[1E]ず(4[1E]ずャ4[1E]ず‾5[1E]ずね5[1E]ずク5[1E]ずぢ6[1E]ずF6[1E]ずヤ6[1E]ずさ7[1E]ずょ7[1E]ず[E4]7[1E]ず+8[1E]ず[95]8[1E]ず[EF]8[1E]ず19[1E]ずネ9[1E]ず<F7>9[1E]ず=:[1E]ずェ:[1E]ずヘ:[1E]ず7▶[1E]ずれ▶[1E]ず[EF]▶[1E]ず%[3C][1E]ずた[3C][1E]ずぁ[3C][1E]ず
+#### 1E5234:231 @1E5232 term=FC
+　　(♪[1E]ずね♪[1E]ずム♪[1E]ずロ♪[1E]ず__[1E]ずけ_[1E]ず[A2]_[1E]ず{K21C}[1E]ずぼ‾[1E]ずJ‾[1E]ず[91]‾[1E]ずチ‾[1E]ずぱ[1E][1E]ずこ[1E][1E]ずヲ[1E][1E]ず{K21E}[1E]ずぞ[1F][1E]ず [1F][1E]ずわ[1F][1E]ず[F5][1F][1E]ず% [1E]ずC [1E]ずつ [1E]ず‥ [1E]ず
+ [1E]ず8![1E]ずP![1E]ずは![1E]ずト![1E]ず[FE]![1E]ずA"[1E]ず・"[1E]ず[EE]"[1E]ず4▼[1E]ずW▼[1E]ずタ▼[1E]ず6♡[1E]ず‥♡[1E]ずテ♡[1E]ずじ%[1E]ずM%[1E]ずっ%[1E]ずガ%[1E]ず"&[1E]ずぬ&[1E]ずヨ&[1E]ず<F7>&[1E]ず5'[1E]ず~'[1E]ずよ'[1E]ずょ'[1E]ずオ'[1E]ずギ'[1E]ず[F5]'[1E]ずF([1E]ず[5F]([1E]ずョ([1E]ずぢ)[1E]ずK)[1E]ず[A2])[1E]ず
+)[1E]ずA*[1E]ずそ*[1E]ず‥*[1E]ずワ*[1E]ずづ+[1E]ずう+[1E]ず[92]+[1E]ずラ+[1E]ず(、[1E]ずふ、[1E]ずツ、[1E]ずだー[1E]ずIー[1E]ずゃー[1E]ずゅー[1E]ずレー[1E]ず<F7>ー[1E]ずR.[1E]ずヨ.[1E]ず3/[1E]ずろ/[1E]ずホ/[1E]ずぶ0[1E]ず[A1]0[1E]ずレ0[1E]ず[F4]0[1E]ず♪1[1E]ずこ1[1E]ずッ1[1E]ず32[1E]ずん2[1E]ずム2[1E]ずど3[1E]ずE3[1E]ずれ3[1E]ずン3[1E]ず(4[1E]ずャ4[1E]ず‾5[1E]ずね5[1E]ずク5[1E]ずぢ6[1E]ずF6[1E]ずヤ6[1E]ずさ7[1E]ずょ7[1E]ず[E4]7[1E]ず+8[1E]ず[95]8[1E]ず[EF]8[1E]ず19[1E]ずネ9[1E]ず<F7>9[1E]ず=:[1E]ずェ:[1E]ずヘ:[1E]ず7▶[1E]ずれ▶[1E]ず[EF]▶[1E]ず%[3C][1E]ずた[3C][1E]ずぁ[3C][1E]ず
+#### 1E5234:232 @1E5232 term=FC
+　　(♪[1E]ずね♪[1E]ずム♪[1E]ずロ♪[1E]ず__[1E]ずけ_[1E]ず[A2]_[1E]ず{K21C}[1E]ずぼ‾[1E]ずJ‾[1E]ず[91]‾[1E]ずチ‾[1E]ずぱ[1E][1E]ずこ[1E][1E]ずヲ[1E][1E]ず{K21E}[1E]ずぞ[1F][1E]ず [1F][1E]ずわ[1F][1E]ず[F5][1F][1E]ず% [1E]ずC [1E]ずつ [1E]ず‥ [1E]ず
+ [1E]ず8![1E]ずP![1E]ずは![1E]ずト![1E]ず[FE]![1E]ずA"[1E]ず・"[1E]ず[EE]"[1E]ず4▼[1E]ずW▼[1E]ずタ▼[1E]ず6♡[1E]ず‥♡[1E]ずテ♡[1E]ずじ%[1E]ずM%[1E]ずっ%[1E]ずガ%[1E]ず"&[1E]ずぬ&[1E]ずヨ&[1E]ず<F7>&[1E]ず5'[1E]ず~'[1E]ずよ'[1E]ずょ'[1E]ずオ'[1E]ずギ'[1E]ず[F5]'[1E]ずF([1E]ず[5F]([1E]ずョ([1E]ずぢ)[1E]ずK)[1E]ず[A2])[1E]ず
+)[1E]ずA*[1E]ずそ*[1E]ず‥*[1E]ずワ*[1E]ずづ+[1E]ずう+[1E]ず[92]+[1E]ずラ+[1E]ず(、[1E]ずふ、[1E]ずツ、[1E]ずだー[1E]ずIー[1E]ずゃー[1E]ずゅー[1E]ずレー[1E]ず<F7>ー[1E]ずR.[1E]ずヨ.[1E]ず3/[1E]ずろ/[1E]ずホ/[1E]ずぶ0[1E]ず[A1]0[1E]ずレ0[1E]ず[F4]0[1E]ず♪1[1E]ずこ1[1E]ずッ1[1E]ず32[1E]ずん2[1E]ずム2[1E]ずど3[1E]ずE3[1E]ずれ3[1E]ずン3[1E]ず(4[1E]ずャ4[1E]ず‾5[1E]ずね5[1E]ずク5[1E]ずぢ6[1E]ずF6[1E]ずヤ6[1E]ずさ7[1E]ずょ7[1E]ず[E4]7[1E]ず+8[1E]ず[95]8[1E]ず[EF]8[1E]ず19[1E]ずネ9[1E]ず<F7>9[1E]ず=:[1E]ずェ:[1E]ずヘ:[1E]ず7▶[1E]ずれ▶[1E]ず[EF]▶[1E]ず%[3C][1E]ずた[3C][1E]ずぁ[3C][1E]ず
+#### 1E5234:233 @1E5232 term=FC
+　　(♪[1E]ずね♪[1E]ずム♪[1E]ずロ♪[1E]ず__[1E]ずけ_[1E]ず[A2]_[1E]ず{K21C}[1E]ずぼ‾[1E]ずJ‾[1E]ず[91]‾[1E]ずチ‾[1E]ずぱ[1E][1E]ずこ[1E][1E]ずヲ[1E][1E]ず{K21E}[1E]ずぞ[1F][1E]ず [1F][1E]ずわ[1F][1E]ず[F5][1F][1E]ず% [1E]ずC [1E]ずつ [1E]ず‥ [1E]ず
+ [1E]ず8![1E]ずP![1E]ずは![1E]ずト![1E]ず[FE]![1E]ずA"[1E]ず・"[1E]ず[EE]"[1E]ず4▼[1E]ずW▼[1E]ずタ▼[1E]ず6♡[1E]ず‥♡[1E]ずテ♡[1E]ずじ%[1E]ずM%[1E]ずっ%[1E]ずガ%[1E]ず"&[1E]ずぬ&[1E]ずヨ&[1E]ず<F7>&[1E]ず5'[1E]ず~'[1E]ずよ'[1E]ずょ'[1E]ずオ'[1E]ずギ'[1E]ず[F5]'[1E]ずF([1E]ず[5F]([1E]ずョ([1E]ずぢ)[1E]ずK)[1E]ず[A2])[1E]ず
+)[1E]ずA*[1E]ずそ*[1E]ず‥*[1E]ずワ*[1E]ずづ+[1E]ずう+[1E]ず[92]+[1E]ずラ+[1E]ず(、[1E]ずふ、[1E]ずツ、[1E]ずだー[1E]ずIー[1E]ずゃー[1E]ずゅー[1E]ずレー[1E]ず<F7>ー[1E]ずR.[1E]ずヨ.[1E]ず3/[1E]ずろ/[1E]ずホ/[1E]ずぶ0[1E]ず[A1]0[1E]ずレ0[1E]ず[F4]0[1E]ず♪1[1E]ずこ1[1E]ずッ1[1E]ず32[1E]ずん2[1E]ずム2[1E]ずど3[1E]ずE3[1E]ずれ3[1E]ずン3[1E]ず(4[1E]ずャ4[1E]ず‾5[1E]ずね5[1E]ずク5[1E]ずぢ6[1E]ずF6[1E]ずヤ6[1E]ずさ7[1E]ずょ7[1E]ず[E4]7[1E]ず+8[1E]ず[95]8[1E]ず[EF]8[1E]ず19[1E]ずネ9[1E]ず<F7>9[1E]ず=:[1E]ずェ:[1E]ずヘ:[1E]ず7▶[1E]ずれ▶[1E]ず[EF]▶[1E]ず%[3C][1E]ずた[3C][1E]ずぁ[3C][1E]ず
+#### 1E5234:234 @1E5232 term=FC
+　　(♪[1E]ずね♪[1E]ずム♪[1E]ずロ♪[1E]ず__[1E]ずけ_[1E]ず[A2]_[1E]ず{K21C}[1E]ずぼ‾[1E]ずJ‾[1E]ず[91]‾[1E]ずチ‾[1E]ずぱ[1E][1E]ずこ[1E][1E]ずヲ[1E][1E]ず{K21E}[1E]ずぞ[1F][1E]ず [1F][1E]ずわ[1F][1E]ず[F5][1F][1E]ず% [1E]ずC [1E]ずつ [1E]ず‥ [1E]ず
+ [1E]ず8![1E]ずP![1E]ずは![1E]ずト![1E]ず[FE]![1E]ずA"[1E]ず・"[1E]ず[EE]"[1E]ず4▼[1E]ずW▼[1E]ずタ▼[1E]ず6♡[1E]ず‥♡[1E]ずテ♡[1E]ずじ%[1E]ずM%[1E]ずっ%[1E]ずガ%[1E]ず"&[1E]ずぬ&[1E]ずヨ&[1E]ず<F7>&[1E]ず5'[1E]ず~'[1E]ずよ'[1E]ずょ'[1E]ずオ'[1E]ずギ'[1E]ず[F5]'[1E]ずF([1E]ず[5F]([1E]ずョ([1E]ずぢ)[1E]ずK)[1E]ず[A2])[1E]ず
+)[1E]ずA*[1E]ずそ*[1E]ず‥*[1E]ずワ*[1E]ずづ+[1E]ずう+[1E]ず[92]+[1E]ずラ+[1E]ず(、[1E]ずふ、[1E]ずツ、[1E]ずだー[1E]ずIー[1E]ずゃー[1E]ずゅー[1E]ずレー[1E]ず<F7>ー[1E]ずR.[1E]ずヨ.[1E]ず3/[1E]ずろ/[1E]ずホ/[1E]ずぶ0[1E]ず[A1]0[1E]ずレ0[1E]ず[F4]0[1E]ず♪1[1E]ずこ1[1E]ずッ1[1E]ず32[1E]ずん2[1E]ずム2[1E]ずど3[1E]ずE3[1E]ずれ3[1E]ずン3[1E]ず(4[1E]ずャ4[1E]ず‾5[1E]ずね5[1E]ずク5[1E]ずぢ6[1E]ずF6[1E]ずヤ6[1E]ずさ7[1E]ずょ7[1E]ず[E4]7[1E]ず+8[1E]ず[95]8[1E]ず[EF]8[1E]ず19[1E]ずネ9[1E]ず<F7>9[1E]ず=:[1E]ずェ:[1E]ずヘ:[1E]ず7▶[1E]ずれ▶[1E]ず[EF]▶[1E]ず%[3C][1E]ずた[3C][1E]ずぁ[3C][1E]ず
+#### 1E5234:235 @1E5232 term=FC
+　　(♪[1E]ずね♪[1E]ずム♪[1E]ずロ♪[1E]ず__[1E]ずけ_[1E]ず[A2]_[1E]ず{K21C}[1E]ずぼ‾[1E]ずJ‾[1E]ず[91]‾[1E]ずチ‾[1E]ずぱ[1E][1E]ずこ[1E][1E]ずヲ[1E][1E]ず{K21E}[1E]ずぞ[1F][1E]ず [1F][1E]ずわ[1F][1E]ず[F5][1F][1E]ず% [1E]ずC [1E]ずつ [1E]ず‥ [1E]ず
+ [1E]ず8![1E]ずP![1E]ずは![1E]ずト![1E]ず[FE]![1E]ずA"[1E]ず・"[1E]ず[EE]"[1E]ず4▼[1E]ずW▼[1E]ずタ▼[1E]ず6♡[1E]ず‥♡[1E]ずテ♡[1E]ずじ%[1E]ずM%[1E]ずっ%[1E]ずガ%[1E]ず"&[1E]ずぬ&[1E]ずヨ&[1E]ず<F7>&[1E]ず5'[1E]ず~'[1E]ずよ'[1E]ずょ'[1E]ずオ'[1E]ずギ'[1E]ず[F5]'[1E]ずF([1E]ず[5F]([1E]ずョ([1E]ずぢ)[1E]ずK)[1E]ず[A2])[1E]ず
+)[1E]ずA*[1E]ずそ*[1E]ず‥*[1E]ずワ*[1E]ずづ+[1E]ずう+[1E]ず[92]+[1E]ずラ+[1E]ず(、[1E]ずふ、[1E]ずツ、[1E]ずだー[1E]ずIー[1E]ずゃー[1E]ずゅー[1E]ずレー[1E]ず<F7>ー[1E]ずR.[1E]ずヨ.[1E]ず3/[1E]ずろ/[1E]ずホ/[1E]ずぶ0[1E]ず[A1]0[1E]ずレ0[1E]ず[F4]0[1E]ず♪1[1E]ずこ1[1E]ずッ1[1E]ず32[1E]ずん2[1E]ずム2[1E]ずど3[1E]ずE3[1E]ずれ3[1E]ずン3[1E]ず(4[1E]ずャ4[1E]ず‾5[1E]ずね5[1E]ずク5[1E]ずぢ6[1E]ずF6[1E]ずヤ6[1E]ずさ7[1E]ずょ7[1E]ず[E4]7[1E]ず+8[1E]ず[95]8[1E]ず[EF]8[1E]ず19[1E]ずネ9[1E]ず<F7>9[1E]ず=:[1E]ずェ:[1E]ずヘ:[1E]ず7▶[1E]ずれ▶[1E]ず[EF]▶[1E]ず%[3C][1E]ずた[3C][1E]ずぁ[3C][1E]ず
+#### 1E5234:236 @1E5232 term=FC
+　　(♪[1E]ずね♪[1E]ずム♪[1E]ずロ♪[1E]ず__[1E]ずけ_[1E]ず[A2]_[1E]ず{K21C}[1E]ずぼ‾[1E]ずJ‾[1E]ず[91]‾[1E]ずチ‾[1E]ずぱ[1E][1E]ずこ[1E][1E]ずヲ[1E][1E]ず{K21E}[1E]ずぞ[1F][1E]ず [1F][1E]ずわ[1F][1E]ず[F5][1F][1E]ず% [1E]ずC [1E]ずつ [1E]ず‥ [1E]ず
+ [1E]ず8![1E]ずP![1E]ずは![1E]ずト![1E]ず[FE]![1E]ずA"[1E]ず・"[1E]ず[EE]"[1E]ず4▼[1E]ずW▼[1E]ずタ▼[1E]ず6♡[1E]ず‥♡[1E]ずテ♡[1E]ずじ%[1E]ずM%[1E]ずっ%[1E]ずガ%[1E]ず"&[1E]ずぬ&[1E]ずヨ&[1E]ず<F7>&[1E]ず5'[1E]ず~'[1E]ずよ'[1E]ずょ'[1E]ずオ'[1E]ずギ'[1E]ず[F5]'[1E]ずF([1E]ず[5F]([1E]ずョ([1E]ずぢ)[1E]ずK)[1E]ず[A2])[1E]ず
+)[1E]ずA*[1E]ずそ*[1E]ず‥*[1E]ずワ*[1E]ずづ+[1E]ずう+[1E]ず[92]+[1E]ずラ+[1E]ず(、[1E]ずふ、[1E]ずツ、[1E]ずだー[1E]ずIー[1E]ずゃー[1E]ずゅー[1E]ずレー[1E]ず<F7>ー[1E]ずR.[1E]ずヨ.[1E]ず3/[1E]ずろ/[1E]ずホ/[1E]ずぶ0[1E]ず[A1]0[1E]ずレ0[1E]ず[F4]0[1E]ず♪1[1E]ずこ1[1E]ずッ1[1E]ず32[1E]ずん2[1E]ずム2[1E]ずど3[1E]ずE3[1E]ずれ3[1E]ずン3[1E]ず(4[1E]ずャ4[1E]ず‾5[1E]ずね5[1E]ずク5[1E]ずぢ6[1E]ずF6[1E]ずヤ6[1E]ずさ7[1E]ずょ7[1E]ず[E4]7[1E]ず+8[1E]ず[95]8[1E]ず[EF]8[1E]ず19[1E]ずネ9[1E]ず<F7>9[1E]ず=:[1E]ずェ:[1E]ずヘ:[1E]ず7▶[1E]ずれ▶[1E]ず[EF]▶[1E]ず%[3C][1E]ずた[3C][1E]ずぁ[3C][1E]ず
+#### 1E5234:237 @1E5232 term=FC
+　　(♪[1E]ずね♪[1E]ずム♪[1E]ずロ♪[1E]ず__[1E]ずけ_[1E]ず[A2]_[1E]ず{K21C}[1E]ずぼ‾[1E]ずJ‾[1E]ず[91]‾[1E]ずチ‾[1E]ずぱ[1E][1E]ずこ[1E][1E]ずヲ[1E][1E]ず{K21E}[1E]ずぞ[1F][1E]ず [1F][1E]ずわ[1F][1E]ず[F5][1F][1E]ず% [1E]ずC [1E]ずつ [1E]ず‥ [1E]ず
+ [1E]ず8![1E]ずP![1E]ずは![1E]ずト![1E]ず[FE]![1E]ずA"[1E]ず・"[1E]ず[EE]"[1E]ず4▼[1E]ずW▼[1E]ずタ▼[1E]ず6♡[1E]ず‥♡[1E]ずテ♡[1E]ずじ%[1E]ずM%[1E]ずっ%[1E]ずガ%[1E]ず"&[1E]ずぬ&[1E]ずヨ&[1E]ず<F7>&[1E]ず5'[1E]ず~'[1E]ずよ'[1E]ずょ'[1E]ずオ'[1E]ずギ'[1E]ず[F5]'[1E]ずF([1E]ず[5F]([1E]ずョ([1E]ずぢ)[1E]ずK)[1E]ず[A2])[1E]ず
+)[1E]ずA*[1E]ずそ*[1E]ず‥*[1E]ずワ*[1E]ずづ+[1E]ずう+[1E]ず[92]+[1E]ずラ+[1E]ず(、[1E]ずふ、[1E]ずツ、[1E]ずだー[1E]ずIー[1E]ずゃー[1E]ずゅー[1E]ずレー[1E]ず<F7>ー[1E]ずR.[1E]ずヨ.[1E]ず3/[1E]ずろ/[1E]ずホ/[1E]ずぶ0[1E]ず[A1]0[1E]ずレ0[1E]ず[F4]0[1E]ず♪1[1E]ずこ1[1E]ずッ1[1E]ず32[1E]ずん2[1E]ずム2[1E]ずど3[1E]ずE3[1E]ずれ3[1E]ずン3[1E]ず(4[1E]ずャ4[1E]ず‾5[1E]ずね5[1E]ずク5[1E]ずぢ6[1E]ずF6[1E]ずヤ6[1E]ずさ7[1E]ずょ7[1E]ず[E4]7[1E]ず+8[1E]ず[95]8[1E]ず[EF]8[1E]ず19[1E]ずネ9[1E]ず<F7>9[1E]ず=:[1E]ずェ:[1E]ずヘ:[1E]ず7▶[1E]ずれ▶[1E]ず[EF]▶[1E]ず%[3C][1E]ずた[3C][1E]ずぁ[3C][1E]ず
+#### 1E5234:238 @1E5232 term=FC
+　　(♪[1E]ずね♪[1E]ずム♪[1E]ずロ♪[1E]ず__[1E]ずけ_[1E]ず[A2]_[1E]ず{K21C}[1E]ずぼ‾[1E]ずJ‾[1E]ず[91]‾[1E]ずチ‾[1E]ずぱ[1E][1E]ずこ[1E][1E]ずヲ[1E][1E]ず{K21E}[1E]ずぞ[1F][1E]ず [1F][1E]ずわ[1F][1E]ず[F5][1F][1E]ず% [1E]ずC [1E]ずつ [1E]ず‥ [1E]ず
+ [1E]ず8![1E]ずP![1E]ずは![1E]ずト![1E]ず[FE]![1E]ずA"[1E]ず・"[1E]ず[EE]"[1E]ず4▼[1E]ずW▼[1E]ずタ▼[1E]ず6♡[1E]ず‥♡[1E]ずテ♡[1E]ずじ%[1E]ずM%[1E]ずっ%[1E]ずガ%[1E]ず"&[1E]ずぬ&[1E]ずヨ&[1E]ず<F7>&[1E]ず5'[1E]ず~'[1E]ずよ'[1E]ずょ'[1E]ずオ'[1E]ずギ'[1E]ず[F5]'[1E]ずF([1E]ず[5F]([1E]ずョ([1E]ずぢ)[1E]ずK)[1E]ず[A2])[1E]ず
+)[1E]ずA*[1E]ずそ*[1E]ず‥*[1E]ずワ*[1E]ずづ+[1E]ずう+[1E]ず[92]+[1E]ずラ+[1E]ず(、[1E]ずふ、[1E]ずツ、[1E]ずだー[1E]ずIー[1E]ずゃー[1E]ずゅー[1E]ずレー[1E]ず<F7>ー[1E]ずR.[1E]ずヨ.[1E]ず3/[1E]ずろ/[1E]ずホ/[1E]ずぶ0[1E]ず[A1]0[1E]ずレ0[1E]ず[F4]0[1E]ず♪1[1E]ずこ1[1E]ずッ1[1E]ず32[1E]ずん2[1E]ずム2[1E]ずど3[1E]ずE3[1E]ずれ3[1E]ずン3[1E]ず(4[1E]ずャ4[1E]ず‾5[1E]ずね5[1E]ずク5[1E]ずぢ6[1E]ずF6[1E]ずヤ6[1E]ずさ7[1E]ずょ7[1E]ず[E4]7[1E]ず+8[1E]ず[95]8[1E]ず[EF]8[1E]ず19[1E]ずネ9[1E]ず<F7>9[1E]ず=:[1E]ずェ:[1E]ずヘ:[1E]ず7▶[1E]ずれ▶[1E]ず[EF]▶[1E]ず%[3C][1E]ずた[3C][1E]ずぁ[3C][1E]ず
+#### 1E5234:239 @1E5232 term=FC
+　　(♪[1E]ずね♪[1E]ずム♪[1E]ずロ♪[1E]ず__[1E]ずけ_[1E]ず[A2]_[1E]ず{K21C}[1E]ずぼ‾[1E]ずJ‾[1E]ず[91]‾[1E]ずチ‾[1E]ずぱ[1E][1E]ずこ[1E][1E]ずヲ[1E][1E]ず{K21E}[1E]ずぞ[1F][1E]ず [1F][1E]ずわ[1F][1E]ず[F5][1F][1E]ず% [1E]ずC [1E]ずつ [1E]ず‥ [1E]ず
+ [1E]ず8![1E]ずP![1E]ずは![1E]ずト![1E]ず[FE]![1E]ずA"[1E]ず・"[1E]ず[EE]"[1E]ず4▼[1E]ずW▼[1E]ずタ▼[1E]ず6♡[1E]ず‥♡[1E]ずテ♡[1E]ずじ%[1E]ずM%[1E]ずっ%[1E]ずガ%[1E]ず"&[1E]ずぬ&[1E]ずヨ&[1E]ず<F7>&[1E]ず5'[1E]ず~'[1E]ずよ'[1E]ずょ'[1E]ずオ'[1E]ずギ'[1E]ず[F5]'[1E]ずF([1E]ず[5F]([1E]ずョ([1E]ずぢ)[1E]ずK)[1E]ず[A2])[1E]ず
+)[1E]ずA*[1E]ずそ*[1E]ず‥*[1E]ずワ*[1E]ずづ+[1E]ずう+[1E]ず[92]+[1E]ずラ+[1E]ず(、[1E]ずふ、[1E]ずツ、[1E]ずだー[1E]ずIー[1E]ずゃー[1E]ずゅー[1E]ずレー[1E]ず<F7>ー[1E]ずR.[1E]ずヨ.[1E]ず3/[1E]ずろ/[1E]ずホ/[1E]ずぶ0[1E]ず[A1]0[1E]ずレ0[1E]ず[F4]0[1E]ず♪1[1E]ずこ1[1E]ずッ1[1E]ず32[1E]ずん2[1E]ずム2[1E]ずど3[1E]ずE3[1E]ずれ3[1E]ずン3[1E]ず(4[1E]ずャ4[1E]ず‾5[1E]ずね5[1E]ずク5[1E]ずぢ6[1E]ずF6[1E]ずヤ6[1E]ずさ7[1E]ずょ7[1E]ず[E4]7[1E]ず+8[1E]ず[95]8[1E]ず[EF]8[1E]ず19[1E]ずネ9[1E]ず<F7>9[1E]ず=:[1E]ずェ:[1E]ずヘ:[1E]ず7▶[1E]ずれ▶[1E]ず[EF]▶[1E]ず%[3C][1E]ずた[3C][1E]ずぁ[3C][1E]ず
+#### 1E5234:240 @1E5232 term=FC
+　　(♪[1E]ずね♪[1E]ずム♪[1E]ずロ♪[1E]ず__[1E]ずけ_[1E]ず[A2]_[1E]ず{K21C}[1E]ずぼ‾[1E]ずJ‾[1E]ず[91]‾[1E]ずチ‾[1E]ずぱ[1E][1E]ずこ[1E][1E]ずヲ[1E][1E]ず{K21E}[1E]ずぞ[1F][1E]ず [1F][1E]ずわ[1F][1E]ず[F5][1F][1E]ず% [1E]ずC [1E]ずつ [1E]ず‥ [1E]ず
+ [1E]ず8![1E]ずP![1E]ずは![1E]ずト![1E]ず[FE]![1E]ずA"[1E]ず・"[1E]ず[EE]"[1E]ず4▼[1E]ずW▼[1E]ずタ▼[1E]ず6♡[1E]ず‥♡[1E]ずテ♡[1E]ずじ%[1E]ずM%[1E]ずっ%[1E]ずガ%[1E]ず"&[1E]ずぬ&[1E]ずヨ&[1E]ず<F7>&[1E]ず5'[1E]ず~'[1E]ずよ'[1E]ずょ'[1E]ずオ'[1E]ずギ'[1E]ず[F5]'[1E]ずF([1E]ず[5F]([1E]ずョ([1E]ずぢ)[1E]ずK)[1E]ず[A2])[1E]ず
+)[1E]ずA*[1E]ずそ*[1E]ず‥*[1E]ずワ*[1E]ずづ+[1E]ずう+[1E]ず[92]+[1E]ずラ+[1E]ず(、[1E]ずふ、[1E]ずツ、[1E]ずだー[1E]ずIー[1E]ずゃー[1E]ずゅー[1E]ずレー[1E]ず<F7>ー[1E]ずR.[1E]ずヨ.[1E]ず3/[1E]ずろ/[1E]ずホ/[1E]ずぶ0[1E]ず[A1]0[1E]ずレ0[1E]ず[F4]0[1E]ず♪1[1E]ずこ1[1E]ずッ1[1E]ず32[1E]ずん2[1E]ずム2[1E]ずど3[1E]ずE3[1E]ずれ3[1E]ずン3[1E]ず(4[1E]ずャ4[1E]ず‾5[1E]ずね5[1E]ずク5[1E]ずぢ6[1E]ずF6[1E]ずヤ6[1E]ずさ7[1E]ずょ7[1E]ず[E4]7[1E]ず+8[1E]ず[95]8[1E]ず[EF]8[1E]ず19[1E]ずネ9[1E]ず<F7>9[1E]ず=:[1E]ずェ:[1E]ずヘ:[1E]ず7▶[1E]ずれ▶[1E]ず[EF]▶[1E]ず%[3C][1E]ずた[3C][1E]ずぁ[3C][1E]ず
+#### 1E5234:241 @1E5232 term=FC
+　　(♪[1E]ずね♪[1E]ずム♪[1E]ずロ♪[1E]ず__[1E]ずけ_[1E]ず[A2]_[1E]ず{K21C}[1E]ずぼ‾[1E]ずJ‾[1E]ず[91]‾[1E]ずチ‾[1E]ずぱ[1E][1E]ずこ[1E][1E]ずヲ[1E][1E]ず{K21E}[1E]ずぞ[1F][1E]ず [1F][1E]ずわ[1F][1E]ず[F5][1F][1E]ず% [1E]ずC [1E]ずつ [1E]ず‥ [1E]ず
+ [1E]ず8![1E]ずP![1E]ずは![1E]ずト![1E]ず[FE]![1E]ずA"[1E]ず・"[1E]ず[EE]"[1E]ず4▼[1E]ずW▼[1E]ずタ▼[1E]ず6♡[1E]ず‥♡[1E]ずテ♡[1E]ずじ%[1E]ずM%[1E]ずっ%[1E]ずガ%[1E]ず"&[1E]ずぬ&[1E]ずヨ&[1E]ず<F7>&[1E]ず5'[1E]ず~'[1E]ずよ'[1E]ずょ'[1E]ずオ'[1E]ずギ'[1E]ず[F5]'[1E]ずF([1E]ず[5F]([1E]ずョ([1E]ずぢ)[1E]ずK)[1E]ず[A2])[1E]ず
+)[1E]ずA*[1E]ずそ*[1E]ず‥*[1E]ずワ*[1E]ずづ+[1E]ずう+[1E]ず[92]+[1E]ずラ+[1E]ず(、[1E]ずふ、[1E]ずツ、[1E]ずだー[1E]ずIー[1E]ずゃー[1E]ずゅー[1E]ずレー[1E]ず<F7>ー[1E]ずR.[1E]ずヨ.[1E]ず3/[1E]ずろ/[1E]ずホ/[1E]ずぶ0[1E]ず[A1]0[1E]ずレ0[1E]ず[F4]0[1E]ず♪1[1E]ずこ1[1E]ずッ1[1E]ず32[1E]ずん2[1E]ずム2[1E]ずど3[1E]ずE3[1E]ずれ3[1E]ずン3[1E]ず(4[1E]ずャ4[1E]ず‾5[1E]ずね5[1E]ずク5[1E]ずぢ6[1E]ずF6[1E]ずヤ6[1E]ずさ7[1E]ずょ7[1E]ず[E4]7[1E]ず+8[1E]ず[95]8[1E]ず[EF]8[1E]ず19[1E]ずネ9[1E]ず<F7>9[1E]ず=:[1E]ずェ:[1E]ずヘ:[1E]ず7▶[1E]ずれ▶[1E]ず[EF]▶[1E]ず%[3C][1E]ずた[3C][1E]ずぁ[3C][1E]ず
+#### 1E5234:242 @1E5232 term=FC
+　　(♪[1E]ずね♪[1E]ずム♪[1E]ずロ♪[1E]ず__[1E]ずけ_[1E]ず[A2]_[1E]ず{K21C}[1E]ずぼ‾[1E]ずJ‾[1E]ず[91]‾[1E]ずチ‾[1E]ずぱ[1E][1E]ずこ[1E][1E]ずヲ[1E][1E]ず{K21E}[1E]ずぞ[1F][1E]ず [1F][1E]ずわ[1F][1E]ず[F5][1F][1E]ず% [1E]ずC [1E]ずつ [1E]ず‥ [1E]ず
+ [1E]ず8![1E]ずP![1E]ずは![1E]ずト![1E]ず[FE]![1E]ずA"[1E]ず・"[1E]ず[EE]"[1E]ず4▼[1E]ずW▼[1E]ずタ▼[1E]ず6♡[1E]ず‥♡[1E]ずテ♡[1E]ずじ%[1E]ずM%[1E]ずっ%[1E]ずガ%[1E]ず"&[1E]ずぬ&[1E]ずヨ&[1E]ず<F7>&[1E]ず5'[1E]ず~'[1E]ずよ'[1E]ずょ'[1E]ずオ'[1E]ずギ'[1E]ず[F5]'[1E]ずF([1E]ず[5F]([1E]ずョ([1E]ずぢ)[1E]ずK)[1E]ず[A2])[1E]ず
+)[1E]ずA*[1E]ずそ*[1E]ず‥*[1E]ずワ*[1E]ずづ+[1E]ずう+[1E]ず[92]+[1E]ずラ+[1E]ず(、[1E]ずふ、[1E]ずツ、[1E]ずだー[1E]ずIー[1E]ずゃー[1E]ずゅー[1E]ずレー[1E]ず<F7>ー[1E]ずR.[1E]ずヨ.[1E]ず3/[1E]ずろ/[1E]ずホ/[1E]ずぶ0[1E]ず[A1]0[1E]ずレ0[1E]ず[F4]0[1E]ず♪1[1E]ずこ1[1E]ずッ1[1E]ず32[1E]ずん2[1E]ずム2[1E]ずど3[1E]ずE3[1E]ずれ3[1E]ずン3[1E]ず(4[1E]ずャ4[1E]ず‾5[1E]ずね5[1E]ずク5[1E]ずぢ6[1E]ずF6[1E]ずヤ6[1E]ずさ7[1E]ずょ7[1E]ず[E4]7[1E]ず+8[1E]ず[95]8[1E]ず[EF]8[1E]ず19[1E]ずネ9[1E]ず<F7>9[1E]ず=:[1E]ずェ:[1E]ずヘ:[1E]ず7▶[1E]ずれ▶[1E]ず[EF]▶[1E]ず%[3C][1E]ずた[3C][1E]ずぁ[3C][1E]ず
+#### 1E5234:243 @1E5232 term=FC
+　　(♪[1E]ずね♪[1E]ずム♪[1E]ずロ♪[1E]ず__[1E]ずけ_[1E]ず[A2]_[1E]ず{K21C}[1E]ずぼ‾[1E]ずJ‾[1E]ず[91]‾[1E]ずチ‾[1E]ずぱ[1E][1E]ずこ[1E][1E]ずヲ[1E][1E]ず{K21E}[1E]ずぞ[1F][1E]ず [1F][1E]ずわ[1F][1E]ず[F5][1F][1E]ず% [1E]ずC [1E]ずつ [1E]ず‥ [1E]ず
+ [1E]ず8![1E]ずP![1E]ずは![1E]ずト![1E]ず[FE]![1E]ずA"[1E]ず・"[1E]ず[EE]"[1E]ず4▼[1E]ずW▼[1E]ずタ▼[1E]ず6♡[1E]ず‥♡[1E]ずテ♡[1E]ずじ%[1E]ずM%[1E]ずっ%[1E]ずガ%[1E]ず"&[1E]ずぬ&[1E]ずヨ&[1E]ず<F7>&[1E]ず5'[1E]ず~'[1E]ずよ'[1E]ずょ'[1E]ずオ'[1E]ずギ'[1E]ず[F5]'[1E]ずF([1E]ず[5F]([1E]ずョ([1E]ずぢ)[1E]ずK)[1E]ず[A2])[1E]ず
+)[1E]ずA*[1E]ずそ*[1E]ず‥*[1E]ずワ*[1E]ずづ+[1E]ずう+[1E]ず[92]+[1E]ずラ+[1E]ず(、[1E]ずふ、[1E]ずツ、[1E]ずだー[1E]ずIー[1E]ずゃー[1E]ずゅー[1E]ずレー[1E]ず<F7>ー[1E]ずR.[1E]ずヨ.[1E]ず3/[1E]ずろ/[1E]ずホ/[1E]ずぶ0[1E]ず[A1]0[1E]ずレ0[1E]ず[F4]0[1E]ず♪1[1E]ずこ1[1E]ずッ1[1E]ず32[1E]ずん2[1E]ずム2[1E]ずど3[1E]ずE3[1E]ずれ3[1E]ずン3[1E]ず(4[1E]ずャ4[1E]ず‾5[1E]ずね5[1E]ずク5[1E]ずぢ6[1E]ずF6[1E]ずヤ6[1E]ずさ7[1E]ずょ7[1E]ず[E4]7[1E]ず+8[1E]ず[95]8[1E]ず[EF]8[1E]ず19[1E]ずネ9[1E]ず<F7>9[1E]ず=:[1E]ずェ:[1E]ずヘ:[1E]ず7▶[1E]ずれ▶[1E]ず[EF]▶[1E]ず%[3C][1E]ずた[3C][1E]ずぁ[3C][1E]ず
+#### 1E5234:244 @1E5232 term=FC
+　　(♪[1E]ずね♪[1E]ずム♪[1E]ずロ♪[1E]ず__[1E]ずけ_[1E]ず[A2]_[1E]ず{K21C}[1E]ずぼ‾[1E]ずJ‾[1E]ず[91]‾[1E]ずチ‾[1E]ずぱ[1E][1E]ずこ[1E][1E]ずヲ[1E][1E]ず{K21E}[1E]ずぞ[1F][1E]ず [1F][1E]ずわ[1F][1E]ず[F5][1F][1E]ず% [1E]ずC [1E]ずつ [1E]ず‥ [1E]ず
+ [1E]ず8![1E]ずP![1E]ずは![1E]ずト![1E]ず[FE]![1E]ずA"[1E]ず・"[1E]ず[EE]"[1E]ず4▼[1E]ずW▼[1E]ずタ▼[1E]ず6♡[1E]ず‥♡[1E]ずテ♡[1E]ずじ%[1E]ずM%[1E]ずっ%[1E]ずガ%[1E]ず"&[1E]ずぬ&[1E]ずヨ&[1E]ず<F7>&[1E]ず5'[1E]ず~'[1E]ずよ'[1E]ずょ'[1E]ずオ'[1E]ずギ'[1E]ず[F5]'[1E]ずF([1E]ず[5F]([1E]ずョ([1E]ずぢ)[1E]ずK)[1E]ず[A2])[1E]ず
+)[1E]ずA*[1E]ずそ*[1E]ず‥*[1E]ずワ*[1E]ずづ+[1E]ずう+[1E]ず[92]+[1E]ずラ+[1E]ず(、[1E]ずふ、[1E]ずツ、[1E]ずだー[1E]ずIー[1E]ずゃー[1E]ずゅー[1E]ずレー[1E]ず<F7>ー[1E]ずR.[1E]ずヨ.[1E]ず3/[1E]ずろ/[1E]ずホ/[1E]ずぶ0[1E]ず[A1]0[1E]ずレ0[1E]ず[F4]0[1E]ず♪1[1E]ずこ1[1E]ずッ1[1E]ず32[1E]ずん2[1E]ずム2[1E]ずど3[1E]ずE3[1E]ずれ3[1E]ずン3[1E]ず(4[1E]ずャ4[1E]ず‾5[1E]ずね5[1E]ずク5[1E]ずぢ6[1E]ずF6[1E]ずヤ6[1E]ずさ7[1E]ずょ7[1E]ず[E4]7[1E]ず+8[1E]ず[95]8[1E]ず[EF]8[1E]ず19[1E]ずネ9[1E]ず<F7>9[1E]ず=:[1E]ずェ:[1E]ずヘ:[1E]ず7▶[1E]ずれ▶[1E]ず[EF]▶[1E]ず%[3C][1E]ずた[3C][1E]ずぁ[3C][1E]ず
+#### 1E5234:245 @1E5232 term=FC
+　　(♪[1E]ずね♪[1E]ずム♪[1E]ずロ♪[1E]ず__[1E]ずけ_[1E]ず[A2]_[1E]ず{K21C}[1E]ずぼ‾[1E]ずJ‾[1E]ず[91]‾[1E]ずチ‾[1E]ずぱ[1E][1E]ずこ[1E][1E]ずヲ[1E][1E]ず{K21E}[1E]ずぞ[1F][1E]ず [1F][1E]ずわ[1F][1E]ず[F5][1F][1E]ず% [1E]ずC [1E]ずつ [1E]ず‥ [1E]ず
+ [1E]ず8![1E]ずP![1E]ずは![1E]ずト![1E]ず[FE]![1E]ずA"[1E]ず・"[1E]ず[EE]"[1E]ず4▼[1E]ずW▼[1E]ずタ▼[1E]ず6♡[1E]ず‥♡[1E]ずテ♡[1E]ずじ%[1E]ずM%[1E]ずっ%[1E]ずガ%[1E]ず"&[1E]ずぬ&[1E]ずヨ&[1E]ず<F7>&[1E]ず5'[1E]ず~'[1E]ずよ'[1E]ずょ'[1E]ずオ'[1E]ずギ'[1E]ず[F5]'[1E]ずF([1E]ず[5F]([1E]ずョ([1E]ずぢ)[1E]ずK)[1E]ず[A2])[1E]ず
+)[1E]ずA*[1E]ずそ*[1E]ず‥*[1E]ずワ*[1E]ずづ+[1E]ずう+[1E]ず[92]+[1E]ずラ+[1E]ず(、[1E]ずふ、[1E]ずツ、[1E]ずだー[1E]ずIー[1E]ずゃー[1E]ずゅー[1E]ずレー[1E]ず<F7>ー[1E]ずR.[1E]ずヨ.[1E]ず3/[1E]ずろ/[1E]ずホ/[1E]ずぶ0[1E]ず[A1]0[1E]ずレ0[1E]ず[F4]0[1E]ず♪1[1E]ずこ1[1E]ずッ1[1E]ず32[1E]ずん2[1E]ずム2[1E]ずど3[1E]ずE3[1E]ずれ3[1E]ずン3[1E]ず(4[1E]ずャ4[1E]ず‾5[1E]ずね5[1E]ずク5[1E]ずぢ6[1E]ずF6[1E]ずヤ6[1E]ずさ7[1E]ずょ7[1E]ず[E4]7[1E]ず+8[1E]ず[95]8[1E]ず[EF]8[1E]ず19[1E]ずネ9[1E]ず<F7>9[1E]ず=:[1E]ずェ:[1E]ずヘ:[1E]ず7▶[1E]ずれ▶[1E]ず[EF]▶[1E]ず%[3C][1E]ずた[3C][1E]ずぁ[3C][1E]ず
+#### 1E5234:246 @1E5232 term=FC
+　　(♪[1E]ずね♪[1E]ずム♪[1E]ずロ♪[1E]ず__[1E]ずけ_[1E]ず[A2]_[1E]ず{K21C}[1E]ずぼ‾[1E]ずJ‾[1E]ず[91]‾[1E]ずチ‾[1E]ずぱ[1E][1E]ずこ[1E][1E]ずヲ[1E][1E]ず{K21E}[1E]ずぞ[1F][1E]ず [1F][1E]ずわ[1F][1E]ず[F5][1F][1E]ず% [1E]ずC [1E]ずつ [1E]ず‥ [1E]ず
+ [1E]ず8![1E]ずP![1E]ずは![1E]ずト![1E]ず[FE]![1E]ずA"[1E]ず・"[1E]ず[EE]"[1E]ず4▼[1E]ずW▼[1E]ずタ▼[1E]ず6♡[1E]ず‥♡[1E]ずテ♡[1E]ずじ%[1E]ずM%[1E]ずっ%[1E]ずガ%[1E]ず"&[1E]ずぬ&[1E]ずヨ&[1E]ず<F7>&[1E]ず5'[1E]ず~'[1E]ずよ'[1E]ずょ'[1E]ずオ'[1E]ずギ'[1E]ず[F5]'[1E]ずF([1E]ず[5F]([1E]ずョ([1E]ずぢ)[1E]ずK)[1E]ず[A2])[1E]ず
+)[1E]ずA*[1E]ずそ*[1E]ず‥*[1E]ずワ*[1E]ずづ+[1E]ずう+[1E]ず[92]+[1E]ずラ+[1E]ず(、[1E]ずふ、[1E]ずツ、[1E]ずだー[1E]ずIー[1E]ずゃー[1E]ずゅー[1E]ずレー[1E]ず<F7>ー[1E]ずR.[1E]ずヨ.[1E]ず3/[1E]ずろ/[1E]ずホ/[1E]ずぶ0[1E]ず[A1]0[1E]ずレ0[1E]ず[F4]0[1E]ず♪1[1E]ずこ1[1E]ずッ1[1E]ず32[1E]ずん2[1E]ずム2[1E]ずど3[1E]ずE3[1E]ずれ3[1E]ずン3[1E]ず(4[1E]ずャ4[1E]ず‾5[1E]ずね5[1E]ずク5[1E]ずぢ6[1E]ずF6[1E]ずヤ6[1E]ずさ7[1E]ずょ7[1E]ず[E4]7[1E]ず+8[1E]ず[95]8[1E]ず[EF]8[1E]ず19[1E]ずネ9[1E]ず<F7>9[1E]ず=:[1E]ずェ:[1E]ずヘ:[1E]ず7▶[1E]ずれ▶[1E]ず[EF]▶[1E]ず%[3C][1E]ずた[3C][1E]ずぁ[3C][1E]ず
+#### 1E5234:247 @1E5232 term=FC
+　　(♪[1E]ずね♪[1E]ずム♪[1E]ずロ♪[1E]ず__[1E]ずけ_[1E]ず[A2]_[1E]ず{K21C}[1E]ずぼ‾[1E]ずJ‾[1E]ず[91]‾[1E]ずチ‾[1E]ずぱ[1E][1E]ずこ[1E][1E]ずヲ[1E][1E]ず{K21E}[1E]ずぞ[1F][1E]ず [1F][1E]ずわ[1F][1E]ず[F5][1F][1E]ず% [1E]ずC [1E]ずつ [1E]ず‥ [1E]ず
+ [1E]ず8![1E]ずP![1E]ずは![1E]ずト![1E]ず[FE]![1E]ずA"[1E]ず・"[1E]ず[EE]"[1E]ず4▼[1E]ずW▼[1E]ずタ▼[1E]ず6♡[1E]ず‥♡[1E]ずテ♡[1E]ずじ%[1E]ずM%[1E]ずっ%[1E]ずガ%[1E]ず"&[1E]ずぬ&[1E]ずヨ&[1E]ず<F7>&[1E]ず5'[1E]ず~'[1E]ずよ'[1E]ずょ'[1E]ずオ'[1E]ずギ'[1E]ず[F5]'[1E]ずF([1E]ず[5F]([1E]ずョ([1E]ずぢ)[1E]ずK)[1E]ず[A2])[1E]ず
+)[1E]ずA*[1E]ずそ*[1E]ず‥*[1E]ずワ*[1E]ずづ+[1E]ずう+[1E]ず[92]+[1E]ずラ+[1E]ず(、[1E]ずふ、[1E]ずツ、[1E]ずだー[1E]ずIー[1E]ずゃー[1E]ずゅー[1E]ずレー[1E]ず<F7>ー[1E]ずR.[1E]ずヨ.[1E]ず3/[1E]ずろ/[1E]ずホ/[1E]ずぶ0[1E]ず[A1]0[1E]ずレ0[1E]ず[F4]0[1E]ず♪1[1E]ずこ1[1E]ずッ1[1E]ず32[1E]ずん2[1E]ずム2[1E]ずど3[1E]ずE3[1E]ずれ3[1E]ずン3[1E]ず(4[1E]ずャ4[1E]ず‾5[1E]ずね5[1E]ずク5[1E]ずぢ6[1E]ずF6[1E]ずヤ6[1E]ずさ7[1E]ずょ7[1E]ず[E4]7[1E]ず+8[1E]ず[95]8[1E]ず[EF]8[1E]ず19[1E]ずネ9[1E]ず<F7>9[1E]ず=:[1E]ずェ:[1E]ずヘ:[1E]ず7▶[1E]ずれ▶[1E]ず[EF]▶[1E]ず%[3C][1E]ずた[3C][1E]ずぁ[3C][1E]ず
+#### 1E5234:248 @1E5232 term=FC
+　　(♪[1E]ずね♪[1E]ずム♪[1E]ずロ♪[1E]ず__[1E]ずけ_[1E]ず[A2]_[1E]ず{K21C}[1E]ずぼ‾[1E]ずJ‾[1E]ず[91]‾[1E]ずチ‾[1E]ずぱ[1E][1E]ずこ[1E][1E]ずヲ[1E][1E]ず{K21E}[1E]ずぞ[1F][1E]ず [1F][1E]ずわ[1F][1E]ず[F5][1F][1E]ず% [1E]ずC [1E]ずつ [1E]ず‥ [1E]ず
+ [1E]ず8![1E]ずP![1E]ずは![1E]ずト![1E]ず[FE]![1E]ずA"[1E]ず・"[1E]ず[EE]"[1E]ず4▼[1E]ずW▼[1E]ずタ▼[1E]ず6♡[1E]ず‥♡[1E]ずテ♡[1E]ずじ%[1E]ずM%[1E]ずっ%[1E]ずガ%[1E]ず"&[1E]ずぬ&[1E]ずヨ&[1E]ず<F7>&[1E]ず5'[1E]ず~'[1E]ずよ'[1E]ずょ'[1E]ずオ'[1E]ずギ'[1E]ず[F5]'[1E]ずF([1E]ず[5F]([1E]ずョ([1E]ずぢ)[1E]ずK)[1E]ず[A2])[1E]ず
+)[1E]ずA*[1E]ずそ*[1E]ず‥*[1E]ずワ*[1E]ずづ+[1E]ずう+[1E]ず[92]+[1E]ずラ+[1E]ず(、[1E]ずふ、[1E]ずツ、[1E]ずだー[1E]ずIー[1E]ずゃー[1E]ずゅー[1E]ずレー[1E]ず<F7>ー[1E]ずR.[1E]ずヨ.[1E]ず3/[1E]ずろ/[1E]ずホ/[1E]ずぶ0[1E]ず[A1]0[1E]ずレ0[1E]ず[F4]0[1E]ず♪1[1E]ずこ1[1E]ずッ1[1E]ず32[1E]ずん2[1E]ずム2[1E]ずど3[1E]ずE3[1E]ずれ3[1E]ずン3[1E]ず(4[1E]ずャ4[1E]ず‾5[1E]ずね5[1E]ずク5[1E]ずぢ6[1E]ずF6[1E]ずヤ6[1E]ずさ7[1E]ずょ7[1E]ず[E4]7[1E]ず+8[1E]ず[95]8[1E]ず[EF]8[1E]ず19[1E]ずネ9[1E]ず<F7>9[1E]ず=:[1E]ずェ:[1E]ずヘ:[1E]ず7▶[1E]ずれ▶[1E]ず[EF]▶[1E]ず%[3C][1E]ずた[3C][1E]ずぁ[3C][1E]ず
+#### 1E5234:249 @1E5232 term=FC
+　　(♪[1E]ずね♪[1E]ずム♪[1E]ずロ♪[1E]ず__[1E]ずけ_[1E]ず[A2]_[1E]ず{K21C}[1E]ずぼ‾[1E]ずJ‾[1E]ず[91]‾[1E]ずチ‾[1E]ずぱ[1E][1E]ずこ[1E][1E]ずヲ[1E][1E]ず{K21E}[1E]ずぞ[1F][1E]ず [1F][1E]ずわ[1F][1E]ず[F5][1F][1E]ず% [1E]ずC [1E]ずつ [1E]ず‥ [1E]ず
+ [1E]ず8![1E]ずP![1E]ずは![1E]ずト![1E]ず[FE]![1E]ずA"[1E]ず・"[1E]ず[EE]"[1E]ず4▼[1E]ずW▼[1E]ずタ▼[1E]ず6♡[1E]ず‥♡[1E]ずテ♡[1E]ずじ%[1E]ずM%[1E]ずっ%[1E]ずガ%[1E]ず"&[1E]ずぬ&[1E]ずヨ&[1E]ず<F7>&[1E]ず5'[1E]ず~'[1E]ずよ'[1E]ずょ'[1E]ずオ'[1E]ずギ'[1E]ず[F5]'[1E]ずF([1E]ず[5F]([1E]ずョ([1E]ずぢ)[1E]ずK)[1E]ず[A2])[1E]ず
+)[1E]ずA*[1E]ずそ*[1E]ず‥*[1E]ずワ*[1E]ずづ+[1E]ずう+[1E]ず[92]+[1E]ずラ+[1E]ず(、[1E]ずふ、[1E]ずツ、[1E]ずだー[1E]ずIー[1E]ずゃー[1E]ずゅー[1E]ずレー[1E]ず<F7>ー[1E]ずR.[1E]ずヨ.[1E]ず3/[1E]ずろ/[1E]ずホ/[1E]ずぶ0[1E]ず[A1]0[1E]ずレ0[1E]ず[F4]0[1E]ず♪1[1E]ずこ1[1E]ずッ1[1E]ず32[1E]ずん2[1E]ずム2[1E]ずど3[1E]ずE3[1E]ずれ3[1E]ずン3[1E]ず(4[1E]ずャ4[1E]ず‾5[1E]ずね5[1E]ずク5[1E]ずぢ6[1E]ずF6[1E]ずヤ6[1E]ずさ7[1E]ずょ7[1E]ず[E4]7[1E]ず+8[1E]ず[95]8[1E]ず[EF]8[1E]ず19[1E]ずネ9[1E]ず<F7>9[1E]ず=:[1E]ずェ:[1E]ずヘ:[1E]ず7▶[1E]ずれ▶[1E]ず[EF]▶[1E]ず%[3C][1E]ずた[3C][1E]ずぁ[3C][1E]ず
+#### 1E5234:250 @1E5232 term=FC
+　　(♪[1E]ずね♪[1E]ずム♪[1E]ずロ♪[1E]ず__[1E]ずけ_[1E]ず[A2]_[1E]ず{K21C}[1E]ずぼ‾[1E]ずJ‾[1E]ず[91]‾[1E]ずチ‾[1E]ずぱ[1E][1E]ずこ[1E][1E]ずヲ[1E][1E]ず{K21E}[1E]ずぞ[1F][1E]ず [1F][1E]ずわ[1F][1E]ず[F5][1F][1E]ず% [1E]ずC [1E]ずつ [1E]ず‥ [1E]ず
+ [1E]ず8![1E]ずP![1E]ずは![1E]ずト![1E]ず[FE]![1E]ずA"[1E]ず・"[1E]ず[EE]"[1E]ず4▼[1E]ずW▼[1E]ずタ▼[1E]ず6♡[1E]ず‥♡[1E]ずテ♡[1E]ずじ%[1E]ずM%[1E]ずっ%[1E]ずガ%[1E]ず"&[1E]ずぬ&[1E]ずヨ&[1E]ず<F7>&[1E]ず5'[1E]ず~'[1E]ずよ'[1E]ずょ'[1E]ずオ'[1E]ずギ'[1E]ず[F5]'[1E]ずF([1E]ず[5F]([1E]ずョ([1E]ずぢ)[1E]ずK)[1E]ず[A2])[1E]ず
+)[1E]ずA*[1E]ずそ*[1E]ず‥*[1E]ずワ*[1E]ずづ+[1E]ずう+[1E]ず[92]+[1E]ずラ+[1E]ず(、[1E]ずふ、[1E]ずツ、[1E]ずだー[1E]ずIー[1E]ずゃー[1E]ずゅー[1E]ずレー[1E]ず<F7>ー[1E]ずR.[1E]ずヨ.[1E]ず3/[1E]ずろ/[1E]ずホ/[1E]ずぶ0[1E]ず[A1]0[1E]ずレ0[1E]ず[F4]0[1E]ず♪1[1E]ずこ1[1E]ずッ1[1E]ず32[1E]ずん2[1E]ずム2[1E]ずど3[1E]ずE3[1E]ずれ3[1E]ずン3[1E]ず(4[1E]ずャ4[1E]ず‾5[1E]ずね5[1E]ずク5[1E]ずぢ6[1E]ずF6[1E]ずヤ6[1E]ずさ7[1E]ずょ7[1E]ず[E4]7[1E]ず+8[1E]ず[95]8[1E]ず[EF]8[1E]ず19[1E]ずネ9[1E]ず<F7>9[1E]ず=:[1E]ずェ:[1E]ずヘ:[1E]ず7▶[1E]ずれ▶[1E]ず[EF]▶[1E]ず%[3C][1E]ずた[3C][1E]ずぁ[3C][1E]ず
+#### 1E5234:251 @1E5232 term=FC
+　　(♪[1E]ずね♪[1E]ずム♪[1E]ずロ♪[1E]ず__[1E]ずけ_[1E]ず[A2]_[1E]ず{K21C}[1E]ずぼ‾[1E]ずJ‾[1E]ず[91]‾[1E]ずチ‾[1E]ずぱ[1E][1E]ずこ[1E][1E]ずヲ[1E][1E]ず{K21E}[1E]ずぞ[1F][1E]ず [1F][1E]ずわ[1F][1E]ず[F5][1F][1E]ず% [1E]ずC [1E]ずつ [1E]ず‥ [1E]ず
+ [1E]ず8![1E]ずP![1E]ずは![1E]ずト![1E]ず[FE]![1E]ずA"[1E]ず・"[1E]ず[EE]"[1E]ず4▼[1E]ずW▼[1E]ずタ▼[1E]ず6♡[1E]ず‥♡[1E]ずテ♡[1E]ずじ%[1E]ずM%[1E]ずっ%[1E]ずガ%[1E]ず"&[1E]ずぬ&[1E]ずヨ&[1E]ず<F7>&[1E]ず5'[1E]ず~'[1E]ずよ'[1E]ずょ'[1E]ずオ'[1E]ずギ'[1E]ず[F5]'[1E]ずF([1E]ず[5F]([1E]ずョ([1E]ずぢ)[1E]ずK)[1E]ず[A2])[1E]ず
+)[1E]ずA*[1E]ずそ*[1E]ず‥*[1E]ずワ*[1E]ずづ+[1E]ずう+[1E]ず[92]+[1E]ずラ+[1E]ず(、[1E]ずふ、[1E]ずツ、[1E]ずだー[1E]ずIー[1E]ずゃー[1E]ずゅー[1E]ずレー[1E]ず<F7>ー[1E]ずR.[1E]ずヨ.[1E]ず3/[1E]ずろ/[1E]ずホ/[1E]ずぶ0[1E]ず[A1]0[1E]ずレ0[1E]ず[F4]0[1E]ず♪1[1E]ずこ1[1E]ずッ1[1E]ず32[1E]ずん2[1E]ずム2[1E]ずど3[1E]ずE3[1E]ずれ3[1E]ずン3[1E]ず(4[1E]ずャ4[1E]ず‾5[1E]ずね5[1E]ずク5[1E]ずぢ6[1E]ずF6[1E]ずヤ6[1E]ずさ7[1E]ずょ7[1E]ず[E4]7[1E]ず+8[1E]ず[95]8[1E]ず[EF]8[1E]ず19[1E]ずネ9[1E]ず<F7>9[1E]ず=:[1E]ずェ:[1E]ずヘ:[1E]ず7▶[1E]ずれ▶[1E]ず[EF]▶[1E]ず%[3C][1E]ずた[3C][1E]ずぁ[3C][1E]ず
+#### 1E5234:252 @1E5232 term=FC
+　　(♪[1E]ずね♪[1E]ずム♪[1E]ずロ♪[1E]ず__[1E]ずけ_[1E]ず[A2]_[1E]ず{K21C}[1E]ずぼ‾[1E]ずJ‾[1E]ず[91]‾[1E]ずチ‾[1E]ずぱ[1E][1E]ずこ[1E][1E]ずヲ[1E][1E]ず{K21E}[1E]ずぞ[1F][1E]ず [1F][1E]ずわ[1F][1E]ず[F5][1F][1E]ず% [1E]ずC [1E]ずつ [1E]ず‥ [1E]ず
+ [1E]ず8![1E]ずP![1E]ずは![1E]ずト![1E]ず[FE]![1E]ずA"[1E]ず・"[1E]ず[EE]"[1E]ず4▼[1E]ずW▼[1E]ずタ▼[1E]ず6♡[1E]ず‥♡[1E]ずテ♡[1E]ずじ%[1E]ずM%[1E]ずっ%[1E]ずガ%[1E]ず"&[1E]ずぬ&[1E]ずヨ&[1E]ず<F7>&[1E]ず5'[1E]ず~'[1E]ずよ'[1E]ずょ'[1E]ずオ'[1E]ずギ'[1E]ず[F5]'[1E]ずF([1E]ず[5F]([1E]ずョ([1E]ずぢ)[1E]ずK)[1E]ず[A2])[1E]ず
+)[1E]ずA*[1E]ずそ*[1E]ず‥*[1E]ずワ*[1E]ずづ+[1E]ずう+[1E]ず[92]+[1E]ずラ+[1E]ず(、[1E]ずふ、[1E]ずツ、[1E]ずだー[1E]ずIー[1E]ずゃー[1E]ずゅー[1E]ずレー[1E]ず<F7>ー[1E]ずR.[1E]ずヨ.[1E]ず3/[1E]ずろ/[1E]ずホ/[1E]ずぶ0[1E]ず[A1]0[1E]ずレ0[1E]ず[F4]0[1E]ず♪1[1E]ずこ1[1E]ずッ1[1E]ず32[1E]ずん2[1E]ずム2[1E]ずど3[1E]ずE3[1E]ずれ3[1E]ずン3[1E]ず(4[1E]ずャ4[1E]ず‾5[1E]ずね5[1E]ずク5[1E]ずぢ6[1E]ずF6[1E]ずヤ6[1E]ずさ7[1E]ずょ7[1E]ず[E4]7[1E]ず+8[1E]ず[95]8[1E]ず[EF]8[1E]ず19[1E]ずネ9[1E]ず<F7>9[1E]ず=:[1E]ずェ:[1E]ずヘ:[1E]ず7▶[1E]ずれ▶[1E]ず[EF]▶[1E]ず%[3C][1E]ずた[3C][1E]ずぁ[3C][1E]ず
+#### 1E5234:253 @1E5232 term=FC
+　　(♪[1E]ずね♪[1E]ずム♪[1E]ずロ♪[1E]ず__[1E]ずけ_[1E]ず[A2]_[1E]ず{K21C}[1E]ずぼ‾[1E]ずJ‾[1E]ず[91]‾[1E]ずチ‾[1E]ずぱ[1E][1E]ずこ[1E][1E]ずヲ[1E][1E]ず{K21E}[1E]ずぞ[1F][1E]ず [1F][1E]ずわ[1F][1E]ず[F5][1F][1E]ず% [1E]ずC [1E]ずつ [1E]ず‥ [1E]ず
+ [1E]ず8![1E]ずP![1E]ずは![1E]ずト![1E]ず[FE]![1E]ずA"[1E]ず・"[1E]ず[EE]"[1E]ず4▼[1E]ずW▼[1E]ずタ▼[1E]ず6♡[1E]ず‥♡[1E]ずテ♡[1E]ずじ%[1E]ずM%[1E]ずっ%[1E]ずガ%[1E]ず"&[1E]ずぬ&[1E]ずヨ&[1E]ず<F7>&[1E]ず5'[1E]ず~'[1E]ずよ'[1E]ずょ'[1E]ずオ'[1E]ずギ'[1E]ず[F5]'[1E]ずF([1E]ず[5F]([1E]ずョ([1E]ずぢ)[1E]ずK)[1E]ず[A2])[1E]ず
+)[1E]ずA*[1E]ずそ*[1E]ず‥*[1E]ずワ*[1E]ずづ+[1E]ずう+[1E]ず[92]+[1E]ずラ+[1E]ず(、[1E]ずふ、[1E]ずツ、[1E]ずだー[1E]ずIー[1E]ずゃー[1E]ずゅー[1E]ずレー[1E]ず<F7>ー[1E]ずR.[1E]ずヨ.[1E]ず3/[1E]ずろ/[1E]ずホ/[1E]ずぶ0[1E]ず[A1]0[1E]ずレ0[1E]ず[F4]0[1E]ず♪1[1E]ずこ1[1E]ずッ1[1E]ず32[1E]ずん2[1E]ずム2[1E]ずど3[1E]ずE3[1E]ずれ3[1E]ずン3[1E]ず(4[1E]ずャ4[1E]ず‾5[1E]ずね5[1E]ずク5[1E]ずぢ6[1E]ずF6[1E]ずヤ6[1E]ずさ7[1E]ずょ7[1E]ず[E4]7[1E]ず+8[1E]ず[95]8[1E]ず[EF]8[1E]ず19[1E]ずネ9[1E]ず<F7>9[1E]ず=:[1E]ずェ:[1E]ずヘ:[1E]ず7▶[1E]ずれ▶[1E]ず[EF]▶[1E]ず%[3C][1E]ずた[3C][1E]ずぁ[3C][1E]ず
+#### 1E5234:254 @1E5232 term=FC
+　　(♪[1E]ずね♪[1E]ずム♪[1E]ずロ♪[1E]ず__[1E]ずけ_[1E]ず[A2]_[1E]ず{K21C}[1E]ずぼ‾[1E]ずJ‾[1E]ず[91]‾[1E]ずチ‾[1E]ずぱ[1E][1E]ずこ[1E][1E]ずヲ[1E][1E]ず{K21E}[1E]ずぞ[1F][1E]ず [1F][1E]ずわ[1F][1E]ず[F5][1F][1E]ず% [1E]ずC [1E]ずつ [1E]ず‥ [1E]ず
+ [1E]ず8![1E]ずP![1E]ずは![1E]ずト![1E]ず[FE]![1E]ずA"[1E]ず・"[1E]ず[EE]"[1E]ず4▼[1E]ずW▼[1E]ずタ▼[1E]ず6♡[1E]ず‥♡[1E]ずテ♡[1E]ずじ%[1E]ずM%[1E]ずっ%[1E]ずガ%[1E]ず"&[1E]ずぬ&[1E]ずヨ&[1E]ず<F7>&[1E]ず5'[1E]ず~'[1E]ずよ'[1E]ずょ'[1E]ずオ'[1E]ずギ'[1E]ず[F5]'[1E]ずF([1E]ず[5F]([1E]ずョ([1E]ずぢ)[1E]ずK)[1E]ず[A2])[1E]ず
+)[1E]ずA*[1E]ずそ*[1E]ず‥*[1E]ずワ*[1E]ずづ+[1E]ずう+[1E]ず[92]+[1E]ずラ+[1E]ず(、[1E]ずふ、[1E]ずツ、[1E]ずだー[1E]ずIー[1E]ずゃー[1E]ずゅー[1E]ずレー[1E]ず<F7>ー[1E]ずR.[1E]ずヨ.[1E]ず3/[1E]ずろ/[1E]ずホ/[1E]ずぶ0[1E]ず[A1]0[1E]ずレ0[1E]ず[F4]0[1E]ず♪1[1E]ずこ1[1E]ずッ1[1E]ず32[1E]ずん2[1E]ずム2[1E]ずど3[1E]ずE3[1E]ずれ3[1E]ずン3[1E]ず(4[1E]ずャ4[1E]ず‾5[1E]ずね5[1E]ずク5[1E]ずぢ6[1E]ずF6[1E]ずヤ6[1E]ずさ7[1E]ずょ7[1E]ず[E4]7[1E]ず+8[1E]ず[95]8[1E]ず[EF]8[1E]ず19[1E]ずネ9[1E]ず<F7>9[1E]ず=:[1E]ずェ:[1E]ずヘ:[1E]ず7▶[1E]ずれ▶[1E]ず[EF]▶[1E]ず%[3C][1E]ずた[3C][1E]ずぁ[3C][1E]ず
+#### 1E5234:255 @1E5232 term=FC
+　　(♪[1E]ずね♪[1E]ずム♪[1E]ずロ♪[1E]ず__[1E]ずけ_[1E]ず[A2]_[1E]ず{K21C}[1E]ずぼ‾[1E]ずJ‾[1E]ず[91]‾[1E]ずチ‾[1E]ずぱ[1E][1E]ずこ[1E][1E]ずヲ[1E][1E]ず{K21E}[1E]ずぞ[1F][1E]ず [1F][1E]ずわ[1F][1E]ず[F5][1F][1E]ず% [1E]ずC [1E]ずつ [1E]ず‥ [1E]ず
+ [1E]ず8![1E]ずP![1E]ずは![1E]ずト![1E]ず[FE]![1E]ずA"[1E]ず・"[1E]ず[EE]"[1E]ず4▼[1E]ずW▼[1E]ずタ▼[1E]ず6♡[1E]ず‥♡[1E]ずテ♡[1E]ずじ%[1E]ずM%[1E]ずっ%[1E]ずガ%[1E]ず"&[1E]ずぬ&[1E]ずヨ&[1E]ず<F7>&[1E]ず5'[1E]ず~'[1E]ずよ'[1E]ずょ'[1E]ずオ'[1E]ずギ'[1E]ず[F5]'[1E]ずF([1E]ず[5F]([1E]ずョ([1E]ずぢ)[1E]ずK)[1E]ず[A2])[1E]ず
+)[1E]ずA*[1E]ずそ*[1E]ず‥*[1E]ずワ*[1E]ずづ+[1E]ずう+[1E]ず[92]+[1E]ずラ+[1E]ず(、[1E]ずふ、[1E]ずツ、[1E]ずだー[1E]ずIー[1E]ずゃー[1E]ずゅー[1E]ずレー[1E]ず<F7>ー[1E]ずR.[1E]ずヨ.[1E]ず3/[1E]ずろ/[1E]ずホ/[1E]ずぶ0[1E]ず[A1]0[1E]ずレ0[1E]ず[F4]0[1E]ず♪1[1E]ずこ1[1E]ずッ1[1E]ず32[1E]ずん2[1E]ずム2[1E]ずど3[1E]ずE3[1E]ずれ3[1E]ずン3[1E]ず(4[1E]ずャ4[1E]ず‾5[1E]ずね5[1E]ずク5[1E]ずぢ6[1E]ずF6[1E]ずヤ6[1E]ずさ7[1E]ずょ7[1E]ず[E4]7[1E]ず+8[1E]ず[95]8[1E]ず[EF]8[1E]ず19[1E]ずネ9[1E]ず<F7>9[1E]ず=:[1E]ずェ:[1E]ずヘ:[1E]ず7▶[1E]ずれ▶[1E]ず[EF]▶[1E]ず%[3C][1E]ずた[3C][1E]ずぁ[3C][1E]ず

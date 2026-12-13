@@ -1,0 +1,1288 @@
+#### 1C8FDC:000
+Hey, you look pretty tough.<wait>
+C'mon, teach me how
+to duel a little.<wait>
+You're free anyway, right?
+{@}Sure!{@}No way<CMD 17 03 02 0C 02>
+#### 1C8FDC:001
+Tch! What a cheapskate!<wait>
+Whatever. I'll get that wimpy
+four-eyes over there to teach me.<wait>
+Later!
+#### 1C8FDC:002
+Dang it!
+Why can't I win!?<wait>
+I thought a simple game like
+this would be a piece of cake...
+#### 1C8FDC:003
+You'll pay for this!
+Next time, I'm NOT gonna lose!
+#### 1C8FDC:004
+Heh heh heh!
+Easy, easy!<wait>
+For a guy like me, a game like
+this is a total cakewalk!
+#### 1C8FDC:005
+Hey!
+Hold it, <CMD 0A>!<wait>
+I still haven't paid you back
+for beating me!<wait>
+I've been studying a ton
+since then!<wait>
+It won't go like last time!<wait>
+Come on, set your deck!
+{@}Let's go!{@}Pass<CMD 17 03 02 0C 02>
+#### 1C8FDC:006
+Hey, you're running away!?
+That's dirty! Duel me!<wait>
+I'm gonna fight you and win,
+no matter what!
+#### 1C8FDC:007
+Dang it! I lost again!
+Why can't I win!?<wait>
+Up to now, I've beaten every
+game in no time flat!
+#### 1C8FDC:008
+That's it! I'm not quitting
+until I beat you!
+#### 1C8FDC:009
+Huh... You looked tough,
+but you're really nothing special.<wait>
+That Rekuta guy was
+tougher than you.
+#### 1C8FDC:010
+Ah!
+Found you, <CMD 0A>!<wait>
+This time I'm beating you
+for sure!<wait>
+Come on, set your deck!
+{@}Let's go!{@}Pass<CMD 17 03 02 0C 02>
+#### 1C8FDC:011
+What, you're running away!?<wait>
+Aha, I get it! You got scared
+of the great Sho, huh?<wait>
+Eh, whatever. Next time we meet,
+you're dueling me for sure!
+#### 1C8FDC:012
+Dang, it's no use...
+I can't see myself winning at all.<wait>
+Where does everybody go
+to practice dueling?<wait>
+What? I can test my skills
+if I enter the Arena?<wait>
+Maybe I'll give the Arena
+a shot too...
+#### 1C8FDC:013
+Thanks for teaching me
+all that stuff!<wait>
+I'll get way, way stronger
+before we meet again!
+#### 1C8FDC:014
+Heh heh!
+How's that? Give up yet?<wait>
+I've pretty much mastered
+this game already!<wait>
+Now, I'm off to play some soccer!
+#### 1C8FDC:015
+Yo!<wait>
+I've tried out a bunch of stuff
+since then,<wait>
+so I think I can give you a
+real run this time!<wait>
+Duel me!
+{@}Let's go!{@}Pass<CMD 17 03 02 0C 02>
+#### 1C8FDC:016
+What? You in a hurry?
+Sorry for getting in your way.<wait>
+Eh, whatever. Let's duel
+some other time!
+#### 1C8FDC:017
+Grrr!
+Guess I still can't win.<wait>
+I thought I came pretty
+close this time, though.<wait>
+This game sure is deep!
+#### 1C8FDC:018
+That was fun!
+Let's duel again sometime!
+#### 1C8FDC:019
+Yes!
+I beat <CMD 0A>!<wait>
+How about that?
+I've gotten way stronger, huh?<wait>
+At this rate, I'll win the
+Arena too!<wait>
+See ya!
+#### 1C8FDC:020
+Hey! What're you staring
+at my face for!?<wait>
+Hm? Hey, you're
+<CMD 0A>!<wait>
+Don't think you're getting
+home in one piece!<wait>
+Come on, set your deck!
+{@}Let's go!{@}Pass<CMD 17 03 02 0C 02>
+#### 1C8FDC:021
+Tch! Chicken...
+Get lost. You're an eyesore!
+#### 1C8FDC:022
+Ugh! Not bad...
+I let my guard down.<wait>
+Dammit! If I'd known,<wait>
+I would've brought
+a real deck!<wait>
+This time, I lose...
+Here, take this!
+#### 1C8FDC:023
+Later!
+#### 1C8FDC:024
+Hyahahahaha!<wait>
+You're weak!
+Frankly, you're small fry!<wait>
+Seeing weaklings like you
+just makes me sick!<wait>
+Now get outta my sight!
+#### 1C8FDC:025
+Hey!
+Hold it, <CMD 0A>!<wait>
+I hear you won the Arena and
+it's gone straight to your head.<wait>
+I'll unmask you for the
+fluke champion you are!<wait>
+Let's duel! Get ready!
+{@}Let's go!{@}Pass<CMD 17 03 02 0C 02>
+#### 1C8FDC:026
+Tch! Chicken...
+Get lost. You're an eyesore!
+#### 1C8FDC:027
+Looks like you didn't win
+the Arena by a fluke...<wait>
+Here, take this!
+#### 1C8FDC:028
+Heh, that was just
+a little warm-up.<wait>
+Next time we meet,
+I'll crush you for real!<wait>
+You'd better be ready!
+Hyahahahahaha!
+#### 1C8FDC:029
+Looks like you really did win
+by sheer dumb luck...<wait>
+Small fry who win by a fluke
+shouldn't get so full of themselves!<wait>
+Getting my hopes up like that!
+Get lost!
+#### 1C8FDC:030
+Hey, hold it,
+<CMD 0A>!<wait>
+Before the Arena, I'm gonna
+crush you right here!<wait>
+Get ready!
+{@}Let's go!{@}Pass<CMD 17 03 02 0C 02>
+#### 1C8FDC:031
+Heh! Don't want me
+seeing your deck?<wait>
+What a coward!
+Get lost!
+#### 1C8FDC:032
+You're a champion, all right.
+Don't you lose to anybody!<wait>
+'Cause the one who beats you
+is gonna be me!<wait>
+Take this with you.
+#### 1C8FDC:033
+Next time, I'll beat you!
+You'd better be ready!
+#### 1C8FDC:034
+Pathetic!
+Did your skills get rusty!?<wait>
+Back to being small fry, huh!
+Hyaahahahahaha!
+#### 1C8FDC:035
+Hiii!
+<CMD 0A>, got a minute?<wait>
+If you want, how about
+a duel with me?<wait>
+Mimi wants to duel you♡
+{@}Okay{@}Not now<CMD 17 03 02 0C 02>
+#### 1C8FDC:036
+Awww, you won't play?
+Phooey! And here I found a sucker...<wait>
+I-I mean, I thought I'd get
+to duel with <CMD 0A>!<wait>
+Let's duel some other time.
+Bye-byee!
+#### 1C8FDC:037
+Kyaah!
+<CMD 0A>, you're so strong!<wait>
+No wonder you won
+the Arena!<wait>
+Mimi's totally starstruck!
+Oh, right! I'll give you this.
+#### 1C8FDC:038
+Mimi won't lose next time!
+See you later♡
+#### 1C8FDC:039
+Yaaay, Mimi wins!
+You were pretty strong too.<wait>
+Let's duel again sometime.
+Bye-byee!
+#### 1C8FDC:040
+Yoo-hoo! I heard all about it,
+<CMD 0A>!<wait>
+You've been winning the Arena
+a whole bunch, huh!<wait>
+Getting stronger and stronger
+all by yourself... No fair!<wait>
+Hey, won't you give Mimi
+some dueling tips too?<wait>
+Mimi wants you to teach her♡
+{@}Sure!{@}No<CMD 17 03 02 0C 02>
+#### 1C8FDC:041
+Awww, you won't teach me?
+No fair!<wait>
+Fine! Mimi will just get
+Lord Hakuoh to teach her!<wait>
+Nyeh!
+#### 1C8FDC:042
+Kyaah!
+<CMD 0A>, you're so strong!<wait>
+That's a champion for you!
+Mimi's totally starstruck!<wait>
+Oh, I know!
+I'll give you something special♡
+#### 1C8FDC:043
+Mimi won't lose next time!
+See you later♡
+#### 1C8FDC:044
+Yaaay, Mimi wins!
+That was super educational.<wait>
+Let's duel again sometime.
+See you later!
+#### 1C8FDC:045
+Found you, <CMD 0A>!
+Hey hey, won't you duel Mimi?<wait>
+Mimi wants to duel you♡
+{@}Sure!{@}No<CMD 17 03 02 0C 02>
+#### 1C8FDC:046
+Awww, you won't play?
+Phooey! And here was easy prey...<wait>
+I-I mean, I thought I'd get
+to duel with <CMD 0A>!<wait>
+Fine! Mimi will just go
+play with Lord Hakuoh!<wait>
+Bye-byee!
+#### 1C8FDC:047
+Kyaah!
+<CMD 0A>, you're so strong!<wait>
+That's a champion for you!
+Mimi's totally starstruck!<wait>
+Oh, I know!
+I'll give you something special♡
+#### 1C8FDC:048
+Mimi won't lose next time!
+See you later♡
+#### 1C8FDC:049
+Yaaay, Mimi wins!
+That was super educational.<wait>
+Let's duel again sometime.
+See you later!
+#### 1C8FDC:050
+Hey, <CMD 0A>,
+hold it right there!<wait>
+I hear you've been winning the
+Arena and getting all cocky.<wait>
+The great Gyu will show you who's
+stronger, so sit yourself down!<wait>
+C'mon, c'mon, hurry up and get ready!
+{@}Let's go!{@}Pass<CMD 17 03 02 0C 02>
+#### 1C8FDC:051
+Pfft! Are you scared of
+little old me? You are, aren't you?<wait>
+Bwahyahyahyahya!
+Cowards, go away!
+#### 1C8FDC:052
+Grrrrrrrrrrrrrgh...
+Raaaagh!<wait>
+Th-th-th-th-that was just
+a bad draw, that's all!<wait>
+If I got serious, you wouldn't
+stand a chance against me!<wait>
+Stupid, stupid!
+Take this!
+#### 1C8FDC:053
+Waaaaaaaahhh!
+#### 1C8FDC:054
+Bwahyahyahyahya!
+Hilarious! Hilarious!<wait>
+This guy's actually
+upset about it! Pffft!<wait>
+Ugh, I just can't stand
+weaklings!
+#### 1C8FDC:055
+(This message is unused.)<wait>
+Nihihi, maybe I'll cause a little
+trouble before the Arena.<wait>
+And my poor sacrifice will be...
+<CMD 0A>! You!<wait>
+Hurry up and get ready to lose!
+{@}Let's go!{@}Pass<CMD 17 03 02 0C 02>
+#### 1C8FDC:056
+He says he's scared! He's just
+sooo scared of the great Gyujiro!<wait>
+Pffffffft!
+How cuuute!<wait>
+Go on, stay like that,
+shaking forever! Hyahyahya!
+#### 1C8FDC:057
+Grrrrrrrrrrrrrgh...
+Raaaagh!<wait>
+Th-th-th-th-that was just
+a bad draw, that's all!<wait>
+If I got serious, you wouldn't
+stand a chance against me!<wait>
+Stupid, stupid!
+Take this!
+#### 1C8FDC:058
+Bleh, what a boring duel.
+You're just too weak!<wait>
+Could you tell I was holding
+back the whole time?<wait>
+Now then, I'm off to find
+some other sucker!
+#### 1C8FDC:059
+Well, well, if it isn't Champion
+(Just a fluke, I bet!)<wait>
+<CMD 0A>!
+(Stupid, stupid!)<wait>
+Want to have a little spar
+(Vs. the great Gyu's genius deck!)<wait>
+with my deck?
+(I'll get a look at your cards!)<wait>
+Let's just practice a bit~
+{@}Let's go!{@}Pass<CMD 17 03 02 0C 02>
+#### 1C8FDC:060
+Aww, what a shame~
+(Heh! He's chicken!)<wait>
+Let's duel some other time!
+(As if I'd ever lose to you!)<wait>
+Bye-bye-bye!
+(Pbbbt! Stinky toot!)
+#### 1C8FDC:061
+Wow, <CMD 0A>, you're
+(I-I-I-I won't forgive this brat!)<wait>
+really strong!
+(Someday I'll smash you to bits!)<wait>
+Here, have this!
+(Take that, you punk!)
+#### 1C8FDC:062
+Pbbbt! Stinky toot!
+(Pbbbt! Stinky toot!)
+#### 1C8FDC:063
+Looks like I win this time.
+(Gyaha! This guy's so weak!)<wait>
+Let's duel again sometime!
+(Zero talent whatsoever!)<wait>
+Stinky toot!
+(Stinky toot!)
+#### 1C8FDC:064
+Heh heh heh...
+Found myself some small fry!<wait>
+How about a duel with me?
+I'm not taking no for an answer!<wait>
+Come on, set your deck!
+{@}Let's go!{@}Pass<CMD 17 03 02 0C 02>
+#### 1C8FDC:065
+Hey, wait!
+Get back here!
+#### 1C8FDC:066
+I-I-I-I-I... lost...?<wait>
+To a guy like this!?
+I'm in shock...<wait>
+Dammiiiiiiiiit!
+Just take this and get lost!
+#### 1C8FDC:067
+Dang it! I thought for sure
+I could beat this guy...
+#### 1C8FDC:068
+Heh heh heh heh...
+How's that! See how strong I am!?<wait>
+At this rate, I'll win
+the Arena too!<wait>
+Later, small fry!
+#### 1C8FDC:069
+We meet again...
+Let's have a duel, sssee?<wait>
+If you beat me, I'll give
+you something nice.<wait>
+Of course you're in, right?
+{@}Let's go!{@}Pass<CMD 17 03 02 0C 02>
+#### 1C8FDC:070
+What, you chickening out?
+How pathetic.<wait>
+Like that, you'll never beat
+the great Jamira in your life!<wait>
+Oh well, whatever.
+Later, small fry!
+#### 1C8FDC:071
+You beat the great Jamira...
+Not bad at all...<wait>
+But next time,
+it won't go like this!<wait>
+Here, take this.
+Be grateful for it!
+#### 1C8FDC:072
+Next time, I'm winning for sure!
+You'd better be ready!
+#### 1C8FDC:073
+Nyoro-ro! Nyoro!
+And I win!<wait>
+Even when the opponent's
+a guy like you,<wait>
+winning a duel sure
+feels good!<wait>
+Welp, I'm off to go win
+the Arena. Later!
+#### 1C8FDC:074
+Dang it, I've been losing
+nonstop and I'm all wound up!<wait>
+You're gonna help me
+kill some time!<wait>
+Now, get your deck ready!
+{@}Let's go!{@}Pass<CMD 17 03 02 0C 02>
+#### 1C8FDC:075
+Wh... WHAAAT!?
+You're kidding, right?<wait>
+Help me blow off some
+steam, would ya! Hey!
+#### 1C8FDC:076
+Gwaaaaah!
+Again! I lost agaaain!<wait>
+Dammit! A deal's a deal.
+Take this!
+#### 1C8FDC:077
+I'm going away for a while!
+Don't come looking for me! Later!
+#### 1C8FDC:078
+Nyoro-ro! Nyoro!
+And I win!<wait>
+Winning a duel sure
+feels good!<wait>
+Ahh, that cleared my head!
+See ya, <CMD 0A>!
+#### 1C8FDC:079
+Hey, <CMD 0A>.
+How's it going?<wait>
+I've got a deck I want
+to try out.<wait>
+Got some time?
+{@}Sure!{@}I'm busy<CMD 17 03 02 0C 02>
+#### 1C8FDC:080
+Oh, you're busy?
+Sorry for stopping you.<wait>
+Guess I'll grab Rekuta
+and duel him instead.<wait>
+Let's duel some other time.
+See ya!
+#### 1C8FDC:081
+You're pretty good!<wait>
+This deck still has plenty
+of room for improvement...<wait>
+Oh, right. You said you
+were short on cards, didn't you?<wait>
+Here, have this.
+It's a hand-me-down, though.
+#### 1C8FDC:082
+Take good care of it.
+See ya!
+#### 1C8FDC:083
+Phew, I managed to win somehow.<wait>
+Looks like this deck still has
+plenty of room to improve.<wait>
+Thanks for playing with me.
+See you at the Arena!
+#### 1C8FDC:084
+Hey, long time no see!<wait>
+Want to have a sparring match?
+{@}Let's!{@}Pass<CMD 17 03 02 0C 02>
+#### 1C8FDC:085
+I see...<wait>
+And here I thought I could
+test out my new deck.<wait>
+...Oh well. See ya!
+#### 1C8FDC:086
+You've gotten a lot stronger.
+I'm kind of surprised.<wait>
+Just like I thought,
+you've got real talent!<wait>
+Oh yeah, I'll give you this.
+It's just a spare, though!
+#### 1C8FDC:087
+I can't afford to slack off either.
+See ya at the Arena!
+#### 1C8FDC:088
+All right! This new deck
+turned out pretty great!<wait>
+With this, the Arena title
+is as good as mine!<wait>
+Well, you can use my deck
+as a reference too. Good luck!
+#### 1C8FDC:089
+Hey! How's it going?<wait>
+I made another new deck.
+Mind helping me tune it up<wait>
+with a quick game?
+{@}Okay{@}Pass<CMD 17 03 02 0C 02>
+#### 1C8FDC:090
+Oh, you're busy?
+Sorry for stopping you.<wait>
+I'll just tune it up all by
+my lonesome. See ya...
+#### 1C8FDC:091
+Hmm, the balance still
+seems off...<wait>
+Take out some of this card,
+and put this one here...<wait>
+Wait a sec. What if I put
+that card in?<wait>
+Oh, thanks for playing with me.
+Here, take this.
+#### 1C8FDC:092
+Help me tune up my deck
+again sometime!
+#### 1C8FDC:093
+Whoa!
+This feels pretty good!<wait>
+It works, it really works!
+With this deck, I can win it all!<wait>
+Thanks for playing with me.
+You do your best too! See ya!
+#### 1C8FDC:094
+Hi, how's it going?<wait>
+Just watching is boring, so I
+decided to enter the Arena too.<wait>
+I'm thinking of entering
+with this deck, but...<wait>
+Could you take a look at it?
+{@}Okay{@}Pass<CMD 17 03 02 0C 02>
+#### 1C8FDC:095
+Aww! Come on, take a look!
+I'm so nervous like this!
+#### 1C8FDC:096
+Hmm, so this deck
+won't cut it after all...<wait>
+Thanks, that really helped!<wait>
+Oh, by the way, you said you
+wanted this card, right?<wait>
+I don't use it, so
+you can have it!
+#### 1C8FDC:097
+Okay, I've gotta make my deck
+stronger before the Arena...<wait>
+See you later!
+#### 1C8FDC:098
+I never thought
+I'd actually win...<wait>
+All right! I'm taking on
+the Arena next!
+#### 1C8FDC:099
+Hi! I heard you won the
+Arena! That's amazing...<wait>
+Hey, why don't you
+duel with me?<wait>
+I want to practice so I can
+last longer in the Arena too!<wait>
+How about it?
+{@}Sure!{@}Later<CMD 17 03 02 0C 02>
+#### 1C8FDC:100
+Oh... okay.
+Never mind, then. See you...
+#### 1C8FDC:101
+Boo-hoo-hoo...
+I couldn't win after all...<wait>
+We've been dueling together
+for so long,<wait>
+but I'm just not getting
+any better... How come?<wait>
+Oh, I know!
+You can have this.
+#### 1C8FDC:102
+All right! I'll duel more and more
+and get strong like you!
+#### 1C8FDC:103
+I did it... I won!
+I beat the Arena champion!<wait>
+I'm so happy! So happy!
+So happy, happy, happy!
+#### 1C8FDC:104
+Hi, looks like you're
+still on a winning streak!<wait>
+I'd like you to look at
+a deck I made.<wait>
+I'm thinking of taking on
+the Arena with it, but...<wait>
+Do you have time right now?
+{@}Sure!{@}Later<CMD 17 03 02 0C 02>
+#### 1C8FDC:105
+I see, too bad.
+Some other time, then!
+#### 1C8FDC:106
+Boo-hoo, I can't win at all.
+This deck just won't cut it...<wait>
+I put in all the cards
+that looked strong,<wait>
+but I guess that's not enough...
+Oh, right. You can have this.
+#### 1C8FDC:107
+All right, time to go home
+and retune it from scratch!
+#### 1C8FDC:108
+I did it... I won!
+I finally won one!<wait>
+Before, I just crammed in as
+many strong cards as I could,<wait>
+but this time I thought about
+balance and used all kinds of cards.<wait>
+Balance really is the most
+important thing in a deck!
+#### 1C8FDC:109
+Hey, hey, for a change,
+why not duel with me?<wait>
+I won't get any better if I
+only ever play Rekuta.<wait>
+How about it? Just for fun?
+{@}Okay{@}Later<CMD 17 03 02 0C 02>
+#### 1C8FDC:110
+Hmph, you're no fun!<wait>
+Fine! I'll just go play
+with Rekuta again.
+#### 1C8FDC:111
+You really are strong.
+I'm no match for you at all.<wait>
+It's been a while since my last
+duel, so my heart was racing♡<wait>
+Here's a thank-you
+for playing with me.
+#### 1C8FDC:112
+Let's play again sometime!
+#### 1C8FDC:113
+I won! ...Wait,
+you went easy on me, didn't you?<wait>
+You're nicer than you look.
+Let's play again!
+#### 1C8FDC:114
+Oh my, wait right there!<wait>
+Have you finished your homework?
+You can't just play all the time.<wait>
+Dueling is fine, but
+you need to study too.<wait>
+Now, that aside...<wait>
+How about a duel with Teacher?
+{@}Yes{@}No<CMD 17 03 02 0C 02>
+#### 1C8FDC:115
+What's that? You can't duel
+against your own teacher?<wait>
+How rude!
+#### 1C8FDC:116
+Oh, come on!
+Why can't I win!?<wait>
+I studied Shobu and the others'
+duels and everything!<wait>
+Oh well. Here's a reward
+for beating Teacher.
+#### 1C8FDC:117
+Make sure you study too!
+#### 1C8FDC:118
+Ohohohoho!
+Nobody can beat Teacher, after all!<wait>
+I feel wonderful!
+Ohohohohohohohoho!
+#### 1C8FDC:119
+Dang it, that makes our total
+10 wins, 10 losses...<wait>
+We're dead even...
+Right! One more round!
+#### 1C8FDC:120
+I'm sick of your deck.<wait>
+You just keep rushing with
+creatures like an idiot...
+#### 1C8FDC:121
+What did you say!?
+Don't knock speed attacks!<wait>
+When they hit just right,
+they're crazy powerful!
+#### 1C8FDC:122
+I know that already!<wait>
+But do the same thing 20 or 30
+times, and anyone gets bored!
+#### 1C8FDC:123
+How rude! I'm sick and tired
+of your darkness creatures too!<wait>
+I beat 'em and beat 'em,
+and they just keep coming!<wait>
+...Hm? <CMD 0A>?
+Wanna duel with me over here?
+#### 1C8FDC:124
+Hold it! <CMD 0A>!<wait>
+You obviously came here
+to fight me, right?
+#### 1C8FDC:125
+No way! I'm the one who's
+fighting <CMD 0A>!
+#### 1C8FDC:126
+Don't be stupid, it's me!
+#### 1C8FDC:127
+Me!
+#### 1C8FDC:128
+Which one of us will you duel!?
+{@}Shobu{@}Kokujo{@}Neither<CMD 06 03 02 09 02 0F 02>
+#### 1C8FDC:129
+Wh-
+#### 1C8FDC:130
+Wh-
+#### 1C8FDC:131
+ Wh-<wait>
+                    Wh-<wait>
+WHAAAAT!?
+#### 1C8FDC:132
+......Tch!
+Fine, then!<wait>
+Hurry up and set that
+idiot speed-attack deck!
+#### 1C8FDC:133
+You don't have to tell me!
+I've been ready for ages!<wait>
+Here I come!
+#### 1C8FDC:134
+Bring it on!
+#### 1C8FDC:135
+Not bad! That's a champion
+for you.<wait>
+Until we meet again,
+don't you lose to anybody!<wait>
+'Cause the one who beats you
+is gonna be me!<wait>
+Take this with you!
+#### 1C8FDC:136
+Next time, I'll beat you!
+You'd better be ready!
+#### 1C8FDC:137
+Pathetic!
+Did your skills get rusty!?<wait>
+Back to being small fry, huh!
+Hyaahahahahaha!
+#### 1C8FDC:138
+Whoa!
+You've gotten super strong!<wait>
+You could give Kokujo
+a real good fight, I bet!<wait>
+I can't afford to slack off.
+Here, you can have this!
+#### 1C8FDC:139
+That was fun!
+Let's duel again sometime!
+#### 1C8FDC:140
+Whew, that was close!
+I barely managed to win...<wait>
+You've definitely gotten
+stronger than before!<wait>
+That was fun.
+Let's duel again!
+#### 1C8FDC:141
+Oh, <CMD 0A>!
+Long time no see!<wait>
+If you're free, how about
+a duel with m-
+#### 1C8FDC:142
+<CMD 0A>~!<wait>
+Teach Mimi some dueling
+tricks, pleeease♡
+#### 1C8FDC:143
+Hey, I found <CMD 0A>
+first, you know!
+#### 1C8FDC:144
+Oh my, Sayuki, why don't you
+just get Rekuta to teach you?<wait>
+Come on, <CMD 0A>,
+let's go duel over there♡
+#### 1C8FDC:145
+<CMD 0A>, you ARE going
+to duel me... RIGHT?
+#### 1C8FDC:146
+So which one of us will you duel!?
+{@}Sayuki{@}Mimi{@}Neither<CMD 06 03 02 09 02 0F 02>
+#### 1C8FDC:147
+Wh-what did you say!?
+#### 1C8FDC:148
+...Looks like the only way to
+settle this is with a duel...
+#### 1C8FDC:149
+Bring it on!
+Go! Bazagazeal Dragon!
+#### 1C8FDC:150
+I won't lose!
+Get her, Pokolul!
+#### 1C8FDC:151
+I'm no match for
+<CMD 0A> after all.<wait>
+It's been a while since my last
+duel, so my heart was racing.<wait>
+Here's a thank-you
+for playing with me.
+#### 1C8FDC:152
+Let's play again sometime!
+#### 1C8FDC:153
+I won! ...Wait,
+you went easy on me, didn't you?<wait>
+You're nicer than you look.
+Let's play again sometime!
+#### 1C8FDC:154
+Kyaah!
+<CMD 0A>, you're so strong!<wait>
+That's a champion for you!
+Mimi's totally starstruck!<wait>
+Oh, I know!
+I'll give you something special♡
+#### 1C8FDC:155
+Mimi won't lose next time!
+See you later♡
+#### 1C8FDC:156
+Yaaay, Mimi wins!
+That was super fun.<wait>
+Let's duel again sometime.
+See you later!
+#### 1C8FDC:157
+Congratulations on winning
+the Arena! You're the champion!<wait>
+The Arena champion gets
+a rare pack as a prize!<wait>
+Choose any one pack you like!
+#### 1C8FDC:158
+<CMD 0A> received
+2500 DP in prize money!<wait>
+Plus, you can now hold
+4 more decks!<wait>
+Check it out on the
+Deck Tune screen!
+#### 1C8FDC:159
+<CMD 0A> received
+3000 DP in prize money!<wait>
+Plus, you can now hold
+4 more decks!<wait>
+Check it out on the
+Deck Tune screen!
+#### 1C8FDC:160
+<CMD 0A> received
+3500 DP in prize money!<wait>
+Plus, you can now hold the
+maximum of 16 decks!<wait>
+Check it out on the
+Deck Tune screen!
+#### 1C8FDC:161
+<CMD 0A> also
+received 4000 DP!
+#### 1C8FDC:162
+<CMD 0A> also
+received 4500 DP!
+#### 1C8FDC:163
+<CMD 0A> also
+received 5000 DP!
+#### 1C8FDC:164
+Congratulations, <CMD 0A>!
+You finally won the Arena!<wait>
+I always knew you could
+win the Arena.<wait>
+Don't stop here. Keep on
+working even harder!<wait>
+From now on, Expansion Pack 2
+is available!<wait>
+With evolution creatures,
+battles get even speedier!<wait>
+Get the new packs at
+the card shop!<wait>
+Secret password:
+☹ <CMD 0B> {K29D}
+#### 1C8FDC:165
+Congratulations, <CMD 0A>!<wait>
+Thank you for waking up
+Lord Hakuoh!<wait>
+From now on, Mimi's
+joining in too!<wait>
+Next time, Mimi's gonna
+get serious♡<wait>
+See you at the Arena or
+in Free Duel!
+#### 1C8FDC:166
+Don't stop here. Keep on
+working even harder!<wait>
+From now on, Expansion Pack 2
+is available!<wait>
+With evolution creatures,
+battles get even speedier!<wait>
+Get the new expansion packs
+at the card shop!
+#### 1C8FDC:167
+<CMD 0A>, congrats on
+your 2nd Arena victory!<wait>
+Looks like you've really
+gotten used to dueling!<wait>
+Don't stop here. Keep on
+working even harder!<wait>
+From now on, Expansion Pack 3
+is available!<wait>
+Pack 3's theme is mono-color power.
+Build a deck from one civilization,<wait>
+and lots of its cards
+get stronger effects!<wait>
+Get the new expansion packs
+at the card shop!<wait>
+Secret password:
+☹ <CMD 0B> {K29D}
+#### 1C8FDC:168
+Hey, hey, so you beat Hakuoh
+and won the Arena. So what?<wait>
+Aren't you getting a little
+full of yourself?<wait>
+From now on, the great Gyujiro
+will get just a little serious,<wait>
+so be grateful!
+Hyahyahyahya!
+#### 1C8FDC:169
+Don't stop here. Keep on
+working even harder!<wait>
+From now on, Expansion Pack 3
+is available!<wait>
+Pack 3's theme is mono-color power.
+Build a deck from one civilization,<wait>
+and lots of its cards
+get stronger effects!<wait>
+Get the new expansion packs
+at the card shop!
+#### 1C8FDC:170
+<CMD 0A>, congrats on
+your 3rd Arena victory!<wait>
+Don't stop here. Keep on
+working even harder!<wait>
+When unused cards pile up,
+build a deck out of spares<wait>
+and try out all kinds
+of deck types!<wait>
+From now on, Expansion Pack 4
+is available!<wait>
+Pack 4 has a few extra
+Light and Darkness cards.<wait>
+Some cards also show their true
+power when paired with them!<wait>
+Get the new expansion packs
+at the card shop!<wait>
+Secret password:
+☹ <CMD 0B> {K29D}
+#### 1C8FDC:171
+So the skill that beat Lord
+Hakuoh was the real thing...<wait>
+Very well. From now on, I,
+Mikuni the Swift, will face you!<wait>
+I look forward to it!
+#### 1C8FDC:172
+Don't stop here. Keep on
+working even harder!<wait>
+From now on, Expansion Pack 4
+is available!<wait>
+Pack 4 has a few extra
+Light and Darkness cards.<wait>
+Some cards also show their true
+power when paired with them!<wait>
+Get the new expansion packs
+at the card shop!
+#### 1C8FDC:173
+<CMD 0A>, congrats on
+your 4th Arena victory!<wait>
+Don't stop here. Keep on
+working even harder!<wait>
+From now on, Expansion Pack 5
+is available!<wait>
+Pack 5 introduces a new race:
+the Survivors!<wait>
+Survivors can share their
+abilities with each other.<wait>
+A whole row of Survivors is
+dangerously unstoppable!<wait>
+Get the new expansion packs
+at the card shop!<wait>
+Secret password:
+☹ <CMD 0B> {K29D}
+#### 1C8FDC:174
+Congratulations on your win.<wait>
+Just what I'd expect from the
+one who saved Lord Hakuoh.<wait>
+From now on, I'll be
+joining in too.<wait>
+I look forward to
+dueling you.
+#### 1C8FDC:175
+Don't stop here. Keep on
+working even harder!<wait>
+From now on, Expansion Pack 5
+is available!<wait>
+Pack 5 introduces a new race:
+the Survivors!<wait>
+Survivors can share their
+abilities with each other.<wait>
+A whole row of Survivors is
+dangerously unstoppable!<wait>
+Get the new expansion packs
+at the card shop!
+#### 1C8FDC:176
+<CMD 0A>, congrats on
+your 5th Arena victory!<wait>
+Don't stop here. Keep on
+working even harder!<wait>
+From now on, Expansion Pack 6
+is available!<wait>
+Pack 6 introduces a new ability:
+Tap Triggers!<wait>
+Instead of attacking, tap
+the creature to use its ability!<wait>
+Get the new expansion packs
+at the card shop!<wait>
+Secret password:
+☹ <CMD 0B> {K29D}
+#### 1C8FDC:177
+Hyohhyohhyoi!
+You've gotten fairly strong, eh?<wait>
+From now on, I'll be testing
+<CMD 0A>'s skills myself.<wait>
+And if you put on a duel that
+disappoints me...<wait>
+it's hellish training for you!
+Hyohyohyo!
+#### 1C8FDC:178
+Don't stop here. Keep on
+working even harder!<wait>
+From now on, Expansion Pack 6
+is available!<wait>
+Pack 6 introduces a new ability:
+Tap Triggers!<wait>
+Instead of attacking, tap
+the creature to use its ability!<wait>
+Get the new expansion packs
+at the card shop!
+#### 1C8FDC:179
+<CMD 0A>, congrats on
+your 6th Arena victory!<wait>
+Don't stop here. Keep on
+working even harder!<wait>
+From now on, the Duel Temple
+appears on the main menu!<wait>
+At the Temple, you build decks
+under special rules<wait>
+and fight three opponents
+in a row!<wait>
+Ask at the Temple
+for the full rules!<wait>
+Secret password:
+☹ <CMD 0B> {K29D}
+#### 1C8FDC:180
+You're pretty strong...<wait>
+The next time we meet,
+I'll crush you myself.<wait>
+I hate duelists...
+every last one of them!
+#### 1C8FDC:181
+Don't stop here. Keep on
+working even harder!<wait>
+From now on, the Duel Temple
+appears on the main menu!<wait>
+At the Temple, you build decks
+under special rules<wait>
+and fight three opponents
+in a row!
+#### 1C8FDC:182
+<CMD 0A>, congrats on
+winning the Arena!<wait>
+You're a regular in the
+finals now!<wait>
+Don't stop here. Keep on
+working even harder!<wait>
+Power up your deck and duel
+your friends via link play!<wait>
+Secret password:
+☹ <CMD 0B> {K29D}
+#### 1C8FDC:184
+I'll show you my power!
+#### 1C8FDC:185
+Dammit!
+#### 1C8FDC:186
+How's that!
+See my power!?
+#### 1C8FDC:187
+It's showtime!
+#### 1C8FDC:188
+Ugh!
+Not bad!
+#### 1C8FDC:189
+Fuhahahahahaha!
+Serves you right!
+#### 1C8FDC:190
+Here I come!
+#### 1C8FDC:191
+Aww, I'm no match
+for you at all~
+#### 1C8FDC:192
+Mimi wins!
+Yaaay♡
+#### 1C8FDC:193
+C'mon, c'mon, better
+apologize while you can!
+#### 1C8FDC:194
+Grr... grrrgh...
+So frustwating!
+#### 1C8FDC:195
+Bwahyahyahyahya!
+You're way too weak!
+#### 1C8FDC:196
+I'll take my sweet time
+torturing you! Ready?
+#### 1C8FDC:197
+Figures I'd lose...
+#### 1C8FDC:198
+Woo-hoo!
+The great me wins!
+#### 1C8FDC:199
+Let's get started!
+#### 1C8FDC:200
+I-Impossible...
+I calculated that I'd win...
+#### 1C8FDC:201
+Right on schedule.
+I win.
+#### 1C8FDC:202
+All right!
+I'll do my best!
+#### 1C8FDC:203
+Hyeeeeeek!
+I can't win after all!
+#### 1C8FDC:204
+Hmph-hmph!
+See? I got stronger, right!?
+#### 1C8FDC:205
+Come on, let's have fun!
+#### 1C8FDC:206
+Aww, no fair!
+You got serious just now!
+#### 1C8FDC:207
+Ufufufu, I win.
+That was fun!
+#### 1C8FDC:208
+It may be practice, but no
+holding back on either side!
+#### 1C8FDC:209
+Looks like I lose this time.
+#### 1C8FDC:210
+Looks like I win this time.
+#### 1C8FDC:211
+True strength is tested
+under strict limits!
+#### 1C8FDC:212
+As expected of <CMD 0A>.
+I never thought you'd go so far...
+#### 1C8FDC:213
+That was a little close.
+#### 1C8FDC:214
+Now, I'll be your opponent!
+#### 1C8FDC:215
+Ugh! I never thought you'd
+gotten this strong!
+#### 1C8FDC:216
+So that's all you've got!
+Come back when you're ready!
+#### 1C8FDC:217
+Let's see how far
+you can go!
+#### 1C8FDC:218
+Ngh! Quite skilled...
+You may go on ahead!
+#### 1C8FDC:219
+Heh... As I thought,
+you're still a fledgling!
+#### 1C8FDC:220
+Deck Recipe 82
+#### 1C8FDC:221
+Deck Recipe 83
+#### 1C8FDC:222
+Deck Recipe 84
+#### 1C8FDC:223
+Deck Recipe 85
+#### 1C8FDC:224
+Deck Recipe 86
+#### 1C8FDC:225
+Deck Recipe 87
+#### 1C8FDC:226
+5000 DP
+#### 1C8FDC:227
+Nihihi, maybe I'll cause a little
+trouble before the Arena.<wait>
+And my poor sacrifice will be...
+that little runt, <CMD 0A>!<wait>
+Hurry up and get ready to lose!
+{@}Let's go!{@}Pass<CMD 17 03 02 0C 02>
+#### 1C8FDC:228
+He says he's scared! He's just
+sooo scared of the great Gyujiro!<wait>
+Pffffffft!
+How cuuute!<wait>
+Go on, stay like that,
+shaking forever! Hyahyahya!
+#### 1C8FDC:229
+Grrrrrrrrrrrrrgh...
+Raaaagh!<wait>
+Th-th-th-th-that was just
+a bad draw, that's all!<wait>
+If I got serious, you wouldn't
+stand a chance against me!<wait>
+Stupid, stupid!
+Take this!
+#### 1C8FDC:230
+Waaaaaaaahhh!
+#### 1C8FDC:231
+Bleh, what a boring duel.
+You're just too weak!<wait>
+Could you tell I was holding
+back the whole time?<wait>
+Now then, I'm off to find
+some other sucker!
+#### 1C8FDC:232
+Concede this duel?
+{@}Yes{@}No<CMD 18 03 02 0C 02>
+#### 1C8FDC:233
+Continue in the Arena?
+{@}Yes{@}No<CMD 17 03 02 0C 02>
+#### 1C8FDC:234
+Withdraw from the Arena here?
+{@}Yes{@}No<CMD 18 03 02 0C 02>
+#### 1C8FDC:235
+Withdrew in Arena Round 2.<wait>
+<CMD 0A> received
+500 DP in prize money!
+#### 1C8FDC:236
+Withdrew in Arena Round 3.<wait>
+<CMD 0A> received
+700 DP in prize money!
+#### 1C8FDC:237
+Withdrew in Arena Round 4.<wait>
+<CMD 0A> received
+1000 DP in prize money!
+#### 1C8FDC:238
+Withdrew in the Arena semifinals.<wait>
+<CMD 0A> received
+1500 DP in prize money!
+#### 1C8FDC:239
+Withdrew in the Arena finals.<wait>
+<CMD 0A> received
+2000 DP in prize money!
+#### 1C8FDC:240
+Welcome! We've got packs from
+Vol. 1 through Vol. 6 in stock!
+#### 1C8FDC:241
+Got <CMD 0A>'s
+deck recipe!

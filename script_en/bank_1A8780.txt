@@ -1,0 +1,92 @@
+#### 1A8780:000 @1A8534 term=FC
+King Aquakamui
+#### 1A8780:001 @1A8540 term=FC
+Astral Reef
+#### 1A8780:002 @1A854A term=FC
+Smile Angler
+#### 1A8780:003 @1A8556 term=FC
+Aquan
+#### 1A8780:004 @1A855B term=FC
+Hydro Hurricane
+#### 1A8780:005 @1A8567 term=FC
+Hunter Cluster
+#### 1A8780:006 @1A8572 term=FC
+Keeper of the Sunlit Abyss
+#### 1A8780:007 @1A857C term=FC
+Aqua Jolter
+#### 1A8780:008 @1A8588 term=FC
+Marine Flower
+#### 1A8780:009 @1A8591 term=FC
+Clone Factory
+#### 1A8780:010 @1A859D term=FC
+Ballom<nl2>Master of Death
+#### 1A8780:011 @1A85A9 term=FC
+Trox<nl2>General of Destruction
+#### 1A8780:012 @1A85B9 term=FC
+Gregoria<nl2>Princess of War
+#### 1A8780:013 @1A85C6 term=FC
+Photocide<nl2>Lord of the Wastes
+#### 1A8780:014 @1A85D9 term=FC
+Chains of Sacrifice
+#### 1A8780:015 @1A85E1 term=FC
+Volcano Smog<nl2>Deceptive Shade
+#### 1A8780:016 @1A85F0 term=FC
+Mongrel Man
+#### 1A8780:017 @1A85F5 term=FC
+Locomotiver
+#### 1A8780:018 @1A85FC term=FC
+Gigabolver
+#### 1A8780:019 @1A8604 term=FC
+Soul Gulp
+#### 1A8780:020 @1A860D term=FC
+Gregorian Worm
+#### 1A8780:021 @1A8620 term=FC
+Shadow Moon<nl2>Cursed Shade
+#### 1A8780:022 @1A8631 term=FC
+Skeleton Thief<nl2>the Revealer
+#### 1A8780:023 @1A8644 term=FC
+Purple Piercer
+#### 1A8780:024 @1A8650 term=FC
+Darkpact
+#### 1A8780:025 @1A865A term=FC
+Galklife Dragon
+#### 1A8780:026 @1A8668 term=FC
+Doboulgyser<nl2>Giant Rock Beast
+#### 1A8780:027 @1A867C term=FC
+Chaotic Skyterror
+#### 1A8780:028 @1A868A term=FC
+Magmarex
+#### 1A8780:029 @1A8694 term=FC
+Mega Detonator
+#### 1A8780:030 @1A869E term=FC
+Missile Boy
+#### 1A8780:031 @1A86B0 term=FC
+Sword of Malevolent Death
+#### 1A8780:032 @1A86BB term=FC
+Pippie Kuppie
+#### 1A8780:033 @1A86C7 term=FC
+Blasto<nl2>Explosive Soldier
+#### 1A8780:034 @1A86DA term=FC
+Kamikaze<nl2>Chainsaw Warrior
+#### 1A8780:035 @1A86E7 term=FC
+Niofa<nl2>Horned Protector
+#### 1A8780:036 @1A86F3 term=FC
+Supporting Tulip
+#### 1A8780:037 @1A86FF term=FC
+Ancient Giant
+#### 1A8780:038 @1A8718 term=FC
+Mystic Inscription
+#### 1A8780:039 @1A8723 term=FC
+Sword of Benevolent Life
+#### 1A8780:040 @1A872D term=FC
+Three-Eyed Dragonfly
+#### 1A8780:041 @1A873F term=FC
+Dew Mushroom
+#### 1A8780:042 @1A8746 term=FC
+Cannon Shell
+#### 1A8780:043 @1A874F term=FC
+Exploding Cactus
+#### 1A8780:044 @1A8759 term=FC
+Torcon
+#### 1A8780:045 @1A876C term=FC
+Syrius<nl2>Firmament Elemental

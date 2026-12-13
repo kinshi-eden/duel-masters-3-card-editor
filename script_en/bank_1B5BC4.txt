@@ -1,0 +1,512 @@
+#### 1B5BC4:000 @1B4E0C term=FC
+
+#### 1B5BC4:001 @1B4E0D term=FC
+Hanusa<nl2>Radiance Elemental
+#### 1B5BC4:002 @1B4E1C term=FC
+Urth<nl2>Purifying Elemental
+#### 1B5BC4:003 @1B4E2A term=FC
+Gran Gure<nl2>Space Guardian
+#### 1B5BC4:004 @1B4E40 term=FC
+Rayla<nl2>Truth Enforcer
+#### 1B5BC4:005 @1B4E51 term=FC
+Szubs Kin<nl2>Twilight Guardian
+#### 1B5BC4:006 @1B4E67 term=FC
+Lah<nl2>Purification Enforcer
+#### 1B5BC4:007 @1B4E76 term=FC
+Dia Nork<nl2>Moonlight Guardian
+#### 1B5BC4:008 @1B4E8B term=FC
+Chilias<nl2>the Oracle
+#### 1B5BC4:009 @1B4E97 term=FC
+Holy Awe
+#### 1B5BC4:010 @1B4EA2 term=FC
+Laser Wing
+#### 1B5BC4:011 @1B4EAE term=FC
+Toel<nl2>Vizier of Hope
+#### 1B5BC4:012 @1B4EBC term=FC
+Lok<nl2>Vizier of Hunting
+#### 1B5BC4:013 @1B4ECA term=FC
+Frei<nl2>Vizier of Air
+#### 1B5BC4:014 @1B4ED8 term=FC
+Ruby Grass
+#### 1B5BC4:015 @1B4EE9 term=FC
+Iocant<nl2>the Oracle
+#### 1B5BC4:016 @1B4EF5 term=FC
+Moonlight Flash
+#### 1B5BC4:017 @1B4F02 term=FC
+Senatine Jade Tree
+#### 1B5BC4:018 @1B4F14 term=FC
+Iere<nl2>Vizier of Bullets
+#### 1B5BC4:019 @1B4F22 term=FC
+Miele<nl2>Vizier of Lightning
+#### 1B5BC4:020 @1B4F30 term=FC
+Emerald Grass
+#### 1B5BC4:021 @1B4F43 term=FC
+Reusol<nl2>the Oracle
+#### 1B5BC4:022 @1B4F50 term=FC
+La Ura Giga<nl2>Sky Guardian
+#### 1B5BC4:023 @1B4F64 term=FC
+Sonic Wing
+#### 1B5BC4:024 @1B4F6F term=FC
+Solar Ray
+#### 1B5BC4:025 @1B4F77 term=FC
+Aqua Sniper
+#### 1B5BC4:026 @1B4F82 term=FC
+King Depthcon
+#### 1B5BC4:027 @1B4F8C term=FC
+King Ripped-Hide
+#### 1B5BC4:028 @1B4F99 term=FC
+Seamine
+#### 1B5BC4:029 @1B4F9F term=FC
+Aqua Knight
+#### 1B5BC4:030 @1B4FA7 term=FC
+Saucer-Head Shark
+#### 1B5BC4:031 @1B4FB5 term=FC
+Tropico
+#### 1B5BC4:032 @1B4FBB term=FC
+Unicorn Fish
+#### 1B5BC4:033 @1B4FCE term=FC
+Teleportation
+#### 1B5BC4:034 @1B4FD9 term=FC
+Crystal Memory
+#### 1B5BC4:035 @1B4FE4 term=FC
+Illusionary Merfolk
+#### 1B5BC4:036 @1B4FF2 term=FC
+Revolver Fish
+#### 1B5BC4:037 @1B5000 term=FC
+Faerie Child
+#### 1B5BC4:038 @1B500D term=FC
+Aqua Soldier
+#### 1B5BC4:039 @1B5018 term=FC
+King Coral
+#### 1B5BC4:040 @1B5023 term=FC
+Cyber Brain
+#### 1B5BC4:041 @1B502F term=FC
+Phantom Fish
+#### 1B5BC4:042 @1B503B term=FC
+Aqua Hulcus
+#### 1B5BC4:043 @1B5044 term=FC
+Candy Drop
+#### 1B5BC4:044 @1B5052 term=FC
+Hunter Fish
+#### 1B5BC4:045 @1B5064 term=FC
+Aqua Vehicle
+#### 1B5BC4:046 @1B506E term=FC
+Aqua Guard
+#### 1B5BC4:047 @1B5077 term=FC
+Virtual Tripwire
+#### 1B5BC4:048 @1B5084 term=FC
+Spiral Gate
+#### 1B5BC4:049 @1B5090 term=FC
+Deathliger<nl2>Lion of Chaos
+#### 1B5BC4:050 @1B50A2 term=FC
+Zagaan<nl2>Knight of Darkness
+#### 1B5BC4:051 @1B50B2 term=FC
+Vampire Silphy
+#### 1B5BC4:052 @1B50BC term=FC
+Gigargon
+#### 1B5BC4:053 @1B50C3 term=FC
+Night Master<nl2>Shadow of Decay
+#### 1B5BC4:054 @1B50D3 term=FC
+Gigaberos
+#### 1B5BC4:055 @1B50DA term=FC
+Gigagiele
+#### 1B5BC4:056 @1B50E1 term=FC
+Dark Clown
+#### 1B5BC4:057 @1B50EB term=FC
+Terror Pit
+#### 1B5BC4:058 @1B50F6 term=FC
+Creeping Plague
+#### 1B5BC4:059 @1B5102 term=FC
+Swamp Worm
+#### 1B5BC4:060 @1B5112 term=FC
+Masked Horror<nl2>Shadow of Scorn
+#### 1B5BC4:061 @1B5123 term=FC
+Dark Raven<nl2>Shadow of Grief
+#### 1B5BC4:062 @1B5135 term=FC
+Bone Spider
+#### 1B5BC4:063 @1B514A term=FC
+Stinger Worm
+#### 1B5BC4:064 @1B515B term=FC
+Dark Reversal
+#### 1B5BC4:065 @1B5166 term=FC
+Skeleton Soldier<nl2>the Defiled
+#### 1B5BC4:066 @1B5179 term=FC
+Bone Assassin<nl2>the Ripper
+#### 1B5BC4:067 @1B518C term=FC
+Bloody Squito
+#### 1B5BC4:068 @1B519B term=FC
+Writhing Bone Ghoul
+#### 1B5BC4:069 @1B51AC term=FC
+Wandering Braineater
+#### 1B5BC4:070 @1B51BE term=FC
+Black Feather<nl2>Shadow of Rage
+#### 1B5BC4:071 @1B51D1 term=FC
+Death Smoke
+#### 1B5BC4:072 @1B51DA term=FC
+Ghost Touch
+#### 1B5BC4:073 @1B51E4 term=FC
+Scarlet Skyterror
+#### 1B5BC4:074 @1B51F2 term=FC
+Astrocomet Dragon
+#### 1B5BC4:075 @1B51FD term=FC
+Gatling Skyterror
+#### 1B5BC4:076 @1B520B term=FC
+Bolshack Dragon
+#### 1B5BC4:077 @1B521A term=FC
+Explosive Fighter Ucarn
+#### 1B5BC4:078 @1B5227 term=FC
+Draglide
+#### 1B5BC4:079 @1B5231 term=FC
+Nomad Hero Gigio
+#### 1B5BC4:080 @1B5242 term=FC
+Rothus<nl2>the Traveler
+#### 1B5BC4:081 @1B5252 term=FC
+Magma Gazer
+#### 1B5BC4:082 @1B525E term=FC
+Chaos Strike
+#### 1B5BC4:083 @1B5268 term=FC
+Stonesaur
+#### 1B5BC4:084 @1B5272 term=FC
+Meteosaur
+#### 1B5BC4:085 @1B527B term=FC
+Armored Walker Urherion
+#### 1B5BC4:086 @1B5289 term=FC
+Super Explosive Volcanodon
+#### 1B5BC4:087 @1B5299 term=FC
+Onslaughter Triceps
+#### 1B5BC4:088 @1B52A6 term=FC
+Tornado Flame
+#### 1B5BC4:089 @1B52B2 term=FC
+Fire Sweeper Burning Hellion
+#### 1B5BC4:090 @1B52C4 term=FC
+Fatal Attacker Horvath
+#### 1B5BC4:091 @1B52D4 term=FC
+Immortal Baron<nl2>Vorg
+#### 1B5BC4:092 @1B52E5 term=FC
+Brawler Zyler
+#### 1B5BC4:093 @1B52F1 term=FC
+Artisan Picora
+#### 1B5BC4:094 @1B52FB term=FC
+Deadly Fighter Braid Claw
+#### 1B5BC4:095 @1B530D term=FC
+Crimson Hammer
+#### 1B5BC4:096 @1B5319 term=FC
+Burning Power
+#### 1B5BC4:097 @1B5326 term=FC
+Roaring Great-Horn
+#### 1B5BC4:098 @1B5337 term=FC
+Deathblade Beetle
+#### 1B5BC4:099 @1B5347 term=FC
+Tower Shell
+#### 1B5BC4:100 @1B534F term=FC
+Thorny Mandra
+#### 1B5BC4:101 @1B535B term=FC
+Storm Shell
+#### 1B5BC4:102 @1B5364 term=FC
+Tri-horn Shepherd
+#### 1B5BC4:103 @1B5374 term=FC
+Red-Eye Scorpion
+#### 1B5BC4:104 @1B5383 term=FC
+Stampeding Longhorn
+#### 1B5BC4:105 @1B5393 term=FC
+Natural Snare
+#### 1B5BC4:106 @1B539F term=FC
+Aura Blast
+#### 1B5BC4:107 @1B53AA term=FC
+Poisonous Dahlia
+#### 1B5BC4:108 @1B53B4 term=FC
+Forest Hornet
+#### 1B5BC4:109 @1B53C0 term=FC
+Coiling Vines
+#### 1B5BC4:110 @1B53C8 term=FC
+Dome Shell
+#### 1B5BC4:111 @1B53D1 term=FC
+Poisonous Mushroom
+#### 1B5BC4:112 @1B53DB term=FC
+Pangaea's Song
+#### 1B5BC4:113 @1B53E6 term=FC
+Fear Fang
+#### 1B5BC4:114 @1B53FA term=FC
+Golden Wing Striker
+#### 1B5BC4:115 @1B5410 term=FC
+Mighty Shouter
+#### 1B5BC4:116 @1B5425 term=FC
+Bronze-Arm Tribe
+#### 1B5BC4:117 @1B543E term=FC
+Steel Smasher
+#### 1B5BC4:118 @1B5450 term=FC
+Burning Mane
+#### 1B5BC4:119 @1B5464 term=FC
+Ultimate Force
+#### 1B5BC4:120 @1B5471 term=FC
+Dimension Gate
+#### 1B5BC4:121 @1B5480 term=FC
+Ladia Bale<nl2>the Inspirational
+#### 1B5BC4:122 @1B5494 term=FC
+Ethel<nl2>Star Sea Elemental
+#### 1B5BC4:123 @1B54A3 term=FC
+Phal Eega<nl2>Dawn Guardian
+#### 1B5BC4:124 @1B54B5 term=FC
+Laguna<nl2>Lightning Enforcer
+#### 1B5BC4:125 @1B54C6 term=FC
+Spiral Grass
+#### 1B5BC4:126 @1B54D9 term=FC
+Larba Geer<nl2>the Immaculate
+#### 1B5BC4:127 @1B54EA term=FC
+Wyn<nl2>the Oracle
+#### 1B5BC4:128 @1B54F5 term=FC
+Diamond Cutter
+#### 1B5BC4:129 @1B5503 term=FC
+Magris<nl2>Vizier of Magnetism
+#### 1B5BC4:130 @1B5513 term=FC
+Fonch<nl2>the Oracle
+#### 1B5BC4:131 @1B551F term=FC
+Reso Pacos<nl2>Clear Sky Guardian
+#### 1B5BC4:132 @1B5534 term=FC
+Logic Cube
+#### 1B5BC4:133 @1B5540 term=FC
+Crystal Paladin
+#### 1B5BC4:134 @1B554E term=FC
+Plasma Chaser
+#### 1B5BC4:135 @1B555B term=FC
+King Nautilus
+#### 1B5BC4:136 @1B5566 term=FC
+Aqua Bouncer
+#### 1B5BC4:137 @1B5571 term=FC
+Hypersquid Walter
+#### 1B5BC4:138 @1B5576 term=FC
+Crystal Lancer
+#### 1B5BC4:139 @1B5581 term=FC
+Stained Glass
+#### 1B5BC4:140 @1B558B term=FC
+Deep Operation
+#### 1B5BC4:141 @1B559B term=FC
+Corile
+#### 1B5BC4:142 @1B55A1 term=FC
+Scissor Eye
+#### 1B5BC4:143 @1B55A9 term=FC
+Aqua Shooter
+#### 1B5BC4:144 @1B55B3 term=FC
+Recon Operation
+#### 1B5BC4:145 @1B55BD term=FC
+Ultracide Worm
+#### 1B5BC4:146 @1B55D1 term=FC
+Dark Titan Maginn
+#### 1B5BC4:147 @1B55DE term=FC
+General Dark Fiend
+#### 1B5BC4:148 @1B55EE term=FC
+Poison Worm
+#### 1B5BC4:149 @1B5600 term=FC
+Amber Piercer
+#### 1B5BC4:150 @1B560B term=FC
+Chaos Worm
+#### 1B5BC4:151 @1B561A term=FC
+Gray Balloon<nl2>Shadow of Greed
+#### 1B5BC4:152 @1B562D term=FC
+Lost Soul
+#### 1B5BC4:153 @1B5635 term=FC
+Gigastand
+#### 1B5BC4:154 @1B563D term=FC
+Horrid Worm
+#### 1B5BC4:155 @1B564D term=FC
+Marrow Ooze<nl2>the Twister
+#### 1B5BC4:156 @1B565E term=FC
+Critical Blade
+#### 1B5BC4:157 @1B566C term=FC
+Armored Blaster Valdios
+#### 1B5BC4:158 @1B567F term=FC
+Bolzard Dragon
+#### 1B5BC4:159 @1B568F term=FC
+Metalwing Skyterror
+#### 1B5BC4:160 @1B569F term=FC
+Bombersaur
+#### 1B5BC4:161 @1B56A9 term=FC
+Dogarn<nl2>the Marauder
+#### 1B5BC4:162 @1B56B6 term=FC
+Armored Cannon Balbaro
+#### 1B5BC4:163 @1B56C8 term=FC
+Cavalry General Curatops
+#### 1B5BC4:164 @1B56D9 term=FC
+Burst Shot
+#### 1B5BC4:165 @1B56E4 term=FC
+Galsaur
+#### 1B5BC4:166 @1B56EC term=FC
+Mini Titan Gett
+#### 1B5BC4:167 @1B56FA term=FC
+Engineer Kipo
+#### 1B5BC4:168 @1B5705 term=FC
+Rumble Gate
+#### 1B5BC4:169 @1B570F term=FC
+Fighter Dual Fang
+#### 1B5BC4:170 @1B5728 term=FC
+Xeno Mantis
+#### 1B5BC4:171 @1B5732 term=FC
+Fortress Shell
+#### 1B5BC4:172 @1B573D term=FC
+Rumbling Terahorn
+#### 1B5BC4:173 @1B574B term=FC
+Elf-X
+#### 1B5BC4:174 @1B5755 term=FC
+Barkwhip<nl2>the Smasher
+#### 1B5BC4:175 @1B5771 term=FC
+Silver Fist
+#### 1B5BC4:176 @1B5782 term=FC
+Mana Crisis
+#### 1B5BC4:177 @1B578B term=FC
+Leaping Tornado Horn
+#### 1B5BC4:178 @1B579D term=FC
+Silver Axe
+#### 1B5BC4:179 @1B57B0 term=FC
+Essence Elf
+#### 1B5BC4:180 @1B57BA term=FC
+Rainbow Stone
+#### 1B5BC4:181 @1B57C6 term=FC
+Miar<nl2>Comet Elemental
+#### 1B5BC4:182 @1B57D4 term=FC
+Sieg Balicula<nl2>the Intense
+#### 1B5BC4:183 @1B57E8 term=FC
+Raza Vega<nl2>Thunder Guardian
+#### 1B5BC4:184 @1B57FD term=FC
+Alek<nl2>Solidity Enforcer
+#### 1B5BC4:185 @1B580E term=FC
+Logic Sphere
+#### 1B5BC4:186 @1B581B term=FC
+Ra Vu<nl2>Seeker of Lightning
+#### 1B5BC4:187 @1B582E term=FC
+Sparkle Flower
+#### 1B5BC4:188 @1B5841 term=FC
+Boomerang Comet
+#### 1B5BC4:189 @1B584C term=FC
+Aless<nl2>the Oracle
+#### 1B5BC4:190 @1B5857 term=FC
+Ur Pale<nl2>Seeker of Sunlight
+#### 1B5BC4:191 @1B586A term=FC
+Lena<nl2>Vizier of Brilliance
+#### 1B5BC4:192 @1B5878 term=FC
+Sundrop Armor
+#### 1B5BC4:193 @1B5881 term=FC
+Chaos Fish
+#### 1B5BC4:194 @1B5892 term=FC
+Legendary Bynor
+#### 1B5BC4:195 @1B58A2 term=FC
+Aqua Deformer
+#### 1B5BC4:196 @1B58AE term=FC
+King Neptas
+#### 1B5BC4:197 @1B58B9 term=FC
+Streaming Shaper
+#### 1B5BC4:198 @1B58C9 term=FC
+King Ponitas
+#### 1B5BC4:199 @1B58D5 term=FC
+Stinger Ball
+#### 1B5BC4:200 @1B58E1 term=FC
+Flood Valve
+#### 1B5BC4:201 @1B58ED term=FC
+Shtra
+#### 1B5BC4:202 @1B58F2 term=FC
+Angler Cluster
+#### 1B5BC4:203 @1B58FF term=FC
+Emeral
+#### 1B5BC4:204 @1B5904 term=FC
+Liquid Scope
+#### 1B5BC4:205 @1B5910 term=FC
+Giriel<nl2>Ghastly Warrior
+#### 1B5BC4:206 @1B591F term=FC
+Jack Viper<nl2>Shadow of Doom
+#### 1B5BC4:207 @1B5935 term=FC
+Gamil<nl2>Knight of Hatred
+#### 1B5BC4:208 @1B5943 term=FC
+Scratchclaw
+#### 1B5BC4:209 @1B5948 term=FC
+Ghastly Drain
+#### 1B5BC4:210 @1B5954 term=FC
+Hang Worm<nl2>Fetid Larva
+#### 1B5BC4:211 @1B5963 term=FC
+Baraga<nl2>Blade of Gloom
+#### 1B5BC4:212 @1B596D term=FC
+Eldritch Poison
+#### 1B5BC4:213 @1B5974 term=FC
+Mudman
+#### 1B5BC4:214 @1B5979 term=FC
+Wailing Shadow Belbetphlo
+#### 1B5BC4:215 @1B598B term=FC
+Bone Piercer
+#### 1B5BC4:216 @1B5996 term=FC
+Snake Attack
+#### 1B5BC4:217 @1B599F term=FC
+Garkago Dragon
+#### 1B5BC4:218 @1B59AD term=FC
+Überdragon Jabaha
+#### 1B5BC4:219 @1B59B9 term=FC
+Boltail Dragon
+#### 1B5BC4:220 @1B59C7 term=FC
+Flametropus
+#### 1B5BC4:221 @1B59D0 term=FC
+Blaze Cannon
+#### 1B5BC4:222 @1B59DC term=FC
+Muramasa<nl2>Duke of Blades
+#### 1B5BC4:223 @1B59EA term=FC
+Armored Warrior Quelos
+#### 1B5BC4:224 @1B59F6 term=FC
+Searing Wave
+#### 1B5BC4:225 @1B59FD term=FC
+Explosive Dude Joe
+#### 1B5BC4:226 @1B5A0B term=FC
+Baby Zoppe
+#### 1B5BC4:227 @1B5A15 term=FC
+Snip Striker Bullraizer
+#### 1B5BC4:228 @1B5A25 term=FC
+Volcanic Arrows
+#### 1B5BC4:229 @1B5A31 term=FC
+Earthstomp Giant
+#### 1B5BC4:230 @1B5A49 term=FC
+Gigamantis
+#### 1B5BC4:231 @1B5A58 term=FC
+Dawn Giant
+#### 1B5BC4:232 @1B5A70 term=FC
+Psyshroom
+#### 1B5BC4:233 @1B5A7B term=FC
+Aurora of Reversal
+#### 1B5BC4:234 @1B5A85 term=FC
+Masked Pomegranate
+#### 1B5BC4:235 @1B5A8D term=FC
+Pouch Shell
+#### 1B5BC4:236 @1B5A96 term=FC
+Mana Nexus
+#### 1B5BC4:237 @1B5AA2 term=FC
+Raging Dash-Horn
+#### 1B5BC4:238 @1B5AB3 term=FC
+Sword Butterfly
+#### 1B5BC4:239 @1B5ABF term=FC
+Sniper Mosquito
+#### 1B5BC4:240 @1B5ACB term=FC
+Roar of the Earth
+#### 1B5BC4:241 @1B5AD5 term=FC
+Rimuel<nl2>Cloudbreak Elemental
+#### 1B5BC4:242 @1B5AE4 term=FC
+Alcadeias<nl2>Lord of Spirits
+#### 1B5BC4:243 @1B5AF4 term=FC
+Aeris<nl2>Flight Elemental
+#### 1B5BC4:244 @1B5B03 term=FC
+Ouks<nl2>Vizier of Restoration
+#### 1B5BC4:245 @1B5B12 term=FC
+Full Defensor
+#### 1B5BC4:246 @1B5B1E term=FC
+Re Bil<nl2>Seeker of Archery
+#### 1B5BC4:247 @1B5B31 term=FC
+Fu Reil<nl2>Seeker of Storms
+#### 1B5BC4:248 @1B5B43 term=FC
+Milieus<nl2>the Daystretcher
+#### 1B5BC4:249 @1B5B54 term=FC
+Mist Rias<nl2>Sonic Guardian
+#### 1B5BC4:250 @1B5B68 term=FC
+Screaming Sunburst
+#### 1B5BC4:251 @1B5B74 term=FC
+Amber Grass
+#### 1B5BC4:252 @1B5B86 term=FC
+Kolon<nl2>the Oracle
+#### 1B5BC4:253 @1B5B91 term=FC
+Gulan Rias<nl2>Speed Guardian
+#### 1B5BC4:254 @1B5BA6 term=FC
+Sarius<nl2>Vizier of Suppression
+#### 1B5BC4:255 @1B5BB5 term=FC
+Whisking Whirlwind

@@ -1,0 +1,288 @@
+#### 1B30D0:112
+Angel Command
+#### 1B30D0:113
+Starlight Tree
+#### 1B30D0:114
+Initiate
+#### 1B30D0:115
+Berserker
+#### 1B30D0:116
+Guardian
+#### 1B30D0:117
+Light Bringer
+#### 1B30D0:118
+Mecha Thunder
+#### 1B30D0:119
+Leviathan
+#### 1B30D0:120
+Cyber Virus
+#### 1B30D0:121
+Liquid People
+#### 1B30D0:122
+Gel Fish
+#### 1B30D0:123
+Fish
+#### 1B30D0:124
+Cyber Lord
+#### 1B30D0:125
+Cyber Cluster
+#### 1B30D0:126
+Demon Command
+#### 1B30D0:127
+Living Dead
+#### 1B30D0:128
+Ghost
+#### 1B30D0:129
+Parasite Worm
+#### 1B30D0:130
+Dark Lord
+#### 1B30D0:131
+Chimera
+#### 1B30D0:132
+Brain Jacker
+#### 1B30D0:133
+Hedrian
+#### 1B30D0:134
+Armored Dragon
+#### 1B30D0:135
+Armored Wyvern
+#### 1B30D0:136
+Dragonoid
+#### 1B30D0:137
+Human
+#### 1B30D0:138
+Armorloid
+#### 1B30D0:139
+Rock Beast
+#### 1B30D0:140
+Machine Eater
+#### 1B30D0:141
+Fire Bird
+#### 1B30D0:142
+Horned Beast
+#### 1B30D0:143
+Giant Insect
+#### 1B30D0:144
+Beast Folk
+#### 1B30D0:145
+Colony Beetle
+#### 1B30D0:146
+Balloon Mushroom
+#### 1B30D0:147
+Tree Folk
+#### 1B30D0:148
+Giant
+#### 1B30D0:149
+Rainbow Phantom
+#### 1B30D0:150
+Gladiator
+#### 1B30D0:151
+Sea Hacker
+#### 1B30D0:152
+Earth Eater
+#### 1B30D0:153
+Devil Mask
+#### 1B30D0:154
+Death Puppet
+#### 1B30D0:155
+Dune Gecko
+#### 1B30D0:156
+Xenoparts
+#### 1B30D0:157
+Mystery Totem
+#### 1B30D0:158
+Snow Faerie
+#### 1B30D0:159
+Survivor
+#### 1EB6D4:000
+Angel Command
+#### 1EB6D4:001
+Starlight Tree
+#### 1EB6D4:002
+Initiate
+#### 1EB6D4:003
+Berserker
+#### 1EB6D4:004
+Guardian
+#### 1EB6D4:005
+Light Bringer
+#### 1EB6D4:006
+Mecha Thunder
+#### 1EB6D4:007
+Leviathan
+#### 1EB6D4:008
+Cyber Virus
+#### 1EB6D4:009
+Liquid People
+#### 1EB6D4:010
+Gel Fish
+#### 1EB6D4:011
+Fish
+#### 1EB6D4:012
+Cyber Lord
+#### 1EB6D4:013
+Cyber Cluster
+#### 1EB6D4:014
+Demon Command
+#### 1EB6D4:015
+Living Dead
+#### 1EB6D4:016
+Ghost
+#### 1EB6D4:017
+Parasite Worm
+#### 1EB6D4:018
+Dark Lord
+#### 1EB6D4:019
+Chimera
+#### 1EB6D4:020
+Brain Jacker
+#### 1EB6D4:021
+Hedrian
+#### 1EB6D4:022
+Armored Dragon
+#### 1EB6D4:023
+Armored Wyvern
+#### 1EB6D4:024
+Dragonoid
+#### 1EB6D4:025
+Human
+#### 1EB6D4:026
+Armorloid
+#### 1EB6D4:027
+Rock Beast
+#### 1EB6D4:028
+Machine Eater
+#### 1EB6D4:029
+Fire Bird
+#### 1EB6D4:030
+Horned Beast
+#### 1EB6D4:031
+Giant Insect
+#### 1EB6D4:032
+Beast Folk
+#### 1EB6D4:033
+Colony Beetle
+#### 1EB6D4:034
+Balloon Mushroom
+#### 1EB6D4:035
+Tree Folk
+#### 1EB6D4:036
+Giant
+#### 1EB6D4:037
+Rainbow Phantom
+#### 1EB6D4:038
+Gladiator
+#### 1EB6D4:039
+Sea Hacker
+#### 1EB6D4:040
+Earth Eater
+#### 1EB6D4:041
+Devil Mask
+#### 1EB6D4:042
+Death Puppet
+#### 1EB6D4:043
+Dune Gecko
+#### 1EB6D4:044
+Xenoparts
+#### 1EB6D4:045
+Mystery Totem
+#### 1EB6D4:046
+Snow Faerie
+#### 1EB6D4:047
+Survivor
+#### 1D0350:036
+　　Angel Command　　
+#### 1D0350:037
+　　Starlight Tree　　
+#### 1D0350:038
+　　　　Initiate　　　　
+#### 1D0350:039
+　　　Berserker　　　 
+#### 1D0350:040
+　　　 Guardian　　　  
+#### 1D0350:041
+　　 Light Bringer　　 
+#### 1D0350:042
+　　Mecha Thunder　　
+#### 1D0350:043
+　　　 Leviathan　　　 
+#### 1D0350:044
+　　  Cyber Virus　　  
+#### 1D0350:045
+　　 Liquid People　　 
+#### 1D0350:046
+　　　  Gel Fish　　　  
+#### 1D0350:047
+　　　　  Fish　　　　  
+#### 1D0350:048
+　　　Cyber Lord　　　
+#### 1D0350:049
+　　Cyber Cluster　　 
+#### 1D0350:050
+　  Demon Command　  
+#### 1D0350:051
+　　　Living Dead　　　
+#### 1D0350:052
+　　　　 Ghost　　　　 
+#### 1D0350:053
+　　Parasite Worm　　
+#### 1D0350:054
+　　　Dark Lord　　　 
+#### 1D0350:055
+　　　  Chimera　　　　
+#### 1D0350:056
+　　 Brain Jacker　　 
+#### 1D0350:057
+　　　　Hedrian　　　　
+#### 1D0350:058
+　  Armored Dragon　  
+#### 1D0350:059
+　  Armored Wyvern　  
+#### 1D0350:060
+　　　 Dragonoid　　　 
+#### 1D0350:061
+　　　　Human　　　　 
+#### 1D0350:062
+　　　 Armorloid　　　 
+#### 1D0350:063
+　　　Rock Beast　　　
+#### 1D0350:064
+　　Machine Eater　　 
+#### 1D0350:065
+　　　 Fire Bird　　　  
+#### 1D0350:066
+　　 Horned Beast　　 
+#### 1D0350:067
+　　  Giant Insect　　  
+#### 1D0350:068
+　　　Beast Folk　　　
+#### 1D0350:069
+　　 Colony Beetle　　 
+#### 1D0350:070
+　 Balloon Mushroom　 
+#### 1D0350:071
+　　　 Tree Folk　　　 
+#### 1D0350:072
+　　　　 Giant　　　　 
+#### 1D0350:073
+　 Rainbow Phantom　 
+#### 1D0350:074
+　　　 Gladiator　　　 
+#### 1D0350:075
+　　　Sea Hacker　　　
+#### 1D0350:076
+　　  Earth Eater　　  
+#### 1D0350:077
+　　　Devil Mask　　　 
+#### 1D0350:078
+　　 Death Puppet　　 
+#### 1D0350:079
+　　  Dune Gecko　　　
+#### 1D0350:080
+　　　Xenoparts　　　
+#### 1D0350:081
+　　Mystery Totem　　
+#### 1D0350:082
+　　  Snow Faerie　　  
+#### 1D0350:083
+　　　  Survivor　　　  

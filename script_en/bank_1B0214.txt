@@ -1,0 +1,512 @@
+#### 1B0214:000 @1AF7B0 term=FC
+
+#### 1B0214:001 @1AF7B1 term=FC
+　　　Hanusa
+#### 1B0214:002 @1AF7B9 term=FC
+　　　Urth
+#### 1B0214:003 @1AF7C0 term=FC
+　　Gran Gure
+#### 1B0214:004 @1AF7CB term=FC
+　　　 Rayla
+#### 1B0214:005 @1AF7D3 term=FC
+　　 Szubs Kin
+#### 1B0214:006 @1AF7DE term=FC
+　　　　Lah
+#### 1B0214:007 @1AF7E5 term=FC
+　　Dia Nork
+#### 1B0214:008 @1AF7EF term=FC
+　　　Chilias
+#### 1B0214:009 @1AF7F7 term=FC
+　　Holy Awe
+#### 1B0214:010 @1AF802 term=FC
+　 Laser Wing
+#### 1B0214:011 @1AF80E term=FC
+　　　Toel
+#### 1B0214:012 @1AF815 term=FC
+　　　 Lok
+#### 1B0214:013 @1AF81C term=FC
+　　　 Frei
+#### 1B0214:014 @1AF823 term=FC
+　 Ruby Grass
+#### 1B0214:015 @1AF82E term=FC
+　　　 Iocant
+#### 1B0214:016 @1AF836 term=FC
+ Moonlight Flash
+#### 1B0214:017 @1AF83F term=FC
+ Senatine J. Tree
+#### 1B0214:018 @1AF84B term=FC
+　　　 Iere
+#### 1B0214:019 @1AF852 term=FC
+　　　Miele
+#### 1B0214:020 @1AF859 term=FC
+ Emerald Grass
+#### 1B0214:021 @1AF865 term=FC
+　　　Reusol
+#### 1B0214:022 @1AF86E term=FC
+　La Ura Giga
+#### 1B0214:023 @1AF877 term=FC
+　  Sonic Wing
+#### 1B0214:024 @1AF882 term=FC
+　  Solar Ray
+#### 1B0214:025 @1AF88B term=FC
+　Aqua Sniper
+#### 1B0214:026 @1AF896 term=FC
+　King Depthcon
+#### 1B0214:027 @1AF8A1 term=FC
+King Ripped-Hide
+#### 1B0214:028 @1AF8AE term=FC
+　　 Seamine
+#### 1B0214:029 @1AF8B6 term=FC
+　Aqua Knight
+#### 1B0214:030 @1AF8BF term=FC
+Saucer-H. Shark
+#### 1B0214:031 @1AF8CA term=FC
+　　　Tropico
+#### 1B0214:032 @1AF8D3 term=FC
+　  Unicorn Fish
+#### 1B0214:033 @1AF8DE term=FC
+  Teleportation
+#### 1B0214:034 @1AF8E9 term=FC
+  Crystal Memory
+#### 1B0214:035 @1AF8F4 term=FC
+Illusionary Merfolk
+#### 1B0214:036 @1AF901 term=FC
+　 Revolver Fish
+#### 1B0214:037 @1AF90E term=FC
+　  Faerie Child
+#### 1B0214:038 @1AF91A term=FC
+　Aqua Soldier
+#### 1B0214:039 @1AF925 term=FC
+　  King Coral
+#### 1B0214:040 @1AF930 term=FC
+　 Cyber Brain
+#### 1B0214:041 @1AF93C term=FC
+　 Phantom Fish
+#### 1B0214:042 @1AF947 term=FC
+　  Aqua Hulcus
+#### 1B0214:043 @1AF951 term=FC
+　  Candy Drop
+#### 1B0214:044 @1AF95F term=FC
+　  Hunter Fish
+#### 1B0214:045 @1AF96A term=FC
+　 Aqua Vehicle
+#### 1B0214:046 @1AF975 term=FC
+　 Aqua Guard
+#### 1B0214:047 @1AF97F term=FC
+  Virtual Tripwire
+#### 1B0214:048 @1AF98B term=FC
+　 Spiral Gate
+#### 1B0214:049 @1AF997 term=FC
+　　Deathliger
+#### 1B0214:050 @1AF9A1 term=FC
+　　　Zagaan
+#### 1B0214:051 @1AF9AA term=FC
+　Vampire Silphy
+#### 1B0214:052 @1AF9B2 term=FC
+　　Gigargon
+#### 1B0214:053 @1AF9BB term=FC
+　 Night Master
+#### 1B0214:054 @1AF9C5 term=FC
+　  Gigaberos
+#### 1B0214:055 @1AF9CE term=FC
+　　Gigagiele
+#### 1B0214:056 @1AF9D7 term=FC
+　　Dark Clown
+#### 1B0214:057 @1AF9E2 term=FC
+　　Terror Pit
+#### 1B0214:058 @1AF9EE term=FC
+  Creeping Plague
+#### 1B0214:059 @1AF9FA term=FC
+　Swamp Worm
+#### 1B0214:060 @1AFA04 term=FC
+　Masked Horror
+#### 1B0214:061 @1AFA0F term=FC
+　  Dark Raven
+#### 1B0214:062 @1AFA1B term=FC
+　Bone Spider
+#### 1B0214:063 @1AFA28 term=FC
+　Stinger Worm
+#### 1B0214:064 @1AFA32 term=FC
+　Dark Reversal
+#### 1B0214:065 @1AFA3E term=FC
+  Skeleton Soldier
+#### 1B0214:066 @1AFA4A term=FC
+　Bone Assassin
+#### 1B0214:067 @1AFA55 term=FC
+　 Bloody Squito
+#### 1B0214:068 @1AFA63 term=FC
+　 Bone Ghoul
+#### 1B0214:069 @1AFA6E term=FC
+　  Braineater
+#### 1B0214:070 @1AFA79 term=FC
+  Black Feather
+#### 1B0214:071 @1AFA85 term=FC
+　Death Smoke
+#### 1B0214:072 @1AFA8F term=FC
+　 Ghost Touch
+#### 1B0214:073 @1AFA9A term=FC
+Scarlet Skyterror
+#### 1B0214:074 @1AFAA4 term=FC
+ Astrocomet Drgn
+#### 1B0214:075 @1AFAB0 term=FC
+Gatling Skyterror
+#### 1B0214:076 @1AFABA term=FC
+ Bolshack Dragon
+#### 1B0214:077 @1AFAC8 term=FC
+　　  Ucarn
+#### 1B0214:078 @1AFAD0 term=FC
+　　  Draglide
+#### 1B0214:079 @1AFADC term=FC
+　　　  Gigio
+#### 1B0214:080 @1AFAE6 term=FC
+　　 Rothus
+#### 1B0214:081 @1AFAF0 term=FC
+　 Magma Gazer
+#### 1B0214:082 @1AFAFD term=FC
+　Chaos Strike
+#### 1B0214:083 @1AFB07 term=FC
+　　Stonesaur
+#### 1B0214:084 @1AFB12 term=FC
+　  Meteosaur
+#### 1B0214:085 @1AFB1C term=FC
+　　  Urherion
+#### 1B0214:086 @1AFB25 term=FC
+　　Volcanodon
+#### 1B0214:087 @1AFB30 term=FC
+Onslaught. Triceps
+#### 1B0214:088 @1AFB38 term=FC
+　Tornado Flame
+#### 1B0214:089 @1AFB44 term=FC
+　Burning Hellion
+#### 1B0214:090 @1AFB50 term=FC
+　　  Horvath
+#### 1B0214:091 @1AFB59 term=FC
+　　　Vorg
+#### 1B0214:092 @1AFB62 term=FC
+　　　 Zyler
+#### 1B0214:093 @1AFB6A term=FC
+　　  Picora
+#### 1B0214:094 @1AFB72 term=FC
+　　Braid Claw
+#### 1B0214:095 @1AFB7E term=FC
+  Crimson Hammer
+#### 1B0214:096 @1AFB8A term=FC
+  Burning Power
+#### 1B0214:097 @1AFB97 term=FC
+　  Great-Horn
+#### 1B0214:098 @1AFBA2 term=FC
+Deathblade Beetle
+#### 1B0214:099 @1AFBB1 term=FC
+　Tower Shell
+#### 1B0214:100 @1AFBBA term=FC
+　Thorny Mandra
+#### 1B0214:101 @1AFBC6 term=FC
+　  Storm Shell
+#### 1B0214:102 @1AFBD0 term=FC
+Tri-horn Shepherd
+#### 1B0214:103 @1AFBD9 term=FC
+Red-Eye Scorpion
+#### 1B0214:104 @1AFBE3 term=FC
+　　Longhorn
+#### 1B0214:105 @1AFBED term=FC
+　Natural Snare
+#### 1B0214:106 @1AFBF9 term=FC
+　 Aura Blast
+#### 1B0214:107 @1AFC04 term=FC
+Poisonous Dahlia
+#### 1B0214:108 @1AFC0E term=FC
+　Forest Hornet
+#### 1B0214:109 @1AFC19 term=FC
+　 Coiling Vines
+#### 1B0214:110 @1AFC23 term=FC
+　 Dome Shell
+#### 1B0214:111 @1AFC2D term=FC
+Poison. Mushroom
+#### 1B0214:112 @1AFC38 term=FC
+  Pangaea's Song
+#### 1B0214:113 @1AFC44 term=FC
+　  Fear Fang
+#### 1B0214:114 @1AFC50 term=FC
+ Golden W. Striker
+#### 1B0214:115 @1AFC5E term=FC
+　Mighty Shouter
+#### 1B0214:116 @1AFC69 term=FC
+Bronze-Arm Tribe
+#### 1B0214:117 @1AFC75 term=FC
+ Steel Smasher
+#### 1B0214:118 @1AFC7F term=FC
+　Burning Mane
+#### 1B0214:119 @1AFC8B term=FC
+ Ultimate Force
+#### 1B0214:120 @1AFC95 term=FC
+　Dimension Gate
+#### 1B0214:121 @1AFCA3 term=FC
+　　Ladia Bale
+#### 1B0214:122 @1AFCAF term=FC
+　　　 Ethel
+#### 1B0214:123 @1AFCB7 term=FC
+　  Phal Eega
+#### 1B0214:124 @1AFCC0 term=FC
+　　 Laguna
+#### 1B0214:125 @1AFCC8 term=FC
+　Spiral Grass
+#### 1B0214:126 @1AFCD4 term=FC
+　　Larba Geer
+#### 1B0214:127 @1AFCDE term=FC
+　　　 Wyn
+#### 1B0214:128 @1AFCE5 term=FC
+  Diamond Cutter
+#### 1B0214:129 @1AFCF2 term=FC
+　　　Magris
+#### 1B0214:130 @1AFCFB term=FC
+　　　 Fonch
+#### 1B0214:131 @1AFD03 term=FC
+　  Reso Pacos
+#### 1B0214:132 @1AFD0E term=FC
+　 Logic Cube
+#### 1B0214:133 @1AFD1A term=FC
+  Crystal Paladin
+#### 1B0214:134 @1AFD27 term=FC
+　Plasma Chaser
+#### 1B0214:135 @1AFD34 term=FC
+　King Nautilus
+#### 1B0214:136 @1AFD3F term=FC
+  Aqua Bouncer
+#### 1B0214:137 @1AFD4A term=FC
+　　　Walter
+#### 1B0214:138 @1AFD52 term=FC
+　Crystal Lancer
+#### 1B0214:139 @1AFD5D term=FC
+  Stained Glass
+#### 1B0214:140 @1AFD68 term=FC
+ Deep Operation
+#### 1B0214:141 @1AFD73 term=FC
+　　  Corile
+#### 1B0214:142 @1AFD7B term=FC
+　  Scissor Eye
+#### 1B0214:143 @1AFD85 term=FC
+  Aqua Shooter
+#### 1B0214:144 @1AFD8F term=FC
+  Recon Operation
+#### 1B0214:145 @1AFD9A term=FC
+　Ultracide Worm
+#### 1B0214:146 @1AFDA7 term=FC
+　　  Maginn
+#### 1B0214:147 @1AFDAE term=FC
+　　Dark Fiend
+#### 1B0214:148 @1AFDBA term=FC
+　  Poison Worm
+#### 1B0214:149 @1AFDC6 term=FC
+　Amber Piercer
+#### 1B0214:150 @1AFDD2 term=FC
+　 Chaos Worm
+#### 1B0214:151 @1AFDDB term=FC
+　 Gray Balloon
+#### 1B0214:152 @1AFDE7 term=FC
+　  Lost Soul
+#### 1B0214:153 @1AFDF0 term=FC
+　　 Gigastand
+#### 1B0214:154 @1AFDFA term=FC
+　Horrid Worm
+#### 1B0214:155 @1AFE04 term=FC
+　 Marrow Ooze
+#### 1B0214:156 @1AFE0F term=FC
+　 Critical Blade
+#### 1B0214:157 @1AFE1C term=FC
+　　 Valdios
+#### 1B0214:158 @1AFE27 term=FC
+  Bolzard Dragon
+#### 1B0214:159 @1AFE37 term=FC
+ Metalwing Skyt.
+#### 1B0214:160 @1AFE42 term=FC
+　 Bombersaur
+#### 1B0214:161 @1AFE4D term=FC
+　　　Dogarn
+#### 1B0214:162 @1AFE56 term=FC
+　　  Balbaro
+#### 1B0214:163 @1AFE61 term=FC
+　　 Curatops
+#### 1B0214:164 @1AFE6B term=FC
+　 Burst Shot
+#### 1B0214:165 @1AFE76 term=FC
+　　  Galsaur
+#### 1B0214:166 @1AFE80 term=FC
+　　　Gett
+#### 1B0214:167 @1AFE88 term=FC
+　　　 Kipo
+#### 1B0214:168 @1AFE91 term=FC
+　  Rumble Gate
+#### 1B0214:169 @1AFE9C term=FC
+　  Dual Fang
+#### 1B0214:170 @1AFEA8 term=FC
+　  Xeno Mantis
+#### 1B0214:171 @1AFEB3 term=FC
+　Fortress Shell
+#### 1B0214:172 @1AFEBE term=FC
+Rumbling Terahorn
+#### 1B0214:173 @1AFEC7 term=FC
+　　  Elf-X
+#### 1B0214:174 @1AFED1 term=FC
+　　  Barkwhip
+#### 1B0214:175 @1AFEDC term=FC
+　  Silver Fist
+#### 1B0214:176 @1AFEE7 term=FC
+　  Mana Crisis
+#### 1B0214:177 @1AFEF1 term=FC
+  Tornado Horn
+#### 1B0214:178 @1AFEFC term=FC
+　  Silver Axe
+#### 1B0214:179 @1AFF07 term=FC
+　  Essence Elf
+#### 1B0214:180 @1AFF12 term=FC
+　Rainbow Stone
+#### 1B0214:181 @1AFF1E term=FC
+　　　 Miar
+#### 1B0214:182 @1AFF25 term=FC
+　 Sieg Balicula
+#### 1B0214:183 @1AFF32 term=FC
+　　Raza Vega
+#### 1B0214:184 @1AFF3D term=FC
+　　　  Alek
+#### 1B0214:185 @1AFF45 term=FC
+　 Logic Sphere
+#### 1B0214:186 @1AFF52 term=FC
+　　  Ra Vu
+#### 1B0214:187 @1AFF5B term=FC
+　Sparkle Flower
+#### 1B0214:188 @1AFF67 term=FC
+Boomerang Comet
+#### 1B0214:189 @1AFF72 term=FC
+　　　Aless
+#### 1B0214:190 @1AFF79 term=FC
+　　 Ur Pale
+#### 1B0214:191 @1AFF82 term=FC
+　　　Lena
+#### 1B0214:192 @1AFF89 term=FC
+　Sundrop Armor
+#### 1B0214:193 @1AFF93 term=FC
+　 Chaos Fish
+#### 1B0214:194 @1AFF9D term=FC
+ Legendary Bynor
+#### 1B0214:195 @1AFFA7 term=FC
+　Aqua Deformer
+#### 1B0214:196 @1AFFB3 term=FC
+　  King Neptas
+#### 1B0214:197 @1AFFBF term=FC
+Streaming Shaper
+#### 1B0214:198 @1AFFC9 term=FC
+　King Ponitas
+#### 1B0214:199 @1AFFD5 term=FC
+　  Stinger Ball
+#### 1B0214:200 @1AFFE1 term=FC
+　 Flood Valve
+#### 1B0214:201 @1AFFED term=FC
+　　　 Shtra
+#### 1B0214:202 @1AFFF5 term=FC
+　Angler Cluster
+#### 1B0214:203 @1B0001 term=FC
+　　　Emeral
+#### 1B0214:204 @1B0009 term=FC
+　Liquid Scope
+#### 1B0214:205 @1B0015 term=FC
+　　　 Giriel
+#### 1B0214:206 @1B001D term=FC
+　　Jack Viper
+#### 1B0214:207 @1B002A term=FC
+　　　Gamil
+#### 1B0214:208 @1B0031 term=FC
+　Scratchclaw
+#### 1B0214:209 @1B0039 term=FC
+　 Ghastly Drain
+#### 1B0214:210 @1B0046 term=FC
+　　Hang Worm
+#### 1B0214:211 @1B0050 term=FC
+　　 Baraga
+#### 1B0214:212 @1B0058 term=FC
+　Eldritch Poison
+#### 1B0214:213 @1B0061 term=FC
+　　 Mudman
+#### 1B0214:214 @1B0069 term=FC
+　　Belbetphlo
+#### 1B0214:215 @1B0075 term=FC
+　 Bone Piercer
+#### 1B0214:216 @1B0081 term=FC
+　 Snake Attack
+#### 1B0214:217 @1B008B term=FC
+  Garkago Dragon
+#### 1B0214:218 @1B0099 term=FC
+　　　Jabaha
+#### 1B0214:219 @1B00A3 term=FC
+　Boltail Dragon
+#### 1B0214:220 @1B00B1 term=FC
+　Flametropus
+#### 1B0214:221 @1B00BB term=FC
+  Blaze Cannon
+#### 1B0214:222 @1B00C7 term=FC
+　　 Muramasa
+#### 1B0214:223 @1B00CF term=FC
+　　　Quelos
+#### 1B0214:224 @1B00D7 term=FC
+　 Searing Wave
+#### 1B0214:225 @1B00E0 term=FC
+　　　 Joe
+#### 1B0214:226 @1B00E8 term=FC
+　  Baby Zoppe
+#### 1B0214:227 @1B00F3 term=FC
+　　 Bullraizer
+#### 1B0214:228 @1B00FE term=FC
+  Volcanic Arrows
+#### 1B0214:229 @1B010A term=FC
+Earthstomp Giant
+#### 1B0214:230 @1B0113 term=FC
+　  Gigamantis
+#### 1B0214:231 @1B011C term=FC
+　 Dawn Giant
+#### 1B0214:232 @1B0125 term=FC
+　　Psyshroom
+#### 1B0214:233 @1B0131 term=FC
+Aurora of Reversal
+#### 1B0214:234 @1B013C term=FC
+　  Pomegranate
+#### 1B0214:235 @1B0145 term=FC
+　 Pouch Shell
+#### 1B0214:236 @1B014F term=FC
+　 Mana Nexus
+#### 1B0214:237 @1B0159 term=FC
+　　Dash-Horn
+#### 1B0214:238 @1B0164 term=FC
+Sword Butterfly
+#### 1B0214:239 @1B0170 term=FC
+  Sniper Mosquito
+#### 1B0214:240 @1B017C term=FC
+Roar of the Earth
+#### 1B0214:241 @1B0186 term=FC
+　　　Rimuel
+#### 1B0214:242 @1B018E term=FC
+　　Alcadeias
+#### 1B0214:243 @1B0198 term=FC
+　　　 Aeris
+#### 1B0214:244 @1B01A0 term=FC
+　　　  Ouks
+#### 1B0214:245 @1B01A8 term=FC
+　 Full Defensor
+#### 1B0214:246 @1B01B4 term=FC
+　　  Re Bil
+#### 1B0214:247 @1B01BD term=FC
+　　 Fu Reil
+#### 1B0214:248 @1B01C5 term=FC
+　　　Milieus
+#### 1B0214:249 @1B01CD term=FC
+　　Mist Rias
+#### 1B0214:250 @1B01D6 term=FC
+Scream. Sunburst
+#### 1B0214:251 @1B01E2 term=FC
+　 Amber Grass
+#### 1B0214:252 @1B01EE term=FC
+　　　Kolon
+#### 1B0214:253 @1B01F5 term=FC
+　  Gulan Rias
+#### 1B0214:254 @1B01FF term=FC
+　　　Sarius
+#### 1B0214:255 @1B0207 term=FC
+ Whisking Whirlwind

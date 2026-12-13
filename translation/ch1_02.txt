@@ -1,0 +1,206 @@
+#### 1EFF7C:043
+<CMD 0F 03 00>Hold it right there!
+You're a duelist, ain't ya?<wait>
+You can't fool the eyes of
+the great Jamira! Let's duel!<wait>
+<CMD 0F 02 00>...Are you any good?<wait>
+<CMD 0F 03 00>Heh... I was once the rival
+of THE Shobu Kirifuda.<wait>
+<CMD 0F 02 00>Whoa, awesome!
+Please, duel with me!<wait>
+<CMD 0F 03 00>(Heh heh heh... This is why
+ hunting beginners never gets old!)<wait>
+Fine by me. Bring it on!
+#### 1EFF7C:045
+<CMD 0F 03 00>Wh-what the...!<wait>
+<CMD 0F 02 00>So weak!<wait>
+<CMD 0F 03 00>So strong!<wait>
+<CMD 0F 02 00>Were you REALLY
+Shobu Kirifuda's rival?<wait>
+<CMD 0E 10 00>
+#### 1EFF7C:047
+<CMD 0F 03 00>Y-you idiot!<wait>
+You only just started dueling,
+so I went easy on you<wait>
+on purpose, so you could
+get used to your deck!<wait>
+A truly strong player never
+lets their opponent<wait>
+notice they're holding back!<wait>
+<CMD 0F 02 00>R-really...?
+Sorry I doubted you...<wait>
+<CMD 0F 03 00>W-well, as long as you get it.
+See ya!<wait>
+<CMD 0F 02 00>Um, Mr. Jamira!<wait>
+<CMD 0F 03 00>Huh?<wait>
+<CMD 0F 02 00>Please teach me about
+dueling again sometime!<wait>
+<CMD 0F 03 00>S-sure, sometime
+when I've got a minute!<wait>
+<CMD 0F 02 00>Thank you so much!<wait>
+<CMD 0F 01 00><CMD 0D 20 00>
+#### 1EFF7C:048
+<CMD 0F 03 00>Phew, I somehow fooled him...
+Kids these days are tough.<wait>
+...But "Mr. Jamira," huh...
+Kinda makes me blush.
+#### 1EFF7C:050
+<CMD 0F 03 00>Hmph, that's about what I expected.<wait>
+(Heh heh... Against a beginner,
+ even I can win.)<wait>
+<CMD 0F 02 00>Shobu Kirifuda's old rival...
+He's seriously strong...<wait>
+<CMD 0F 03 00>Well? Did you learn
+something about dueling?<wait>
+Now, you lost the duel,
+so hand over your cards...<wait>
+<CMD 0D 10 00>
+#### 1EFF7C:052
+<CMD 0F 02 00>Mr. Jamira!
+Please make me your student!<wait>
+<CMD 0F 03 00>Wh-wh-WHAT did you say!?<wait>
+<CMD 0F 02 00>I want to get way stronger
+and surpass Shobu Kirifuda!<wait>
+So... please teach me more
+about dueling!<wait>
+<CMD 0F 03 00>Uh, ah, um, y-yeah,
+I guess that's fine...<wait>
+<CMD 0F 02 00>Thank you so much! Alright!!<wait>
+<CMD 0F 01 00><CMD 0D 20 00>
+#### 1EFF7C:053
+<CMD 0F 03 00>Hey, wait, where're you going!?<wait>
+...Phew...
+I barely scraped a win...<wait>
+Kids these days are tough.<wait>
+...But "Mr. Jamira," huh...
+Kinda makes me blush.
+#### 1EFF7C:055
+<CMD 0F 03 00>Wait a moment!<wait>
+<CMD 0F 02 00>Hm?
+What's your deal?<wait>
+<CMD 0F 03 00>I am the Monk of Darkness, Pokunen.<wait>
+Mmmmm!
+I sense it, I sense it...<wait>
+The aura of an evil duelist!
+I shall purify you myself!<wait>
+Now, set your deck!
+{@36}Yes{@108}No<CMD 05 03 02 0C 02>
+#### 1EFF7C:056
+<CMD 0F 02 00>No idea what you're on about,
+but I guess that means a duel!
+#### 1EFF7C:057
+<CMD 0F 02 00>Heh, sorry!<wait>
+I'm kinda busy right now,
+so I'll play you next time!<wait>
+<CMD 0D 20 00>
+#### 1EFF7C:058
+<CMD 0F 03 00>Ah! Hey, you!
+Waaait!
+#### 1EFF7C:060
+<CMD 0F 02 00>Heh heh heh,
+looks like I win!<wait>
+<CMD 0F 03 00>Ngh!
+To think that I would lose...<wait>
+It seems my training
+is still lacking.<wait>
+I must train in dueling all over
+again. I won't lose next time!<wait>
+<CMD 0F 02 00>Hey, hold on!<wait>
+Since you're at it, why not
+study dueling together with me?<wait>
+<CMD 0F 03 00>Huh...?
+Together... with you?<wait>
+<CMD 0F 02 00>If you're gonna duel,
+you need a good rival!<wait>
+Let's both do our best!<wait>
+<CMD 0F 03 00>Y... Yes!
+#### 1EFF7C:062
+<CMD 0F 03 00>KAAAAAATSU!
+Your training is still lacking.<wait>
+<CMD 0F 02 00>Dang it!
+I was so close...<wait>
+<CMD 0F 03 00>Heh heh... If it frustrates you,
+come challenge me again.<wait>
+I'll take you on any number of times.
+#### 1EFF7C:064
+<CMD 0F 02 00>Ah! Found you, Baldy McBaldface!
+This time I'm gonna win!<wait>
+<CMD 0F 03 00>B-baldy...
+...Heh heh, very well.<wait>
+I don't know how much stronger
+you've gotten, but bring it on!
+#### 1EFF7C:066
+<CMD 0F 02 00>Ah, Shobu Kirifuda!
+Duel me!<wait>
+We couldn't last time,
+but now... huh?<wait>
+<CMD 0F 03 00>Bzzt bzzt...<wait>
+<CMD 0F 02 00>Y-you seem kind of
+different than before...<wait>
+<CMD 0F 03 00>DUELIST DETECTED.
+ANALYSIS STARTING......<wait>
+COMBAT POWER: ONLY 5.
+...HMPH. TRASH!<wait>
+<CMD 0D 10 00>
+#### 1EFF7C:068
+<CMD 0F 02 00>...Wait, that's not him!
+A r... robot!?<wait>
+<CMD 0F 03 00>ORDERS: DO NOT ENGAGE
+WEAK OPPONENTS...<wait>
+SEARCHING FOR
+NEXT TARGET...<wait>
+<CMD 0E 30 00>
+#### 1EFF7C:069
+<CMD 0F 02 00>Ah, it left...
+What WAS that?
+#### 1EFF7C:071
+<CMD 0F 03 00><CMD 0A>!
+Look at that!<wait>
+They finally finished the arena!<wait>
+<CMD 0F 02 00>Wh-what is that thing?<wait>
+<CMD 0F 03 00>That's the Duel Dome, made
+just for Duel Masters!<wait>
+Our town finally got
+its own Battle Arena!<wait>
+<CMD 0F 02 00>Huh? What?
+Battle Arnia...? Say what?<wait>
+<CMD 0F 03 00>BAT-TLE A-RE-NA!
+Geez! Just come with me!<wait>
+<CMD 0E 30 00>
+#### 1EFF7C:072
+<CMD 0F 02 00>Hey, wait
+up!<wait>
+<CMD 0F 01 00><CMD 0D 30 00>
+#### 1EFF7C:074
+<CMD 0F 03 00>Hey, everybody!
+Are you fired up!?<wait>
+The Battle Arena has finally
+come to this town!<wait>
+All you duelists who are
+confident in your skills,<wait>
+come and take the challenge!
+The rules are simple!<wait>
+It's a tournament where you
+must win six duels in a row!<wait>
+<CMD 0F 02 00>Huh. So whoever wins every duel
+to the end is the strongest.<wait>
+<CMD 0F 03 00>That's right! But you can't
+change decks during the event,<wait>
+so be careful!<wait>
+<CMD 0F 02 00>So unless your deck can handle
+all kinds of opponents,<wait>
+winning will be tough...<wait>
+<CMD 0F 03 00>Entering the Battle Arena
+costs 300 DP,<wait>
+but you still get DP
+even if you lose partway,<wait>
+so don't be afraid to fail,
+and keep on challenging!<wait>
+And of course, the champion
+gets lots of DP<wait>
+plus a pack with rare cards!<wait>
+The arena is held in weeks 1 and 3
+of every month, right here at...<wait>
+<CMD 0D 10 00>
+#### 1EFF7C:076
+<CMD 0F 01 00>KA-BLAM!!

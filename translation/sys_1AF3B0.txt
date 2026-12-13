@@ -1,0 +1,692 @@
+#### 1AF3B0:000
+<CMD 0A>'s house.
+Tune your decks or save here.
+#### 1AF3B0:001
+A tournament is being held!
+Win 5 rounds and take the title!
+#### 1AF3B0:002
+Booster packs on sale!
+You can also pick opponents to duel.
+#### 1AF3B0:003
+Link battles, link trades
+and option settings.
+#### 1AF3B0:004
+Tune your decks.
+#### 1AF3B0:005
+Check your duel record
+so far.
+#### 1AF3B0:006
+Overwrite your save
+with the current data.
+#### 1AF3B0:007
+Back to the main menu.
+#### 1AF3B0:008
+Overwrite your data. Is that OK?
+{@}Yes{@}No<CMD 17 03 02 09 02>
+#### 1AF3B0:009
+Want to enter the tournament?
+The entry fee is 300 DP.
+#### 1AF3B0:010
+Back to the main menu.
+#### 1AF3B0:011
+Taking on the tournament?
+{@}Yes{@}No<CMD 17 03 02 09 02>
+#### 1AF3B0:012
+Sorry, you don't have enough DP.
+Go earn some DP in free duels!
+#### 1AF3B0:013
+Welcome! Want to buy
+booster packs with DP?
+#### 1AF3B0:014
+Duel anyone you like in
+the shop's duel space!
+#### 1AF3B0:015
+Back to the main menu.
+#### 1AF3B0:016
+Use a link cable
+to duel with friends!
+#### 1AF3B0:017
+Use a link cable
+to trade cards!
+#### 1AF3B0:018
+Check how to play
+or change the options.
+#### 1AF3B0:019
+Back to the main menu.
+#### 1AF3B0:020
+Choose what L Button shows first.
+Now: <CMD 0C> first
+#### 1AF3B0:021
+See the basic rules of
+how to play Duel Masters.
+#### 1AF3B0:022
+Read deck-building hints.
+#### 1AF3B0:023
+Choose the computer's speed.
+{@48}Fast{@120}Normal{@192}Slow
+#### 1AF3B0:024
+A deck has exactly 40 cards.
+No more, no less!<wait>
+You can put up to 4 copies
+of the same card in one deck.<wait>
+Try to keep your deck to
+3 civilizations or fewer.<wait>
+With too many civilizations,
+you might not get to use<wait>
+the cards you need
+when you need them!<wait>
+Creatures are the stars of a duel!
+Don't put in too many spells.<wait>
+Spells are powerful, but without
+creatures you can't win a duel!<wait>
+Mix cheap and expensive cards
+in a good balance.<wait>
+With only cheap cards, you'll
+run out of steam late in a duel!<wait>
+With only expensive cards, you'll
+be overrun before you can move!<wait>
+Once you beat a rival, you can
+see their deck when tuning yours.<wait>
+Study the decks your rivals
+use and learn from them!
+#### 1AF3B0:025
+Duel Masters
+#### 1AF3B0:026
+Duel Masters Set 1.
+Full of the basic cards!
+#### 1AF3B0:027
+Master of Evolution
+#### 1AF3B0:028
+Evolution creatures arrive!
+Duels get faster than ever!
+#### 1AF3B0:029
+Master of Destruction
+#### 1AF3B0:030
+Mono-color decks power up!
+Turn the tables with shield tricks!
+#### 1AF3B0:031
+Challenge of Black Shadow
+#### 1AF3B0:032
+Light vs. Darkness, a fierce battle!
+Shield Trigger creatures arrive!
+#### 1AF3B0:033
+Buy this pack?
+{@}Yes{@}No<CMD 17 03 02 09 02>
+#### 1AF3B0:034
+Sorry, looks like you don't have
+enough DP. Win duels to earn DP!
+#### 1AF3B0:035
+Choose your opponent.
+A: confirm  B: back to the shop
+#### 1AF3B0:036
+{^96}Shobu
+#### 1AF3B0:037
+{^96}Hakuoh
+#### 1AF3B0:038
+{^96}Kokujo
+#### 1AF3B0:039
+{^96}Mimi
+#### 1AF3B0:040
+{^96}Saionji
+#### 1AF3B0:041
+{^96}Saruyama
+#### 1AF3B0:042
+{^96}Toru
+#### 1AF3B0:043
+{^96}Jamira
+#### 1AF3B0:044
+{^96}Rekuta
+#### 1AF3B0:045
+{^96}Knight
+#### 1AF3B0:046
+Heh heh, let's have a hot duel!
+#### 1AF3B0:047
+Not bad at all!
+But I won't go down easy either!
+#### 1AF3B0:048
+Alright! I'm on a roll!
+Just one more point!
+#### 1AF3B0:049
+Whoa! You're really strong!
+I'll win next time. Duel me again!
+#### 1AF3B0:050
+Heh heh, I win after all!
+That was fun! Let's duel again!
+#### 1AF3B0:051
+Will you manage to entertain
+me at least a little?
+#### 1AF3B0:052
+Not bad...
+Perhaps I can expect something.
+#### 1AF3B0:053
+Try not to disappoint me too much.
+#### 1AF3B0:054
+Not bad... Next time, I'll show
+a little more of my true skill.
+#### 1AF3B0:055
+To me, you were nothing more
+than a stepping stone...
+#### 1AF3B0:056
+I'll show you hell!!
+#### 1AF3B0:057
+You... You've made me angry.
+Better brace yourself...
+#### 1AF3B0:058
+Hyahahahaha!
+I'll crush you just like this!
+#### 1AF3B0:059
+Ngh! I let my guard down...
+#### 1AF3B0:060
+Well, for small fry like you,
+you did pretty well.
+#### 1AF3B0:061
+Mimi won't lose! My Pretty deck
+will beat you to a pulp♡
+#### 1AF3B0:062
+Hey, kid...
+You'd better be ready for this...
+#### 1AF3B0:063
+Just one more point!
+Fight, Mimi!
+#### 1AF3B0:064
+Nooo, Mimi lost!
+Not bad, <CMD 0A>♡
+#### 1AF3B0:065
+Yaaay, Mimi won!
+You were pretty strong too!
+#### 1AF3B0:066
+Nobody can beat my deck!
+#### 1AF3B0:067
+Damn! That was just luck!
+#### 1AF3B0:068
+Hahaha! Too easy, too easy!
+One more point and I win!
+#### 1AF3B0:069
+Ngh! No good...
+I need a stronger deck to win!
+#### 1AF3B0:070
+Heh heh... I won! I won!
+This deck really is strong!
+#### 1AF3B0:071
+I'll show you I'm no monkey!
+Kikki-kiiiih!
+#### 1AF3B0:072
+Mukkiiih!
+It's not over yet!
+#### 1AF3B0:073
+Kikikiki!
+One more point and I win!
+#### 1AF3B0:074
+Mukikikikiii!
+You're strong!
+#### 1AF3B0:076
+Hmph. Let's see what
+you're made of...
+#### 1AF3B0:077
+Hmph. You don't really think
+you can win like this, do you?
+#### 1AF3B0:078
+What's wrong? Come at me for real!
+#### 1AF3B0:079
+Ngh... I can't believe I lost!
+#### 1AF3B0:080
+Well, that's about what I expected.
+#### 1AF3B0:081
+Nyoro! You can never beat me!
+I'll prove it to you right now!
+#### 1AF3B0:082
+Hmph, enjoy it while you can.
+#### 1AF3B0:083
+Heh heh, give up while you can.
+You've got no chance left!
+#### 1AF3B0:084
+You won today, but next time
+I'll beat you for sure!
+#### 1AF3B0:085
+See? Just like I said!
+You can't beat me! Nyoro~
+#### 1AF3B0:086
+I'm not so confident, but I'll try!
+Please go easy on me!
+#### 1AF3B0:087
+Whoa, you really are strong...
+I can't let you push me over!
+#### 1AF3B0:088
+Phew, that was close!
+I managed to get a point!
+#### 1AF3B0:089
+Aww, I couldn't win after all...
+#### 1AF3B0:090
+Huh? I won!?
+Yaaay, I did it!
+#### 1AF3B0:091
+Let me see just how strong
+the tournament champion is!
+#### 1AF3B0:092
+Not bad at all!
+#### 1AF3B0:093
+What's wrong?
+Is that all a champion's got?
+#### 1AF3B0:094
+To defeat me...
+That's a champion for you.
+#### 1AF3B0:095
+...I'm disappointed. Your
+tournament win was just a fluke.
+#### 1AF3B0:096
+You won the free duel!
+<CMD 0A> got 200 DP!
+#### 1AF3B0:097
+You won the free duel!
+<CMD 0A> got 100 DP!
+#### 1AF3B0:098
+Round 1: Start!
+#### 1AF3B0:099
+On to Round 2!
+#### 1AF3B0:100
+On to Round 3!
+#### 1AF3B0:101
+Tournament semifinal!
+#### 1AF3B0:102
+Tournament final!
+#### 1AF3B0:103
+Knocked out in round 1.
+Too bad. Try harder next time!<wait>
+<CMD 0A> got 250 DP
+in prize money!
+#### 1AF3B0:104
+Knocked out in round 2.
+Too bad. Try harder next time!<wait>
+<CMD 0A> got 500 DP
+in prize money!
+#### 1AF3B0:105
+Knocked out in round 3.
+Too bad. Try harder next time!<wait>
+<CMD 0A> got 750 DP
+in prize money!
+#### 1AF3B0:106
+Knocked out in the semifinal.
+So close! Almost there!<wait>
+<CMD 0A> got 1000 DP
+in prize money!
+#### 1AF3B0:107
+Knocked out in the final.
+Just one step from champion!<wait>
+<CMD 0A> got 1250 DP
+in prize money!
+#### 1AF3B0:108
+Tournament champion!
+Congratulations!<wait>
+<CMD 0A> got 3000 DP
+in prize money!
+#### 1AF3B0:109
+You won the tournament!
+You're the champion!!<wait>
+Set 2, Master of Evolution,
+is now in the card shops!<wait>
+Vicious evolution creatures
+will speed up your duels!!
+#### 1AF3B0:110
+You won the tournament!
+You're the champion!!<wait>
+Set 3, Master of Destruction,
+is now in the card shops!<wait>
+Control the shield zone
+and seize victory!!
+#### 1AF3B0:111
+You won the tournament!
+You're the champion!!<wait>
+You got Valborg as a prize
+for winning the tournament!
+#### 1AF3B0:112
+You won the tournament!
+You're the champion!!<wait>
+A new duelist, Rekuta, appears!
+Duel him in the shop's free duels!
+#### 1AF3B0:113
+You won the tournament!
+You're the champion!!<wait>
+A new duelist, Knight, appears!
+Duel him in the shop's free duels!
+#### 1AF3B0:114
+You won the tournament!
+You're the champion!!<wait>
+Polish your deck, then use a
+link cable to duel your friends!!
+#### 1AF3B0:116
+<CMD 0A> also got
+2 booster packs!
+#### 1AF3B0:118
+Fire & Darkness: wrecking deck!
+I'll wipe out every enemy creature!
+#### 1AF3B0:119
+Water & Darkness: hand control!
+You won't get your way with me!
+#### 1AF3B0:120
+Light & Water: super-defense deck!
+I'll control the field and grind!
+#### 1AF3B0:122
+How many <CMD 0A> in your deck?
+{@}0{@}1{@}2{@}3{@}4<CMD 25 01 02 04 02 07 02 0A 02 0D 02>
+#### 1AF3B0:123
+Finish tuning your deck?
+{@}Yes{@}No<CMD 17 03 02 09 02>
+#### 1AF3B0:124
+Your deck must have 40 cards.<wait>
+Restore the deck and go back?
+{@}Yes{@}No<CMD 17 03 02 09 02>
+#### 1AF3B0:125
+{^96}Victory
+#### 1AF3B0:126
+How many <CMD 0A> will you give?
+{@24}0{@60}1{@96}2{@132}3{@168}4
+#### 1AF3B0:127
+Is this card OK?
+{@}Yes{@}No<CMD 17 03 02 09 02>
+#### 1AF3B0:128
+Cancel the trade?
+{@}Yes{@}No<CMD 17 03 02 09 02>
+#### 1AF3B0:129
+Waiting for the other player...
+#### 1AF3B0:130
+The trade was canceled.
+Press A to return to DM Center.
+#### 1AF3B0:131
+Is this trade OK?
+{@}Yes{@}No<CMD 17 03 02 09 02>
+#### 1AF3B0:132
+The trade was canceled.
+Press A to return to card select.
+#### 1AF3B0:133
+Trading...
+#### 1AF3B0:134
+Trade complete!
+Data saved.<wait>
+Trade again?
+{@}Yes{@}No<CMD 17 03 02 09 02>
+#### 1AF3B0:136
+Choose your opponent.
+#### 1AF3B0:137
+So you're <CMD 0A>!
+I'm looking forward to your duel!
+#### 1AF3B0:138
+Hahaha! A wonderful attack!
+I haven't been this excited in ages!
+#### 1AF3B0:139
+What's wrong, what's wrong?
+Surely that's not all you've got?
+#### 1AF3B0:140
+Wonderful! That was a great duel!
+My Shobu had better watch out!
+#### 1AF3B0:141
+That was a pretty good duel!
+My Shobu had better watch out!
+#### 1AF3B0:142
+Build this deck?
+{@}Yes{@}No<CMD 17 03 02 09 02>
+#### 1AF3B0:143
+Which slot gets this deck?
+{@}1{@}2{@}3<CMD 06 03 02 08 02 0D 02>
+#### 1AF3B0:144
+Built the <CMD 0A> deck
+in deck slot <CMD 0B>.
+#### 1AF3B0:145
+Make this card your trump card?
+{@}Yes{@}No<CMD 17 03 02 09 02>
+#### 1AF3B0:146
+Unset this card as your trump card?
+{@}Yes{@}No<CMD 17 03 02 09 02>
+#### 1AF3B0:147
+Bolshack Go
+#### 1AF3B0:148
+Red Guided
+#### 1AF3B0:149
+{^96}Mono Red
+#### 1AF3B0:150
+{^96}Shobu SP
+#### 1AF3B0:151
+White Out
+#### 1AF3B0:152
+{^96}Diamond
+#### 1AF3B0:153
+{^96}Beat Melon
+#### 1AF3B0:154
+{^96}Turbo Melon
+#### 1AF3B0:155
+{^96}Dark Clan
+#### 1AF3B0:156
+Amber Prison
+#### 1AF3B0:157
+Black Out
+#### 1AF3B0:158
+{^96}The Abyss
+#### 1AF3B0:159
+Super Pretty
+#### 1AF3B0:160
+Hyper Pretty
+#### 1AF3B0:161
+{^96}Mega Pretty
+#### 1AF3B0:162
+{^96}Giga Pretty
+#### 1AF3B0:163
+{^96}Ion Surge
+#### 1AF3B0:164
+Spell Chaser
+#### 1AF3B0:165
+White Fire
+#### 1AF3B0:166
+{^96}Psion G
+#### 1AF3B0:167
+Monkey Mountain
+#### 1AF3B0:168
+{^96}Gorilla Mtn.
+#### 1AF3B0:169
+Baboon Mountain
+#### 1AF3B0:170
+Humbaba Mountain
+#### 1AF3B0:171
+Magma Drop
+#### 1AF3B0:172
+{^96}The Bouncer
+#### 1AF3B0:173
+Shaper Blue
+#### 1AF3B0:174
+Bounce Beat
+#### 1AF3B0:175
+Jamila Poison
+#### 1AF3B0:176
+Jamila Viper
+#### 1AF3B0:177
+Jamila Venom
+#### 1AF3B0:178
+Jamila Nox
+#### 1AF3B0:179
+{^96}Black Dot
+#### 1AF3B0:180
+{^96}Diamond
+#### 1AF3B0:181
+{^96}Sparkle
+#### 1AF3B0:182
+{^96}Gomoku
+#### 1AF3B0:183
+{^96}Aqua Borg
+#### 1AF3B0:184
+{^96}Darkness
+#### 1AF3B0:185
+{^96}Draw Beat
+#### 1AF3B0:186
+{^96}The Deck
+#### 1AF3B0:187
+Go! Bolshack Dragon!
+#### 1AF3B0:188
+Go! Valborg!
+#### 1AF3B0:189
+Go! Valborg!
+#### 1AF3B0:190
+Go! Valborg!
+#### 1AF3B0:191
+This... is the power of light.
+#### 1AF3B0:192
+This... is the end.
+#### 1AF3B0:193
+Can you withstand this attack...?
+#### 1AF3B0:194
+Go, Alcadeias.
+#### 1AF3B0:195
+My servants rise again and again!
+#### 1AF3B0:196
+I'll show you hell!!
+#### 1AF3B0:197
+Let the show begin!
+#### 1AF3B0:198
+Hyahahahaha! I'll crush you!
+#### 1AF3B0:199
+King Depthcon will squish you flat!
+#### 1AF3B0:200
+Be a good kid and get stomped!
+#### 1AF3B0:201
+I'm counting on you, Dual Fang!
+#### 1AF3B0:202
+I'm counting on you, Dual Fang!
+#### 1AF3B0:203
+Hahahaha! That settles it!
+#### 1AF3B0:204
+This finishes you!
+#### 1AF3B0:205
+Ahahaha! Small fry, wiped out!
+#### 1AF3B0:206
+With this, it's game set!
+#### 1AF3B0:207
+Ukikikikikikikikikiiiiiiiii!
+#### 1AF3B0:209
+Mukiki! Fear the mono-color deck!
+#### 1AF3B0:210
+Can you keep up with Dash-Horn?
+#### 1AF3B0:211
+This is speed! This is power!
+#### 1AF3B0:212
+Time for me to finish this!
+#### 1AF3B0:213
+Behold my razor-sharp attack!
+#### 1AF3B0:214
+This finishes you!
+#### 1AF3B0:215
+Guhehe... I'll squeeze you
+nice and slow, nyoro~
+#### 1AF3B0:216
+Hee hee... This is how snakes do it!
+#### 1AF3B0:217
+Heh heh... I just love
+getting in people's way.
+#### 1AF3B0:218
+Come on, come on! Suffer! Suffer!
+#### 1AF3B0:219
+Umm... This one... maybe?
+#### 1AF3B0:220
+I can do it too!
+#### 1AF3B0:221
+This should be right... I think!
+#### 1AF3B0:222
+Crystal Paladi... Huh? Lancer?
+#### 1AF3B0:223
+Heh heh. This is how
+you use a trump card.
+#### 1AF3B0:224
+You know how scary this one is...?
+#### 1AF3B0:225
+Pesky blockers, kindly leave.
+#### 1AF3B0:226
+Now, it's game over. Holy Awe!
+#### 1AF3B0:227
+Now, Valborg takes the stage!
+What will you do?
+#### 1AF3B0:228
+Well, time for me to finish this.
+#### 1AF3B0:229
+A card's strength isn't just power.
+#### 1AF3B0:230
+This is my trump card!
+#### 1AF3B0:231
+Data saved.
+#### 1AF3B0:233
+Is this name OK?
+{@}Yes{@}No<CMD 17 03 02 09 02>
+#### 1AF3B0:234
+Tune a deck with the cards
+in your file.
+#### 1AF3B0:235
+Build a new deck with
+the cards in your file.
+#### 1AF3B0:236
+Change the deck's name.
+#### 1AF3B0:237
+Choose 1 card in the deck
+as your trump card.
+#### 1AF3B0:238
+Set the message shown when
+you use your trump card.
+#### 1AF3B0:239
+Change the tag color.
+#### 1AF3B0:240
+Choose the tag color with the
++Pad, then confirm with A.
+#### 1AF3B0:241
+Clear this deck. A cleared
+deck can't be restored.
+#### 1AF3B0:242
+Clear this deck?
+{@}Yes{@}No<CMD 18 03 02 09 02>
+#### 1AF3B0:243
+Check the cards
+you've collected.
+#### 1AF3B0:244
+Check your rivals' decks.
+#### 1AF3B0:245
+Read deck-building hints.
+#### 1AF3B0:246
+A deck has exactly 40 cards.
+No more, no less!<wait>
+Try to keep your deck to
+3 civilizations or fewer.<wait>
+With more civilizations,
+you might not get to use<wait>
+the cards you need
+when you need them!<wait>
+Creatures are the stars of a duel!
+Don't put in too many spells.<wait>
+Spells are powerful, but without
+creatures you can't win!<wait>
+Mix cheap and expensive cards
+in a good balance.<wait>
+With only cheap cards, you'll
+run out of steam late in a duel,<wait>
+and with only expensive cards,
+you'll be overrun before you move!<wait>
+Win a tournament and you can
+see your rivals' deck recipes!<wait>
+Study the decks your rivals
+use and learn from them!
+#### 1AF3B0:247
+How many <CMD 0A> in your deck?
+{@}0{@}1{@}2{@}3{@}4<CMD 25 01 02 04 02 07 02 0A 02 0D 02>
+#### 1AF3B0:248
+How many <CMD 0A> in your deck?
+{@}0{@}1{@}2{@}3{@}4<CMD 26 01 02 04 02 07 02 0A 02 0D 02>
+#### 1AF3B0:249
+How many <CMD 0A> in your deck?
+{@}0{@}1{@}2{@}3{@}4<CMD 27 01 02 04 02 07 02 0A 02 0D 02>
+#### 1AF3B0:250
+How many <CMD 0A> in your deck?
+{@}0{@}1{@}2{@}3{@}4<CMD 28 01 02 04 02 07 02 0A 02 0D 02>
+#### 1AF3B0:251
+How many <CMD 0A> in your deck?
+{@}0{@}1{@}2{@}3{@}4<CMD 29 01 02 04 02 07 02 0A 02 0D 02>
+#### 1AF3B0:252
+Which screen shows first?
+{@}Card Art{@}Card Data<CMD 17 03 02 0E 02>
+#### 1AF3B0:253
+Card Art
+#### 1AF3B0:254
+Card Data
+#### 1AF3B0:255
+This is my trump card!

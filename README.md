@@ -1,0 +1,88 @@
+# Duel Masters 3 (GBA) – new cards and card editor
+
+Tools that add newer Duel Masters cards to the English fan translation of **Duel Masters 3** (Game Boy Advance), and
+a desktop editor for changing those cards or making your own.
+
+- `newcards/card_editor.pyw` – the card editor (Windows, Tk): name, civilization, cost, power, race, abilities, rules
+  text, picture, and what the card does, chosen from the game's own card effects or from adjustable effects
+  ("draw 2 cards when it enters", "destroy all creatures with power 3000 or less", ...). Its Build button makes the ROM.
+- `newcards/build_new.py` – adds the cards of `newcards/cards_spec.json` (236 cards of the sets DM-09 to DM-12) to
+  the English ROM; `newcards/newcards.asm` is the game code for them.
+- `newcards/make_share.py` – makes the patcher page with the new cards that is published in
+  [duel-masters-3-english](https://github.com/kinshi-eden/duel-masters-3-english) under `release/new-cards/`.
+
+Just want to play with the new cards? Use that patcher page; you don't need this repository.
+
+This repository is self-contained: `tools/`, `script_en/` and `translation/` are a copy of the translation's build
+pipeline from duel-masters-3-english. It contains **no ROM, no game data and no card artwork**. Everything
+game-specific is read from your own ROMs, and the cards get placeholder pictures unless you add your own.
+
+## Setting up
+
+You need:
+
+- **Windows**, **Python 3.10+** with **Pillow** and **NumPy** (`pip install pillow numpy`)
+- **armips v0.11** – download it from https://github.com/Kingcom/armips and put `armips.exe` into `tools/armips/`
+- your own Japanese Duel Masters 3 ROM in the repository root as **`Duel Masters 3.gba`**
+  (Rev 1: 8,388,608 bytes, CRC32 `D2B9CFB6`)
+- optional: your own **`Duel Masters 2 - Kirifuda Shoubu Ver. (Japan).gba`** (CRC32 `4D6A5E1D`) in the repository
+  root, for the original pictures of the old cards (sets 1-5)
+
+First build the English ROM, from the `tools` folder:
+
+```
+python extract.py "../Duel Masters 3.gba" ../script_jp
+python cardrows.py
+python build.py ../script_en DM3_EN
+```
+
+Then start the editor: double-click `newcards/card_editor.pyw`, or
+
+```
+python newcards/card_editor.pyw
+```
+
+**Build ROM** in the editor (or `python newcards/build_new.py`) writes `build/private/DM3_NEW.gba`, a 32 MB ROM with
+the new cards. In the game, the password `OLDCARDS` gives four of every old and new card, once.
+
+### With or without the Duel Masters 2 ROM
+
+Duel Masters 3 has the data of the 360 old cards, but pictures for only 60 of them; the rest are in Duel Masters 2.
+
+- **With** the Duel Masters 2 ROM in the repository root, the build uses its pictures for the old cards.
+- **Without** it, the editor and the build work on the ROM without those pictures: each old card that has no
+  picture gets a filler face (a frame of its civilization, its name, cost and power, and a "?" picture).
+
+### Card pictures
+
+No artwork is included. A card whose picture file is missing gets a placeholder in its civilization's colour. To use
+your own pictures, put them into `newcards/wiki_art/` under the file name in the card's `art` field in
+`cards_spec.json` (for example `Battery Cluster.img`; the file may be a JPG, PNG or WebP whatever its extension), or
+pick a picture for a card in the editor. A whole card scan (735 x 1037) is cut to its picture window.
+
+## What the editor saves
+
+- `newcards/cards_spec.json` – the new cards (ids 697 and up; room up to id 1019)
+- `newcards/old_edits.json` – changes to the game's own cards (name, numbers, text, picture; not what the card does)
+- `newcards/custom_art/` – pictures you picked
+- `newcards/work/` – the previous version of both card files, kept as a backup on every save
+
+## Limits
+
+- Tested on one Windows machine only. The placeholder pictures need the Arial Bold font (`arialbd.ttf`).
+- Adjustable effects marked "not tried in a duel yet" in the editor are built from tested parts but were not
+  played. Silent Skill effects work for the player only, not for the computer opponent.
+- New effects that use random choices do nothing in a link duel.
+- A ROM built without the Duel Masters 2 ROM cannot be given the original old-card pictures afterwards; rebuild
+  with the ROM in place.
+
+## Notes
+
+- Card names and rules text follow the official English Duel Masters cards.
+- This is a non-commercial fan project and is not affiliated with Takara Tomy, Shogakukan or Wizards of the Coast.
+  Please don't share ROMs or patched ROMs.
+
+## Licence
+
+The tools and the translation text in this repository are under the MIT licence (see `LICENSE`). That does not cover
+the games themselves or anything derived from them.

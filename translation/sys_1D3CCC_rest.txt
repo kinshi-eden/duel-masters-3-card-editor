@@ -1,0 +1,1244 @@
+#### 1D3CCC:000
+Please connect the link cable.
+B Button: Cancel
+#### 1D3CCC:001
+A Button: Continue
+B Button: Cancel
+#### 1D3CCC:002
+Waiting for the other player...
+B Button: Cancel
+#### 1D3CCC:003
+Link error.
+Turn the power off and on again.
+#### 1D3CCC:004
+Choose a 40-card deck with
+no GBA-original cards.
+#### 1D3CCC:005
+You have no 40-card deck
+without GBA-original cards.
+#### 1D3CCC:006
+<CMD 0A> VS
+<CMD 0B>  Duel start!
+#### 1D3CCC:007
+All right!
+<CMD 0A> wins!<wait>
+<CMD 0A> got
+1000 DP!<wait>
+<CMD 0A>'s rating
+is now <CMD 07>!
+#### 1D3CCC:008
+Too bad!
+<CMD 0B> wins!<wait>
+<CMD 0A> got
+100 DP!<wait>
+<CMD 0A>'s rating
+is now <CMD 07>!
+#### 1D3CCC:009
+Duel again?
+{@}Yes{@}No<CMD 17 03 02 0C 02>
+#### 1D3CCC:010
+Waiting for the other player...
+#### 1D3CCC:011
+The link was canceled.
+A Button: Back to DM Center
+#### 1D3CCC:012
+Whoops, there's no room
+left in your deck cases.
+#### 1D3CCC:013
+If you give away this deck,
+you'll have no 40-card deck left.
+#### 1D3CCC:014
+Cancel the trade?
+{@}Yes{@}No<CMD 17 03 02 0C 02>
+#### 1D3CCC:015
+The deck was traded
+and your data was saved.
+#### 1D3CCC:016
+The cards were traded
+and your data was saved.
+#### 1D3CCC:017
+Finish checking?
+{@}Yes{@}No<CMD 17 03 02 0C 02>
+#### 1D3CCC:018
+Now checking the decks whose card
+counts changed in this trade.
+#### 1D3CCC:019
+Trade without giving anything?
+{@}Yes{@}No<CMD 17 03 02 0C 02>
+#### 1D3CCC:020
+Oh... So you dare to challenge
+the Four Elites. Bold of you.
+#### 1D3CCC:021
+Oh... So you dare to challenge
+the Four Elites. Bold of you.
+#### 1D3CCC:022
+Oh... So you dare to challenge
+the Four Elites. Bold of you.
+#### 1D3CCC:023
+Oh... So you dare to challenge
+the Four Elites. Bold of you.
+#### 1D3CCC:024
+Oh... So you dare to challenge
+the Four Elites. Bold of you.
+#### 1D3CCC:025
+Oh... So you dare to challenge
+the Four Elites. Bold of you.
+#### 1D3CCC:026
+Oh... So you dare to challenge
+the Four Elites. Bold of you.
+#### 1D3CCC:027
+Oh... So you dare to challenge
+the Four Elites. Bold of you.
+#### 1D3CCC:028
+Oh... So you dare to challenge
+the Four Elites. Bold of you.
+#### 1D3CCC:029
+Oh... So you dare to challenge
+the Four Elites. Bold of you.
+#### 1D3CCC:030
+Oh... So you dare to challenge
+the Four Elites. Bold of you.
+#### 1D3CCC:031
+Oh... So you dare to challenge
+the Four Elites. Bold of you.
+#### 1D3CCC:032
+Oh... So you dare to challenge
+the Four Elites. Bold of you.
+#### 1D3CCC:033
+Oh... So you dare to challenge
+the Four Elites. Bold of you.
+#### 1D3CCC:034
+Oh... So you dare to challenge
+the Four Elites. Bold of you.
+#### 1D3CCC:035
+Oh... So you dare to challenge
+the Four Elites. Bold of you.
+#### 1D3CCC:036
+Oh... So you dare to challenge
+the Four Elites. Bold of you.
+#### 1D3CCC:037
+Oh... So you dare to challenge
+the Four Elites. Bold of you.
+#### 1D3CCC:038
+Hmph! To think you'd defeat me...
+Well done!
+#### 1D3CCC:039
+Hmph! All talk and no skill!
+#### 1D3CCC:040
+Next up, it's me, Mimi!
+I'm not gonna lose!
+#### 1D3CCC:041
+It's so frustrating, but
+you win, <CMD 0A>.
+#### 1D3CCC:042
+Yaaay! Mimi wins!
+You won't get past me that easily!
+#### 1D3CCC:043
+I will never let you
+reach Lord Hakuoh!
+#### 1D3CCC:044
+Ugh, I never thought you'd go
+this far... Forgive me, Lord Hakuoh...
+#### 1D3CCC:045
+Heh heh heh...
+You're not even worth talking to.
+#### 1D3CCC:046
+C'mon, c'mon, hurry up and set
+your deck! Not that it'll help!
+#### 1D3CCC:047
+Mngyaaah!
+I-I-I won't... I won't forgive you!
+#### 1D3CCC:048
+Well, the great Gyu is stronger
+than Hakuoh, so that's a given!
+#### 1D3CCC:049
+You........
+You're the strongest one?<wait>
+Then you must disappear...
+Right here, right now!<wait>
+My mission is to wipe out
+every duelist...<wait>
+Now, set your deck
+and let's begin...<wait>
+Hurry........
+I want your cards!
+#### 1D3CCC:050
+You........
+You lost to me,<wait>
+and you still haven't learned?
+You're still dueling........<wait>
+Pathetic........
+Truly pathetic.<wait>
+I despise duelists!
+I'll crush you right now!
+#### 1D3CCC:051
+That's impossible...
+After coming this far...<wait>
+For me...
+to lose!
+#### 1D3CCC:052
+Heh heh heh... I took down
+the Arena champion!<wait>
+Serves you right! Duelists are
+all worthless trash!<wait>
+Ahahahahahahahaha!
+#### 1D3CCC:053
+Hmm... So you're the champion
+who beat Fuayu and Ota Q?<wait>
+Honestly, losing to a mere child
+like you... How shameful of them.<wait>
+Now then, let's see the power
+of this so-called champion.<wait>
+Oh, and don't expect to
+make it home in one piece.
+#### 1D3CCC:054
+Well, well, if it isn't the
+sorry champ I beat so badly.<wait>
+Still dueling,
+are you?<wait>
+Being so stubborn is
+not very wise, you know...<wait>
+Very well, let me teach you
+another painful lesson.
+#### 1D3CCC:055
+Hmm.
+You're fairly capable...<wait>
+Very well, just this once
+I'll let you go.<wait>
+But the next time we meet,
+be prepared.<wait>
+I'll have your head on a platter.
+#### 1D3CCC:056
+Hmph, so you're the
+champ who beat Fuayu, ota?<wait>
+Ugh, they told me to go
+hunt the champion,<wait>
+but I wanted a cute gurl
+like Mimi-tan, ota.<wait>
+Well, whining won't help,
+so I'll play with you, ota!<wait>
+Got it? Then hurry up
+and set your deck, ota!
+#### 1D3CCC:057
+You're still doing
+this dumb stuff, ota?<wait>
+Seriously, everyone around here
+is a total idiot, ota.<wait>
+Whining won't help, so let's
+just get this over with, ota!
+#### 1D3CCC:058
+Ugh........
+I underestimated you, ota!<wait>
+But don't get cocky just
+because you beat me, ota.<wait>
+P-chan will surely come
+to hunt you down, ota!<wait>
+And when that happens,
+you're finished, ota!<wait>
+Ota-ota-ota-ota-ota!
+Ota!
+#### 1D3CCC:059
+Fuayu lost to this small fry, so
+she's just small fry too, ota.<wait>
+Weaklings should hurry up
+and quit dueling, ota!<wait>
+Ota-ota-ota-ota-ota!
+Ota!
+#### 1D3CCC:060
+I'll hunt down
+every last duelist!
+#### 1D3CCC:062
+Hmph...
+All talk and no skill.
+#### 1D3CCC:063
+Any last regrets
+before we begin?
+#### 1D3CCC:064
+Ngh!
+Not bad.
+#### 1D3CCC:065
+Heh heh heh heh heh...
+How very fitting for you!
+#### 1D3CCC:066
+Fools wear me out, so I'll finish
+this fast and go home, ota!
+#### 1D3CCC:067
+...You're pretty good, ota.
+#### 1D3CCC:068
+So this is all a champ's got?
+You're nothing special, ota.
+#### 1D3CCC:078
+Oh... So you made it this far...
+Show me that power of yours!
+#### 1D3CCC:079
+Hmph, is that your best?
+How lukewarm!
+#### 1D3CCC:080
+Im... Impossible........
+That I could lose...
+#### 1D3CCC:081
+Heh heh heh... What's wrong?
+You have nowhere left to go.
+#### 1D3CCC:082
+Hmph, you were just a stepping
+stone, like the Four Elites.
+#### 1D3CCC:083
+Yo! You're bored anyway, right?
+Let's duel!<wait>
+Today I'm gonna score
+a nice, clean win!<wait>
+Here we go!
+{@}Let's go!{@}Pass<CMD 17 03 02 0C 02>
+#### 1D3CCC:084
+Huh...
+Aw, what a buzzkill.<wait>
+Eh, whatever. Let's
+duel some other time!
+#### 1D3CCC:085
+Tch! I really thought
+I could win today...<wait>
+You're tough after all!
+#### 1D3CCC:086
+Someday I'll get stronger
+than you for sure!<wait>
+You'd better be ready!
+#### 1D3CCC:087
+Whoa........
+I won, just like that.<wait>
+You didn't go easy
+on me or anything, did you?<wait>
+Maybe I've gotten
+super strong?<wait>
+I'm gonna go duel somebody
+else and find out!<wait>
+Later!
+#### 1D3CCC:088
+I've been waiting, <CMD 0A>!<wait>
+I'll show you how much
+stronger I've gotten!<wait>
+Come on, let's duel!
+{@}Let's go!{@}Pass<CMD 17 03 02 0C 02>
+#### 1D3CCC:089
+Huh...
+Aw, what a buzzkill.<wait>
+And I even brought my
+ultimate deck...<wait>
+Eh, whatever. Let's
+duel some other time!
+#### 1D3CCC:090
+Gwaaah!
+I can't win!<wait>
+You really are
+tough!
+#### 1D3CCC:091
+All right, I'll go polish my
+skills in free duel some more!<wait>
+I won't lose next time!
+You'd better be ready!
+#### 1D3CCC:092
+All right!
+I beat <CMD 0A>!<wait>
+How about that? I've gotten
+way stronger than before, huh?<wait>
+At this rate, I might end up
+stronger than you!<wait>
+Kishishishi!
+See ya!
+#### 1D3CCC:093
+Hi, how are you doing?<wait>
+Let's have a duel to
+warm up before the Arena.<wait>
+What do you say?
+{@}Let's go!{@}Pass<CMD 17 03 02 0C 02>
+#### 1D3CCC:094
+I see... Too bad.
+See you later, then!
+#### 1D3CCC:095
+That's <CMD 0A> for you.
+I lost this time.<wait>
+But it won't go like
+this at the Arena!<wait>
+Oh, right. Here, this is...
+#### 1D3CCC:096
+Well then, let's meet
+in the Arena finals!<wait>
+I'm looking forward to it.
+See you!
+#### 1D3CCC:097
+Whew, I won this time.
+That was a good match.<wait>
+Well then, let's meet
+in the Arena finals!<wait>
+I'm looking forward to it.
+See you!
+#### 1D3CCC:098
+Hi, how are you?
+Mimi and Rekuta and the others<wait>
+seem to be working hard
+to win the Arena.<wait>
+We can't afford to
+let our guard down either.<wait>
+Like the Doctor says, "Every
+day is trainin', it is!"<wait>
+Now, let's duel!
+{@}You bet!{@}Pass<CMD 17 03 02 0C 02>
+#### 1D3CCC:099
+Hmm, looks like my training
+still isn't enough.<wait>
+You're way ahead of me
+in our win rate.<wait>
+I need to rework
+my deck a bit more...<wait>
+Oh, right. If you like,
+please take this.<wait>
+I already have
+4 of this card.
+#### 1D3CCC:100
+I need to fine-tune my deck
+a bit more before the Arena!<wait>
+Well then, see you at the Arena!
+#### 1D3CCC:101
+I managed to win somehow.
+That was close.<wait>
+But in our total win rate,
+you're still ahead.<wait>
+I won't lose at the Arena either.
+See you in the Arena finals!
+#### 1D3CCC:102
+Hi, how are you?<wait>
+I hear some people called Gald
+have been targeting duelists.<wait>
+All they want is to rob others.
+We can't lose to them.<wait>
+To protect other duelists,
+we have to get stronger!<wait>
+Now, let's train!
+{@}Let's go!{@}Pass<CMD 17 03 02 0C 02>
+#### 1D3CCC:103
+I see...
+But please don't forget.<wait>
+Gald is going after
+strong duelists...<wait>
+We're no exception.
+Please be careful!
+#### 1D3CCC:104
+Ugh! Impressive.
+I'm completely beaten...<wait>
+You've gotten so strong
+that I'm not even<wait>
+a match for you anymore.
+#### 1D3CCC:105
+You might even be able
+to beat Gald.<wait>
+I hear they're targeting the
+strong duelists in the Arena...<wait>
+So please, be very
+careful!
+#### 1D3CCC:106
+What's wrong, what's wrong!?
+You can't beat Gald like that!<wait>
+Even as we speak,
+they're getting stronger.<wait>
+We have to get much,
+much stronger ourselves.<wait>
+I hear Gald is targeting the
+strong duelists in the Arena...<wait>
+So please, be very
+careful!
+#### 1D3CCC:107
+Honestly... I never thought
+you'd be this weak.<wait>
+That those two lost to a child
+like you is beyond me.<wait>
+Now you understand.
+You are no match for us.<wait>
+Quit dueling and live out
+your days quietly.<wait>
+Heh heh heh........
+#### 1D3CCC:108
+Hold it!
+Hey, <CMD 0A>.<wait>
+Everything you know
+about Gald...<wait>
+You're gonna tell me
+every last bit of it.<wait>
+Heh, I just have a little
+score to settle with 'em.<wait>
+And I ain't taking no
+for an answer!<wait>
+If you really won't talk...
+I'll beat it out of you!<wait>
+Come on! Set your deck!
+{@}Let's go!{@}Pass<CMD 17 03 02 0C 02>
+#### 1D3CCC:109
+Hey, wait up!
+You running away!?<wait>
+Remember this! I'll make
+you talk, no matter what!
+#### 1D3CCC:110
+Dammit!
+I can't win!<wait>
+I hate to say it, but you
+might be able to beat 'em...<wait>
+Take this with you.
+#### 1D3CCC:111
+They're going after
+strong duelists...<wait>
+So try real hard not to
+get hunted down!
+#### 1D3CCC:112
+Gald is going after
+strong duelists?<wait>
+You idiot! Even I
+know that much!<wait>
+Dammit! Looks like this was
+a total waste of time...<wait>
+Hmph, well, try real hard not
+to get hunted down by 'em.<wait>
+So long!
+#### 1D3CCC:113
+Found you, <CMD 0A>♡
+Lucky Mimi!<wait>
+Today I'm finally gonna
+beat you, <CMD 0A>!<wait>
+Now, get ready!
+{@}Let's go!{@}Later<CMD 17 03 02 0C 02>
+#### 1D3CCC:114
+Aww~ And I finally
+found you, too~<wait>
+Oh well. Let's duel next
+time you're free!<wait>
+See you later!
+#### 1D3CCC:115
+<CMD 0A>,
+you're so strong after all!<wait>
+I thought I'd win today.
+Was that too naive of me?<wait>
+Oh, I know! I'll give
+this to you, <CMD 0A>.
+#### 1D3CCC:116
+By the way, I hear some people
+called Gald have been<wait>
+lurking around here lately.
+Mimi's kinda scaaared.<wait>
+You be careful too,
+<CMD 0A>!<wait>
+See you later!
+Bye-byeee♡
+#### 1D3CCC:117
+Yaaay!
+I beat <CMD 0A>!<wait>
+Mimi's pretty good too, huh?<wait>
+Oh, by the way, I hear some
+people called Gald have been<wait>
+lurking around here lately.
+Mimi's kinda scaaared.<wait>
+You be careful too,
+<CMD 0A>!<wait>
+See you later!
+Bye-byeee♡
+#### 1D3CCC:118
+Hold it right there,
+<CMD 0A>, buddy...<wait>
+You're really starting to
+act like a champion, huh?<wait>
+Pushing the great Gyu aside!<wait>
+You...
+If it weren't for you...<wait>
+I'd be the champion
+right now!<wait>
+I won't forgive you...
+I won't forgive you, <CMD 0A>!<wait>
+The great Gyu, hero of justice,
+is gonna knock you flat,<wait>
+and when you lose, yell "Sorry,
+great Gyu!" nice and loud!<wait>
+And say "The genius Gyu is
+the coolest guy ever!"<wait>
+C'mon, hurry up and get ready!
+{@}Let's go!{@}No way<CMD 17 03 02 0C 02>
+#### 1D3CCC:119
+D-d-don't mess with meeee!<wait>
+Until I beat you to a
+pulp in a duel,<wait>
+the great Gyu's heart
+will never be satisfied!<wait>
+Just watch...
+I'll use any trick there is<wait>
+to get you to duel me!
+Stupid, stupid!
+#### 1D3CCC:120
+Hmph...
+You think you won?<wait>
+I-I-I-I'm n-not frustrated!
+I w-w-wasn't even trying!<wait>
+Why w-w-would the great Gyu
+get serious against<wait>
+small fry like <CMD 0A>?
+N-n-no way, stupid!<wait>
+Here, take this!
+#### 1D3CCC:121
+I-I-I'll l-l-let you off
+w-with this much for today!<wait>
+Remember this! Stupid, stupid,
+super-duper stupid!
+#### 1D3CCC:122
+Heh-heh-heh-heh...
+I finally... I finally did it!<wait>
+Everyone! The great Gyu of
+justice has fair and square<wait>
+knocked the hateful
+<CMD 0A> flat in a duel!<wait>
+C'mon, like you promised,
+say "Sorry, great Gyu"<wait>
+and "The genius Gyu is
+the coolest guy ever!"<wait>
+C'mon, say it!
+..................<wait>
+Too quiet!
+Say it louder!<wait>
+Now say it!
+..................<wait>
+...Hmph, I'll let you off
+with that much this time.<wait>
+Now that's enough, get lost.
+Shoo, shoo!
+#### 1D3CCC:123
+Hyahhh!
+You shall not pass!<wait>
+...Wait, <CMD 0A>!?
+Ugh, it's you!<wait>
+Dang it!
+I blew it...<wait>
+Oh well. If it's come to this,
+I'll go as far as I can!<wait>
+Now, set your deck!
+{@}Let's go!{@}No way<CMD 17 03 02 0C 02>
+#### 1D3CCC:124
+Hey, you running away!?<wait>
+Ah... no, wait, everybody has
+days they're not feeling it.<wait>
+Yeah, maybe it's better to skip
+it today. Yeah, let's do that.<wait>
+Man, it's too bad I can't
+duel <CMD 0A>!<wait>
+(Phew, that was close! Who'd
+ wanna fight a guy that strong!)<wait>
+N-no... it's nothing.
+Ah-ahaha... S-see ya!
+#### 1D3CCC:125
+Grrr, I knew it was no use...
+I had a bad feeling about this.<wait>
+I'm just unlucky today.
+Here, take this!
+#### 1D3CCC:126
+Someday I'll be able
+to beat you too!<wait>
+But not yet!<wait>
+For now, I need to practice
+against weaker guys!<wait>
+All righty, time to go find
+some weaker pushovers...<wait>
+So long!
+#### 1D3CCC:127
+Wh-what? I won?
+For real!?<wait>
+Wahoo!
+I knew I could win!<wait>
+I feel like I just got
+way stronger... sorta!<wait>
+I'm gonna go test my
+skills at the Arena!<wait>
+See ya!
+Nyoro-ro-ro-ro-ro-ro-ro!
+#### 1D3CCC:128
+Yo! Lately, some gang
+called Gald has<wait>
+been going after
+strong duelists.<wait>
+They haven't come for me yet,
+but they're bound to sooner or later.<wait>
+No way they'd pass up
+a duelist like me.<wait>
+Not that I'd ever lose
+if they did show up.<wait>
+Anyway, how about a quick
+duel before the Arena?<wait>
+What do you say?
+{@}Let's go!{@}Pass<CMD 17 03 02 0C 02>
+#### 1D3CCC:129
+Oh, you're in a hurry?
+Sorry for stopping you.<wait>
+Gald might come
+after you too.<wait>
+Watch out for shady types.
+See ya!
+#### 1D3CCC:130
+That's <CMD 0A> for you.
+Nice going!<wait>
+Oh yeah, by the way, you said
+you wanted this, didn't you?
+#### 1D3CCC:131
+Gald might come
+after you too.<wait>
+Watch out for shady types.
+See ya!
+#### 1D3CCC:132
+Whew, that was close.
+I win this time.<wait>
+Dueling you always makes
+for a good match.<wait>
+Whoa, look at the time.
+The Arena's about to start.<wait>
+Watch out for shady types.
+See ya!
+#### 1D3CCC:133
+Hi! Lately I've finally
+started winning a little,<wait>
+and dueling is getting
+more and more fun.<wait>
+Hey, hey, wanna see how
+much stronger I've gotten?<wait>
+I'm feeling pretty confident!
+{@}All right{@}Pass<CMD 17 03 02 0C 02>
+#### 1D3CCC:134
+Oh...<wait>
+R-right...
+You're busy, huh...<wait>
+Sorry for stopping
+you like that...<wait>
+S-see you later!
+#### 1D3CCC:135
+Whoops.<wait>
+Guess I still can't
+beat you, <CMD 0A>.<wait>
+But I did pretty
+well, didn't I?<wait>
+Oh, right.
+You wanted this, didn't you?
+#### 1D3CCC:136
+All right, I'll duel more and more
+and get stronger~!<wait>
+Let's duel again sometime!
+See you!
+#### 1D3CCC:137
+Well? Well?
+I've gotten pretty strong, huh?<wait>
+Wow, you really can do
+anything if you try!<wait>
+Next time,
+let's meet at the Arena!
+#### 1D3CCC:138
+Hey, hey, have you seen
+Rekuta around here?<wait>
+That's weird...
+He promised we'd<wait>
+practice dueling
+together here...<wait>
+When I find him, he's in
+for a serious scolding.<wait>
+Hey, if you're free,
+why not duel with me?<wait>
+For a change, with me, okay?
+{@}Let's go!{@}Pass<CMD 17 03 02 0C 02>
+#### 1D3CCC:139
+Aww, you're no fun!<wait>
+Guess I'll go
+look for Rekuta.<wait>
+See you later!
+#### 1D3CCC:140
+You really are strong.
+I'm totally beaten.<wait>
+But I learn way more than
+I do playing Rekuta.<wait>
+Oh, I know!
+I'll give you this.
+#### 1D3CCC:141
+Let's duel together
+again sometime.<wait>
+See you later!
+#### 1D3CCC:142
+I won! ...Wait,
+you went easy on me, didn't you?<wait>
+Hee hee, you're nicer than
+you look. Let's play again!
+#### 1D3CCC:143
+I've found you, <CMD 0A>.
+This is where you end...<wait>
+Now, set your deck.
+{@}Let's go!{@}Pass<CMD 17 03 02 0C 02>
+#### 1D3CCC:144
+There is no escaping
+Gald's grasp...<wait>
+I will corner you, and I
+will take you down for sure...
+#### 1D3CCC:145
+Ugh!
+To think you'd beat me...
+#### 1D3CCC:146
+But next time won't go like this.
+You'd better be prepared.
+#### 1D3CCC:147
+Heh heh heh........
+Arena champ or not,<wait>
+you're just a child after all.
+This is all you've got? Pitiful!
+#### 1D3CCC:148
+I've missed you,
+<CMD 0A>...<wait>
+I'll crush you
+with my own hands.<wait>
+I'll make you regret
+ever being a duelist.<wait>
+Now, let's begin...
+{@}Let's go!{@}Pass<CMD 17 03 02 0C 02>
+#### 1D3CCC:149
+There is no escaping
+Gald's grasp...<wait>
+I will corner you, and I
+will take you down for sure...
+#### 1D3CCC:151
+Next time we meet,
+I'll take you down for sure.
+#### 1D3CCC:152
+Heh heh heh........
+Arena champ or not,<wait>
+you're just a child after all.
+This is all you've got? Pitiful!
+#### 1D3CCC:153
+Well, well.
+We meet again.<wait>
+Now, as promised, I'll
+teach you a painful lesson.<wait>
+Please prepare yourself.
+{@}Let's go!{@}Pass<CMD 17 03 02 0C 02>
+#### 1D3CCC:154
+Got scared, did you?
+Heh heh, how very honest.<wait>
+But if you keep dueling,
+I will show no mercy.
+#### 1D3CCC:155
+Hmm, hmm.
+You're quite capable.
+#### 1D3CCC:156
+But we won't give up.
+There is no escape from Gald.<wait>
+Heh heh heh... I look forward
+to our next meeting...
+#### 1D3CCC:157
+Well? Do you understand now?
+You are no match for us.<wait>
+Quit dueling and live out
+your days quietly.<wait>
+Heh heh heh........
+#### 1D3CCC:158
+Oh, so busy, so busy...<wait>
+I must wipe out every
+last trash duelist.<wait>
+Meeting you here must be fate.
+Shall I start with you?<wait>
+Now, are you prepared?
+{@}Ready!{@}Not ready<CMD 17 03 02 0C 02>
+#### 1D3CCC:159
+Oh my, running away?<wait>
+How fitting for
+a coward, I suppose.<wait>
+But from now on,
+I won't let you go!
+#### 1D3CCC:160
+Not bad...<wait>
+I'd expect no less
+from the Arena champ.
+#### 1D3CCC:161
+But that was only
+a little warm-up.<wait>
+The next time we meet
+will be your last.<wait>
+Please be prepared.
+#### 1D3CCC:162
+Heh heh heh... How easy.
+You're not even worth talking to.<wait>
+At this rate, I'll hunt down
+every last duelist<wait>
+in this area.
+#### 1D3CCC:163
+You're still hanging
+around here, ota?<wait>
+Then I'll make sure you
+never want to duel again,<wait>
+I'll smash you to
+smithereens, ota.<wait>
+Hurry up and set your deck, ota!
+{@}Let's go!{@}Pass<CMD 17 03 02 0C 02>
+#### 1D3CCC:164
+What, this guy really is
+a wimpy duelist, ota!<wait>
+Well, I'll just leave
+this wimp alone<wait>
+and go find Mimi-tan, ota!
+Ota-ota-ota-ota-ota-ota!
+#### 1D3CCC:165
+Tch, I got careless, ota.
+#### 1D3CCC:166
+You only won that by
+pure dumb luck, ota.<wait>
+If I got serious, I'd
+crush you easily, ota.<wait>
+Next time we meet, I'll
+beat you to a pulp, ota.<wait>
+Remember that, ota!
+#### 1D3CCC:167
+Hmph, you were nothing
+special after all, ota.<wait>
+Well, I'll just leave
+this wimp alone<wait>
+and go find Mimi-tan, ota!
+Ota-ota-ota-ota-ota-ota!
+#### 1D3CCC:168
+Target found, ota!
+Commencing attack, ota.<wait>
+Prepare yourself, ota!
+{@}Let's go!{@}Pass<CMD 17 03 02 0C 02>
+#### 1D3CCC:169
+Looks like the target
+was a wimpy duelist, ota.<wait>
+A wimp who runs away isn't
+even worth dueling, ota!
+#### 1D3CCC:170
+I never thought
+I'd lose, ota!
+#### 1D3CCC:171
+I hate to admit it, but
+you're pretty strong, ota.<wait>
+But we won't give up
+over this, ota!<wait>
+We'll stick to you and beat
+you someday for sure, ota!<wait>
+Remember that, ota!
+#### 1D3CCC:172
+You tried hard, but you're
+not even worth talking to, ota.<wait>
+Regular duelists are
+only this good, after all.<wait>
+They're nowhere near
+us in Gald, ota!
+#### 1D3CCC:173
+How many times do I have to say it?
+Block your opponent's attacks,<wait>
+then attack one-sidedly with
+creatures that can't be blocked.<wait>
+That's what you call
+a smart duel!
+#### 1D3CCC:174
+Shut up!
+Enemy creatures in the way?<wait>
+Just blow 'em all away
+with spells!
+#### 1D3CCC:175
+A win means nothing
+unless you win smart!
+#### 1D3CCC:176
+Shaddup! All that matters is
+winning, winning!
+#### 1D3CCC:177
+For a guy who says only winning
+matters, in our total win rate,<wait>
+you're losing to me.
+#### 1D3CCC:178
+...Urk!
+You really get on my nerves!<wait>
+From here on, I'm gonna...
+...Hm?<wait>
+Yikes! <CMD 0A>!
+#### 1D3CCC:179
+Hm? <CMD 0A>?
+You came at a good time.<wait>
+Duel Jamira for a bit,<wait>
+and show him how to
+win a duel smartly.
+#### 1D3CCC:180
+D-don't be stupid!
+Instead of me,<wait>
+show Toru what a
+crushing win looks like!<wait>
+Right? Right?
+#### 1D3CCC:181
+Who will you duel?
+{@}Toru{@}Jamira{@}Neither<CMD 06 03 02 09 02 12 02>
+#### 1D3CCC:182
+Wh... Hey, hey, you can't be
+in that much of a hurry today.<wait>
+Like always, use your amazing
+skills to show Jamira over there...
+#### 1D3CCC:183
+Aww,
+what a shame, what a shame!<wait>
+I see, I see.
+<CMD 0A><wait>
+has something he
+just can't miss.<wait>
+Well, if that's how it is,
+off you go!
+#### 1D3CCC:184
+Ah, wait, Jamira, you're
+doing that again...<wait>
+You won't get stronger unless
+you fight guys stronger than you.
+#### 1D3CCC:185
+Shaddup!
+I'm fine now!<wait>
+I got way stronger in my
+last mountain training!
+#### 1D3CCC:186
+No you're not! That's why
+you always lose in the Arena...<wait>
+Ah! <CMD 0A>!
+Don't go!<wait>
+What's with that look?
+Are you fed up!? Wait!
+#### 1D3CCC:187
+It's fine, just let him go.
+Bye-byeee, <CMD 0A>!
+#### 1D3CCC:188
+Impressive, <CMD 0A>.
+You've gotten way stronger than...<wait>
+Wait, Jamira's gone!
+Where'd that guy run off to?<wait>
+Ugh... Can't be helped.
+I'll give up for today.
+#### 1D3CCC:189
+That was fun, <CMD 0A>.
+Let's meet at the Arena next!
+#### 1D3CCC:190
+Whew, I managed to win.<wait>
+<CMD 0A> sure
+is tough...<wait>
+How about that, Jamira!
+That's what a smart du...<wait>
+Wait, Jamira's gone!
+Where'd that guy run off to?<wait>
+Ugh... Can't be helped.
+I'll give up for today.<wait>
+That was fun, <CMD 0A>.
+Let's meet at the Arena next.
+#### 1D3CCC:191
+Dang it, I couldn't win after all.
+That's why I didn't wanna do it...<wait>
+I can beat weak guys,
+but strong guys are trouble!
+#### 1D3CCC:192
+Huh? Where's Toru?
+Where'd he go?<wait>
+Toru, that jerk!<wait>
+He dumped his problem on me
+and went straight home!<wait>
+...Well, um, you know,
+it was a good dueling lesson.<wait>
+So long!
+I'll be waiting at the Arena!
+#### 1D3CCC:193
+I... I won?
+For real!?<wait>
+How about that! Did you see my
+true pow... Hey, Toru's gone!<wait>
+Th-that jerk...
+He didn't even watch my big win<wait>
+and just went
+straight home!<wait>
+...Well, um, you know,
+it was a good dueling lesson, right?<wait>
+So long!
+I'll be waiting at the Arena!
+#### 1D3CCC:194
+Heh heh heh...
+I win this time.
+#### 1D3CCC:195
+Grrr!
+Why can't I win!?<wait>
+Rekuta, you could go a little
+easier on me, you know!
+#### 1D3CCC:196
+B-but even if you say that,
+I'm trying my hardest too...
+#### 1D3CCC:197
+You just don't know how
+to treat a lady, honestly.<wait>
+...Oh, <CMD 0A>!
+You came at a good time.<wait>
+Listen to this.
+Rekuta's being so mean.
+#### 1D3CCC:198
+I'm not mean, I'm not mean!
+It's a misunderstanding!
+#### 1D3CCC:199
+Losing to Rekuta is
+super frustrating.<wait>
+Won't you teach me
+some dueling tips?<wait>
+I'll beat Rekuta flat
+and show him!
+#### 1D3CCC:200
+Hey, no fair!<wait>
+There's lots of stuff
+I want you to teach me too!
+#### 1D3CCC:201
+No way, Rekuta!
+You just beat me, didn't you?
+#### 1D3CCC:202
+Before that, I lost 20 in a row
+and only won once by luck!<wait>
+Hey, hey, teach me
+the secrets of dueling!
+#### 1D3CCC:203
+I'm the one you're teaching!
+#### 1D3CCC:204
+No, me instead!
+#### 1D3CCC:205
+Which one of us will you teach!?
+{@}Rekuta{@}Sayuki{@}Neither<CMD 06 03 02 0C 02 12 02>
+#### 1D3CCC:206
+Just a little is fine,
+so coach me, please!
+#### 1D3CCC:207
+Well, if that's how it is,
+I can't count on <CMD 0A>.<wait>
+Let's do this, Rekuta!
+Set your deck!<wait>
+We have to get stronger
+with our own hands!<wait>
+That's what you mean, right,
+<CMD 0A>?
+#### 1D3CCC:208
+Aww, wait a sec!
+Don't goooo!
+#### 1D3CCC:209
+Whew, you really
+are strong, <CMD 0A>.<wait>
+But thanks to you,
+I learned a lot!<wait>
+As thanks for teaching me,
+please take this.
+#### 1D3CCC:210
+Now I can beat Rekuta
+to a pulp again!
+#### 1D3CCC:211
+I won! ...Wait,
+you went easy on me, didn't you?<wait>
+But thanks to you,
+I learned a lot.<wait>
+Now I can beat Rekuta
+to a pulp again!
+#### 1D3CCC:212
+Hmm, I still can't win.<wait>
+But thanks to you,
+I learned a ton.<wait>
+Thank you. Please take
+this as thanks.
+#### 1D3CCC:213
+I wonder if I got
+a little stronger?<wait>
+See you!
+#### 1D3CCC:214
+Yay, I won! ...Wait,
+you went easy on me, didn't you?<wait>
+Thanks. That gave me
+some confidence.<wait>
+See you!
+#### 1D3CCC:215
+Now, are you prepared?
+#### 1D3CCC:216
+Ugh! Impossible!
+#### 1D3CCC:217
+How disappointing...
+#### 1D3CCC:218
+Bloodbath, bloodbath,
+what fun!
+#### 1D3CCC:220
+Oh my, how disappointing.
+Is that all you've got?
+#### 1D3CCC:221
+Prepare yourself, ota!
+#### 1D3CCC:222
+Otatatatataaa!
+#### 1D3CCC:223
+That was easy, ota.
+#### 1D3CCC:224
+What's this...
+You lack confidence?<wait>
+If you choose Options
+at the DM Center,<wait>
+you can learn all about
+Duel Masters.<wait>
+Study there,
+then come back.
+#### 1D3CCC:225
+Hakuoh!<wait>
+You really are tough, huh!
+That was one red-hot duel!<wait>
+#### 1D3CCC:226
+...Why do you look
+like you're having so much fun...<wait>
+I see... A heart that loves
+dueling. That's your strength...<wait>
+I threw away even my
+heart that loved dueling...<wait>
+I no longer have the right
+to duel........<wait>
+#### 1D3CCC:227
+What are you talking about!?
+We fought side by side,<wait>
+so we're friends now, right?
+Duel me again sometime!<wait>
+#### 1D3CCC:228
+<CMD 0A>.........<wait>
+#### 1D3CCC:229
+Lord Hakuoh! Please remember!
+The kind Lord Hakuoh you were...<wait>
+#### 1D3CCC:230
+Lord Hakuoh!<wait>
+#### 1D3CCC:231
+Lord Hakuoh! We want to duel
+with you again too!<wait>
+#### 1D3CCC:232
+Everyone.........<wait>
+Thank you.........
+Thank you, everyone.........<wait>
+#### 1D3CCC:233
+Challenge the Four Elites
+at the Duel Temple!
+#### 1D3CCC:234
+Hi, how are you?
+Mimi and Rekuta and the others<wait>
+seem to be working hard
+to win the Arena.<wait>
+We can't afford to
+let our guard down either.<wait>
+Like the Doctor says, "Every
+day is trainin', it is!"<wait>
+Now, let's duel!
+{@}You bet!{@}Pass<CMD 17 03 02 0C 02>
+#### 1D3CCC:235
+I see... Too bad.
+See you later, then!
+#### 1D3CCC:236
+Hmm, looks like my training
+still isn't enough.<wait>
+You're way ahead of me
+in our win rate.<wait>
+I need to rework
+my deck a bit more...<wait>
+Oh, right. If you like,
+please take this.<wait>
+I already have
+4 of this card.
+#### 1D3CCC:237
+I need to fine-tune my deck
+a bit more before the Arena!<wait>
+Well then, see you at the Arena!
+#### 1D3CCC:238
+I managed to win somehow.
+That was close.<wait>
+But in our total win rate,
+you're still ahead.<wait>
+I won't lose at the Arena either.
+See you in the Arena finals!

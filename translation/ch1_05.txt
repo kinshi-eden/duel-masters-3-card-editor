@@ -1,0 +1,230 @@
+#### 1EFF7C:147
+<CMD 0F 02 00>Whoa, what's that!?
+A baby wearing sunglasses!<wait>
+<CMD 0F 03 00>What? Got a problem
+with sunglasses?<wait>
+...Hm?<wait>
+You the <CMD 0A>
+the Doc was talking about?<wait>
+<CMD 0F 02 00>How do you know my name...<wait>
+<CMD 0F 03 00>Never mind the details.
+Between duelists, a duel<wait>
+is how you say hello, right?
+Let's get started!<wait>
+<CMD 0F 02 00>No idea what's going on,
+but I won't lose a duel!
+#### 1EFF7C:149
+<CMD 0F 03 00>Not bad at all. No wonder
+the Doc has his eye on you.<wait>
+<CMD 0F 02 00>The Doc... You don't mean
+Dr. Root?<wait>
+<CMD 0F 03 00>That's right.<wait>
+I train in dueling at
+the Doc's laboratory.<wait>
+The name's George,
+the wandering Dandy Baby.<wait>
+<CMD 0F 02 00>("Dandy"... Who calls
+ themselves that...)<wait>
+<CMD 0F 03 00>Take this with you.<wait>
+You've earned the right
+to carry it.
+#### 1EFF7C:150
+<CMD 0F 03 00>You've probably heard from the Doc,<wait>
+but whoever is controlling
+the Mecha Duelists<wait>
+seems to be seriously bad news.
+You watch yourself too!<wait>
+<CMD 0F 01 00><CMD 0D 20 00><CMD 0E 30 00>
+#### 1EFF7C:152
+<CMD 0F 02 00>Dang it!<wait>
+<CMD 0F 03 00>Not good enough yet.<wait>
+Come back once you're more
+confident. I'll take you on.<wait>
+<CMD 0F 01 00><CMD 0D 20 00><CMD 0E 30 00>
+#### 1EFF7C:154
+<CMD 0F 03 00>Oh, you're back again.<wait>
+<CMD 0F 02 00>Let's duel!
+I won't lose this time!
+#### 1EFF7C:156
+<CMD 0F 02 00>Ah!
+Mr. Jamira!<wait>
+<CMD 0F 03 00>Well, if it ain't <CMD 0A>.<wait>
+You doing your training like
+your master told you?<wait>
+<CMD 0F 02 00>Yeah!<wait>
+<CMD 0F 03 00>Good, good. By the way,
+those Puzzle Card thingies...<wait>
+how many have you got?
+{@36}1 card{@108}2 cards<CMD 05 03 02 0C 02>
+#### 1EFF7C:157
+<CMD 0F 02 00>I've only got my first one.<wait>
+<CMD 0F 03 00>I-I see, I see.
+I've only got one too. Same as you!<wait>
+(Actually I don't have any yet!)<wait>
+<CMD 0F 02 00>................<wait>
+<CMD 0F 03 00>By the way...
+have you seen Hakuoh?<wait>
+I hear he's got
+a Puzzle Card too...<wait>
+<CMD 0F 02 00>Hakuoh?<wait>
+<CMD 0F 03 00>Oh right, <CMD 0A>,
+you've never met Hakuoh.<wait>
+He's a former Japan champion,
+a long-haired, wimpy-looking guy.<wait>
+Back in the day, he was
+one of my rivals too, y'know.<wait>
+<CMD 0F 02 00>Whoa! Mr. Jamira,
+you're seriously amazing!<wait>
+<CMD 0F 03 00>Heh heh heh, I guess.
+Don't stare, you'll make me blush.<wait>
+Alright, I'm in a good mood today,
+so I'll give you this.
+#### 1EFF7C:158
+<CMD 0F 03 00>Oops, look at the time.
+Where Hakuoh is...<wait>
+maybe George would know...
+Well, see ya!
+#### 1EFF7C:159
+<CMD 0F 02 00>I've got two now.<wait>
+<CMD 0F 03 00>T-t-t-two already!?<wait>
+<CMD 0F 02 00>Yeah. How many do
+you have, Mr. Jamira?<wait>
+<CMD 0F 03 00>M-m-m-me? Me?
+I've got two as well, yup.<wait>
+<CMD 0F 02 00>Cool!<wait>
+<CMD 0F 03 00>By the way...
+have you seen Hakuoh?<wait>
+I hear he's got
+a Puzzle Card too...<wait>
+<CMD 0F 02 00>Hakuoh?<wait>
+<CMD 0F 03 00>Oh right, <CMD 0A>,
+you've never met Hakuoh.<wait>
+He's a former Japan champion,
+a long-haired, wimpy-looking guy.<wait>
+Back in the day, he was
+one of my rivals too, y'know.<wait>
+<CMD 0F 02 00>Whoa! Mr. Jamira,
+you're seriously amazing!<wait>
+<CMD 0F 03 00>Heh heh heh, I guess.
+Don't stare, you'll make me blush.<wait>
+Oops, look at the time.
+Where Hakuoh is...<wait>
+maybe George would know...
+Well, see ya!
+#### 1EFF7C:161
+<CMD 0F 03 00>Hm? Back again?
+What's up?<wait>
+<CMD 0F 02 00>Where's this Hakuoh guy?<wait>
+<CMD 0F 03 00>What's this, out of nowhere...<wait>
+<CMD 0F 02 00>Well... Mr. Jamira said
+you might know where<wait>
+this Hakuoh guy is,
+George...<wait>
+<CMD 0F 03 00>"MISTER" Jamira!?<wait>
+<CMD 0F 02 00>Yeah!
+He's my master!<wait>
+<CMD 0F 03 00>I-I see...<wait>
+Well, whoever it is,
+it's good to have a master.<wait>
+Now, about where Hakuoh is...
+I can't just tell you that.<wait>
+<CMD 0F 02 00>Another duel?
+I'll fight you as often as it takes!<wait>
+<CMD 0F 03 00>No...<wait>
+Bring me the card
+I tell you to.<wait>
+<CMD 0D 10 00>
+#### 1EFF7C:163
+<CMD 0F 02 00>Whaaat!?
+You're gonna take my cards!?<wait>
+<CMD 0F 03 00>Don't make it sound so bad!<wait>
+I won't take it.
+Just bring it here, that's all.<wait>
+<CMD 0D 10 00>
+#### 1EFF7C:165
+<CMD 0F 02 00>Oh, is that all?
+Then it's a piece of cake!<wait>
+So, what do I need to bring?
+#### 1EFF7C:166
+<CMD 0F 03 00>Alright then...<wait>
+Bring me
+Iris.<wait>
+<CMD 0F 02 00>Heh heh heh!
+I already have Iris!<wait>
+Here, how's that!
+#### 1EFF7C:167
+<CMD 0F 03 00>Bring me
+<CMD 0B>.<wait>
+<CMD 0F 02 00>Dang it, that's one
+card I don't have...<wait>
+Wait for me!
+I'll get it right away!<wait>
+<CMD 0F 01 00><CMD 0D 20 00><CMD 0E 30 00>
+#### 1EFF7C:169
+<CMD 0F 03 00>Well? Did you find
+<CMD 0B>?<wait>
+<CMD 0F 02 00>Wait a little longer,
+I'm still looking!<wait>
+<CMD 0F 01 00><CMD 0D 20 00><CMD 0E 30 00>
+#### 1EFF7C:171
+<CMD 0F 03 00>Well? Did you find
+<CMD 0B>?<wait>
+<CMD 0F 02 00>Heh heh heh!
+Found it!
+#### 1EFF7C:172
+<CMD 0F 03 00>Oh! Not bad at all!<wait>
+Alright, a promise is a promise.
+Hakuoh said he's entering the arena.<wait>
+If you want to fight him,
+win your way through the arena!<wait>
+<CMD 0F 02 00>Thanks, George!<wait>
+<CMD 0F 03 00>Well, good luck!
+#### 1EFF7C:174
+<CMD 0F 02 00>Ah! Shobu Kirifuda!
+Today we're dueling for sure!<wait>
+<CMD 0F 03 00>Sure, let's do it!<wait>
+<CMD 0F 02 00>Huh... for real!?
+I thought you'd turn me down again.<wait>
+<CMD 0F 03 00>I've got time on my hands!
+Plus, at the last arena<wait>
+some weirdo meant we
+never got to fight!<wait>
+<CMD 0F 02 00>Yes!
+I'll show you how strong I am!<wait>
+<CMD 0F 03 00>Sure, bring it on!
+#### 1EFF7C:176
+<CMD 0F 02 00>Yes!<wait>
+<CMD 0F 03 00>Didn't think I'd lose!<wait>
+<CMD 0F 02 00>Heh heh, how about that!
+I beat the best duelist in Japan!<wait>
+<CMD 0F 03 00>I didn't think you'd be this strong...
+Then again, come to think of it,<wait>
+<CMD 0A> did win
+the arena.<wait>
+Oh, I know, take this.
+I bet you can make good use of it.
+#### 1EFF7C:177
+<CMD 0F 02 00>WITH THIS MACHINE BODY
+AND MY NEWLY ACQUIRED<wait>
+"HEART," HUMANS WILL
+BE CHILD'S PLAY!<wait>
+<CMD 0F 01 00><CMD 0D 20 00><CMD 0E 30 00>
+#### 1EFF7C:178
+<CMD 0F 03 00>......Alright!<wait>
+Next time we duel,
+I won't let my guard down!<wait>
+<CMD 0F 02 00>Hah! No matter how many times
+we play, I'll win!<wait>
+<CMD 0F 03 00>Big talk, you!
+Then at the next arena,<wait>
+let's settle this properly!
+I'll be waiting in the final!<wait>
+<CMD 0F 01 00><CMD 0D 20 00><CMD 0E 30 00>
+#### 1EFF7C:180
+<CMD 0F 02 00>Dang it!
+I was so close!<wait>
+<CMD 0F 03 00>Hahaha, close one.
+You were doing pretty well.<wait>
+But you'll never beat me
+with that just yet.<wait>
+<CMD 0D 10 00>
