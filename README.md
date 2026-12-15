@@ -43,7 +43,8 @@ python newcards/card_editor.pyw
 ```
 
 **Build ROM** in the editor (or `python newcards/build_new.py`) writes `build/private/DM3_NEW.gba`, a 32 MB ROM with
-the new cards. In the game, the password `OLDCARDS` gives four of every old and new card, once.
+the new cards. In the game, the password `NEWCARDS` gives four of every new card (repeatable); `OLDCARDS` gives four of
+every old and new card, once.
 
 ### With or without the Duel Masters 2 ROM
 

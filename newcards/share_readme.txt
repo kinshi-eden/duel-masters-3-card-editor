@@ -31,4 +31,7 @@ The new cards' pictures
   pick the pictures.
 
 Get the new cards in the game
-  The password OLDCARDS gives four of every old and new card, once. The card file has five more pages for them.
+  The password NEWCARDS gives four of every new card. You can enter it again for more (up to 9 of each card).
+  The password OLDCARDS gives four of every old and new card, but only once. If you already used it in an earlier
+  version, use NEWCARDS.
+  The card file has five more pages for the new cards.
