@@ -197,7 +197,8 @@ BLOCKS = {
     0x64771C: (32, [(L, (22, 2, 120, 14), "RIVAL SELECT", dict(font="bold")),
                     (L, (217, 0, 227, 8), "DL", dict(font="tiny")), (L, (227, 0, 252, 8), "RT", dict(font="tiny")),
                     (L, (217, 8, 227, 16), "W", dict(font="tiny")),
-                    (L, (90, 19, 142, 24), "PUZZLE DECK", dict(font="micro"))]),
+                    (L, (90, 19, 142, 24), "PUZZLE DECK", dict(font="micro")),
+                    (L, (160, 16, 208, 18), "", {})]),   # lower 2 rows of the old kana (tiles 0x54-0x59)
     # classroom background (Full-Throttle Bolshack Class sign, blackboard), edited through its tilemap
     # sign inside: rows 4-15 (x 98-150 above row 9, x 100-148 below): BOLSHACK 3x7 rows 4-10, CLASS 3x5 rows 11-15 (the visible scroll is narrower than 98-150)
     0x640080: (32, [(L, (98, 4, 150, 9), "", dict(bg=15)), (L, (100, 9, 148, 16), "", dict(bg=15)),
