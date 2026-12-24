@@ -714,8 +714,7 @@ Too bad,
 <CMD 0A>.<wait>
 Watch your shields
 against Set 3 decks!<wait>
-After Deep Green Magic Circle
-or Emeral,<wait>
+After Mana Nexus or Emeral,<wait>
 there's a good chance a Shield
 Trigger has been hidden!<wait>
 Early in a duel, it can help
@@ -732,7 +731,7 @@ When there's a rival
 you just can't beat,<wait>
 put cards that are strong
 against their civilization in your deck!<wait>
-Aries and Genocide have
+Aeris and Photocide have
 high power. I recommend them!<wait>
 Come back to the arena!
 #### 1C2CEC:231 @1C29AF term=F8

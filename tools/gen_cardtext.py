@@ -15,7 +15,9 @@ import os, re, sys, json, glob, collections, itertools
 sys.stdout.reconfigure(encoding="utf-8")
 T = os.path.dirname(os.path.abspath(__file__)); B = os.path.dirname(T)
 JP = os.path.join(B, "script_jp"); OUT = os.path.join(B, "translation", "zz_cardtext.txt")
-W = {int(k, 16): v for k, v in json.load(open(os.path.join(B, "build", "en_widths.json"))).items()}
+_WF = os.path.join(B, "build", "en_widths.json")
+if not os.path.exists(_WF): raise SystemExit("build/en_widths.json is missing: run build.py once first, it makes the font width tables")
+W = {int(k, 16): v for k, v in json.load(open(_WF)).items()}
 MAXW = 216
 HDR = re.compile(r"^#### ([0-9A-F]{6}):(\d{3}) .*\n((?:(?!#### ).*\n?)*)", re.M)
 ICON = r"(?:\{K27[0-9A-F]\}|[☺↺👁ヽ・品])"   # 品 = the triple-breaker icon as decoded in set B

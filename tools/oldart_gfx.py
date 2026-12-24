@@ -65,6 +65,12 @@ ART_MAP = [art_map(0), art_map(1)]         # index: 0 creature (also evolution),
 # units digit of a two-digit cost (10-12: no card of DM3 has them; 13 exists): 3x5 pixels, F = white, i = inside colour
 UNITS = {0: ["FFF", "FiF", "FiF", "FiF", "FFF"], 1: ["iFi", "FFi", "iFi", "iFi", "iFi"], 2: ["FFF", "iiF", "FFF", "Fii", "FFF"]}
 
+_THUMBS = {}                               # thumbnails already unpacked (of one ROM)
+def thumb(rom, a):
+    if _THUMBS.get("rom") is not rom: _THUMBS.clear(); _THUMBS["rom"] = rom
+    if a not in _THUMBS: _THUMBS[a] = lz77(rom, a)[0]
+    return _THUMBS[a]
+
 def thumb_templates(rom, need):
     """{(class, civilization, cost): 384-byte thumbnail without art} for the card ids in `need`, built from the
     thumbnails the ROM has (everything here is DM3 data):
@@ -77,16 +83,18 @@ def thumb_templates(rom, need):
     ptr = lambda i: struct.unpack_from("<I", rom, TH3 + 4 * (i - 1))[0]
     e = lambda i: rom[DB + 32 * i:DB + 32 * i + 32]
     cls = lambda i: 1 if e(i)[2] == 1 else 0
-    models = collections.defaultdict(list); needset = set(need)
+    models = collections.defaultdict(list); needset = set(need); rom = bytes(rom)
     for i in range(1, 696):
         if i in needset or e(i)[5] == 5: continue
-        t = lz77(bytes(rom), ptr(i) - 0x08000000)[0]
+        t = thumb(rom, ptr(i) - 0x08000000)
         if len(t) != TH_SIZE: raise SystemExit("old card art: thumbnail of card %d is not %d bytes" % (i, TH_SIZE))
         models[cls(i), e(i)[0]].append(t); models[cls(i), e(i)[0], e(i)[3]].append(t)
-    def mode(ts, p, prefer=None):
-        c = collections.Counter(t[p] for t in ts)
+    def common(values, prefer=None):
+        c = collections.Counter(values)
         return min(c, key=lambda v: (-c[v], v != prefer, v))
-    frame = {k: bytes(mode(ts, p) for p in range(TH_SIZE)) for k, ts in models.items() if len(k) == 2}
+    mode = lambda ts, p, prefer=None: common([t[p] for t in ts], prefer)
+    civs = {e(i)[0] for i in need}
+    frame = {k: bytes(common(v) for v in zip(*ts)) for k, ts in models.items() if len(k) == 2 and k[1] in civs}
     tile0 = [th_off(x, y) for y in range(8) for x in range(8)]
     out = {}; how = collections.Counter()
     for i in need:

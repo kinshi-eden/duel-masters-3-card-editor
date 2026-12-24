@@ -23,14 +23,14 @@ and put it into your hand.
 Tap opposing creatures
 in the battle zone.
 #### 1C53C0:141
-Choose up to <CMD 07> cards in the
-mana zone; return them to hand.
+Choose up to <CMD 07> card(s) in the
+mana zone to return to hand.
 #### 1C53C0:142
 You can draw <CMD 07> card(s).
 Cards left in deck: <CMD 08>
 #### 1C53C0:143
-Return all creatures with power
-2000 or less to their hands.
+Return all power 2000 or less
+creatures to their owners' hands.
 #### 1C53C0:144
 Choose 1 creature in the battle
 zone and return it to the hand.
@@ -56,7 +56,7 @@ their creatures to destroy.
 Choose 1 of your creatures in
 the battle zone to destroy.
 #### 1C53C0:152
-Draw a card with <CMD 0A>?
+Draw with <CMD 0A>?
 {@}Yes{@}No   Deck: <CMD 07><CMD 2C 00 02 06 02>
 #### 1C53C0:153
 Destroy all creatures
@@ -143,8 +143,8 @@ from your graveyard to your hand.
 Returned Angel C. and Demon C.
 from the graveyard to the hand.
 #### 1C53C0:181
-Reveal the top 5 cards; put the
-Light and Darkness cards into hand.
+Reveal the top 5 cards; put Light
+and Darkness cards into your hand.
 #### 1C53C0:182
 Put the Light and Darkness cards
 into the hand.
@@ -152,8 +152,8 @@ into the hand.
 Destroy all creatures
 except Darkness creatures.
 #### 1C53C0:184
-Choose <CMD 07> card(s) face down from
-your opponent's hand; discard them.
+Choose <CMD 07> face-down card(s) in
+your opponent's hand to discard.
 #### 1C53C0:185
 Choose 1 Living Dead in your
 graveyard; return it to your hand.
@@ -204,8 +204,8 @@ or less; return it to the hand.
 Search your deck for 1 Water
 card and put it into your hand.
 #### 1C53C0:202
-Choose 1 Darkness creature in your
-graveyard; return it to your hand.
+Return 1 Darkness creature from
+your graveyard to your hand.
 #### 1C53C0:203
 Put 1 of your mana cards in the
 graveyard to power up.
@@ -231,12 +231,12 @@ mana zone; return it to their hand.
 Destroy 1 of your creatures
 to power up.
 #### 1C53C0:211
-Three-Eyed DF gained Double
-Breaker and power +2000.
+Three-Eyed Dragonfly gained
+Double Breaker and power +2000.
 #### 1C53C0:212
 No card was drawn.
 #### 1C53C0:213
-Draw a card with <CMD 0A>?
+Draw with <CMD 0A>?
 {@}Yes{@}No   Deck: <CMD 07><CMD 2C 00 02 06 02>
 #### 1C53C0:214
 Check the cards in the graveyard.
@@ -258,46 +258,46 @@ Attack the player.
 Nothing is chosen. Is that OK?
 {@}Yes{@}No<CMD 17 03 02 0C 02>
 #### 1C53C0:221
-<CMD 0A> attacked the player.
-Choose a blocker.
+<CMD 0A> attacked
+the player. Choose a blocker.
 #### 1C53C0:222
-The destroyed Daba Torre
+The discarded Dava Torey
 came into the battle zone.
 #### 1C53C0:223
-Choose 1 Obsidian B. in your mana
-zone to put into the battle zone.
+Choose 1 Obsidian Scarab from
+mana to put into the battle zone.
 #### 1C53C0:224
-Put Obsidian B. from the mana
+Put Obsidian Scarab from the mana
 zone into the battle zone.
 #### 1C53C0:225
-Choose the creature with the lowest
-power in the battle zone; destroy it.
+Choose the creature with the
+lowest power; destroy it.
 #### 1C53C0:226
-Choose up to <CMD 07> <CMD 0A> in your
-graveyard; return them to hand.
+Return up to <CMD 07> <CMD 0A>
+from your graveyard to hand.
 #### 1C53C0:227
-Choose 1 Ambush S. in your mana
-zone to put into the battle zone.
+Choose 1 Ambush Scorpion from
+mana to put into the battle zone.
 #### 1C53C0:228
-Put Ambush S. from the mana
-zone into the battle zone.
+Put Ambush Scorpion from the
+mana zone into the battle zone.
 #### 1C53C0:229
-Damned's ability destroys all
+Damudo's ability destroys all
 creatures with power 3000 or less.
 #### 1C53C0:230
-Damned's ability destroyed all
+Damudo's ability destroyed all
 creatures with power 3000 or less.
 #### 1C53C0:231
-Hauks's ability discards
+Schuka's ability discards
 both players' hands.
 #### 1C53C0:232
-Choose a Poppo Chappy
+Choose a Kip Chippotto
 to destroy instead.
 #### 1C53C0:233
 Save <CMD 0A>?
 {@}Yes{@}No<CMD 2C 03 02 0C 02>
 #### 1C53C0:234
-Destroyed Poppo Chappy
+Destroyed Kip Chippotto
 instead of <CMD 0A>.
 #### 1C53C0:235
 Choose the shield
@@ -360,5 +360,5 @@ in the battle zone.
 Look at your opponent's hand,
 choose 1 card and discard it.
 #### 1C53C0:255
-Both players shuffled their hands
-into their decks and drew that many.
+Both players shuffled their hand
+into their deck and drew as many.

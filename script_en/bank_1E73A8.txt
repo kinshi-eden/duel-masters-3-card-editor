@@ -95,7 +95,7 @@
 #### 1E73A8:047 @1E58D2 term=FC
 　　　  Survivor
 #### 1E73A8:048 @1E58E1 term=FC
-　　 Mecha del Sol
+　　Mecha Del Sol
 #### 1E73A8:049 @1E58EF term=FC
 　　Zombie Dragon
 #### 1E73A8:050 @1E5900 term=FC
@@ -161,7 +161,7 @@ Mecha George
 #### 1E73A8:080 @1E59BD term=FC
 　　Gyujiro
 #### 1E73A8:081 @1E59C7 term=FC
-　　 Jamira
+　　Jamira
 #### 1E73A8:082 @1E59D1 term=FC
 　　  Toru
 #### 1E73A8:083 @1E59D8 term=FC
@@ -586,9 +586,9 @@ break one more shield.
 Cards that affect each other
 and become stronger
 when combined.
-Charger spells + Yuuk,
-Phenomenon + Full Command...
-The combos are endless!
+Charger spells + Yuluk,
+Fists of Forever + Relentless
+Blitz... The combos are endless!
 Find your own combos!
 #### 1E73A8:224 @1E6B08 term=FC
 ☺ icon
@@ -611,7 +611,7 @@ use ↺ abilities.
 But even with summoning
 sickness, it can still block!
 #### 1E73A8:227 @1E6C2D term=FC
-A creature summoned on top
+A creature put on top
 of a creature of the given race.
 Without a creature to evolve
 from, you can't summon it.
@@ -713,27 +713,27 @@ and once you have enough mana,
 evolve Innocent Hunter into
 any creature you like!
 #### 1E73A8:242 @1E71FF term=FC
-A Crystal Fusion deck.
+A Mana Bonanza deck.
 Charge mana, no matter what!
 Boost your mana big-time
-with Crystal Fusion,
-then use M. Creation to bring
-back Wyvern and Burlesque
-from your mana zone to evolve!
+with Mana Bonanza,
+then use Mystic Dreamscape to
+bring back a Wyvern and Balesk
+Baj from your mana to evolve!
 #### 1E73A8:243 @1E7272 term=FC
 An extra pack!
 #### 1E73A8:244 @1E727F term=FC
 My treasure card:
-Gilliam!
+Giliam!
 #### 1E73A8:245 @1E7294 term=FC
 My treasure card:
 Amnis!
 #### 1E73A8:246 @1E72A9 term=FC
 My treasure card:
-A. Nebula!
+Astral Warper!
 #### 1E73A8:247 @1E72C2 term=FC
 My treasure card:
-A. Nebula!
+Astral Warper!
 #### 1E73A8:248 @1E72DB term=FC
 You want to trade for this?
 　　　 Yes　　　  No<CMD 17 03 02 0C 02>

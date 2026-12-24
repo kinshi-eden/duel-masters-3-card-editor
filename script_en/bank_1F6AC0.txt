@@ -577,7 +577,7 @@ the Puzzle Card,<wait>
 so that makes me the
 strongest duelist, right?<wait>
 <CMD 0F 03 00>Well then, we'll be starting
-the 2nd Strongest Duelist Cup,<wait>
+the 2nd Ultimate Duelist Showdown,<wait>
 so I'll need all those
 Puzzle Cards back.<wait>
 <CMD 0F 02 00>N... no way!<wait>
@@ -670,7 +670,7 @@ so I'll keep dueling like crazy
 and get even stronger!<wait>
 I won't lose to anyone!
 #### 1F6AC0:118 @1F5E17 term=FC
-I'm not as strong as Sho, but
+I'm not as strong as Shobu, but
 I think I'm stronger than you!
 #### 1F6AC0:119 @1F5E3C term=FC
 Waaaaaah!

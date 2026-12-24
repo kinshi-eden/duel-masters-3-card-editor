@@ -12,6 +12,7 @@ from textgfx import Sheet, label, store
 
 SHEET_REF = 0x63288            # asset table entry holding the strip's address (imgtext may have moved it)
 RECORDS, NREC, W = 0x652B98, 7, 14
+NAME_RECORDS = 0x652DB0        # opponents' names: 24 records of 9x2 tiles
 TITLES = ["BATTLE ARENA", "MONTHLY CUP", "SPRING CHALLENGE", "SUMMER CHALLENGE", "AUTUMN CHALLENGE",
           "WINTER CHALLENGE", "LIMITED BATTLE"]
 FILL_TOP, FILL_BOT = 0x003, 0x023
@@ -37,6 +38,11 @@ def main():
     # input must be the original strip (401 tiles) and records: a second run would append the titles again
     if s.nt != ORIG_TILES or any(t >= s.nt for rec in old for t in rec):
         raise SystemExit("arena_gfx: strip has %d tiles (expected %d): already patched?" % (s.nt, ORIG_TILES))
+    # the name records of Mimi and Mecha Mimi show 美, a blank tile and 美 again: with MI in that tile (imgtext.py) the
+    # second one is moved next to the first. Only once per ROM, so after the check above
+    for r, c in ((3, 4), (22, 6)):
+        for a in (NAME_RECORDS + 36 * r + 2 * c, NAME_RECORDS + 36 * r + 18 + 2 * c):
+            rom[a:a + 4] = rom[a + 2:a + 4] + rom[a:a + 2]
     top, bot = tile_px(s, FILL_TOP), tile_px(s, FILL_BOT)
     known = {tuple(map(tuple, top)): FILL_TOP, tuple(map(tuple, bot)): FILL_BOT}
     new = []

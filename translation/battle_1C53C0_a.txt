@@ -34,8 +34,8 @@ Attack this shield.
 Attack <CMD 0A>.
 {@}Yes{@}No<CMD 17 03 02 0C 02>
 #### 1C53C0:012
-<CMD 0A> attacked a shield.
-Choose a blocker.
+<CMD 0A> attacked
+a shield. Choose a blocker.
 #### 1C53C0:013
 <CMD 0A> is under attack.
 Choose a blocker.
@@ -116,8 +116,8 @@ into the shields.
 Discard 1 card from your hand to
 return Gigastand to your hand.
 #### 1C53C0:040
-Discarded <CMD 0A> and returned
-Gigastand to your hand.
+Discarded <CMD 0A> and
+returned Gigastand to your hand.
 #### 1C53C0:041
 Each player puts 2 cards from their
 mana zone into the graveyard.
@@ -139,13 +139,13 @@ the mana zone to the hand.
 Draw a card? Deck: <CMD 07>
 {@}Yes{@}No<CMD 2C 03 02 0C 02>
 #### 1C53C0:048
-How many will <CMD 0A> draw?
+<CMD 0A>: cards to draw?
 Cards left in deck: <CMD 07>
 #### 1C53C0:049
 Is <CMD 07> OK?
 {@}Yes{@}No<CMD 17 03 02 0C 02>
 #### 1C53C0:050
-How many will <CMD 0A> draw?
+<CMD 0A>: cards to draw?
 Cards left in deck: <CMD 07>
 #### 1C53C0:051
 There are creatures
@@ -154,8 +154,8 @@ that must attack.
 Choose up to <CMD 07> of your creatures
 that can't be blocked this turn.
 #### 1C53C0:053
-Choose up to <CMD 07> opposing creatures
-in the battle zone and tap them.
+Choose opposing creatures to tap
+in the battle zone (up to <CMD 07>).
 #### 1C53C0:054
 Choose 1 of your creatures
 that can't be blocked this turn.
@@ -203,8 +203,8 @@ creature and destroy it.
 Choose 1 card face down from your
 opponent's hand; discard it.
 #### 1C53C0:070
-<CMD 0A> went from the hand
-to the graveyard.
+<CMD 0A> went from
+the hand to the graveyard.
 #### 1C53C0:071
 Choose 1 of your creatures in
 the battle zone to power up.
@@ -227,8 +227,8 @@ put it into the mana zone.
 Choose 1 of your creatures and
 put it into the mana zone.
 #### 1C53C0:078
-Put <CMD 0A> from the battle
-zone into the mana zone.
+Put <CMD 0A> from the
+battle zone into the mana zone.
 #### 1C53C0:079
 Put the top 2 cards of the deck
 into the mana zone.
@@ -236,8 +236,8 @@ into the mana zone.
 Choose a creature from your
 deck and put it into your hand.
 #### 1C53C0:081
-Put <CMD 0A> from the deck
-into the hand.
+Put <CMD 0A> from
+the deck into the hand.
 #### 1C53C0:082
 Search your deck for 1 spell
 and put it into your hand.
@@ -262,8 +262,8 @@ mana zone; put it in the graveyard.
 Choose 1 card from your deck and
 put it into your mana zone.
 #### 1C53C0:090
-Put <CMD 0A> from the deck
-into the mana zone.
+Put <CMD 0A> from
+the deck into the mana zone.
 #### 1C53C0:091
 Choose 1 spell in your mana zone
 and return it to your hand.
@@ -280,8 +280,8 @@ and add it to your shields.
 Added a card from the hand
 to the shields.
 #### 1C53C0:096
-Reveal the top 4 cards of the deck;
-put all Water cards into your hand.
+Reveal the top 4 cards; put all
+Water cards into your hand.
 #### 1C53C0:097
 Put the Water cards into the hand.
 #### 1C53C0:098
@@ -302,8 +302,8 @@ creatures to destroy.
 Choose 1 creature in your mana zone
 to return to your hand.
 #### 1C53C0:104
-Put <CMD 0A> from the battle
-zone into the graveyard.
+Put <CMD 0A> from the
+battle zone into the graveyard.
 #### 1C53C0:105
 Returned <CMD 0A> from
 the mana zone to the hand.
@@ -316,8 +316,8 @@ Choose one race.
 Destroyed creatures in the battle
 zone with power 3000 or less.
 #### 1C53C0:109
-Choose 1 creature in the battle zone
-with power 6000 or less; destroy it.
+Choose 1 creature with power
+6000 or less; destroy it.
 #### 1C53C0:110
 Put <CMD 07> card(s) from the
 shields into the mana zone.
@@ -328,23 +328,23 @@ and add it to your shields.
 Moved <CMD 0A> from the
 mana zone to the shields.
 #### 1C53C0:113
-Choose 1 creature of cost 6 or more
-in your mana zone; return it to hand.
+Choose 1 creature of cost 6+ in
+your mana zone; return it to hand.
 #### 1C53C0:114
 Choose up to <CMD 07> opposing
-creatures in the battle zone.
+creature(s) in the battle zone.
 #### 1C53C0:115
-Choose up to <CMD 07> cards in
+Choose up to <CMD 07> card(s) in
 your opponent's mana zone.
 #### 1C53C0:116
 Returned the opponent's creatures
 and mana cards to the hand.
 #### 1C53C0:117
-Choose up to <CMD 07> cards in your
-mana zone; return them to hand.
+Choose up to <CMD 07> card(s) in your
+mana zone to return to hand.
 #### 1C53C0:118
 Choose up to <CMD 07> opposing
-creatures in the battle zone.
+creature(s) in the battle zone.
 #### 1C53C0:119
 Choose 1 of your creatures
 in the battle zone.
@@ -358,8 +358,8 @@ discards <CMD 07> card(s).
 Choose <CMD 07> card(s) from
 your hand to discard.
 #### 1C53C0:123
-Choose any number of cards in your
-mana zone to put in the graveyard.
+Choose any number of mana cards
+to put in the graveyard.
 #### 1C53C0:124
 Put <CMD 07> mana card(s) in the
 graveyard and drew <CMD 07> card(s).

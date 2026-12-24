@@ -5,11 +5,14 @@ Script format (one entry per string):
   #### <bank-hex>:<index> @<string-offset-hex> term=<terminator-hex>
   <decoded text>          (see codec.py: FA = newline, FB = <wait>+newline)
 """
-import sys,os,struct,json
+import sys,os,struct,json,zlib
 sys.path.insert(0,os.path.dirname(os.path.abspath(__file__)))
 from codec import decode
 from strtables import raw_string
-d=open(sys.argv[1],'rb').read(); out=sys.argv[2]; os.makedirs(out,exist_ok=True)
+d=open(sys.argv[1],'rb').read(); out=sys.argv[2]
+if len(d)==0x800000 and zlib.crc32(d)!=0xD2B9CFB6:     # (a translated ROM, 16 MB, may be read as well)
+    raise SystemExit(sys.argv[1]+" is not the Japanese Rev 1 ROM (8,388,608 bytes, CRC32 D2B9CFB6)")
+os.makedirs(out,exist_ok=True)
 LO,HI=0x1A7000,0x210000
 W=struct.unpack('<%dI'%(len(d)//4),d)
 NEW_LO=0x7B6000  # inserted (translated) strings live here and above

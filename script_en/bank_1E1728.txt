@@ -895,7 +895,7 @@
 ・Your creatures that have
 　Dragon in their race each cost 2
 　less to summon. They can't cost
-　less than 1.
+　less than 2.
 #### 1E1728:191 @1E06F3 term=FC
 ・Destroy one of your opponent's
 　creatures that has power 3000
@@ -926,7 +926,7 @@
 #### 1E1728:197 @1E0890 term=FC
 ・While you have at least one other
 　fire creature in the battle zone,
-　this creature has "Power
+　this creature has "power
 　attacker +3000."
 #### 1E1728:198 @1E08DC term=FC
 
@@ -1095,7 +1095,7 @@
 　in the battle zone and tap it.
 #### 1E1728:235 @1E10FC term=FC
 ・While you have no shields, this
-　creature has "Blocker."
+　creature has "blocker."
 #### 1E1728:236 @1E1129 term=FC
 ・Choose one of your creatures in
 　the battle zone. This turn, it

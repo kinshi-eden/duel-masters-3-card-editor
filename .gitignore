@@ -7,9 +7,8 @@
 *.bps
 script_jp/
 
-# build output (only the banner cache is tracked)
-build/*
-!build/banner_masks.json
+# build output
+/build/
 
 # local tools and analysis output
 tools/armips/armips.exe

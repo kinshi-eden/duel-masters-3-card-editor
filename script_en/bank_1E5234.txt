@@ -48,7 +48,7 @@
 #### 1E5234:011 @1E1DC1 term=FC
 ・While you have no shields, this
 　creature can attack untapped
-　creatures and has "Power
+　creatures and has "power
 　attacker +3000."
 #### 1E5234:012 @1E1E15 term=FC
 ・Charger
@@ -62,8 +62,8 @@
 #### 1E5234:014 @1E1EA6 term=FC
 ・While you have no other
 　creatures in the battle zone, this
-　creature has "Power attacker
-　+4000" and "Double breaker."
+　creature has "power attacker
+　+4000" and "double breaker."
 #### 1E5234:015 @1E1EF2 term=FC
 ・Power attacker +1000
 ・Light stealth
@@ -332,7 +332,7 @@
 　your Dragonoids in the battle
 　zone is an Armored Dragon in
 　addition to its other races, gets
-　+4000 power, and has "Double
+　+4000 power, and has "double
 　breaker."
 #### 1E5234:070 @1E2C7C term=FC
 ・When this creature is destroyed,
@@ -358,7 +358,7 @@
 #### 1E5234:075 @1E2D9D term=FC
 👁 This creature can attack
 　untapped creatures and has
-　"Power attacker +4000."
+　"power attacker +4000."
 #### 1E5234:076 @1E2DDA term=FC
 ・Each creature in the battle zone
 　that has Dragon in its race has
@@ -479,7 +479,7 @@
 ・Choose a race. Until the start of
 　your next turn, each of your
 　creatures in the battle zone of
-　that race gets "Blocker."
+　that race gets "blocker."
 #### 1E5234:097 @1E3428 term=FC
 ・Whenever this creature is
 　attacking your opponent and isn't
@@ -614,7 +614,7 @@
 　power for each darkness
 　creature in your graveyard.
 ・While this creature has power
-　6000 or more, it has "Double
+　6000 or more, it has "double
 　breaker."
 #### 1E5234:119 @1E3BEF term=FC
 ↺ Choose a race. Each creature
@@ -649,10 +649,10 @@
 ・This creature gets +3000
 　power for each card in your hand.
 ・While this creature has power
-　6000 or more, it has "Double
+　6000 or more, it has "double
 　breaker."
 ・While this creature has power
-　15000 or more, it has "Triple
+　15000 or more, it has "triple
 　breaker" instead of "double
 　breaker."
 #### 1E5234:126 @1E3E0A term=FC
@@ -855,11 +855,11 @@
 　shield.
 #### 1E5234:159 @1E490B term=FC
 {K279} Double breaker
-・Whenever you put a creature,
-　you may return a creature that
-　has the same race as that
-　creature from your graveyard to
-　your hand.
+・Whenever you put a creature into
+　the battle zone, you may return a
+　creature that has the same race
+　as that creature from your
+　graveyard to your hand.
 #### 1E5234:160 @1E496C term=FC
 ・Each of your non-Dragon
 　creatures gets "power attacker
@@ -874,9 +874,9 @@
 ・Power attacker +1000
 ・Whenever this creature attacks,
 　you may reveal the top card of
-　your deck. If it's a Dragon, put
-　it. Otherwise, put it into your
-　graveyard.
+　your deck. If it's a Dragon, put it
+　into the battle zone. Otherwise,
+　put it into your graveyard.
 #### 1E5234:163 @1E4A6C term=FC
 ・This creature gets +1000 power
 　for each light card in your
@@ -944,10 +944,9 @@
 ・Power attacker +2000
 #### 1E5234:173 @1E4E6E term=FC
 ・When you put this creature into
-　the battle zone, choose up to 3
-　cards from a player's graveyard.
-　That player adds those cards to
-　their deck and shuffles it.
+　the battle zone, you may choose
+　up to 3 cards in your graveyard
+　and shuffle them into your deck.
 #### 1E5234:174 @1E4ECF term=FC
 ・Whenever a player casts a spell,
 　tap one of your opponent's
@@ -956,13 +955,17 @@
 ↺ Randomly choose a spell in your
 　mana zone and return it to your
 　hand.
-・Your spells cost 3 less to cast.
+・Your spells each cost 3 less to
+　cast. They can't cost less than
+　1.
 #### 1E5234:176 @1E4F74 term=FC
 ・When you put this creature into
 　the battle zone, draw a card.
-・At the end of your turn, return a
-　creature to its owner's hand at
-　random.
+・At the end of your turn, return
+　one of your creatures and one of
+　your opponent's creatures,
+　chosen at random, to their
+　owners' hands.
 #### 1E5234:177 @1E4FF4 term=FC
 {K278} Blocker
 ・This creature can't attack.

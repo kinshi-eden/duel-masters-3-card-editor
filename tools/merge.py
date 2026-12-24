@@ -8,7 +8,9 @@ B = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 JP, EN = os.path.join(B, "script_jp"), os.path.join(B, "script_en")
 HDR = re.compile(r"^#### ([0-9A-F]{6}):(\d{3})(?: .*)?$", re.M)
 
-W = {int(k, 16): v for k, v in json.load(open(os.path.join(B, "build", "en_widths.json"))).items()}
+_WF = os.path.join(B, "build", "en_widths.json")
+if not os.path.exists(_WF): raise SystemExit("build/en_widths.json is missing: run build.py once first, it makes the font width tables")
+W = {int(k, 16): v for k, v in json.load(open(_WF)).items()}
 
 def place(body):
     """{@N} pads with full-width (12 px) and normal (4 px) spaces up to pixel N of the current line"""

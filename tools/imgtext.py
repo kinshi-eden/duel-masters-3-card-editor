@@ -37,12 +37,12 @@ REST = {0x8EA9C: 31}   # DUEL START
 DS_FONT = os.path.join(os.environ.get("WINDIR", "C:/Windows"), "Fonts", "seguibl.ttf")
 XS_DS = (1.0, 0.9, 0.8, 0.72)
 MB = dict(layers=2, shear=0.2, bold=True)
-TS = dict(inkset=(15, 4, 5, 6, 7, 8, 9), font="thin")
+TS = dict(inkset=(15, 4, 5, 6, 7, 8, 9), fonts=("thin", "tiny"))
 BT = dict(inkset=(15, 12, 13, 14), fonts=("bold", "thin"), align="left")
 def DT(verb, who):     # title: verb cells 9-13, owner cells 14-17, "GRAVE" cells 18-20
-    return [(L, (72, 3, 112, 13), verb, TS), (L, (112, 3, 144, 13), who, TS), (L, (144, 3, 168, 13), "GRAVE", TS)]
+    return [(L, (72, 3, 112, 14), verb, TS), (L, (112, 3, 144, 14), who, TS), (L, (144, 3, 168, 14), "GRAVE", TS)]
 def DT2(verb):         # deck lists: verb cells 10-14, 山札 cells 16-19
-    return [(L, (80, 3, 128, 13), verb, TS), (L, (128, 3, 160, 13), "DECK", TS)]
+    return [(L, (80, 3, 128, 14), verb, TS), (L, (128, 3, 160, 14), "DECK", TS)]
 SL = dict(ink=14, ring=10, inkset=(14, 13, 12), font="bold")
 DB = [(L, (23, 122, 64, 134), "BACK", BT)]
 DB2 = [(L, (23, 138, 64, 150), "BACK", BT)]
@@ -50,6 +50,11 @@ DA = [(L, (23, 121, 96, 134), "PICK CARD", BT)]
 # title menu words: one style for all three (white stroke 1, rings 6/7/9 as the original glyphs), size and baseline
 TM = dict(layers=3, font="banner", height=7, prof=[0, 9, 7, 6, 1], valign="rect")
 COPY_TILES = [[0xC6, 0xC7, 0xC8, 0xC9, None, None], [0x19, 0x1A, 0x1B, 0xCA, 0xCB, 0xCC]]   # "コピー" of the DECK COPY title
+# records of the old packs that also show tiles of the shop sheet 0x606DF4 (main ROM; empty in the base ROM): their
+# names and the strip of grey packs, see pack_table()
+import oldpacks_gfx as _op
+OLD_PACKS = ((_op.NAMES_S + 6 * 0x40, 16, 10), (_op.ROW2, _op.ROW_W, _op.ROW_H))
+
 BLOCKS = {
     # title screen menu (one option shown at a time; PUSH START is already English)
     # Sprite pieces: FREE DUEL = sheet x 8-120 row 0; NEW GAME = x 152-240 row 16; CONTINUE = x 128-192 row 0
@@ -86,10 +91,13 @@ BLOCKS = {
         # graph header TOTAL / CREATURE / SPELL: records rewritten in main() (deck balance header)
         ]),
     0x66C3FC: (32, DECKEDIT + [
-        (L, (100, 56, 128, 66), "OK", {}),
-        (L, (17, 77, 47, 85), "CARD", {}), (L, (17, 85, 47, 93), "CENTER", {}),      # buttons at x 16 / 48
-        (L, (49, 77, 79, 85), "UNDO", {}), (L, (49, 85, 79, 93), "ALL", {}),
-        (L, (98, 74, 140, 84), "LINK", {}), (L, (102, 92, 140, 102), "TRADE", {}),
+        (L, (97, 56, 127, 66), "OK", {}),
+        (L, (17, 77, 47, 85), "CARD", {}), (L, (17, 85, 47, 93), "SELECT", {}),      # buttons at x 16 / 48
+        # the upper tiles of this button (rows 72-79) are also the top of the OK button: one word, below them
+        (L, (49, 77, 79, 80), "", {}), (L, (49, 80, 79, 93), "RESET", {}),
+        # two words with a lightning bolt between them (rows 84-95; x 98-99 is the border)
+        (L, (100, 74, 140, 84), "LINK", {}), (L, (131, 93, 140, 95), "", {}), (L, (100, 95, 117, 96), "", {}),
+        (L, (121, 95, 140, 96), "", {}), (L, (100, 96, 140, 103), "TRADE", {}),
         (L, (148, 74, 224, 86), "CARDS TO GIVE", {}), (L, (150, 92, 187, 102), "GET", {})]),
     # deck edit sort menu sprites
     0x11186C: (32, [(L, (88, 2, 121, 9), "OK", {}), (L, (138, 6, 182, 13), "SORTING", {}),
@@ -151,11 +159,13 @@ BLOCKS = {
                     (L, (194, 36, 224, 44), "CLEAR", dict(font="thin", align="left")),
                     (L, (226, 36, 254, 44), "CASE", dict(font="thin", align="left")),
                     (L, (8, 52, 60, 61), "", {}), (L, (10, 52, 40, 60), "NAME", dict(font="thin", align="left")),
-                    (L, (74, 48, 92, 56), "U/D", dict(bg=0))]),
-    0x12D688: (32, [(L, (136, 2, 178, 12), "HELP", {}), (L, (198, 2, 252, 12), "BUILD DECK", {})]),
-    # duel menu buttons (dark text 3 on stripes)
-    0x11F2B0: (32, [(L, (64 * k + 10, 3, 64 * k + 54, 11), t, dict(ink=3, inkset=(3, 8)))
-                    for k, t in enumerate(("BACK", "MY GRAVE", "OPP GRAVE", "SURRENDER"))]),
+                    (L, (72, 48, 80, 56), "U", dict(bg=0)), (L, (80, 48, 88, 56), "D", dict(bg=0))]),
+    0x12D688: (32, [(L, (136, 2, 178, 9), "HELP", {}), (L, (198, 2, 250, 9), "BUILD DECK", {})]),
+    # duel menu buttons (dark text 3 on stripes); the fourth one lies 2 px lower. The first row of the kana lies on
+    # a plain row of the button (colour 3)
+    0x11F2B0: (32, [(L, (64 * k + 9, y, 64 * k + 55, y + 1), "", dict(bg=3)) for k, y in enumerate((2, 2, 2, 4))] +
+                   [(L, (64 * k + 9, y + 1, 64 * k + 55, y + 9), t, dict(ink=3, inkset=(3, 8)))
+                    for k, (t, y) in enumerate((("BACK", 2), ("MY GRAVE", 2), ("OPP GRAVE", 2), ("SURRENDER", 4)))]),
     # あと N まい (N cards left)
     0x11F9D0: (32, [(L, (200, 0, 216, 12), "", dict(bg=0))]),   # まい block (x 200-216, y 16-32): copied in main()
     # the same あと / まい tiles in the duel sprite sheet (used by the tutorial's cost counter), x 240-256 y 96-128
@@ -164,18 +174,26 @@ BLOCKS = {
     0x62253C: (32, [(J, [(32, 3, 96, 14), (120, 3, 136, 14)], "DECK SELECT", dict(font="bold")),
                     (L, (136, 3, 200, 14), "DECK MENU", dict(font="bold")), (L, (200, 8, 216, 14), "", {}),
                     (L, (216, 17, 224, 23), "", {}),
-                    # deck trade screen words (link only; the half-glyph pieces in rows 56-96 are left)
-                    (L, (102, 48, 154, 56), "GIVE DECK", {}), (L, (164, 48, 196, 56), "GET", {}),
-                    (L, (158, 56, 234, 64), "DECK TO TRADE", {}), (L, (206, 64, 256, 72), "GIVE DECK", {}),
-                    (J, [(246, 56, 256, 64), (0, 64, 64, 72)], "CAN CHECK", {}), (L, (0, 72, 26, 80), "GET", {}),
-                    (L, (82, 80, 160, 88), "GIVE DECK", {}), (L, (206, 80, 244, 88), "GET", {}),
-                    (L, (94, 88, 130, 96), "CARD", {}),
                     # DECK COPY title (deck menu > DECK COPY; BG 3 map of the screen, Dec 5): row 0 = tiles 0x11-0x14
                     # (the "DECK" of DECK MENU above) + 0xC6-0xC9 + two plain bar tiles, row 1 = 0x31-0x34 +
                     # 0x19-0x1B + 0xCA-0xCC: the kana "コピー" were left. "COPY" goes where "MENU" follows "DECK"
-                    # (2 px into the first tile). Drawn after "GIVE DECK" above, whose rectangle starts in tile 0xCC.
+                    # (2 px into the first tile)
                     (TG, (COPY_TILES, (0, 0, 48, 16)), "", {}),
-                    (TG, (COPY_TILES, (2, 3, 32, 14)), "COPY", dict(font="bold", align="left"))]),
+                    (TG, (COPY_TILES, (2, 3, 32, 14)), "COPY", dict(font="bold", align="left"))],
+               # titles of the deck trade screen: four 12x2 records, the third is "DECK かくにん" (deck check)
+               [((0x623EBE, 12, 8, 0x200), [(L, (40, 35, 88, 46), "", {}),
+                                            (L, (42, 35, 88, 46), "CHECK", dict(font="bold", align="left"))]),
+                # trade check of the link cable: deck screen 0x623FF6 and card screen 0x6244A6 (one title and one text
+                # in the green box for both), menu words (four 6x2 records) and headers (7x1 and 10x2 records). Where
+                # records share tiles the first word is drawn last: its tiles are also those of the two screens
+                ((0x623FF6, 30, 20, 0x200), [(L, (13, 3, 91, 14), "TRADE CHECK", {}), (L, (64, 119, 72, 120), "", {}),
+                                             (L, (12, 120, 92, 127), "YOU CAN CHECK", {}), (L, (16, 129, 88, 138), "THE TRADE", dict(font="thin"))]),
+                ((0x6244A6, 30, 20, 0x200), [(L, (72, 119, 88, 120), "", {}), (L, (12, 120, 92, 127), "YOU CAN CHECK", {})]),
+                ((0x624956, 6, 8, 0x200), [(L, (0, 16 * r + 4, 48, 16 * r + 13), t, {}) for r, t in
+                                           ((3, "GET CARDS"), (2, "GIVE CARDS"), (1, "GET DECK"), (0, "GIVE DECK"))]),
+                ((0x6249B6, 7, 2, 0x200), [(L, (5, 10, 16, 11), "", {}), (L, (5, 11, 49, 16), "GET DECK", dict(font="micro")),
+                                           (L, (5, 3, 49, 8), "GIVE DECK", dict(font="micro"))]),
+                ((0x624E82, 10, 4, 0x200), [(L, (2, 21, 80, 30), "GET CARDS", {}), (L, (2, 5, 80, 14), "GIVE CARDS", {})])]),
     0x615658: (32, [(L, (30, 2, 112, 14), "DECK SELECT", dict(font="bold")),
                     (L, (128, 2, 208, 14), "SAVAGE BEAT", dict(font="bold")),   # tiles 0x0F / 0x1A (x 120-128, 208-216) are the < > caps of every deck-name button
                     (J, [(216, 2, 256, 14), (0, 18, 24, 30)], "TERMINATE", dict(font="boldn")),   # 64 px: bold is 65, boldn (6-px T) 61
@@ -187,18 +205,19 @@ BLOCKS = {
     0x629B10: (32, [(L, (16, 0, 96, 2), "", {}),   # top border rows (col 9 is moved to tile 0x5F in main())
                     (L, (16, 2, 96, 14), "CARD FILE", dict(font="bold")),
                     (L, (136, 18, 144, 24), "", {})]),   # tile 0x51 (title row 1, col 12): leftover glyph dot
-    0x641E3C: (32, [(L, (22, 2, 108, 14), "DECK LIBRARY", dict(font="bold")),
+    0x641E3C: (32, [(L, (24, 2, 104, 14), "DECK LIBRARY", dict(font="bold")),
                     (L, (192, 2, 200, 8), "", {})]),
     # tournament logos (バトルアリーナ / シーズナル チャレンジ)
     0x15B880: (32, [(BN, (96, 0, 192, 16), "BATTLE ARENA", dict(span=(96, 192)))]),
     0x15C2B8: (32, [(BN, (0, 0, 95, 32), "SEASONAL", dict(span=(0, 95))),
                     (BN, (95, 0, 192, 32), "CHALLENGE", dict(span=(95, 192)))]),
     # rival select
-    0x64771C: (32, [(L, (22, 2, 120, 14), "RIVAL SELECT", dict(font="bold")),
-                    (L, (217, 0, 227, 8), "DL", dict(font="tiny")), (L, (227, 0, 252, 8), "RT", dict(font="tiny")),
+    0x64771C: (32, [(L, (24, 2, 118, 14), "RIVAL SELECT", dict(font="bold")),
+                    # RT ends at x 248: the tile x 248-255 is the "." of the win rate
+                    (L, (217, 0, 227, 8), "DL", dict(font="tiny")), (L, (227, 0, 231, 8), "", {}), (L, (231, 0, 248, 8), "RT", dict(font="tiny")),
                     (L, (217, 8, 227, 16), "W", dict(font="tiny")),
-                    (L, (90, 19, 142, 24), "PUZZLE DECK", dict(font="micro")),
-                    (L, (160, 16, 208, 18), "", {})]),   # lower 2 rows of the old kana (tiles 0x54-0x59)
+                    # label over the name of the player's deck (じぶんのデッキ): tiles 0x4B-0x51 above 0x54-0x5A
+                    (TG, ([list(range(0x4B, 0x52)), list(range(0x54, 0x5B))], (4, 3, 51, 10)), "YOUR DECK", dict(font="micro"))]),
     # classroom background (Full-Throttle Bolshack Class sign, blackboard), edited through its tilemap
     # sign inside: rows 4-15 (x 98-150 above row 9, x 100-148 below): BOLSHACK 3x7 rows 4-10, CLASS 3x5 rows 11-15 (the visible scroll is narrower than 98-150)
     0x640080: (32, [(L, (98, 4, 150, 9), "", dict(bg=15)), (L, (100, 9, 148, 16), "", dict(bg=15)),
@@ -208,15 +227,28 @@ BLOCKS = {
                     (L, (102, 22, 108, 24), "", dict(bg=6)),   # dakuten of デ above the board text
                     (L, (90, 24, 158, 37), "DUEL BASICS!", dict(ink=15, inkset=(15, 14, 13, 9, 11), font="thin"))],
                (0x6418EC, 30, 20, 0)),
-    # shop header: badge count label (バッジ N個)
-    0x606DF4: (32, [(L, (108, 8, 140, 16), "BADGE", {}), (L, (150, 9, 160, 16), "", {})]),
+    # link error screen: title 通信エラー
+    0x6C3038: (32, [(L, (88, 3, 152, 13), "LINK ERROR", {})], (0x6F5188, 30, 20, 0)),
+    # shop sheet: badge count label (バッジ N個) of the badge shop, the titles of that shop (its map 0x60A124 and the
+    # two 12x2 records at 0x60A72A) and the prize card screen (map 0x60B606; the set number is a 1x2 record at
+    # 0x60BF66, x 136-143). The sheet must end below BG tile 640, see pack_table(). EXTRA PACK shares tiles 493 / 496
+    # with the pack names, which pack_table() has redrawn by now: its rectangles cover the full height of the cells
+    0x606DF4: (32, [(L, (112, 8, 144, 16), "BADGE", {}), (L, (150, 9, 160, 16), "", {})], [
+        ((0x60A124, 30, 20, 0, ((0x60A5EA, 16, 10), (0x60A72A, 12, 4)) + OLD_PACKS, False, 640), [
+            (L, (24, 0, 120, 16), "EXTRA PACK", dict(font="bold"))]),
+        ((0x60A72A, 12, 4, 0, ((0x60A5EA, 16, 10), (0x60A124, 30, 20), (0x60B606, 30, 20)) + OLD_PACKS, False, 640), [
+            (L, (0, 0, 96, 16), "EXTRA PACK", dict(font="bold")), (L, (0, 16, 96, 32), "PROMO CARDS", dict(font="bold"))]),
+        ((0x60B606, 30, 20, 0, ((0x60A5EA, 16, 10), (0x60A124, 30, 20), (0x60BF66, 1, 8)) + OLD_PACKS, False, 640), [
+            (L, (68, 3, 175, 13), "PRIZE CARD SELECT", {}),
+            (L, (80, 83, 134, 93), "SPIRIT SET", dict(align="right")), (L, (144, 83, 159, 93), "", {})])]),
     # Survivor ability scene (duel): window (frame 9) and the six Survivor names (frames 2-7)
     0x9AC40: (32, [], None, dict(
-        [(9, [(L, (79, 46, 178, 57), "SURVIVOR ABILITY", dict(ink=1, inkset=(1, 3, 6, 8))),
-              (L, (82, 104, 117, 114), "OK", dict(ink=12, inkset=(12, 1, 3), font="bold")),
-              (L, (160, 104, 191, 114), "END", dict(ink=12, inkset=(12, 1, 3), font="bold"))])] +
-        [(2 + k, [(L, (80, 73, 176, 86), n, dict(ink=1, inkset=(1, 5, 6, 7), font="thin"))]) for k, n in enumerate(
-            ["FORBOS Q", "Q-TRONIC HYPERMIND", "RIPPLE LOTUS Q", "GRAVE WORM Q", "FACTORY SHELL Q", "BRIGADE SHELL Q"])])),
+        [(9, [(L, (74, 46, 181, 60), "SURVIVOR ABILITY", dict(ink=1, inkset=(1, 3, 6, 8), bg=12, font="thin")),
+              (L, (85, 104, 121, 114), "OK", dict(ink=12, inkset=(12, 1, 3), font="bold")),
+              (L, (160, 104, 190, 114), "END", dict(ink=12, inkset=(12, 1, 3), font="bold"))])] +
+        [(2 + k, [(L, (82, 73, 174, 86), n, dict(ink=c, inkset=(1, 2, 3, 4, 5, 6, 7), fonts=("thin", "tiny")))]) for k, (n, c) in enumerate(
+            # white (4) or red (7) as the Japanese names; 1 is only their dark edge
+            [("FORBOS Q", 7), ("Q-TRONIC HYPERMIND", 4), ("RIPPLE LOTUS Q", 4), ("GRAVE WORM Q", 4), ("FACTORY SHELL Q", 7), ("BRIGADE SHELL Q", 7)])])),
     # link dialogs (words placed by code; rewritten in place, white with outline 14 on stripes)
     0x161008: (32, [(L, (96, 0, 133, 16), "IS THIS", dict(inkset=(15, 14), font="thin", ring=14)),
                     (L, (143, 0, 217, 16), "OK?", dict(inkset=(15, 14), font="bold", ring=14)),
@@ -229,12 +261,17 @@ BLOCKS = {
                     (L, (71, 32, 204, 48), "RETURN TO DM CENTER", dict(inkset=(15, 14), font="thin", ring=14)),
                     (L, (27, 48, 64, 64), "", dict(inkset=(15, 14)))]),
     # Card Changer screen (text 5 on stripes), through its tilemap
-    0x65AC3C: (32, [(L, (5, 2, 26, 9), "CIV", dict(ink=5, inkset=(5, 4))), (L, (69, 2, 91, 9), "VIEW", dict(ink=5, inkset=(5, 4))),
-                    (L, (5, 18, 26, 25), "PACK", dict(ink=5, inkset=(5, 4))), (L, (69, 18, 91, 25), "SORT", dict(ink=5, inkset=(5, 4))),
-                    (L, (145, 122, 238, 130), "START ... READ FILE", dict(ink=5, inkset=(5, 4), align="left", font="thin")),
-                    (L, (145, 132, 238, 140), "A BUTTON ... OK", dict(ink=5, inkset=(5, 4), align="left", font="thin")),
-                    (L, (145, 142, 238, 150), "B BUTTON ... CANCEL", dict(ink=5, inkset=(5, 4), align="left", font="thin"))],
-               (0x65B850, 30, 20, 0)),
+    0x65AC3C: (32, [(L, (208, 40, 240, 48), "", dict(bg=0))] +   # values of PACK and SORT: 3x1 tile records at 0x65BD00
+                   [(L, r, t, dict(ink=5, inkset=(5, 4), bg=0, font="micro")) for r, t in (
+                       ((64, 40, 88, 45), "PROMO"), ((160, 40, 184, 45), "COST"), ((216, 40, 240, 45), "POWER"),
+                       ((8, 48, 32, 53), "TYPE"), ((104, 56, 128, 61), "NUMBER"))],
+               [((0x65B850, 30, 20, 0), [
+                    # words inside the slanted ends of their boxes (x 6-22 / 71-87)
+                    (L, (6, 2, 23, 9), "CIV", dict(ink=5, inkset=(5, 4), font="tiny")), (L, (71, 2, 88, 9), "VIEW", dict(ink=5, inkset=(5, 4), font="tiny")),
+                    (L, (6, 18, 23, 25), "PACK", dict(ink=5, inkset=(5, 4), font="tiny")), (L, (71, 18, 88, 25), "SORT", dict(ink=5, inkset=(5, 4), font="tiny")),
+                    (L, (145, 122, 235, 130), "START... READ FILE", dict(ink=5, inkset=(5, 4), align="left", font="thin")),
+                    (L, (145, 132, 235, 140), "A BUTTON... OK", dict(ink=5, inkset=(5, 4), align="left", font="thin")),
+                    (L, (145, 142, 235, 150), "B BUTTON... CANCEL", dict(ink=5, inkset=(5, 4), align="left", font="thin"))])]),
     # Tutorial picture of the card-detail screen (Bolmeteus Steel Dragon). Two raw maps over the sheet:
     # BG1 0x6D3ED4 (name header rows 0-3, ability text rows 14-19) and BG3 0x6D43C0 (the panel), 30x21, from the
     # table at 0x6F6238 / 0x6F64A8 (identical copies at 0x6D0CDC / 0x6D082C are not used by the game); both reuse
@@ -264,16 +301,20 @@ BLOCKS = {
     # (BATTLE ARENA .. LIMITED BATTLE) are re-tiled by arena_gfx.py from their 14x2 records at 0x652B98.
     0x650768: (32, [(L, r, t, dict(inkset=(15, 5, 6, 7, 8), font=None, fonts=("thin", "tiny"))) if isinstance(r[0], int) else
                     (J, r, t, dict(inkset=(15, 5, 6, 7, 8), font=None, fonts=("thin", "tiny"))) for r, t in [
-        ((13, 32, 29, 43), "RND"), ((40, 32, 69, 43), ""), ((115, 32, 156, 43), "SEMIFINAL"),
-        ((157, 32, 198, 43), "FINAL"),
-        ((198, 32, 211, 43), "WIN"), ((211, 32, 223, 43), "-"),
-        ((223, 32, 247, 43), "HAKUOH"), ([(247, 32, 256, 43), (0, 48, 15, 59)], "KOKUJO"),
-        ((15, 48, 30, 59), "MIMI"), ((30, 48, 65, 59), "GYUJIRO"), ((65, 48, 108, 59), "JAMILA"),
-        ((108, 48, 124, 59), "TORU"), ((124, 48, 160, 59), "REKUTA"), ((160, 48, 200, 59), "GEORGE"),
-        ((200, 48, 256, 59), "BUCKETMAN"), ((0, 64, 30, 75), "NANA"), ((30, 64, 64, 75), "POKUNEN"),
-        ((64, 64, 106, 75), "MEGAKICHI"), ((106, 64, 148, 75), "YUKI"), ((148, 64, 172, 75), "MIKUNI"),
-        ((172, 64, 198, 75), "AIZEN"), ((198, 64, 238, 75), "ROOT"), ([(238, 64, 256, 75), (0, 80, 14, 91)], "SIGN"),
-        ((14, 80, 42, 91), "OTA"), ((42, 80, 108, 91), "QP-CHAN"), ((108, 80, 176, 91), "MECHA GEORGE")]]),
+        # round label: six 6x2 records at 0x652D20; the second tile (x 24 / 64 / 80 / 96) is another one per round
+        ([(16, 32, 24, 42), (24, 32, 29, 42)], "RND"), ([(16, 32, 24, 42), (64, 32, 69, 42)], "RND"),
+        ([(16, 32, 24, 42), (80, 32, 85, 42)], "RND"), ((96, 32, 101, 40), ""), ((97, 34, 100, 41), "D"),
+        ((40, 32, 64, 42), ""), ((112, 32, 152, 42), "SEMIFINAL"), ((152, 32, 200, 42), "FINAL"),
+        # names: 24 9x2 records at 0x652DB0. Every word stays inside the 8-px tiles its record shows (MI is shown
+        # twice, see arena_gfx.py)
+        ((200, 32, 224, 42), "SHOBU"), ((224, 32, 248, 42), "HAKUOH"), ([(248, 32, 256, 42), (0, 48, 16, 58)], "KOKUJO"),
+        ((16, 48, 24, 58), "MI"), ((24, 48, 64, 58), "GYUJIRO"), ((64, 48, 104, 58), "JAMIRA"),
+        ((104, 48, 120, 58), "TORU"), ((120, 48, 160, 58), "REKUTA"), ((160, 48, 200, 58), "GEORGE"),
+        ((200, 48, 256, 58), "BUCKETMAN"), ((0, 64, 24, 74), "NANA"), ((24, 64, 64, 74), "POKUNEN"),
+        ((64, 64, 104, 74), "MEGAKICHI"), ((104, 64, 144, 74), "YUKI"), ((144, 64, 168, 74), "MIKUNI"),
+        ((168, 64, 192, 74), "AIZEN"), ((192, 64, 232, 74), "ROOT"), ([(232, 64, 256, 74), (0, 80, 16, 90)], "SIGN"),
+        ((16, 80, 56, 90), "OTA Q"), ((56, 80, 96, 90), "P-CHAN"), ((96, 80, 120, 90), "MECHA"),
+        ((120, 80, 176, 90), "MECHA GEORGE")]]),
     # duel card-list screens (check / select: my graveyard, opponent's graveyard, deck; evolution creature) and
     # the duel status screen; titles drawn in parts so tiles shared between screens get the same pixels
     0x5F5628: (32, [], [((0x5F67F4, 30, 20, 0), DT("CHECK -", "MY") + DB),
@@ -281,16 +322,19 @@ BLOCKS = {
                         ((0x5F7154, 30, 20, 0), DT("SELECT -", "MY") + DA + DB2)]),
     0x5F7B24: (32, [], [((0x5F8884, 30, 20, 0), DT2("CHECK -") + DB),
                         ((0x5F8D34, 30, 20, 0), DT2("SELECT -") + DA)]),
-    0x5F923C: (32, [], [((0x5FA5CC, 30, 20, 0), [(L, (72, 3, 168, 13), "EVOLUTION CREATURE", TS)] + DB)]),
-    # tournament title pieces in the sheet (第 N 回戦 / 準決勝 / 決勝戦), rewritten in place (not seen in game)
-    0x5F3B54: (32, [(L, r, t, dict(inkset=(15, 4, 5, 6, 7, 8), font="tiny")) if isinstance(r[0], int) else
-                    (J, r, t, dict(inkset=(15, 4, 5, 6, 7, 8), font="tiny")) for r, t in [
-        # (第N回戦 shares its tiles with the regular duel status screen: left as it is)
-        ((56, 38, 102, 47), "FINAL"), ([(226, 29, 256, 38), (0, 38, 13, 47)], "SEMIFINAL")]],
-               [((0x5F4B70, 30, 20, 0), [(L, (80, 3, 160, 13), "FREE DUEL", TS)] +
-        [(L, (x0, y0, x0 + 36, y0 + 17), t, SL) for x0 in (8, 160) for y0, t in ((118, "DECK"), (136, "GRAVE"))] +
-        [(L, (x0, y0, x0 + 10, y0 + 17), "", SL) for x0 in (70, 222) for y0 in (118, 136)] +
-        [(L, (97, y0, 144, y0 + 8), t, dict(ink=4, inkset=(4,), font="thin")) for y0, t in
+    0x5F923C: (32, [], [((0x5FA5CC, 30, 20, 0), [(L, (72, 3, 168, 14), "EVOLUTION CREATURE", TS)] + DB)]),
+    # duel status screen. Its title in the arena and the cups (第 N 回戦 / 準決勝 / 決勝戦) = the 10x2 records 1-6 at
+    # 0x5F54D0, which share tiles with the title of the map (record 0). DECK / GRAVE and the counters after the
+    # numbers stand on rows of two colours in turn, so these are filled row by row
+    0x5F3B54: (32, [],
+               [((0x5F54D0, 10, 14, 0, ((0x5F4B70, 30, 20),)), [
+                    (L, (4, 16 * r + 3, 76, 16 * r + 14), t, TS) for r, t in enumerate(
+                        ("ROUND 1", "ROUND 2", "ROUND 3", "ROUND 4", "SEMIFINAL", "FINAL"), 1)]),
+                ((0x5F4B70, 30, 20, 0), [(L, (80, 3, 160, 13), "FREE DUEL", TS)] +
+        [(L, (x0, y, x0 + 36, y + 1), "", dict(bg=10 if y & 1 else 2)) for x0 in (8, 160) for y in range(120, 152)] +
+        [(L, (x0, y0, x0 + 36, y0 + 17), t, dict(SL, erase=False)) for x0 in (8, 160) for y0, t in ((118, "DECK"), (136, "GRAVE"))] +
+        [(L, (x0, y, x0 + 10, y + 1), "", dict(bg=1 if y & 1 else 2)) for x0 in (70, 222) for y0 in (126, 142) for y in range(y0, y0 + 9)] +
+        [(L, (97, y0, 144, y0 + 8), t, dict(ink=4, inkset=(4,), fonts=("thin", "tiny"))) for y0, t in
          ((113, "BACK"), (125, "MY GRAVE"), (137, "OPP GRAVE"), (149, "SURRENDER"))])]),
     # 勝利! oval 0x6C840C: rebuilt in main() (win oval)
 }
@@ -362,12 +406,14 @@ def main():
     rom = bytearray(open(args[0], "rb").read()); outp = args[1] if len(args) > 1 else args[0]
     rom0 = open(os.path.join(os.path.dirname(T), "Duel Masters 3.gba"), "rb").read()   # original Japanese ROM
     prev = sys.argv[sys.argv.index("--preview") + 1] if "--preview" in sys.argv else None
-    res = packs(rom) + [link_headers(rom), logo_kana(rom), tutorial_card_titles(rom)]  # first: apply() may move the same sheets
+    res = packs(rom) + [link_headers(rom), logo_kana(rom), tutorial_card_titles(rom)] + price_tags(rom)  # first: apply() may move the same sheets
     # card file title map 0x62A098: row 0 col 9 showed the bar tile 0x02 (a gap in カードファイル); the I of FILE
     # needs its own tile there. The title is drawn over sheet x 16-96 (col 9 = tile 0x09), then tile 0x09 is
     # moved to blank tile 0x5F and restored: tile 0x09 is the small 弾 of the selected set marker (map 0x62A098
     # does not use it, the card list does); 0x52-0x5F are blank and unused on the card file screen
     import struct
+    # link trade check: the fifth cell of the upper row is empty in the four menu words (0x624956); it gets blank tile 0x3B
+    for r in range(4): struct.pack_into("<H", rom, 0x624956 + 24 * r + 8, 0x23B)
     CF_I = 0x05F
     if struct.unpack_from("<H", rom, 0x62A098 + 2 * 9)[0] == 0x002: struct.pack_into("<H", rom, 0x62A098 + 2 * 9, CF_I)
     cf_old = Sheet(rom, 0x629B10).data[9 * 32:10 * 32]
@@ -558,7 +604,6 @@ PACKS = [(0x606DF4, 0x60A5EA, ["Deck Case", "Invincible Soul", "Invincible Charg
 # The old-set booster packs (oldpacks_hooks.asm / oldpacks_gfx.py): their names are drawn into the same two sheets
 # (new tiles are appended) and their records go to the long name tables in the packs' area; the select screen's
 # sheet also gets the tiles of the strip of five grey packs.
-import oldpacks_gfx as _op
 PACK_EXTRA = [dict(out=_op.NAMES_S + 6 * 0x40, row=_op.ROW2), dict(out=_op.NAMES_O + 5 * 0x40, row=None)]
 if os.environ.get("DM3_BASE") == "1": PACK_EXTRA = [None, None]        # translation-only ROM (build.py): no old packs
 
@@ -720,6 +765,23 @@ def logo_kana(rom):
             if t is None: continue
             s.put((t % 32) * 8 + X % 8, (t // 32) * 8 + Y % 8, 0)
     return store(rom, s, "logo katakana 0x6F8134")
+
+
+# badge shop: the price tag "40コ" / "60コ" is part of the sprite of the selected item (8bpp sheets, 16 tiles wide:
+# Extra Pack, four promo cards). The counter コ is cleared and the number moved 4 px to the middle of the tag.
+def price_tags(rom):
+    out = []
+    for addr in (0x142E8C, 0x140D64, 0x1415E4, 0x141E08, 0x14263C):
+        s = Sheet(rom, addr, 16, 8)
+        def loc(x, y):                                 # text area of the tag (the sprite's x -12, tag rows 6-11) -> sheet
+            if addr == 0x142E8C: return (x, 32 + y) if y < 8 else (32 + x, 24 + y)
+            return (112 + x, y) if x < 16 else (32 + x, 16 + y)
+        ink = [(x, y) for y in range(6, 12) for x in range(16) if s.get(*loc(x, y)) == 0x4F]
+        for y in range(6, 12):
+            for x in range(26): s.put(*loc(x, y), 0x42 if y & 1 else 0x41)
+        for x, y in ink: s.put(*loc(x + 4, y), 0x4F)
+        out.append(store(rom, s, "price tag 0x%X" % addr))
+    return out
 
 if __name__ == "__main__":
     main()

@@ -295,10 +295,10 @@ Cancel the trade and go back?
 Looks like you're short on DP.
 Win duels to earn DP!
 #### 1B30D0:096
-Cancelled.
+Canceled.
 Going back somewhere.
 #### 1B30D0:097
-The trade was cancelled.
+The trade was canceled.
 Please press the A Button.
 #### 1B30D0:098
 No trade was made!

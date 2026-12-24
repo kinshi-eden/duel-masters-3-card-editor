@@ -79,14 +79,16 @@ def lum(pal, i):
     c = struct.unpack_from("<H", pal, 2 * i)[0]
     return (c & 31) * 3 + (c >> 5 & 31) * 6 + (c >> 10 & 31)
 
-BAR_FIT = 0.8; STATS = {}; _TPL = []
+BAR_FIT = 0.8; STATS = {}; _TPL = []; _CIV = {}      # _CIV: civilization by template number
 LAST = {}                            # of the last process() call: "ops" (Card.ops) and "ink" (the name's palette index)
+_PALRGB = {}                         # palette -> the (r, g, b) of its entries 1-111
 def nearest_index(pal, k):
-    """palette entry 1-255 of a 512-byte palette nearest to the 15-bit colour k (ties: the lowest index). The
+    """palette entry 1-111 of a card picture (112 colours) nearest to the 15-bit colour k (ties: the lowest index). The
     patcher page has the same function (make_patcher_html.py nearestIndex)."""
-    col = lambda v: struct.unpack_from("<H", pal, 2 * v)[0] & 0x7FFF
-    dist = lambda a, b: sum(abs((a >> s & 31) - (b >> s & 31)) for s in (0, 5, 10))
-    return min(range(1, 256), key=lambda v: (dist(col(v), k), v))
+    pal = bytes(pal[:224]); r, g, b = k & 31, k >> 5 & 31, k >> 10 & 31
+    if pal not in _PALRGB: _PALRGB[pal] = [(c & 31, c >> 5 & 31, c >> 10 & 31) for c in struct.unpack("<112H", pal)[1:]]
+    dist = [abs(x - r) + abs(y - g) + abs(z - b) for x, y, z in _PALRGB[pal]]
+    return dist.index(min(dist)) + 1
 TPL_AREA = [(x, y) for y in range(2, BAR_Y1) for x in range(12, 104)]
 def bar_templates():
     """Clean name bars: [{(x, y): 15-bit colour}], the bar of a card picture without a name.
@@ -115,7 +117,7 @@ def bar_templates():
     for civ in sorted(civs):
         rest = civs[civ]
         while len(rest) >= 3:
-            mem = rest
+            mem = rest; _CIV[len(_TPL)] = civ
             for _ in range(4):
                 t = {q: common(c[q] for c in mem) for q in TPL_AREA}
                 new = [c for c in rest if sum(1 for q in TPL_AREA if c[q] == t[q]) >= 0.62 * len(TPL_AREA)]
@@ -123,6 +125,9 @@ def bar_templates():
                 mem = new
             if len(new) < 3: break
             _TPL.append({q: common(sorted((c[q] for c in new), key=lum15, reverse=True)[:max(3, len(new) * 2 // 3)]) for q in TPL_AREA})
+            t = _TPL[-1]             # a black dot between light pixels: ink that most of these names have there
+            for (x, y), k in t.items():
+                if not k and all(lum15(t.get((x + a, y), 0)) > 150 for a in (-1, 1)): t[x, y] = t[x - 1, y]
             rest = [c for c in rest if not any(c is m for m in new)]
     return _TPL
 
@@ -167,7 +172,9 @@ def process(rom, j, name):
     def dist(a, b): return sum(abs((a >> s & 31) - (b >> s & 31)) for s in (0, 5, 10))
     # (compared outside the rectangle of the old name)
     area = [(x, y, col(c.get(x, y))) for x, y in TPL_AREA if c.get(x, y) is not None and not (rx0 <= x <= rx1 and ry0 <= y <= ry1)]
-    best = min(bar_templates(), key=lambda t: sum(dist(t[x, y], k) for x, y, k in area)) if area else None
+    # (of the card's own civilization: art that reaches over the bar can look like another one's)
+    own = [t for n, t in enumerate(bar_templates()) if _CIV[n] == rom[0x213EA0 + 32 * (j + 1)]] or bar_templates()
+    best = min(own, key=lambda t: sum(dist(t[x, y], k) for x, y, k in area)) if area else None
     fit = sum(1 for x, y, k in area if dist(best[x, y], k) <= 3) / len(area) if area else 0
     if fit >= BAR_FIT:
         index = {}

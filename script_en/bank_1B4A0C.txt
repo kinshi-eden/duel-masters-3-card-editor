@@ -5,77 +5,77 @@ What will <CMD 0A> do?
 Use this creature's ↺ability.
 　　　 Yes　　　  No<CMD 17 03 02 0C 02>
 #### 1B4A0C:002 @1B349F term=F8
-For Arc Vine's ↺ability,
+For Arc Bine's ↺ability,
 choose a Light creature to tap.
 #### 1B4A0C:003 @1B34CC term=F8
-For F. Megacluster's ↺ability,
+For Fort Megacluster's ↺ability,
 choose a Water creature to tap.
 #### 1B4A0C:004 @1B34FA term=F8
-For Grazaldo's ↺ability,
+For Gigazald's ↺ability,
 choose a Darkness creature to tap.
 #### 1B4A0C:005 @1B3527 term=F8
-For Executor's ↺ability,
+For Executo's ↺ability,
 choose a Fire creature to tap.
 #### 1B4A0C:006 @1B3556 term=F8
-For Babylon's ↺ability,
+For Vosh's ↺ability,
 choose a Nature creature to tap.
 #### 1B4A0C:007 @1B3583 term=F8
-Arc Vine's ability taps
+Arc Bine's ability taps
 creatures in the battle zone.
 #### 1B4A0C:008 @1B35AE term=F8
-F. Megacluster's ability
+Fort Megacluster's ability
 draws a card.
 #### 1B4A0C:009 @1B35CA term=F8
-Grazaldo's ability makes
+Gigazald's ability makes
 your opponent discard.
 #### 1B4A0C:010 @1B35EC term=F8
-Executor's ability
+Executo's ability
 powers up a creature.
 #### 1B4A0C:011 @1B3614 term=F8
-Babylon's ability puts a deck
+Vosh's ability puts a deck
 card into the mana zone.
 #### 1B4A0C:012 @1B363B term=F8
-Cosmogould's ↺ability returns
+Cosmogold's ↺ability returns
 a spell from mana to hand.
 #### 1B4A0C:013 @1B366A term=F8
-Admis's ↺ability lets you
+Adomis's ↺ability lets you
 look at 1 shield.
 #### 1B4A0C:014 @1B3688 term=F8
-Goule Chain's ↺ability taps
+Chen Treg's ↺ability taps
 a creature in the battle zone.
 #### 1B4A0C:015 @1B36B6 term=F8
-Europica's ↺ability returns
+Aeropica's ↺ability returns
 a creature to the hand.
 #### 1B4A0C:016 @1B36E3 term=F8
-Shineshell C.'s ↺ability
-draws a card.
+Neon Cluster's ↺ability
+draws 2 cards.
 #### 1B4A0C:017 @1B3701 term=F8
 Sopian's ↺ability makes a
 creature unblockable.
 #### 1B4A0C:018 @1B3727 term=F8
-Tank Man's ↺ability destroys
+Tank Mutant's ↺ability destroys
 an opposing creature.
 #### 1B4A0C:019 @1B3751 term=F8
-Paul's ↺ability gives
+Lupa's ↺ability gives
 a creature Slayer.
 #### 1B4A0C:020 @1B3775 term=F8
-Reverse Soul's ↺ability returns
+Grim Soul's ↺ability returns
 a Darkness creature to hand.
 #### 1B4A0C:021 @1B37A5 term=F8
-Pikap's Driver's ↺ability
+Rikabu's Screwdriver's ↺ability
 destroys an opposing blocker.
 #### 1B4A0C:022 @1B37D4 term=F8
 Migasa's ↺ability gives
 a creature Double Breaker.
 #### 1B4A0C:023 @1B37F9 term=F8
-Muramasa Lizard's ↺ability
+Legionnaire Lizard's ↺ability
 gives Speed Attacker.
 #### 1B4A0C:024 @1B3821 term=F8
-Chamiria's ↺ability puts a
+Charmilia's ↺ability puts a
 creature from deck into hand.
 #### 1B4A0C:025 @1B384B term=F8
-Blessing Totem's ↺ability puts a
-graveyard card into the mana zone.
+Bliss Totem's ↺ability puts up to
+3 graveyard cards into mana.
 #### 1B4A0C:026 @1B387A term=F8
 Mighty Bandit's ↺ability
 powers up a creature.
@@ -118,7 +118,7 @@ Choose your creatures to return
 from the battle zone to hand.
 #### 1B4A0C:040 @1B3A71 term=F8
 Choose <CMD 07> opposing creatures to
-return from the battle zone to hand.
+return to the owner's hand.
 #### 1B4A0C:041 @1B3A9F term=F8
 For Daidalos's attack/↺ability,
 choose 1 creature to destroy.
@@ -150,11 +150,11 @@ creature in the battle zone.
 Search your deck for 1 A. Dragon
 and put it into your hand.
 #### 1B4A0C:051 @1B3C43 term=F8
-Each player puts the top 2 cards of
-their deck into shields face down.
+Each player puts the top 2 cards
+of their deck into their shields.
 #### 1B4A0C:052 @1B3C6C term=F8
-Add any number of cards to shields,
-then put as many shields in hand.
+Put any number of cards in shields,
+then as many shields into hand.
 #### 1B4A0C:053 @1B3C9E term=F8
 Choose any number of cards from
 your hand to add to your shields.
@@ -214,41 +214,41 @@ zone to put into the shields.
 Rondobil's ↺ability puts your
 creature into the shields.
 #### 1B4A0C:073 @1B3F09 term=F8
-King Aquarius's ↺ability makes
-a creature unblockable.
+King Benthos's ↺ability makes
+your Water creatures unblockable.
 #### 1B4A0C:074 @1B3F35 term=F8
-Put up to 2 cards from hand into
-shields, then as many shields to hand.
+Put up to 2 cards into shields,
+then as many shields into hand.
 #### 1B4A0C:075 @1B3F65 term=F8
 Choose up to 2 cards from your
 hand to add to your shields.
 #### 1B4A0C:076 @1B3F88 term=F8
-Aque Fencer's ↺ability returns
+Aqua Fencer's ↺ability returns
 a mana card to the hand.
 #### 1B4A0C:077 @1B3FB5 term=F8
 Biancus's ↺ability makes
 a creature unblockable.
 #### 1B4A0C:078 @1B3FDC term=FD
-Where should <CMD 0A> go?
+Where does <CMD 0A> go?
 　　　 Hand　　　 Mana<CMD 2A 03 02 0C 02>
 #### 1B4A0C:079 @1B3FFB term=FD
-Where should <CMD 0A> go?
+Where does <CMD 0A> go?
 　　　 Shields　　Mana<CMD 2A 03 02 0C 02>
 #### 1B4A0C:080 @1B4019 term=FD
-Where should <CMD 0A> go?
+Where does <CMD 0A> go?
 　　　 Hand　　　 Graveyard<CMD 2A 03 02 0C 02>
 #### 1B4A0C:081 @1B403A term=FD
-Where should <CMD 0A> go?
+Where does <CMD 0A> go?
 　　　 Mana　　　 Graveyard<CMD 2A 03 02 0C 02>
 #### 1B4A0C:082 @1B4059 term=F8
-Galatianus's ↺ability reorders
+Garatyano's ↺ability reorders
 the top 3 cards of your deck.
 #### 1B4A0C:083 @1B4083 term=F8
-Deathcarl's ↺ability discards up
+Crath Lade's ↺ability discards up
 to 2 cards from opponent's hand.
 #### 1B4A0C:084 @1B40AD term=F8
-Battleship Man's ↺ability
-powers up a creature.
+Battleship Mutant's ↺ability
+powers up your Darkness creatures.
 #### 1B4A0C:085 @1B40D4 term=F8
 Choose 1 Light or Nature creature
 in the battle zone; destroy it.
@@ -256,28 +256,28 @@ in the battle zone; destroy it.
 Sky Crusher's ↺ability puts both
 players' mana in the graveyard.
 #### 1B4A0C:087 @1B412B term=F8
-Galliacruise's ↺ability powers
+Galiacruse's ↺ability powers
 up your Fire creatures.
 #### 1B4A0C:088 @1B4159 term=F8
-Peepo's Crowbar's ↺ability
+Kipo's Contraption's ↺ability
 destroys 1 creature.
 #### 1B4A0C:089 @1B4183 term=F8
-For Brave G.'s attack/↺ability,
+Headlong Giant's attack/↺ability:
 choose 1 card in hand to discard.
 #### 1B4A0C:090 @1B41B3 term=F8
-For Brave G.'s attack/↺ability,
+Headlong Giant's attack/↺ability:
 1 card was discarded.
 #### 1B4A0C:091 @1B41E1 term=F8
-Spin Totem's ↺ability powers
-up your creature.
+Spinning Totem's ↺ability powers
+up your Nature creatures.
 #### 1B4A0C:092 @1B420F term=F8
-Glass Seed's ↺ability puts up to
+Tangle Fist's ↺ability puts up to
 3 cards from hand into mana.
 #### 1B4A0C:093 @1B423B term=F8
 Choose up to 3 cards from your
 hand to put into mana.
 #### 1B4A0C:094 @1B425F term=F8
-Shell Breeder's ↺ability returns
+Brood Shell's ↺ability returns
 a mana creature to the hand.
 #### 1B4A0C:095 @1B4291 term=F8
 Popple's ↺ability puts the top
@@ -298,7 +298,7 @@ graveyard to the hand.
 Your opponent discards
 their whole hand.
 #### 1B4A0C:101 @1B436A term=F8
-Katyusha's ↺ability puts a Dragon
+Kachua's ↺ability puts a Dragon
 from your deck in the battle zone.
 #### 1B4A0C:102 @1B439E term=F8
 Choose 1 Dragon from your deck
@@ -320,22 +320,22 @@ How many deck cards go to shields?
 Cards left in deck: <CMD 07>
 #### 1B4A0C:108 @1B448A term=F8
 Choose a race to untap
-with Earl Noir's ↺ability.
+with Tra Rion's ↺ability.
 #### 1B4A0C:109 @1B44B0 term=FD
-Where should <CMD 0A> go?
+Where does <CMD 0A> go?
 　　　 Shields　　Hand<CMD 2A 03 02 0C 02>
 #### 1B4A0C:110 @1B44D0 term=FD
-Where should <CMD 0A> go?
+Where does <CMD 0A> go?
 　　　 Shields　　Hand　 Mana<CMD 19 03 02 0C 02 12 02>
 #### 1B4A0C:111 @1B44F6 term=F8
 Choose a race to return to the
-hand with Pokira's ↺ability.
+hand with Hokira's ↺ability.
 #### 1B4A0C:112 @1B4518 term=F8
 Choose 1 shield
 to turn face up.
 #### 1B4A0C:113 @1B4533 term=F8
-Order the cards for the deck bottom.
-The first card you pick goes to hand.
+Order cards for the deck bottom.
+The first one goes to your hand.
 #### 1B4A0C:114 @1B4563 term=F8
 Look at all your opponent's shields.
 #### 1B4A0C:115 @1B4577 term=F8
@@ -357,25 +357,25 @@ or shields for the graveyard.
 Choose 1 other creature in the
 graveyard to return to hand.
 #### 1B4A0C:121 @1B4663 term=F8
-Burlesque's ability gave
+Balesk Baj's ability gave
 you an extra turn.
 #### 1B4A0C:122 @1B467F term=F8
 Destroyed all creatures
 with power 4000 or less.
 #### 1B4A0C:123 @1B46B0 term=F8
 Choose a race to power up
-with Jijo's Hammer's ↺ability.
+with Gigio's Hammer's ↺ability.
 #### 1B4A0C:124 @1B46DC term=F8
 Choose a creature to block with.
 #### 1B4A0C:125 @1B46F5 term=F8
 Choose a race to power up with
-Brave Trooper's ↺ability.
+Silvermoon Trailblazer's ↺ability.
 #### 1B4A0C:126 @1B4723 term=F8
-Search your deck for 1 Mighty
+Search your deck for 1 Whispering
 Totem; put it into your hand.
 #### 1B4A0C:127 @1B4749 term=F8
-Choose a <CMD 0B> from your hand
-to put into the mana zone.
+Choose a <CMD 0B>
+from your hand to put into mana.
 #### 1B4A0C:128 @1B476B term=F8
 Reveal the top card of the deck;
 if it's a Dragon, put it in play.
@@ -386,13 +386,13 @@ battle zone to evolve from.
 Choose a creature in the battle
 zone with the ↺ability to use.
 #### 1B4A0C:131 @1B47E7 term=F8
-Natalya's ability randomly taps
+Natalia's ability randomly taps
 <CMD 07> opposing creature(s).
 #### 1B4A0C:132 @1B4816 term=F8
-Norka Solka's ↺ability picks a
+Nolka Solka's ↺ability picks a
 random spell to return to hand.
 #### 1B4A0C:133 @1B4841 term=F8
-Hurricane F.'s ability randomly
+Hurricane Fish's ability randomly
 returns <CMD 07> creature(s) each.
 #### 1B4A0C:134 @1B4871 term=F8
 Cannabis's ability puts a random
@@ -410,13 +410,13 @@ power <CMD 07> or more.
 There were no creatures with
 power <CMD 07> or more.
 #### 1B4A0C:139 @1B4933 term=F8
-Flipple's ability randomly puts
+Flipull's ability randomly puts
 a creature into the mana zone.
 #### 1B4A0C:140 @1B495F term=F8
 Choose <CMD 07> card(s) from the
 mana zone for the graveyard.
 #### 1B4A0C:141 @1B4981 term=FD
-Where should <CMD 0A> go?
+<CMD 0A> goes to:
 　　　 Hand　　　 Mana　　　 Grave<CMD 19 03 02 0C 02 15 02>
 #### 1B4A0C:142 @1B49AA term=F8
 Draw <CMD 07> card(s).
@@ -425,8 +425,8 @@ Cards left in deck: <CMD 08>
 Is this OK?
 　　　 Yes　　　  No<CMD 17 03 02 0C 02>
 #### 1B4A0C:144 @1B49E6 term=F8
-Return up to <CMD 07> <CMD 0A> or
-Survivors from graveyard to hand.
+From graveyard to hand: up to <CMD 07>
+<CMD 0A> or Survivors.
 #### 1B4A0C:145 @1B4A0C term=F8
 P4♪ずつ4♪ずっ4♪ずフ4♪ず
 4♪ず'5♪ずV5♪ずも5♪ずョ5♪ずハ5♪ず[EC]5♪ずぼ6♪ず▶6♪ずこ6♪ずり6♪ずカ6♪ず[E3]6♪ずが7♪ず'7♪ずQ7♪ずな7♪ず・7♪ずヤ7♪ず<nl2>7♪ず!8♪ずK8♪ずは8♪ずァ8♪ずメ8♪ず[FE]8♪ずび9♪ず59♪ずT9♪ずほ9♪ずぅ9♪ずセ9♪ずガ9♪ず{K239}♪ず[1F]:♪ずH:♪ずち:♪ずっ:♪ずメ:♪ずぐ▶♪ず2▶♪ずT▶♪ずて▶♪ず[A3]▶♪ずニ▶♪ず<F6>▶♪ず[1F][3C]♪ずC[3C]♪ずし[3C]♪ずょ[3C]♪ずテ[3C]♪ず[E4][3C]♪ずぞ=♪ず)=♪ずM=♪ずこ=♪ずと=♪ずみ=♪ず」=♪ずイ=♪ずレ=♪ず

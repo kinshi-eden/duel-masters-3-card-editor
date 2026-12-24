@@ -34,8 +34,8 @@ Attack this shield.
 Attack <CMD 0A>.
 　　　 Yes　　　  No<CMD 17 03 02 0C 02>
 #### 1C53C0:012 @1C3254 term=F8
-<CMD 0A> attacked a shield.
-Choose a blocker.
+<CMD 0A> attacked
+a shield. Choose a blocker.
 #### 1C53C0:013 @1C3276 term=F8
 <CMD 0A> is under attack.
 Choose a blocker.
@@ -118,8 +118,8 @@ into the shields.
 Discard 1 card from your hand to
 return Gigastand to your hand.
 #### 1C53C0:040 @1C3571 term=F8
-Discarded <CMD 0A> and returned
-Gigastand to your hand.
+Discarded <CMD 0A> and
+returned Gigastand to your hand.
 #### 1C53C0:041 @1C358F term=F8
 Each player puts 2 cards from their
 mana zone into the graveyard.
@@ -141,13 +141,13 @@ the mana zone to the hand.
 Draw a card? Deck: <CMD 07>
 　　　 Yes　　　  No<CMD 2C 03 02 0C 02>
 #### 1C53C0:048 @1C368D term=FC
-How many will <CMD 0A> draw?
+<CMD 0A>: cards to draw?
 Cards left in deck: <CMD 07>
 #### 1C53C0:049 @1C36AA term=FD
 Is <CMD 07> OK?
 　　　 Yes　　　  No<CMD 17 03 02 0C 02>
 #### 1C53C0:050 @1C36CA term=FC
-How many will <CMD 0A> draw?
+<CMD 0A>: cards to draw?
 Cards left in deck: <CMD 07>
 #### 1C53C0:051 @1C36E6 term=F8
 There are creatures
@@ -156,8 +156,8 @@ that must attack.
 Choose up to <CMD 07> of your creatures
 that can't be blocked this turn.
 #### 1C53C0:053 @1C3736 term=F8
-Choose up to <CMD 07> opposing creatures
-in the battle zone and tap them.
+Choose opposing creatures to tap
+in the battle zone (up to <CMD 07>).
 #### 1C53C0:054 @1C3763 term=F8
 Choose 1 of your creatures
 that can't be blocked this turn.
@@ -205,8 +205,8 @@ creature and destroy it.
 Choose 1 card face down from your
 opponent's hand; discard it.
 #### 1C53C0:070 @1C3989 term=F8
-<CMD 0A> went from the hand
-to the graveyard.
+<CMD 0A> went from
+the hand to the graveyard.
 #### 1C53C0:071 @1C39A0 term=F8
 Choose 1 of your creatures in
 the battle zone to power up.
@@ -229,8 +229,8 @@ put it into the mana zone.
 Choose 1 of your creatures and
 put it into the mana zone.
 #### 1C53C0:078 @1C3AE4 term=F8
-Put <CMD 0A> from the battle
-zone into the mana zone.
+Put <CMD 0A> from the
+battle zone into the mana zone.
 #### 1C53C0:079 @1C3B03 term=F8
 Put the top 2 cards of the deck
 into the mana zone.
@@ -238,8 +238,8 @@ into the mana zone.
 Choose a creature from your
 deck and put it into your hand.
 #### 1C53C0:081 @1C3B45 term=F8
-Put <CMD 0A> from the deck
-into the hand.
+Put <CMD 0A> from
+the deck into the hand.
 #### 1C53C0:082 @1C3B5D term=F8
 Search your deck for 1 spell
 and put it into your hand.
@@ -264,8 +264,8 @@ mana zone; put it in the graveyard.
 Choose 1 card from your deck and
 put it into your mana zone.
 #### 1C53C0:090 @1C3C77 term=F8
-Put <CMD 0A> from the deck
-into the mana zone.
+Put <CMD 0A> from
+the deck into the mana zone.
 #### 1C53C0:091 @1C3C92 term=F8
 Choose 1 spell in your mana zone
 and return it to your hand.
@@ -282,8 +282,8 @@ and add it to your shields.
 Added a card from the hand
 to the shields.
 #### 1C53C0:096 @1C3D44 term=F8
-Reveal the top 4 cards of the deck;
-put all Water cards into your hand.
+Reveal the top 4 cards; put all
+Water cards into your hand.
 #### 1C53C0:097 @1C3D74 term=F8
 Put the Water cards into the hand.
 #### 1C53C0:098 @1C3D8B term=FC
@@ -304,8 +304,8 @@ creatures to destroy.
 Choose 1 creature in your mana zone
 to return to your hand.
 #### 1C53C0:104 @1C3E56 term=F8
-Put <CMD 0A> from the battle
-zone into the graveyard.
+Put <CMD 0A> from the
+battle zone into the graveyard.
 #### 1C53C0:105 @1C3E71 term=F8
 Returned <CMD 0A> from
 the mana zone to the hand.
@@ -318,8 +318,8 @@ Choose one race.
 Destroyed creatures in the battle
 zone with power 3000 or less.
 #### 1C53C0:109 @1C3EEA term=F8
-Choose 1 creature in the battle zone
-with power 6000 or less; destroy it.
+Choose 1 creature with power
+6000 or less; destroy it.
 #### 1C53C0:110 @1C3F1D term=F8
 Put <CMD 07> card(s) from the
 shields into the mana zone.
@@ -330,23 +330,23 @@ and add it to your shields.
 Moved <CMD 0A> from the
 mana zone to the shields.
 #### 1C53C0:113 @1C3F87 term=F8
-Choose 1 creature of cost 6 or more
-in your mana zone; return it to hand.
+Choose 1 creature of cost 6+ in
+your mana zone; return it to hand.
 #### 1C53C0:114 @1C3FBC term=F8
 Choose up to <CMD 07> opposing
-creatures in the battle zone.
+creature(s) in the battle zone.
 #### 1C53C0:115 @1C3FE5 term=F8
-Choose up to <CMD 07> cards in
+Choose up to <CMD 07> card(s) in
 your opponent's mana zone.
 #### 1C53C0:116 @1C400A term=F8
 Returned the opponent's creatures
 and mana cards to the hand.
 #### 1C53C0:117 @1C4035 term=F8
-Choose up to <CMD 07> cards in your
-mana zone; return them to hand.
+Choose up to <CMD 07> card(s) in your
+mana zone to return to hand.
 #### 1C53C0:118 @1C4061 term=F8
 Choose up to <CMD 07> opposing
-creatures in the battle zone.
+creature(s) in the battle zone.
 #### 1C53C0:119 @1C4089 term=F8
 Choose 1 of your creatures
 in the battle zone.
@@ -360,8 +360,8 @@ discards <CMD 07> card(s).
 Choose <CMD 07> card(s) from
 your hand to discard.
 #### 1C53C0:123 @1C4116 term=F8
-Choose any number of cards in your
-mana zone to put in the graveyard.
+Choose any number of mana cards
+to put in the graveyard.
 #### 1C53C0:124 @1C4142 term=F8
 Put <CMD 07> mana card(s) in the
 graveyard and drew <CMD 07> card(s).
@@ -404,14 +404,14 @@ and put it into your hand.
 Tap opposing creatures
 in the battle zone.
 #### 1C53C0:141 @1C42E3 term=F8
-Choose up to <CMD 07> cards in the
-mana zone; return them to hand.
+Choose up to <CMD 07> card(s) in the
+mana zone to return to hand.
 #### 1C53C0:142 @1C4309 term=F8
 You can draw <CMD 07> card(s).
 Cards left in deck: <CMD 08>
 #### 1C53C0:143 @1C4327 term=F8
-Return all creatures with power
-2000 or less to their hands.
+Return all power 2000 or less
+creatures to their owners' hands.
 #### 1C53C0:144 @1C434D term=F8
 Choose 1 creature in the battle
 zone and return it to the hand.
@@ -437,7 +437,7 @@ their creatures to destroy.
 Choose 1 of your creatures in
 the battle zone to destroy.
 #### 1C53C0:152 @1C448F term=FD
-Draw a card with <CMD 0A>?
+Draw with <CMD 0A>?
 　 Yes　  No   Deck: <CMD 07><CMD 2C 00 02 06 02>
 #### 1C53C0:153 @1C44B7 term=F8
 Destroy all creatures
@@ -524,8 +524,8 @@ from your graveyard to your hand.
 Returned Angel C. and Demon C.
 from the graveyard to the hand.
 #### 1C53C0:181 @1C4938 term=F8
-Reveal the top 5 cards; put the
-Light and Darkness cards into hand.
+Reveal the top 5 cards; put Light
+and Darkness cards into your hand.
 #### 1C53C0:182 @1C4967 term=F8
 Put the Light and Darkness cards
 into the hand.
@@ -533,8 +533,8 @@ into the hand.
 Destroy all creatures
 except Darkness creatures.
 #### 1C53C0:184 @1C49A1 term=F8
-Choose <CMD 07> card(s) face down from
-your opponent's hand; discard them.
+Choose <CMD 07> face-down card(s) in
+your opponent's hand to discard.
 #### 1C53C0:185 @1C49C9 term=F8
 Choose 1 Living Dead in your
 graveyard; return it to your hand.
@@ -585,8 +585,8 @@ or less; return it to the hand.
 Search your deck for 1 Water
 card and put it into your hand.
 #### 1C53C0:202 @1C4C33 term=F8
-Choose 1 Darkness creature in your
-graveyard; return it to your hand.
+Return 1 Darkness creature from
+your graveyard to your hand.
 #### 1C53C0:203 @1C4C5F term=F8
 Put 1 of your mana cards in the
 graveyard to power up.
@@ -612,12 +612,12 @@ mana zone; return it to their hand.
 Destroy 1 of your creatures
 to power up.
 #### 1C53C0:211 @1C4DA8 term=F8
-Three-Eyed DF gained Double
-Breaker and power +2000.
+Three-Eyed Dragonfly gained
+Double Breaker and power +2000.
 #### 1C53C0:212 @1C4DCD term=F8
 No card was drawn.
 #### 1C53C0:213 @1C4DDD term=FD
-Draw a card with <CMD 0A>?
+Draw with <CMD 0A>?
 　 Yes　  No   Deck: <CMD 07><CMD 2C 00 02 06 02>
 #### 1C53C0:214 @1C4E06 term=F8
 Check the cards in the graveyard.
@@ -639,46 +639,46 @@ Attack the player.
 Nothing is chosen. Is that OK?
 　　　 Yes　　　  No<CMD 17 03 02 0C 02>
 #### 1C53C0:221 @1C4ED4 term=F8
-<CMD 0A> attacked the player.
-Choose a blocker.
+<CMD 0A> attacked
+the player. Choose a blocker.
 #### 1C53C0:222 @1C4EF7 term=F8
-The destroyed Daba Torre
+The discarded Dava Torey
 came into the battle zone.
 #### 1C53C0:223 @1C4F1A term=F8
-Choose 1 Obsidian B. in your mana
-zone to put into the battle zone.
+Choose 1 Obsidian Scarab from
+mana to put into the battle zone.
 #### 1C53C0:224 @1C4F4D term=F8
-Put Obsidian B. from the mana
+Put Obsidian Scarab from the mana
 zone into the battle zone.
 #### 1C53C0:225 @1C4F75 term=F8
-Choose the creature with the lowest
-power in the battle zone; destroy it.
+Choose the creature with the
+lowest power; destroy it.
 #### 1C53C0:226 @1C4FA4 term=F8
-Choose up to <CMD 07> <CMD 0A> in your
-graveyard; return them to hand.
+Return up to <CMD 07> <CMD 0A>
+from your graveyard to hand.
 #### 1C53C0:227 @1C4FC9 term=F8
-Choose 1 Ambush S. in your mana
-zone to put into the battle zone.
+Choose 1 Ambush Scorpion from
+mana to put into the battle zone.
 #### 1C53C0:228 @1C4FFA term=F8
-Put Ambush S. from the mana
-zone into the battle zone.
+Put Ambush Scorpion from the
+mana zone into the battle zone.
 #### 1C53C0:229 @1C5020 term=F8
-Damned's ability destroys all
+Damudo's ability destroys all
 creatures with power 3000 or less.
 #### 1C53C0:230 @1C5050 term=F8
-Damned's ability destroyed all
+Damudo's ability destroyed all
 creatures with power 3000 or less.
 #### 1C53C0:231 @1C5081 term=F8
-Hauks's ability discards
+Schuka's ability discards
 both players' hands.
 #### 1C53C0:232 @1C50A2 term=F8
-Choose a Poppo Chappy
+Choose a Kip Chippotto
 to destroy instead.
 #### 1C53C0:233 @1C50C3 term=FC
 Save <CMD 0A>?
 　　　 Yes　　　  No<CMD 2C 03 02 0C 02>
 #### 1C53C0:234 @1C50E1 term=F8
-Destroyed Poppo Chappy
+Destroyed Kip Chippotto
 instead of <CMD 0A>.
 #### 1C53C0:235 @1C5102 term=F8
 Choose the shield
@@ -741,5 +741,5 @@ in the battle zone.
 Look at your opponent's hand,
 choose 1 card and discard it.
 #### 1C53C0:255 @1C5396 term=F8
-Both players shuffled their hands
-into their decks and drew that many.
+Both players shuffled their hand
+into their deck and drew as many.

@@ -173,13 +173,16 @@
 #### 1AD484:034 @1AD13C term=FC
 ・Shield trigger
 #### 1AD484:035 @1AD143 term=FC
-・しんか　ホーン・ビースト
-・Wブレイカー
-・このクリーチャーが　バトルゾーンに　でたとき
-　じぶんの　やまふだを　みる　そのなかから
-　[1E][1F]クリーチャーを　1たい　えらび　あいてに
-　みせてから　じぶんの　てふだに　くわえてよい
-　そのあと　やまふだを　シャッフルする
+・Evolution: Put on one of your
+　Horned Beasts.
+・Double breaker
+・When you put this creature into
+　the battle zone, search your
+　deck. You may take a nature
+　creature from your deck, show
+　that creature to your opponent,
+　and put it into your hand. Then
+　shuffle your deck.
 #### 1AD484:036 @1AD1CF term=FC
 ・Each Angel Command in the
 　battle zone gets "power attacker

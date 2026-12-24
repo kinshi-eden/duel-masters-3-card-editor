@@ -1144,9 +1144,9 @@ So, what do I need to bring?
 #### 1EFF7C:166 @1EEF12 term=F8
 <CMD 0F 03 00>Alright then...<wait>
 Bring me
-Iris.<wait>
+Siri.<wait>
 <CMD 0F 02 00>Heh heh heh!
-I already have Iris!<wait>
+I already have Siri!<wait>
 Here, how's that!
 #### 1EFF7C:167 @1EEF56 term=FC
 <CMD 0F 03 00>Bring me

@@ -7,11 +7,15 @@ What it changes per card: names, civilization(s), cost, power, race, rarity, num
 flags, the picture and the crop of the small duel picture. What a card DOES stays that of the card it was copied
 from ("base" / "effect" and the other effect fields of its entry): the rules text is free text and is not checked
 against it. A changed civilization sets "frame" / "frames" to "auto" (build_new.py then picks the frame cards).
-Every save keeps the previous file as work/cards_spec_editor_prev.json."""
-import os, sys, json, re, ast, copy, shutil, struct, subprocess, threading, textwrap, io, contextlib, hashlib
+Every save that changes something keeps the previous file as work/cards_spec_editor_prev.json."""
+import os, sys, json, re, ast, copy, shutil, struct, subprocess, threading, io, contextlib, hashlib
 import tkinter as tk
 from tkinter import ttk, filedialog, messagebox
-from PIL import Image, ImageTk
+try: from PIL import Image, ImageTk
+except ImportError as e_:                                 # (double-clicked: a traceback would be seen by nobody)
+    r_ = tk.Tk(); r_.withdraw()
+    messagebox.showerror("Card editor", "Pillow is missing (%s). Install it for the Python that runs this file:\n\n\"%s\" -m pip install pillow numpy" % (e_, sys.executable.replace("pythonw.exe", "python.exe")))
+    sys.exit(1)
 
 D = os.path.dirname(os.path.abspath(__file__)); P = os.path.dirname(D)
 SPEC = os.path.join(D, "cards_spec.json"); OLDSPEC = os.path.join(D, "old_edits.json"); ROMOUT = os.path.join(P, "build", "private", "DM3_NEW.gba")
@@ -22,7 +26,7 @@ MAXID = 1019
 BG, PANEL, FIELD, FG, DIM, ACC, SEL, BORDER = "#151821", "#1b1f2a", "#272c3a", "#e6e8ee", "#8f96a8", "#f2b632", "#33405c", "#343a4a"
 CIVCOL = ("#f2d24b", "#4da3ff", "#a48fd6", "#ff6a55", "#5fcf80")
 CIVS = ["Light", "Water", "Darkness", "Fire", "Nature"]; RAR = ["C", "U", "R", "VR", "SR"]
-WIKI_BOX = (100, 141, 702, 642); PAIRS = 0x101B400          # as in build_new.py
+WIKI_BOX, WIKI_BOX_SP = (100, 141, 702, 642), (70, 141, 672, 642); PAIRS = 0x101B400         # as in build_new.py (_SP: spells)
 BASIC = ("id", "name", "full", "civ", "civs", "frame", "frames", "race", "cost", "power", "rarity", "number", "art", "small",
          "plus", "custom", "rules", "built")        # the keys of a card entry that are not about what it does
 # ---- effect catalog: every card is sorted by the words of its rules text
@@ -160,10 +164,19 @@ def has_flag(r, k):
 DAVA = 371; DAVAMSG = "08DE"         # Dava Torey's effect works on new cards (newcards.asm nc_stub_dv); its message names the card ("msg_for")
 def dava_msg(c):
     """a card with Dava Torey's effect gets the game's "came into the battle zone" message with its own name"""
-    if c.get("effect", c.get("base")) == DAVA: c.setdefault("msg_for", {})[DAVAMSG] = "The destroyed %s\ncame into the battle zone." % c["name"]
+    if c.get("effect", c.get("base")) == DAVA:
+        s = "The discarded " + c["name"]; c.setdefault("msg_for", {})[DAVAMSG] = (s if px(s) <= 228 else c["name"]) + "\ncame into the battle zone."      # (228: a line of the duel box)
     elif DAVAMSG in c.get("msg_for", {}):
         del c["msg_for"][DAVAMSG]
         if not c["msg_for"]: del c["msg_for"]
+def own_name(c, old):
+    """a message of c that starts with the name of card old, from which c has it ("Soderlight's ability ..."), names c instead"""
+    for k, t in c.get("msg_for", {}).items():
+        t = t.replace("\n", " ")
+        for n in (old["name"], old["full"].split(",")[0], "This card"):
+            if t.startswith(n + "'s "):
+                s = wrap(c["name"] + t[len(n):], 216)      # (the duel box has two lines: without a name that is too wide)
+                c["msg_for"][k] = "\n".join(s if len(s) < 3 else wrap("This card" + t[len(n):], 216)); break
 # effects that don't work on a copy: game code compares the physical card number (a verified subset, not complete)
 IDBOUND = {31: "Tropico's \"can't be blocked\" condition", 187: "Sparkle Flower's blocker with all-light mana", 189: "Aless going to the shields instead of the graveyard",
            235: "Pouch Shell removing only the top evolution card", 249: "Mist Rias's draw (it counts cards with its own number)",
@@ -230,6 +243,56 @@ def load_dm3():
     en = open(ENROM, "rb").read()
     return names, lambda i: en[0x213EA0 + 32 * i:0x213EA0 + 32 * i + 32]
 
+# ---- rules text and names: the characters and widths of the game's text font, pictures that are no card scan
+TYPED = str.maketrans({"\u2018": "'", "\u2019": "'", "\u201c": '"', "\u201d": '"', "\u2013": "-", "\u2014": "-", "\u2212": "-", "\u00d7": "x",
+                       "\u00a0": " ", "\t": " ", "\u2022": "*",      # pasted characters -> the ones the game font has
+                       "\u200b": None, "\u200e": None, "\u00ad": None, "\ufeff": None})      # (invisible ones: dropped)
+def px(s):
+    """width of s in the game's text font (build/en_widths.json, written by tools/build.py); other glyphs and {Kxxx} icons 12 px"""
+    s, n = re.subn(r"\{K[0-9A-Fa-f]{3}\}", "", s)
+    return 12 * n + sum(glyph_widths().get(ord(ch), 12) if ord(ch) < 127 else 12 for ch in s)
+def glyph_widths():
+    if not hasattr(px, "w"):
+        try: px.w = {int(k, 16): w for k, w in json.load(open(os.path.join(P, "build", "en_widths.json"), encoding="utf-8")).items()}
+        except Exception: px.w = {k: 7 for k in range(32, 127)}
+    return px.w
+def no_glyph(lines):
+    """the characters of the rules lines that the game's text font doesn't have"""
+    if os.path.join(P, "tools") not in sys.path: sys.path.insert(0, os.path.join(P, "tools"))
+    from codec import encode, CANON
+    bad = []
+    for ch in re.sub(r"\{K[0-9A-Fa-f]{3}\}", "", "".join(re.sub(r"^#[0-9A-Fa-f]{2}", "", l) for l in lines)):
+        try: ok = len(encode(ch)) > 0 and (ord(ch) > 126 or ch in CANON or ord(ch) in glyph_widths())      # (else a kana / Greek letter shows)
+        except ValueError: ok = False
+        ch = ch if ch.isprintable() else "U+%04X" % ord(ch)
+        if not ok and ch not in bad: bad.append(ch)
+    return bad
+def wrap(text, room=204):
+    """text as the game's lines: at most room px each (216 px of tools/gen_cardtext.py less the 12 px bullet / indent)"""
+    out, cur = [], ""
+    for word in text.split():
+        while px(word) > room:
+            n = next(k for k in range(len(word), 0, -1) if px(word[:k]) <= room or k == 1)
+            if cur: out.append(cur); cur = ""
+            out.append(word[:n]); word = word[n:]
+        t = (cur + " " + word).strip(" ")
+        if cur and px(t) > room: out.append(cur); cur = word
+        else: cur = t
+    return out + [cur] if cur or not out else out
+def as_scan(im, box):
+    """picture im as a card scan: one that is none is centre-cropped to the picture window's shape and placed in the window of an empty card
+    (one placed in the other window, because the card was a creature / a spell then, is moved to box)"""
+    bw, bh = box[2] - box[0], box[3] - box[1]
+    if abs(im.size[0] / im.size[1] - 735 / 1037) <= 0.03:
+        b = im.getbbox() if im.size == (735, 1037) else None; o = WIKI_BOX if box == WIKI_BOX_SP else WIKI_BOX_SP
+        if not b or not (o[0] <= b[0] and b[1] >= o[1] and b[2] <= o[2] and b[3] <= o[3]) or (b[0] >= box[0] and b[2] <= box[2]): return im
+        im = im.crop(o)
+    w, h = im.size
+    if w * bh > h * bw: nw = h * bw // bh; im = im.crop(((w - nw) // 2, 0, (w - nw) // 2 + nw, h))
+    else: nh = w * bh // bw; im = im.crop((0, (h - nh) // 2, w, (h - nh) // 2 + nh))
+    card = Image.new("RGB", (735, 1037), (0, 0, 0)); card.paste(im.resize((bw, bh), Image.LANCZOS), box[:2])
+    return card
+
 class App(tk.Tk):
     def __init__(self):
         super().__init__()
@@ -241,8 +304,20 @@ class App(tk.Tk):
         self.protocol("WM_DELETE_WINDOW", self.on_close)
         try:                                         # window place and the last card of the previous run
             st = json.load(open(STATE, encoding="utf-8"))
-            if STATE_ON: self.geometry(st["geometry"]); self.after(50, lambda: self.select_id(st["card"]))
+            if STATE_ON:
+                w, h, x, y = map(int, re.fullmatch(r"(\d+)x(\d+)\+(-?\d+)\+(-?\d+)", st["geometry"]).groups())
+                vx, vy = self.winfo_vrootx(), self.winfo_vrooty()          # (a second screen may be gone since)
+                x = max(vx, min(x, vx + self.winfo_vrootwidth() - 300)); y = max(vy, min(y, vy + self.winfo_vrootheight() - 200))
+                self.geometry("%dx%d+%d+%d" % (w, h, x, y)); self.after(50, lambda: self.select_id(st["card"]))
         except Exception: pass
+
+    def report_callback_exception(self, *a):
+        """an error in a button / key / list action: shown (started by double-click there is no console), one at a time"""
+        import traceback
+        if getattr(self, "_errbox", False): return
+        self._errbox = True
+        try: messagebox.showerror("Card editor", "Unexpected error:\n\n" + "".join(traceback.format_exception(*a))[-1500:])
+        finally: self._errbox = False
 
     # ---------------------------------------------------------------- data helpers
     def rec(self, c):
@@ -254,6 +329,7 @@ class App(tk.Tk):
         for o, b in c.get("or_bits", []): r[o] |= 1 << b
         for o, b in c.get("clear_bits", []): r[o] &= ~(1 << b) & 0xFF
         return r
+    def art_box(self, c): return WIKI_BOX_SP if self.rec(c)[2] == 1 else WIKI_BOX        # the picture window on a card scan
     def art_path(self, c): return os.path.join(D, "wiki_art", c.get("art") or "?")
     def is_old(self, c): return c["id"] < 696
     def old_entry(self, i):
@@ -264,7 +340,7 @@ class App(tk.Tk):
         """rules lines -> paragraphs for the text box (the wrapped lines of a bullet joined)"""
         out = []
         for l in lines:
-            if out and not l.startswith(("*", "#")) and not out[-1].startswith("#"): out[-1] += " " + l
+            if out and not l.startswith(("*", "#", "{K", "\u21ba", "\u263a", "\u30fd", "\U0001f441")) and not out[-1].startswith("#"): out[-1] += " " + l
             else: out.append(l)
         return out
     def plus_auto(self, c, lines):
@@ -388,13 +464,16 @@ class App(tk.Tk):
         self.crop = [tk.DoubleVar(value=x) for x in (0.12, 0.17, 0.76)]; self.boxfrac = (0.76, 0.5)
         rw = ttk.Frame(pf); rw.pack(fill="x")
         ttk.Label(rw, text="Size", width=5).pack(side="left")
-        ttk.Scale(rw, from_=0.2, to=1.0, variable=self.crop[2], command=lambda e: self.show_art()).pack(side="left", fill="x", expand=True)
+        ttk.Scale(rw, from_=0.2, to=1.0, variable=self.crop[2], command=lambda e: size()).pack(side="left", fill="x", expand=True)
+        def size():                                  # the box stays inside the picture
+            fw = self.crop[2].get(); fh = fw * 16 / 26 * (WIKI_BOX[2] - WIKI_BOX[0]) / (WIKI_BOX[3] - WIKI_BOX[1])
+            self.crop[0].set(max(0.0, min(1 - fw, self.crop[0].get()))); self.crop[1].set(max(0.0, min(1 - fh, self.crop[1].get()))); self.show_art()
         def drag(e):
             if self.cur is None or not self.cur.get("art"): return
             bw, bh = self.boxfrac
             self.crop[0].set(max(0.0, min(1 - bw, e.x / 240 - bw / 2))); self.crop[1].set(max(0.0, min(max(0.0, 1 - bh), e.y / 200 - bh / 2))); self.show_art()
         def wheel(e):
-            self.crop[2].set(max(0.2, min(1.0, self.crop[2].get() + (0.04 if e.delta > 0 else -0.04)))); self.show_art()
+            self.crop[2].set(max(0.2, min(1.0, self.crop[2].get() + (0.04 if e.delta > 0 else -0.04)))); size()
         self.artl.bind("<Button-1>", drag); self.artl.bind("<B1-Motion>", drag); self.artl.bind("<MouseWheel>", wheel); self.artl.config(cursor="fleur")
         ff = ttk.LabelFrame(right, text="Card face in the last built ROM", padding=6); ff.pack(fill="x", pady=8)
         self.facel = ttk.Label(ff, anchor="center"); self.facel.pack()
@@ -530,7 +609,7 @@ class App(tk.Tk):
         lines = self.rules_lines(); n = len(lines)
         if self.cur is not None and lines != self.cur.get("rules", []): self.v["plus"].set("auto")
         old = self.cur is not None and self.is_old(self.cur)
-        self.rulehint.config(text=("%d lines in the game (33 letters per line). " % n if n else
+        self.rulehint.config(text=("%d lines in the game. " % n if n else
                                    "Empty = it keeps its original text. " if old else "Empty = the card shows no text. " if self.cur is not None and self.no_text(self.cur) else
                                    "Empty = the text of the card it was copied from. ")
                              + "Start a line with * for a new bullet.")
@@ -603,8 +682,9 @@ class App(tk.Tk):
         own = c.get("msg_for", {}).get(DAVAMSG) if c.get("effect", c.get("base")) == DAVA else None    # its own 08DE text stays
         if o["kind"] == "fam": self.apply_family(c, o["fam"], dict(o["o"]))
         else:
+            src = copy.deepcopy(next((x for x in self.cards if x["id"] == o["id"]), {})) if o["kind"] == "new" else {}
             self.effect_from(c, o["kind"], o["id"])
-            src = next((x for x in self.cards if x["id"] == o["id"]), {}) if o["kind"] == "new" else {}
+            if src: own_name(c, src)
             if "rules" in src: c["rules"] = list(src["rules"])     # (an empty text of its own counts: no text)
             else: c.pop("rules", None)                # no own text: the game shows the effect card's text (with its icons)
         if keep_text and typed: c["rules"] = typed
@@ -891,6 +971,7 @@ class App(tk.Tk):
         for k, b in self.abchips.items(): b.config(bg=ACC if k in self.fabil else FIELD, fg="#14161c" if k in self.fabil else FG)
         if self.cur is not None and self.lb.exists(str(self.cur["id"])):
             self._quiet = True; self.lb.selection_set(str(self.cur["id"])); self.lb.see(str(self.cur["id"])); self.after_idle(lambda: setattr(self, "_quiet", False))
+            self.lb.focus(str(self.cur["id"]))        # (the arrow keys go on from here)
 
     def select_id(self, i):
         """(tests, new card) select card i as if clicked"""
@@ -909,7 +990,11 @@ class App(tk.Tk):
                 self._quiet = True; self.lb.selection_set(str(self.cur["id"])); self.after_idle(lambda: setattr(self, "_quiet", False))
             else: self.lb.selection_set(())
             return
-        self.cur = self.old_entry(i) if i < 696 else next(c for c in self.cards if c["id"] == i); self.show()
+        c = self.cur; changed = c is not None and self.snap[1] != (self.old.get(c["id"]) if self.is_old(c) else c)
+        self.cur = self.old_entry(i) if i < 696 else next(c for c in self.cards if c["id"] == i)
+        if changed:                                   # the list row of the card just left (the next click / key may already wait: not quiet)
+            y = self.lb.yview()[0]; self.fill_list(); self.lb.yview_moveto(y); self._quiet = False
+        self.show()
 
     def snapshot(self):
         """remember the selected card as it is now (its last accepted state; restore() goes back to it)"""
@@ -971,6 +1056,13 @@ class App(tk.Tk):
         for var, x in zip(self.crop, c.get("small", [0.12, 0.17, 0.76])): var.set(x)
         self.rule_hint(); self.show_art(); self.show_face()
 
+    def old_state(self):
+        """an original card: "Undo edits" and "(edited)" as its entry is now"""
+        c = self.cur
+        if c is None or not self.is_old(c): return
+        self.delb.config(state="normal" if c["id"] in self.old else "disabled")
+        self.info.config(text=("Spell" if self.rec(c)[2] == 1 else "Creature") + ", original card" + (" (edited)" if c["id"] in self.old else ""))
+
     def show_art(self):
         c = self.cur
         if c is None: return
@@ -978,11 +1070,12 @@ class App(tk.Tk):
         except Exception:
             from PIL import ImageDraw
             ph = Image.new("RGB", (240, 200), (42, 47, 61)); fi = self.face_img(c["id"]) if self.is_old(c) else None
-            if fi is not None: ph = fi.crop((16, 25, 96, 92)).resize((240, 200), Image.NEAREST)      # its own picture, from the card face
+            x = 12 if self.rec(c)[2] == 1 else 16
+            if fi is not None: ph = fi.crop((x, 25, x + 80, 92)).resize((240, 200), Image.NEAREST)      # its own picture, from the card face
             else: ImageDraw.Draw(ph).text((120, 100), "original picture" if self.is_old(c) else "no picture file", fill=(143, 150, 168), anchor="mm")
             self.imgs["art"] = ImageTk.PhotoImage(ph); self.artl.config(image=self.imgs["art"], text=""); return
-        sx, sy = im.size[0] / 735, im.size[1] / 1037
-        box = (WIKI_BOX[0] * sx, WIKI_BOX[1] * sy, WIKI_BOX[2] * sx, WIKI_BOX[3] * sy)
+        im = as_scan(im, self.art_box(c)); sx, sy = im.size[0] / 735, im.size[1] / 1037
+        box = self.art_box(c); box = (box[0] * sx, box[1] * sy, box[2] * sx, box[3] * sy)
         art = im.crop(tuple(int(x) for x in box)).resize((240, 200), Image.LANCZOS)
         fl, ft, fw = [var.get() for var in self.crop]
         from PIL import ImageDraw
@@ -1074,7 +1167,7 @@ class App(tk.Tk):
         """form -> the card's entry; False (and a message) if a value is not valid"""
         c = self.cur
         if c is None: return True
-        v = {k: var.get().strip() for k, var in self.v.items()}
+        v = {k: var.get().translate(TYPED).strip() for k, var in self.v.items()}
         try:
             cost, power = int(v["cost"]), int(v["power"] or 0)
             r_ = self.rec(c); spell = r_[2] == 1
@@ -1085,11 +1178,18 @@ class App(tk.Tk):
                 "Power %d can't be drawn on the card: use 500 to 9500, or one of %s." % (power, ", ".join(str(x) for x in sorted(x for x in self.digits()[1] if x > 9999)))
             bad = [l for l in self.rules_lines() if l.startswith("#") and not re.match(r"#[0-9a-fA-F]{2}( |$)", l)]
             assert not bad, "A rules line can't start with # (that marks an icon line): %s" % bad[0][:30]
+            bad = no_glyph(self.rules_lines()) if self.rules_lines() != c.get("rules") else []
+            assert not bad, "The game font has no character for: %s   (rules text)" % " ".join(bad)
             assert len(self.rules_lines()) <= 18, "The rules text has %d lines in the game; 18 is the most." % len(self.rules_lines())
             assert self.is_old(c) or all(32 <= ord(ch) < 127 for ch in v["number"]), "Number: plain letters and digits only."
             assert v["full"] and v["name"], "Both names are needed."
             assert v["name"] == c["name"] or len(v["name"]) <= 17, "The list name can have 17 characters at most."
-            assert (v["full"], v["name"]) == (c["full"], c["name"]) or all(32 <= ord(ch) < 127 for ch in v["full"] + v["name"]), "Names: plain English letters only."
+            assert v["name"] == c["name"] or re.fullmatch(r"[A-Za-z0-9 '\-.!?:/]+", v["name"]), "The list name can only have letters, digits, spaces and ' - . ! ? : /"
+            full = v["full"].replace("<nl2>", " / ")
+            assert full == c["full"].replace("<nl2>", " / ") or max(px(x.strip()) for x in (full.split("/", 1) if self.is_old(c) else [full])) <= 240, \
+                "The full name is too wide for the card screen (%d of 240 pixels)." % px(full)
+            bad = no_glyph([full]) if full != c["full"].replace("<nl2>", " / ") else []
+            assert not bad, "The game font has no character for: %s   (full name)" % " ".join(bad)
         except (ValueError, AssertionError) as e:
             messagebox.showerror("Card editor", str(e) if isinstance(e, AssertionError) else "Cost and power must be numbers."); return False
         if self.is_old(c): return self.apply_old(c, v, cost, power, quiet)
@@ -1127,6 +1227,7 @@ class App(tk.Tk):
                 and c.get("small", [0.12, 0.17, 0.76]) == keep.get("small", [0.12, 0.17, 0.76]):
             c.clear(); c.update(keep)             # nothing really changed: keep the entry as it was written
         if c["name"] != keep["name"] or (c.get("effect", c["base"]) == DAVA) != (DAVAMSG in c.get("msg_for", {})): dava_msg(c)
+        if c["name"] != keep["name"]: own_name(c, keep)
         if json.dumps(c, sort_keys=True) != old: self.mark()
         if not quiet: self.fill_list(); self.show()
         return True
@@ -1148,15 +1249,15 @@ class App(tk.Tk):
             or (100 <= power <= 999 and all((k, power * 10) in self._pwciv for k in civs))
 
     def rules_lines(self):
-        """the text box as the game's lines (wrapped at 33); the card's stored lines if the text was not changed"""
+        """the text box as the game's lines (wrapped at the game's width); the card's stored lines if the text was not changed"""
         text = self.rules.get("1.0", "end").strip(); lines = []
         cur = (self.cur or {}).get("rules")
         if cur and [x.rstrip() for x in text.split("\n") if x.strip()] == self.paras(cur): return cur
-        for para in text.split("\n"):
+        for para in text.translate(TYPED).split("\n"):
             para = para.rstrip()
             if not para: continue
             if para.startswith("#"): lines.append(para); continue
-            wr = textwrap.wrap(para.lstrip("*"), 33) or [""]
+            wr = wrap(para.lstrip("*"))
             lines += [("*" if para.startswith("*") else "") + wr[0]] + wr[1:]
         return lines
 
@@ -1199,13 +1300,7 @@ class App(tk.Tk):
         if not fn: return
         try: im = Image.open(fn).convert("RGB")
         except Exception as e: messagebox.showerror("Card editor", "Can't read that picture: %s" % e); return
-        if abs(im.size[0] / im.size[1] - 735 / 1037) > 0.03:
-            # not a card scan: centre-cropped to the art window's shape and placed in the window of an empty card
-            bw, bh = WIKI_BOX[2] - WIKI_BOX[0], WIKI_BOX[3] - WIKI_BOX[1]
-            w, h = im.size
-            if w * bh > h * bw: nw = h * bw // bh; im = im.crop(((w - nw) // 2, 0, (w - nw) // 2 + nw, h))
-            else: nh = w * bh // bw; im = im.crop((0, (h - nh) // 2, w, (h - nh) // 2 + nh))
-            card = Image.new("RGB", (735, 1037), (0, 0, 0)); card.paste(im.resize((bw, bh), Image.LANCZOS), WIKI_BOX[:2]); im = card
+        im = as_scan(im, self.art_box(c))
         os.makedirs(CUSTOM, exist_ok=True)
         c["art"] = self.new_art(im, "%d" % c["id"]); self.mark(); self.show_art()
         if self.is_old(c): self.apply(quiet=True)
@@ -1265,7 +1360,7 @@ class App(tk.Tk):
         c["effect"] = c["base"]; c.update(fields); c["built"] = [fam, o]    # (an evolution creature's effect: record of 187, "effect" = that card)
         c["rules"] = []
         for para in text.split("\n"):                 # ("*" opens a new bullet paragraph, as in rules_lines)
-            wr = textwrap.wrap(para.lstrip("*"), 33) or [""]; c["rules"] += [("*" if para.startswith("*") else "") + wr[0]] + wr[1:]
+            wr = wrap(para.lstrip("*")); c["rules"] += [("*" if para.startswith("*") else "") + wr[0]] + wr[1:]
         return text
 
     def effect_from(self, c, kind, i):
@@ -1309,9 +1404,9 @@ class App(tk.Tk):
                      "number": "   1/1 ", "plus": e.get("plus", bool(re.search(r"[Pp]ower attacker|gets \+\d+ power", text)))}
                 for k in ("clear_bits", "rules", "small"):
                     if k in e: c[k] = copy.deepcopy(e[k])
-                c["art"] = e.get("art") or self.own_art(i, nid) or next(x for x in self.cards if "civs" not in x)["art"]
+                c["art"] = e.get("art") or self.own_art(i, nid) or "?"
                 if r[2] == 1: c.pop("power")
-            c["id"] = nid; c["custom"] = True; c["full"] = c["full"] + " (copy)"
+            c["id"] = nid; c["custom"] = True; c["full"] += " (copy)" if px(c["full"] + " (copy)") <= 240 else ""
             dava_msg(c)                               # (a new card: the message with its own list name)
             self.cards.append(c); self.cards.sort(key=lambda x: x["id"]); self.mark()
             self.q.set(""); self.fkind.set("All cards"); self.fciv.set("All civilizations"); self.ftype.set("All types")
@@ -1331,7 +1426,10 @@ class App(tk.Tk):
         """original card i's picture, from its card face in the game (the input ROM), as a picture file for card nid"""
         f = self.face_img(i, en=True)
         if f is None: return None
-        card = Image.new("RGB", (735, 1037)); card.paste(f.crop((16, 25, 96, 92)).resize((WIKI_BOX[2] - WIKI_BOX[0], WIKI_BOX[3] - WIKI_BOX[1]), Image.NEAREST), WIKI_BOX[:2])
+        a = [struct.unpack_from("<I", self._en, 0x6AAA88 + 8 * k)[0] for k in range(695)]
+        if a.count(a[i - 1]) > 1: return None          # the card back that all cards without a picture share
+        x, box = (12, WIKI_BOX_SP) if self.erec(i)[2] == 1 else (16, WIKI_BOX)
+        card = Image.new("RGB", (735, 1037)); card.paste(f.crop((x, 25, x + 80, 92)).resize((box[2] - box[0], box[3] - box[1]), Image.NEAREST), box[:2])
         return self.new_art(card, "%d_from_%d" % (nid, i))
 
     def delete_card(self):
@@ -1352,9 +1450,10 @@ class App(tk.Tk):
         return self.save_all()
 
     def save_all(self):
-        """both card files, together: the changed ones are written to .tmp, both live files backed up to work/, then the changed
-        ones replaced (a file that stays the same is not touched: a save of one file is one replace). If the second can't be
-        replaced the first is put back (through a temporary file and a replace, never by writing into the live file)"""
+        """both card files, together: the changed ones are written to .tmp, both live files backed up to work/ (not if nothing
+        changed: the backup would lose the version before the last change), then the changed ones replaced (a file that stays
+        the same is not touched: a save of one file is one replace). If the second can't be replaced the first is put back
+        (through a temporary file and a replace, never by writing into the live file)"""
         try: os.makedirs(os.path.join(D, "work"), exist_ok=True); pending = there(PENDING)
         except OSError as e: messagebox.showerror("Card editor", "Not saved: the card folder can't be read (%s)." % e); return False
         if pending:                                   # an earlier save of this session is still half done: finish it first, or don't save
@@ -1372,7 +1471,7 @@ class App(tk.Tk):
                 if ch:
                     with open(fn + ".tmp", "w", encoding="utf-8") as f: f.write(text); f.flush(); os.fsync(f.fileno())
             for (text, fn, prev), h in zip(new, had):
-                if h: shutil.copyfile(fn, os.path.join(D, "work", prev + ".tmp")); os.replace(os.path.join(D, "work", prev + ".tmp"), os.path.join(D, "work", prev))
+                if h and any(chg): shutil.copyfile(fn, os.path.join(D, "work", prev + ".tmp")); os.replace(os.path.join(D, "work", prev + ".tmp"), os.path.join(D, "work", prev))
             with open(PENDING + ".tmp", "w", encoding="utf-8") as f:       # what this save writes and what it replaces (recover() reads it
                 json.dump({"spec": sha(new[0][0]), "old": sha(new[1][0]), "was_spec": was[0], "was_old": was[1]}, f); f.flush(); os.fsync(f.fileno())
             os.replace(PENDING + ".tmp", PENDING)                           # after a crash); published once both backups exist
@@ -1406,7 +1505,7 @@ class App(tk.Tk):
                 try: os.remove(fn)
                 except OSError: pass
         self.newfiles = []
-        self.mark(False); self.fill_list(); self.snapshot()
+        self.mark(False); self.fill_list(); self.snapshot(); self.old_state()
         return True
 
     def drop_new_files(self):
@@ -1543,4 +1642,13 @@ if __name__ == "__main__":
     lock = one_instance(); err = "The card editor is already open." if lock is None else lock if isinstance(lock, str) else recover()
     if err:
         r_ = tk.Tk(); r_.withdraw(); messagebox.showerror("Card editor", err); r_.destroy()
-    else: App().mainloop()
+    elif not os.path.exists(ENROM):
+        r_ = tk.Tk(); r_.withdraw()
+        messagebox.showerror("Card editor", "The English ROM is missing:\n%s\n\nBuild it first (README.md, \"Setting up\")." % ENROM); r_.destroy()
+    else:
+        try: app_ = App()
+        except Exception:
+            import traceback
+            messagebox.showerror("Card editor", "The editor could not start:\n\n" + traceback.format_exc()[-1500:]
+                                 + "\nIf a card file is damaged: work/ has the version before the last save that changed something."); sys.exit(1)
+        app_.mainloop()

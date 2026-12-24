@@ -219,6 +219,9 @@ One more point and I win!
 #### 1AF3B0:074
 Mukikikikiii!
 You're strong!
+#### 1AF3B0:075
+Ukikii!
+See how strong my Nature deck is!
 #### 1AF3B0:076
 Hmph. Let's see what
 you're made of...
@@ -356,6 +359,9 @@ link cable to duel your friends!!
 #### 1AF3B0:116
 <CMD 0A> also got
 2 booster packs!
+#### 1AF3B0:117
+Nature & Fire Super Rush deck
+Attack fast and hard!
 #### 1AF3B0:118
 Fire & Darkness: wrecking deck!
 I'll wipe out every enemy creature!
@@ -365,8 +371,11 @@ You won't get your way with me!
 #### 1AF3B0:120
 Light & Water: super-defense deck!
 I'll control the field and grind!
+#### 1AF3B0:121
+Nature & Light Big Creature deck
+Finish 'em with one big blast!
 #### 1AF3B0:122
-How many <CMD 0A> in your deck?
+How many <CMD 0A>?
 {@}0{@}1{@}2{@}3{@}4<CMD 25 01 02 04 02 07 02 0A 02 0D 02>
 #### 1AF3B0:123
 Finish tuning your deck?
@@ -378,7 +387,7 @@ Restore the deck and go back?
 #### 1AF3B0:125
 {^96}Victory
 #### 1AF3B0:126
-How many <CMD 0A> will you give?
+<CMD 0A>: give how many?
 {@24}0{@60}1{@96}2{@132}3{@168}4
 #### 1AF3B0:127
 Is this card OK?
@@ -493,13 +502,13 @@ Shaper Blue
 #### 1AF3B0:174
 Bounce Beat
 #### 1AF3B0:175
-Jamila Poison
+Jamira Poison
 #### 1AF3B0:176
-Jamila Viper
+Jamira Viper
 #### 1AF3B0:177
-Jamila Venom
+Jamira Venom
 #### 1AF3B0:178
-Jamila Nox
+Jamira Nox
 #### 1AF3B0:179
 {^96}Black Dot
 #### 1AF3B0:180
@@ -558,6 +567,8 @@ Ahahaha! Small fry, wiped out!
 With this, it's game set!
 #### 1AF3B0:207
 Ukikikikikikikikikiiiiiiiii!
+#### 1AF3B0:208
+Ukikikii! See the power of Nature!
 #### 1AF3B0:209
 Mukiki! Fear the mono-color deck!
 #### 1AF3B0:210
@@ -667,19 +678,19 @@ see your rivals' deck recipes!<wait>
 Study the decks your rivals
 use and learn from them!
 #### 1AF3B0:247
-How many <CMD 0A> in your deck?
+How many <CMD 0A>?
 {@}0{@}1{@}2{@}3{@}4<CMD 25 01 02 04 02 07 02 0A 02 0D 02>
 #### 1AF3B0:248
-How many <CMD 0A> in your deck?
+How many <CMD 0A>?
 {@}0{@}1{@}2{@}3{@}4<CMD 26 01 02 04 02 07 02 0A 02 0D 02>
 #### 1AF3B0:249
-How many <CMD 0A> in your deck?
+How many <CMD 0A>?
 {@}0{@}1{@}2{@}3{@}4<CMD 27 01 02 04 02 07 02 0A 02 0D 02>
 #### 1AF3B0:250
-How many <CMD 0A> in your deck?
+How many <CMD 0A>?
 {@}0{@}1{@}2{@}3{@}4<CMD 28 01 02 04 02 07 02 0A 02 0D 02>
 #### 1AF3B0:251
-How many <CMD 0A> in your deck?
+How many <CMD 0A>?
 {@}0{@}1{@}2{@}3{@}4<CMD 29 01 02 04 02 07 02 0A 02 0D 02>
 #### 1AF3B0:252
 Which screen shows first?

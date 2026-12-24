@@ -4,9 +4,14 @@ P = os.path.dirname(os.path.dirname(os.path.abspath(__file__))); sys.path.insert
 from lzscan import lz77
 LAY = json.load(open(os.path.join(P, "tools", "cardface_layout.json")))
 W, H = 104, 147
+_RAW = {}                            # pictures already unpacked: (id of the ROM, j) -> (the ROM, picture, palette)
 def raw(rom, j):
-    a, p = struct.unpack_from("<II", rom, 0x6AAA88 + 8 * j)
-    return bytearray(lz77(rom, a - 0x08000000)[0]), rom[p - 0x08000000:p - 0x08000000 + 224]
+    r = _RAW.get((id(rom), j))
+    if r is None or r[0] is not rom:
+        a, p = struct.unpack_from("<II", rom, 0x6AAA88 + 8 * j)
+        r = rom, lz77(rom, a - 0x08000000)[0], rom[p - 0x08000000:p - 0x08000000 + 224]
+        if isinstance(rom, bytes): _RAW[id(rom), j] = r     # (a bytearray can change)
+    return bytearray(r[1]), r[2]
 def pix(d):
     """{(x, y): palette index} of the card"""
     out = {}
@@ -29,11 +34,11 @@ def plus_face(i):
         with contextlib.redirect_stdout(io.StringIO()):
             from cardtab import TEXT
         # "this creature gets +N" / power attacker; a card that boosts only others shows no "+" (174 Beast Folk ...);
-        # 506 and 651 show one (checked on their faces)
-        _PLUS = {k for k, t in TEXT.items() if re.search(r"[Pp]ower attacker|[Tt]his creature gets \+\d+ power|While attacking.*gets \+", t)} | {506, 651}
+        # 506 and 651 show one, 218, 283, 292, 543, 551 and 643 show none (checked on their faces)
+        _PLUS = ({k for k, t in TEXT.items() if re.search(r"[Pp]ower attacker|[Tt]his creature gets \+\d+ power|While attacking.*gets \+", t)} | {506, 651}) - {218, 283, 292, 543, 551, 643}
     return i in _PLUS
 
-def odd_icon(i):
+def odd_icon(i, marks="👁☺↺ヽ☹"):
     """does DM3 card i's face carry one of the special icons (text marks 👁 ☺ ↺ ヽ ☹: survivor-like
     abilities)? They are not in the icon set the frame choice compares, so such a face is avoided as a frame."""
     plus_face(0)
@@ -41,4 +46,4 @@ def odd_icon(i):
     import io, contextlib
     with contextlib.redirect_stdout(io.StringIO()):
         from cardtab import TEXT
-    return any(ch in TEXT.get(i, "") for ch in "👁☺↺ヽ☹")
+    return any(ch in TEXT.get(i, "") for ch in marks)

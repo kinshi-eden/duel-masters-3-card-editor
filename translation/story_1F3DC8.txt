@@ -538,7 +538,7 @@ for badges, too!<wait>
 <CMD 0F 02 00>Waaaaaaah!<wait>
 <CMD 0F 03 00>AHAHAHAHAHAHA!
 WEAK! WAY TOO WEAK!<wait>
-<CMD 0F 02 00>M-Lord Hakuoh,
+<CMD 0F 02 00>L-Lord Hakuoh,
 why are you doing this...?<wait>
 <CMD 0F 03 00>GIMME CARDS! GIMME CARDS!
 IN HERE? IN HERE?<wait>

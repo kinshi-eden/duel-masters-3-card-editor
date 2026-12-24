@@ -479,7 +479,7 @@ one little request...<wait>
 <CMD 0F 02 00>What?<wait>
 <CMD 0F 03 00>If I win...<wait>
 <CMD 0F 02 00>Uh-huh, uh-huh.<wait>
-<CMD 0F 03 00>Please give me the legendary card♪<wait>
+<CMD 0F 03 00>Please give me the legendary cardゔ<wait>
 <CMD 0D 10 00>
 #### 1CB870:140
 <CMD 0F 02 00>Wh-WHAT!?<wait>

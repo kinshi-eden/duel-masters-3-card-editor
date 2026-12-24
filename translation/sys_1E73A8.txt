@@ -95,7 +95,7 @@
 #### 1E73A8:047
 {^144}Survivor
 #### 1E73A8:048
-{^144}Mecha del Sol
+{^144}Mecha Del Sol
 #### 1E73A8:049
 {^144}Zombie Dragon
 #### 1E73A8:050
@@ -586,9 +586,9 @@ break one more shield.
 Cards that affect each other
 and become stronger
 when combined.
-Charger spells + Yuuk,
-Phenomenon + Full Command...
-The combos are endless!
+Charger spells + Yuluk,
+Fists of Forever + Relentless
+Blitz... The combos are endless!
 Find your own combos!
 #### 1E73A8:224
 ☺ icon
@@ -611,7 +611,7 @@ use ↺ abilities.
 But even with summoning
 sickness, it can still block!
 #### 1E73A8:227
-A creature summoned on top
+A creature put on top
 of a creature of the given race.
 Without a creature to evolve
 from, you can't summon it.
@@ -713,27 +713,27 @@ and once you have enough mana,
 evolve Innocent Hunter into
 any creature you like!
 #### 1E73A8:242
-A Crystal Fusion deck.
+A Mana Bonanza deck.
 Charge mana, no matter what!
 Boost your mana big-time
-with Crystal Fusion,
-then use M. Creation to bring
-back Wyvern and Burlesque
-from your mana zone to evolve!
+with Mana Bonanza,
+then use Mystic Dreamscape to
+bring back a Wyvern and Balesk
+Baj from your mana to evolve!
 #### 1E73A8:243
 An extra pack!
 #### 1E73A8:244
 My treasure card:
-Gilliam!
+Giliam!
 #### 1E73A8:245
 My treasure card:
 Amnis!
 #### 1E73A8:246
 My treasure card:
-A. Nebula!
+Astral Warper!
 #### 1E73A8:247
 My treasure card:
-A. Nebula!
+Astral Warper!
 #### 1E73A8:248
 You want to trade for this?
 {@36}Yes{@108}No<CMD 17 03 02 0C 02>

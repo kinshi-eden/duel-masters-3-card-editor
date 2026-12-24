@@ -148,7 +148,7 @@ New ability: Tap Triggers arrive!
 #### 1D0350:026 @1CFD00 term=FC
 　 Aizen
 #### 1D0350:027 @1CFD09 term=FC
-　 Jamira
+　Jamira
 #### 1D0350:028 @1CFD13 term=FC
 　Toru
 #### 1D0350:029 @1CFD1A term=FC

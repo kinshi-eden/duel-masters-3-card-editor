@@ -55,11 +55,12 @@ p.sub { color:var(--mute); margin:0 0 24px; }
 .step { background:var(--card); border:1px solid var(--line); border-radius:10px; padding:16px; margin-bottom:12px; }
 .step h2 { font-size:15px; margin:0 0 4px; }
 .step p { margin:0 0 10px; color:var(--mute); font-size:14px; }
-.st { font-size:14px; margin-top:8px; min-height:1.5em; }
+.st { font-size:14px; margin-top:8px; min-height:1.5em; overflow-wrap:anywhere; }
 .ok { color:var(--ok); } .bad { color:var(--bad); }
 button, a.dl { font:inherit; background:var(--acc); color:#fff; border:0; border-radius:8px; padding:9px 18px; cursor:pointer; text-decoration:none; display:inline-block; }
 button:disabled { opacity:.4; cursor:default; }
 button.small { padding:4px 10px; font-size:13px; background:var(--mute); }
+[hidden] { display:none !important; }
 progress { width:100%; height:8px; margin-top:10px; }
 input[type=file] { max-width:100%; }
 </style>
@@ -67,19 +68,25 @@ input[type=file] { max-width:100%; }
 <body>
 <main>
 <h1>Duel Masters 3 English Patcher</h1>
+<noscript><p class="bad"><b>This page cannot work here: it is shown without JavaScript.</b> Android: open the file with Chrome or
+Firefox (not "HTML Viewer"). iPhone / iPad: the Files preview cannot run it; use a computer, or an app that runs
+local web pages (for example Documents by Readdle).</p></noscript>
 <p class="sub">Turns your Japanese Duel Masters 3 ROM into the English version. Both Japanese releases work; the
 page finds out which one you have. Everything runs here in your browser, offline; nothing is uploaded.</p>
+<p class="sub"><b>This page does not add the 236 new cards (sets DM-09 to DM-12, password NEWCARDS).</b> For those use the
+other page, "Duel Masters 3 English Patcher (New Cards).html", in the folder release/new-cards of
+github.com/kinshi-eden/duel-masters-3-english.</p>
 
 <div class="step"><h2>1. Your Duel Masters 3 ROM</h2>
 <p>The Japanese Game Boy Advance ROM, unpatched (either release).</p>
-<input type="file" id="f1" accept=".gba,.bin"><div class="st" id="s1"></div></div>
+<input type="file" id="f1"><div class="st" id="s1"></div></div>
 
 <div class="step"><h2>2. Optional: your Duel Masters 2 ROM</h2>
 <p>Duel Masters 2 - Kirifuda Shoubu Ver. (Japan). If you add it, the game also gets the cards of Sets 1-5 with
 their pictures and English names, booster packs for those sets in the card shop, and a fifth "ultimate" deck for
 every Free Duel rival. Without it you get the English translation of the game as it is. Skip this step if you
 don't have the ROM.</p>
-<input type="file" id="f2" accept=".gba,.bin"> <button id="x2" class="small" hidden>Remove</button><div class="st" id="s2"></div></div>
+<input type="file" id="f2"> <button id="x2" class="small" hidden>Remove</button><div class="st" id="s2"></div></div>
 
 <div class="step"><h2>3. Create the English ROM</h2>
 <button id="go" disabled>Create English ROM</button>
@@ -181,11 +188,11 @@ function lzEncode(data) {
 }
 
 // the old card pictures from Duel Masters 2 (redoes oldart_gfx.py)
-// palette entry 1-255 of the 256-colour palette at p nearest to the 15-bit colour k; ties: the lowest index
+// palette entry 1-111 of the 112-colour palette at p nearest to the 15-bit colour k; ties: the lowest index
 // (the same as cardface_gfx.py nearest_index)
 function nearestIndex(d, p, k) {
   let best = 1, bd = 1e9;
-  for (let v = 1; v < 256; v++) {
+  for (let v = 1; v < 112; v++) {
     const c = (d[p + 2 * v] | d[p + 2 * v + 1] << 8) & 0x7FFF;
     const dist = Math.abs((c & 31) - (k & 31)) + Math.abs((c >> 5 & 31) - (k >> 5 & 31)) + Math.abs((c >> 10 & 31) - (k >> 10 & 31));
     if (dist < bd) { bd = dist; best = v; }
@@ -328,6 +335,7 @@ function ready() {
   $("x2").hidden = !(rom2 || seq[2] && $("s2").textContent);       // Remove: only while box 2 holds or shows a file
   $("go").disabled = busy || reading[1] || reading[2] || !(rom3 && kind !== "full" && (kind !== "patched" || rom2));
   if (busy) return;                   // the running job writes step 3; it calls ready() when it ends
+  if (typeof DecompressionStream === "undefined") { $("go").disabled = true; say("s3", "bad", "This browser is too old for this page. Use a current Chrome, Edge, Firefox or Safari (2023 or later)."); return; }
   if (reading[1] || reading[2]) { say("s3", "", "Wait until the file" + (reading[1] && reading[2] ? "s are" : " is") + " read..."); return; }
   if (!rom3) say("s3", "", "");       // box 1 holds no usable ROM (any more): no stale "Ready" / result text
   else if (kind === "patched" && !rom2) say("s3", "", "Your ROM is already in English. Add the Duel Masters 2 ROM to add the old cards, booster packs and ultimate decks.");
@@ -349,9 +357,13 @@ async function pick(file, box) {
   catch (e) { if (n === seq[box]) { reading[box] = false; say(s, "bad", "This file could not be read" + (e && e.message ? " (" + e.message + ")" : "") + "."); ready(); } return; }
   if (n !== seq[box]) return;         // another file was picked in this box meanwhile: this read is out of date
   reading[box] = false;
-  const c = crc32(b);
+  const c = crc32(b), gc = b.length > 0xC0 ? String.fromCharCode(...b.subarray(0xAC, 0xB0)) : "";      // gc: the game code in the ROM header
   if (c === A.dm2_crc) { if (box === 2) { rom2 = b; say(s, "ok", "Duel Masters 2 found (" + c + ")."); } else say(s, "bad", "This is Duel Masters 2. Put it in box 2 and your Duel Masters 3 ROM in box 1."); }
   else if (KINDS[c]) { if (box === 1) { rom3 = b; kind = KINDS[c][0]; say(s, "ok", KINDS[c][1] + " found (" + c + ")."); } else say(s, "bad", "This is a Duel Masters 3 ROM. Put it in box 1."); }
+  else if (b.length > 3 && u32(b, 0) === 0x04034B50) say(s, "bad", "This is a .zip file. Unpack it first and pick the .gba file inside.");
+  else if (box === 1 && gc === "BDUJ" && b.length >= 0x800000) say(s, "bad", "This is a changed copy of Duel Masters 3 (CRC32 " + c + "): already patched with another version of the patch or with your own pictures, or a bad dump. Start again from your original Japanese ROM.");
+  else if (gc === "BD5J") say(s, "bad", "This is a changed copy of Duel Masters 2 (CRC32 " + c + "), for example an already translated one. Box 2 needs the original Japanese ROM, CRC32 " + A.dm2_crc + ".");
+  else if (gc === "AA9J") say(s, "bad", "This is Duel Masters 1. This page is for Duel Masters 3.");
   else say(s, "bad", "Unknown file (CRC32 " + c + ", " + b.length.toLocaleString("en") + " bytes). " + (box === 1
     ? "Expected the Japanese Duel Masters 3 ROM: Rev 1 (" + A.rev1_crc + ") or Rev 0 (" + A.rev0_crc + "). Other copies (modified, trimmed or bad dumps) can't be patched."
     : "Expected Duel Masters 2 - Kirifuda Shoubu Ver. (Japan), CRC32 " + A.dm2_crc + "."));
@@ -369,6 +381,9 @@ function clear(box) {
 $("f1").onchange = e => e.target.files[0] ? pick(e.target.files[0], 1) : clear(1);
 $("f2").onchange = e => e.target.files[0] ? pick(e.target.files[0], 2) : clear(2);
 $("x2").onclick = () => clear(2);
+// browsers keep the chosen files (Firefox also the button's state) when the page is reloaded or shown again
+ready();
+if (typeof addEventListener === "function") addEventListener("pageshow", () => { for (const n of [1, 2]) { const f = $("f" + n).files[0]; if (f && !reading[n] && !(n === 1 ? rom3 : rom2)) pick(f, n); } });
 
 let lastUrl = null;
 $("go").onclick = async () => {

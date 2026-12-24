@@ -15,7 +15,8 @@ def lz77(rom, a, limit=0x20000):
                     b1, b2 = rom[p], rom[p+1]; p += 2
                     ln = (b1 >> 4) + 3; disp = ((b1 & 15) << 8 | b2) + 1
                     if disp > len(out): return None
-                    for _ in range(ln): out.append(out[-disp])
+                    if disp >= ln: e = len(out) - disp; out += out[e:e + ln]
+                    else: out += (bytes(out[-disp:]) * (ln // disp + 1))[:ln]
                 else: out.append(rom[p]); p += 1
     except IndexError: return None
     return bytes(out[:n]), p - a

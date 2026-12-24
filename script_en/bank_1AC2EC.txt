@@ -119,8 +119,8 @@
 ・When you put this creature into
 　the battle zone, return all
 　creatures in the battle zone that
-　have power 2000 or less to its
-　owner's hand.
+　have power 2000 or less to
+　their owners' hands.
 #### 1AC2EC:031 @1A8D8C term=FC
 ・This creature can't be blocked
 　while you have at least 2 other
@@ -544,10 +544,10 @@
 ・Double breaker
 ・This creature can't be blocked.
 #### 1AC2EC:139 @1AA27F term=FC
-・このクリーチャーが　アタックするとき
-　バトルゾーンにある　‾　または　[1E][1F]の
-　クリーチャーを　1たい　えらび
-　もちぬしの　てふだに　もどしてよい
+・Whenever this creature attacks,
+　you may choose a fire or nature
+　creature in the battle zone and
+　return it to its owner's hand.
 #### 1AC2EC:140 @1AA2CE term=FC
 ・Shield trigger
 ・Draw a card for each of your
@@ -640,9 +640,9 @@
 #### 1AC2EC:159 @1AA736 term=FC
 ・Double breaker
 ・Whenever this creature attacks,
-　you may choose a creature in the
-　battle zone that has "blocker"
-　and destroy it.
+　choose one of your opponent's
+　creatures in the battle zone that
+　has "blocker" and destroy it.
 #### 1AC2EC:160 @1AA789 term=FC
 ・When this creature is destroyed,
 　each player chooses 2 cards in
@@ -702,7 +702,7 @@
 ・When you put this creature into
 　the battle zone, choose up to 2
 　cards in your opponent's mana
-　zone and put it into his
+　zone and put them into his
 　graveyard.
 #### 1AC2EC:172 @1AAB04 term=FC
 ・When you put this creature into
@@ -778,7 +778,7 @@
 #### 1AC2EC:187 @1AAF03 term=FC
 ・While all the cards in your mana
 　zone are light cards, this
-　creature has "Blocker"
+　creature has "blocker."
 #### 1AC2EC:188 @1AAF44 term=FC
 ・Shield trigger
 ・Put this spell into your mana
@@ -1007,29 +1007,33 @@
 　return all creatures from your
 　mana zone to your hand.
 #### 1AC2EC:230 @1ABC1A term=FC
-・しんか　ジャイアント・インセクト
-・このクリーチャーが　バトルゾーンに　あるあいだ
-　じぶんの　ほかの　[1E][1F]クリーチャーが
-　バトルゾーンから　ぼちに　おかれるとき
-　そのクリーチャーを　じぶんの　マナゾーンに　おく
+・Evolution: Put on one of your
+　Giant Insects.
+・Whenever another of your nature
+　creatures would be put into your
+　graveyard from the battle zone,
+　put it into your mana zone
+　instead.
 #### 1AC2EC:231 @1ABC8E term=FC
 ・Double breaker
 ・This creature can't attack
 　creatures.
 #### 1AC2EC:232 @1ABCB3 term=FC
-・このクリーチャーが　アタックするとき
-　じぶんの　ぼちから　[1E][1F]のカードを　1まい　えらび
-　じぶんの　マナゾーンに　おいてよい
+・Whenever this creature attacks,
+　you may put a nature card from
+　your graveyard into your mana
+　zone.
 #### 1AC2EC:233 @1ABCF7 term=FC
 ・Choose any number of your
 　shields and put them into your
 　mana zone.
 #### 1AC2EC:234 @1ABD35 term=FC
-・このクリーチャーの　パワーは　バトルゾーンにある
-　じぶんの　ほかの　[1E][1F]クリーチャー　1たいにつき
-　+1000される
-・このクリーチャーは　パワー4000いかの
-　クリーチャーに　ブロックされない
+・This creature gets +1000 power
+　for each of your other nature
+　creatures in the battle zone.
+・This creature can't be blocked by
+　any creature that has power
+　4000 or less.
 #### 1AC2EC:235 @1ABDA0 term=FC
 ・When you put this creature into
 　the battle zone, you may choose
@@ -1042,9 +1046,10 @@
 ・Add a card from your mana zone
 　to your shields face down.
 #### 1AC2EC:237 @1ABE42 term=FC
-・じぶんの　マナゾーンにある　カードが　すべて
-　[1E][1F]のカードで　あるあいだ　このクリーチャーの
-　パワーは+3000され　「Wブレイカー」を　える
+・While all the cards in your mana
+　zone are nature cards, this
+　creature gets +3000 power and
+　has "double breaker."
 #### 1AC2EC:238 @1ABE92 term=FC
 ・Power attacker +3000
 #### 1AC2EC:239 @1ABEA3 term=FC
@@ -1082,7 +1087,7 @@
 ・Shield trigger
 ・Until the start of your next turn,
 　each of your creatures in the
-　battle zone gets "Blocker"
+　battle zone gets "blocker."
 #### 1AC2EC:246 @1AC0C1 term=FC
 ・Double breaker
 ・Each other light creature in the

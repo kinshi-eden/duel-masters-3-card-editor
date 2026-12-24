@@ -147,7 +147,9 @@ def main():
         out.append("ult_a%d:        ; play data of %s" % (r, decks[r][0]))
         for k in range(0, len(ai[r]), 16): out.append("    .byte " + ", ".join("0x%02X" % v for v in ai[r][k:k + 16]))
     out.append(".align 4")
-    open(os.path.join(T, "ultdeck_data.asm"), "w", encoding="utf-8", newline="\n").write("\n".join(out) + "\n")
+    fn = os.path.join(T, "ultdeck_data.asm"); text = "\n".join(out) + "\n"
+    if not os.path.exists(fn) or open(fn, encoding="utf-8").read() != text:      # unchanged: leave the file (git may keep it with CRLF)
+        open(fn, "w", encoding="utf-8", newline="\n").write(text)
     print("ultimate decks: 20 decks, %d different cards; play data: %d of %d card records from the game's own ratings, %d by type and cost"
           % (len({i for r in decks for i, _ in decks[r][1]}), known, total, total - known))
 

@@ -16,7 +16,7 @@ MENUS = {  # tileset: [(tilemap, [labels top to bottom]), ...]
                (0x6371DC, ["Buy Packs", "Free Duel", "Monthly Cup", "Back"]),
                (0x637290, ["Monthly Cup", "Spring Cup", "Summer Cup", "Autumn Cup", "Winter Cup"])],
     0x6325A8: [(0x632824, ["Card Fusion", "Badge Trade", "Back"])],
-    0x6348C0: [(0x6349D8, ["Auto", "Back"])],
+    0x6348C0: [(0x6349D8, ["Talk", "Back"])],
     0x630580: [(0x6307E8, ["Deck", "Status", "Save", "Next Week", "Back"])],
     0x62DE44: [(0x62E2D8, ["Link Duel", "Link Trade", "Password", "Rival Level", "Back"]),
                (0x62E38C, ["GBA OK", "No GBA", "Duel Record", "Back"]),

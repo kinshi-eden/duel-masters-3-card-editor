@@ -51,4 +51,50 @@
 ・While this creature has power 12000 or more, it has "triple breaker".
 
 ## Cocco Lupia
-・Your creatures that have Dragon in their race each cost 2 less to summon. They can't cost less than 1.
+・Your creatures that have Dragon in their race each cost 2 less to summon. They can't cost less than 2.
+
+## Stained Glass
+・Whenever this creature attacks, you may choose a fire or nature creature in the battle zone and return it to its owner's hand.
+
+## Metalwing Skyterror
+{K279}Double breaker
+・Whenever this creature attacks, choose one of your opponent's creatures in the battle zone that has "blocker" and destroy it.
+
+## Nolka Solka, Vizier of Regeneration
+↺Randomly choose a spell in your mana zone and return it to your hand.
+・Your spells each cost 3 less to cast. They can't cost less than 1.
+
+## Parthia, Dancing Faerie
+・When you put this creature into the battle zone, you may choose up to 3 cards in your graveyard and shuffle them into your deck.
+
+## Hurricane Fish
+・When you put this creature into the battle zone, draw a card.
+・At the end of your turn, return one of your creatures and one of your opponent's creatures, chosen at random, to their owners' hands.
+
+## Dark Hydra, Evil Planet Lord
+{K279}Double breaker
+・Whenever you put a creature into the battle zone, you may return a creature that has the same race as that creature from your graveyard to your hand.
+
+## Magmadragon Balga Geyser
+・Power attacker +1000
+・Whenever this creature attacks, you may reveal the top card of your deck. If it's a Dragon, put it into the battle zone. Otherwise, put it into your graveyard.
+
+## Saucer-Head Shark
+・When you put this creature into the battle zone, return all creatures in the battle zone that have power 2000 or less to their owners' hands.
+
+## Fortress Shell
+・When you put this creature into the battle zone, choose up to 2 cards in your opponent's mana zone and put them into his graveyard.
+
+## Sparkle Flower
+・While all the cards in your mana zone are light cards, this creature has "blocker."
+
+## Full Defensor
+{K27F}Shield trigger
+・Until the start of your next turn, each of your creatures in the battle zone gets "blocker."
+
+## Bex, the Oracle
+・While you have no shields, this creature has "blocker."
+
+## Unified Resistance
+{K27F}Shield trigger
+・Choose a race. Until the start of your next turn, each of your creatures in the battle zone of that race gets "blocker."

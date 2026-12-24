@@ -104,8 +104,8 @@ def sheet2(d):
     box_lines(d, 40, 71, 80, 95, 15, 12, ["Sick"])                       # 酔い (summoning sickness)
     box_lines(d, 0, 31, 96, 127, 15, 12, ["Power", "Up"])                # パワーアップ
     box_lines(d, 32, 63, 96, 127, 14, 15, ["Power", "Up &", "Sick"])     # パワーアップ & 酔い
-    # あと N まい -> "N left": あと (x84-103) blank, まい (x104-119) "left"
-    fill(d, 84, 119, 80, 89, 0)
+    # あと N まい -> "N left": あと (x88-103; x84-87 is the card outline) blank, まい (x104-119) "left"
+    fill(d, 88, 119, 80, 89, 0)
     thin_draw(d, 104 + (16 - thin_width("left")) // 2, 81, "left", 1, outline=15)
     # 相手をまっています -> Waiting...
     erase_stripes(d, 131, 219, 106, 118, (10, 11, 12))

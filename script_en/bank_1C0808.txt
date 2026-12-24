@@ -895,7 +895,7 @@
 ・Your creatures that have
 　Dragon in their race each cost 2
 　less to summon. They can't cost
-　less than 1.
+　less than 2.
 #### 1C0808:191 @1BFA1F term=FC
 ・Destroy one of your opponent's
 　creatures that has power 3000
@@ -926,7 +926,7 @@
 #### 1C0808:197 @1BFBBB term=FC
 ・While you have at least one other
 　fire creature in the battle zone,
-　this creature has "Power
+　this creature has "power
 　attacker +3000."
 #### 1C0808:198 @1BFC07 term=FC
 
@@ -1149,7 +1149,6 @@
 ・Power attacker +2000
 #### 1C0808:241 @1C07A7 term=FC
 ・When you put this creature into
-　the battle zone, choose up to 3
-　cards from a player's graveyard.
-　That player adds those cards to
-　their deck and shuffles it.
+　the battle zone, you may choose
+　up to 3 cards in your graveyard
+　and shuffle them into your deck.

@@ -1,3 +1,5 @@
+#### 1A8780:045
+Divine Machine Armor Valborg
 #### 1D7BFC:001
 Hanusa
 #### 1D4E84:001
@@ -4580,8 +4582,6 @@ Torcon
 Torcon
 #### 1B8774:045
 Syrius
-#### 1A8780:045
-Syrius<nl2>Firmament Elemental
 #### 1B6D10:045
 Syrius<nl2>Firmament Elemental
 #### 1B8774:046

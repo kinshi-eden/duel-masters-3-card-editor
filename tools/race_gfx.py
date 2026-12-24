@@ -1,7 +1,7 @@
 """race_gfx.py ROM [OUT.gba]
 Race-name images (race select / card lists): 53 LZ blocks listed by the pointer table at 0x2082EC (entry 0
 blank), each a 96x16 strip (12 tiles top row, 12 bottom) with light stripes (even rows 14, odd rows 15, a 2-px
-color-13 edge on even rows) and dark text (color 1). Every strip is regenerated with the English race name in
+color-13 edge at both ends on even rows) and dark text (color 1). Every strip is regenerated with the English race name in
 the 12x16 English font (1-px letter gap), recompressed and stored in place or moved (table entry updated)."""
 import sys, os, struct, json
 T = os.path.dirname(os.path.abspath(__file__)); B = os.path.dirname(T); sys.path.insert(0, T)
@@ -21,7 +21,7 @@ FONT = open(os.path.join(B, "build", "en_font.bin"), "rb").read()
 WID = {int(k, 16): v for k, v in json.load(open(os.path.join(B, "build", "en_widths.json"))).items()}
 
 def strip(word):
-    img = [[(13 if x < 2 else 14) if y % 2 == 0 else 15 for x in range(96)] for y in range(16)]
+    img = [[(13 if x < 2 or x > 93 else 14) if y % 2 == 0 else 15 for x in range(96)] for y in range(16)]
     w = sum(WID.get(ord(c), 12) - 1 for c in word) + 1
     if w > 94: print("WARNING race %r is %d px (94 max)" % (word, w))
     x = 2 + max(0, (94 - w) // 2)

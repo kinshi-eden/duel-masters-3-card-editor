@@ -66,7 +66,7 @@ SAVE_KANA = {0x47, 0xA0, 0x5D, 0x70, 0x43, 0x6A, 0x4C, 0xA4, 0x75, 0x98, 0xAC, 0
 FIXED = [(0x6AD908, 8, "  FILE  "),                                   # deck menu name box for the card file
          (0x6B2B00, 8, "SAVAGE"), (0x6B2B09, 8, "TERMNATE"), (0x6B2B12, 8, "DOMINATR"), (0x6B2B1B, 8, "HALO"),
          (0x6B2B24, 8, "SHADES"), (0x6B2B2D, 18, "NOBODY BEATS ME!!")] +         [(0x6AD9C2 + 8 * k, 8, n) for k, n in enumerate(
-            ["SHOBU", "HAKUOH", "KOKUJO", "MIMI", "GYUJIRO", "JAMILA", "TORU", "REKUTA", "GEORGE", "BUCKETMN", "NANA",
+            ["SHOBU", "HAKUOH", "KOKUJO", "MIMI", "GYUJIRO", "JAMIRA", "TORU", "REKUTA", "GEORGE", "BUCKETMN", "NANA",
              "POKUNEN", "MEGAKCHI", "YUKI", "MIKUNI", "AIZEN", "ROOT", "SIGN", "GALD A", "GALD B", "M.SHOBU",
              "M.HAKUOH", "M.MIMI", "M.GEORGE"])]
 

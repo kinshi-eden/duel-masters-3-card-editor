@@ -7,6 +7,7 @@ D = os.path.dirname(os.path.abspath(__file__)); P = os.path.dirname(D); T = os.p
 sys.path.insert(0, T); sys.path.insert(0, D)
 from panel_gfx import compress
 import insert
+if not os.path.exists(os.path.join(T, "armips", "armips.exe")): raise SystemExit("tools/armips/armips.exe is missing: download armips v0.11 (README.md, Setting up)")
 from face import raw, pix, rgb, LAY, plus_face
 from PIL import Image
 import numpy as np
@@ -17,10 +18,12 @@ import numpy as np
 # replaced, share_frame). NC_SRC: the ROM the new cards are added to (default the full build).
 SHARE = os.environ.get("NC_SHARE") == "1"
 # NC_NODM2=1 (card_editor.pyw sets it when the project has no Duel Masters 2 ROM): a normal build with your own
-# pictures, but on build/DM3_EN_main.gba, the ROM with the old cards and without their pictures. Frames, digits and
+# pictures, but on build/DM3_EN_main.gba, the ROM with the old cards and without their pictures. Without NC_SRC the
+# script looks for the Duel Masters 2 ROM itself. Frames, digits and
 # thumbnails then come only from cards with a face of their own (as in the share build), and FILL: the old cards
 # without a picture get a filler face (frame, name, cost, power, placeholder picture).
-NODM2 = SHARE or os.environ.get("NC_NODM2") == "1"
+NODM2 = SHARE or os.environ.get("NC_NODM2") == "1" or (not os.environ.get("NC_SRC") and not os.path.exists(
+    os.path.join(P, "Duel Masters 2 - Kirifuda Shoubu Ver. (Japan).gba")))   # the same test as card_editor.pyw
 FILL = (SHARE and os.environ.get("NC_FILL_OLD") == "1") or (NODM2 and not SHARE)
 SRC = os.environ.get("NC_SRC") or os.path.join(P, "build", "DM3_EN_main.gba" if NODM2 and not SHARE else "DM3_EN.gba")
 OUTD = os.path.join(P, "build", "nc" if SHARE else "private"); os.makedirs(OUTD, exist_ok=True)
@@ -41,6 +44,16 @@ list entry (10 bytes after the id: message, prompt, kind, action, mandatory, cou
 card per civilization), "number": 7-char number string, "art": wiki_art
 file, "small": crop of the small duel picture}]. Cost and power digits that differ from the frame card are copied
 from another DM3 card face of the same civilization with that cost / power."""
+def check_letters(cards):
+    """a name / rules text with characters the game's fonts don't have: stop before the long part, and name the card"""
+    from cardlist_gfx import G
+    for c in cards:
+        bad = sorted(set(c["name"].upper()) - set(G))
+        if bad: raise SystemExit("card %d: the list name %r has characters the list font doesn't have: %s" % (c["id"], c["name"], " ".join(bad)))
+        for s in [c["full"]] + c.get("rules", []):
+            try: insert.encode(s)
+            except ValueError as e: raise SystemExit("card %d %s: %s in %r" % (c["id"], c["name"], e, s))
+check_letters(CARDS)
 # ------------------------------------------------------------------ races
 # DM3 races 1-52 (script_en/bank_1EB6D4.txt 000-051); new races from 53: (name, Type-field text (12 glyph codes,
 # capitals), list code (3 cells of 2 letters))
@@ -63,6 +76,7 @@ rom = bytearray(open(SRC, "rb").read())
 assert len(rom) == 0x1000000
 rom += b"\xFF" * (0x2000000 - len(rom))
 u32 = lambda a: struct.unpack_from("<I", rom, a)[0]
+if u32(0x3DF84) != 694: raise SystemExit("%s is the translation-only ROM (built without the Duel Masters 2 ROM): build the English ROM again (README.md, Setting up)" % SRC)
 
 def lit(addr, old, new):
     """a literal-pool word at GBA address addr: old -> new (checked)"""
@@ -106,7 +120,9 @@ for a in (0x0803EAAC, 0x0803EB28): lit(a, 0xFFFFFA90, 0xFFFFF800)
 for a in (0x0803EAB0, 0x0803EB2C): lit(a, 0x56E, 2 * NC_MAXID)
 for a in (0x0803EA9E, 0x0803EB1C):
     half(a, 0x23AE, 0x2380); half(a + 2, 0x00DB, 0x011B)                                    # 0xAE << 3 -> 0x80 << 4
-for a in (0x0803E04C, 0x0803E0A6): half(a, 0x22AE, 0x22FF)                                 # totals: ids 0-1019
+half(0x0803E04C, 0x22AE, 0x22FF)                            # deck menu TOTAL: ids 1-1019 (0x0803E0A6, PROMO CARDS, stays at ids 661-695)
+assert struct.unpack_from("<4H", rom, 0x606ACC + 52) == (0x18E, 7, 10, 6)                    # its "/695" (tile = digit + 1)
+struct.pack_into("<4H", rom, 0x606ACC + 52, 0x18E, *(int(c) + 1 for c in "%03d" % min(999, 695 + len(CARDS))))
 
 # ------------------------------------------------------------------ ROM tables (old copies stay in place)
 HEAP = [0x1010000]
@@ -123,11 +139,12 @@ def move(old, esize, count, newcount, sites, base_index=0):
         lit(a, 0x08000000 + old + delta, 0x08000000 + new + delta)
     return new
 
-# card DB: every code literal of 0x08213EA0 (the game's 49 + trig_fix of the English build) and the two +offset ones
+# card DB: every code literal of 0x08213EA0 (the game's 49 + trig_fix of the English build). (0x0803864C = 0x08213E8C and
+# 0x08038798 = 0x08213E98 are not the DB: the random tables of Gett's Sling 693 and Cannabis 689 just before it; they stay)
 db_sites = [0x08000000 + i for rng in ((0, 0x100000), (0x7B0000, 0x7C0000)) for i in range(*rng, 4)
             if u32(i) == 0x08213EA0]
 assert len(db_sites) >= 50, len(db_sites)
-DB = move(0x213EA0, 32, 700, NIDS, db_sites + [0x0803864C, 0x08038798])
+DB = move(0x213EA0, 32, 700, NIDS, db_sites)
 NUM = move(0x219620, 9, 697, NIDS, [0x080463B0])
 SCR = move(0x21AEA4, 4, 697, NIDS, [0x08045DEC, 0x08045E6C, 0x080461A8, 0x08046564])
 PAIRS = move(0x6AAA88, 8, 696, NIDS - 1, [0x0804574C, 0x080458E4, 0x080463C0, 0x08046550, 0x08049320, 0x08049D20,
@@ -164,10 +181,16 @@ RULES = [0x1DD300, 0x1E1728, 0x1E5234, new_bank()]
 OWN = new_bank(250)
 # own trigger messages: spec "msg" (text, lines split by \n) -> message 0x4C01.. (bank 0x4C), put into the "trig"
 # entry's first two bytes
+def own_msg(c, text):
+    """an own message as bytes; the duel's text box has insert.DUEL_BLOCKS tile blocks (24 px of a line), one more
+    overwrites the first letters of the message"""
+    n = sum(-(-w // 24) for w in insert.line_widths(text))
+    if n > insert.DUEL_BLOCKS: print("warning: card %d %s: the message %r needs %d tile blocks, the duel box has %d" % (c["id"], c["full"], text, n, insert.DUEL_BLOCKS))
+    return insert.encode(text) + b"\xF8"
 _own = [(c, "msg", "trig") for c in CARDS if "msg" in c] + [(c, "msg2", "trig2") for c in CARDS if "msg2" in c]
 for k_, (c, mk_, tk_) in enumerate(_own, 1):
     assert k_ < 250 and tk_ in c, c["name"]
-    m_ = insert.encode(c[mk_]) + b"\xF8"
+    m_ = own_msg(c, c[mk_])
     q_ = alloc(len(m_), 1); rom[q_:q_ + len(m_)] = m_
     struct.pack_into("<I", rom, OWN + 4 * k_, 0x08000000 + q_)
     c[tk_] = "%02x %02x " % ((0x4C00 + k_) & 0xFF, 0x4C) + c[tk_][6:]
@@ -177,7 +200,7 @@ _k = 1 + len(_own)
 for c in CARDS:
     for old_, text_ in sorted(c.get("msg_for", {}).items()):
         assert _k < 250
-        m_ = insert.encode(text_) + b"\xF8"
+        m_ = own_msg(c, text_)
         q_ = alloc(len(m_), 1); rom[q_:q_ + len(m_)] = m_
         struct.pack_into("<I", rom, OWN + 4 * _k, 0x08000000 + q_)
         MSGSUB_L.append((c["id"], int(old_, 16), 0x4C00 + _k)); _k += 1
@@ -218,8 +241,17 @@ assert len(oc) == 1, oc
 struct.pack_into("<I", rom, oc[0], 0x09000001)
 
 # ------------------------------------------------------------------ card faces
-ART_BOX = (16, 25, 80, 67)           # card pixels x, y, w, h of the picture window
+ART_BOX = (16, 25, 80, 67)           # card pixels x, y, w, h of the picture window of a creature
 WIKI_BOX = (100, 141, 702, 642)      # the same window on the wiki's card scans (735 x 1037)
+ART_BOX_SP, WIKI_BOX_SP = (12, 25, 80, 67), (70, 141, 672, 642)      # a spell's window: further left and with an arched
+ARCH = (41, 36, 32, 30, 28, 26, 24, 23, 21, 20, 19, 18, 17, 16, 15, 15, 14, 14, 13, 13)      # top: the first column of its
+# rows 25-44 (below them 12); the last column is 103 - the first
+def art_window(c):
+    """card c's picture window: (card pixels, scan pixels, inside(card pixel (x, y)))"""
+    sp = rom[DB + 32 * c["id"] + 2] == 1
+    x0, y0, w, h = box = ART_BOX_SP if sp else ART_BOX
+    left = lambda y: ARCH[y - y0] if sp and y - y0 < len(ARCH) else x0
+    return box, WIKI_BOX_SP if sp else WIKI_BOX, lambda k: y0 <= k[1] < y0 + h and left(k[1]) <= k[0] < x0 + w - (left(k[1]) - x0)
 
 COST_BOX = (4, 8, 15, 17)            # x0, y0, x1, y1 (exclusive) of the pixels that depend on the cost
 POWER_BOX = (5, 126, 46, 140)        # ... on the power (analysis: work/digits_probe.py)
@@ -243,9 +275,8 @@ def drawn_number(d, used, pal_rgb, box, what, e, power, plus):
     if what == "cost":                                  # the disc: everything that is digit or outline inside it
         inner = ((xx - (w - 1) / 2) ** 2 + (yy - (h - 1) / 2) ** 2) <= (min(w, h) / 2 - 1.5) ** 2
         out[inner & ~mid] = bgc
-    else:
-        for r in range(h):
-            m = mid[r]; out[r, ~m] = np.median(src[r][m], axis=0) if m.sum() > 3 else bgc
+    else:                                               # the empty power bar of the card's civilization
+        bg = power_bg(e[0]); out = np.array([[bg[x, y] for x in range(x0, x1)] for y in range(y0, y1)], float)
     im = Image.fromarray(np.clip(out, 0, 255).astype(np.uint8)); dr = ImageDraw.Draw(im)
     size = 14
     while size > 6:
@@ -263,6 +294,27 @@ def drawn_number(d, used, pal_rgb, box, what, e, power, plus):
                     cc = res[k[1] - y0, k[0] - x0]
                     d[t * 32 + y_ * 8 + x_] = min(used, key=lambda v: sum((a_ - b_) ** 2 for a_, b_ in zip(pal_rgb[v], cc)))
     print("  %s %s drawn (background from card %d)" % (what, text, donor))
+
+INK = {(v, v, v) for v in (0, 120, 192, 248)}      # the four colours of the power digits on every face
+_POWBG = {}
+def power_bg(civ):
+    """the empty power bar of a civilization's creature faces, {(x, y): (r, g, b)}: the most common colour of a pixel that
+    is not a digit's (a pixel that every face covers: as the one to the left / above)"""
+    if civ not in _POWBG:
+        import collections
+        x0, y0, x1, y1 = POWER_BOX; seen = collections.defaultdict(collections.Counter)
+        for i in [i for i in DM3IDS if EREC(i)[0] == civ and EREC(i)[2] != 1 and EREC(i)[5] != 5]:
+            dd, dp = raw(EN, i - 1); DP = pix(dd)
+            for y in range(y0, y1):
+                for x in range(x0, x1):
+                    c_ = rgb(dp, DP[x, y])
+                    if c_ not in INK: seen[x, y][c_] += 1
+        bg = {}
+        for y in range(y0, y1):
+            for x in range(x0, x1):
+                n = seen[x, y]; bg[x, y] = min(n, key=lambda k: (-n[k], k)) if n else bg.get((x - 1, y)) or bg.get((x, y - 1)) or (0, 0, 0)
+        _POWBG[civ] = bg
+    return _POWBG[civ]
 
 def patch_digits(d, pal, frame, e, plus=None):
     """copy the cost / power pixels of the new record e from DM3 faces of the same civilization (plus: the power
@@ -289,14 +341,19 @@ def patch_digits(d, pal, frame, e, plus=None):
         if not donors:
             # (e.g. nature 2500) a face of another civilization with that value (pixels go to the nearest colour)
             donors = sorted([i for i in DM3IDS if EREC(i)[5] != 5 and ok(i)], key=lambda i: not pl_ok(i)); cut = False
-        if not donors and what == "power" and len(str(power)) == 4:
-            # (e.g. 4500: no DM3 card has it) digit by digit: each 8-pixel digit column (x 8 + 8 * j) from a 4-digit
-            # face with the same digit there (same civilization first)
+        cols = []
+        if what == "power" and len(str(power)) == 4 and (not donors or EREC(donors[0])[0] != e[0]):
+            # (e.g. 4500: no DM3 card has it; nature 2500: only cards of other civilizations, whose background would show)
+            # digit by digit: each 8-pixel digit column (x 8 + 8 * j) from a 4-digit face with the same digit (same
+            # civilization first, there or in another column)
+            four = [i for i in DM3IDS if EREC(i)[5] != 5 and EREC(i)[2] != 1 and len(str(EPOW(i))) == 4]
             for j_, ch_ in enumerate(str(power)):
-                dj = sorted([i for i in DM3IDS if EREC(i)[5] != 5 and EREC(i)[2] != 1 and len(str(EPOW(i))) == 4
-                             and str(EPOW(i))[j_] == ch_], key=lambda i: (EREC(i)[0] != e[0], not pl_ok(i)))
-                if not dj: raise SystemExit("no DM3 card face with power digit %s at %d" % (ch_, j_))
-                dd, dp = raw(EN, dj[0] - 1); DP = pix(dd)
+                dj = [(i, s) for i in four for s in range(4) if str(EPOW(i))[s] == ch_ and (s == j_ or EREC(i)[0] == e[0])]
+                if dj: cols.append(min(dj, key=lambda v: (EREC(v[0])[0] != e[0], v[1] != j_, not pl_ok(v[0]))))
+                elif not donors: raise SystemExit("no DM3 card face with power digit %s at %d" % (ch_, j_))
+        if len(cols) == 4 and (not donors or (all(EREC(i)[0] == e[0] for i, s in cols) and pl_ok(cols[3][0]))):
+            for j_, (i_, s_) in enumerate(cols):
+                dd, dp = raw(EN, i_ - 1); DP = pix(dd)
                 x0, y0, x1, y1 = box
                 for t, sx_, sy_ in LAY:
                     for yy in range(8):
@@ -304,8 +361,10 @@ def patch_digits(d, pal, frame, e, plus=None):
                             k = (sx_ - 128 + xx, sy_ + yy)
                             if x0 <= k[0] < x1 and y0 <= k[1] < y1 and (8 + 8 * j_ <= k[0] < 16 + 8 * j_ or (j_ == 3 and k[0] >= 40)
                                                                        or (j_ == 0 and k[0] < 8)):
-                                d[t * 32 + yy * 8 + xx] = min(used, key=lambda v: sum((a - b) ** 2 for a, b in zip(pal_rgb[v], rgb(dp, DP[k]))))
-                print("  power digit %d from card %d" % (j_, dj[0]))
+                                cc = rgb(dp, DP[(k[0] + 8 * (s_ - j_), k[1])])
+                                if EREC(i_)[0] != e[0] and cc not in INK: cc = power_bg(e[0])[k]      # (its digits only)
+                                d[t * 32 + yy * 8 + xx] = min(used, key=lambda v: sum((a - b) ** 2 for a, b in zip(pal_rgb[v], cc)))
+                print("  power digit %d from card %d" % (j_, i_))
             continue
         if not donors and FILL:
             # (filler faces only: 2-digit costs 10-12, powers 11500 / 15000 are on no face of the ROM without Duel
@@ -321,6 +380,7 @@ def patch_digits(d, pal, frame, e, plus=None):
                     if x0 <= k[0] < x1 and y0 <= k[1] < y1:
                         # 4-digit powers: digits at x 8-39 (8 px each); the background right of them is at x 42
                         cc = rgb(dp, DP[(42, k[1])] if cut and 31 <= k[0] <= 41 else DP[k])
+                        if what == "power" and EREC(donors[0])[0] != e[0] and cc not in INK: cc = power_bg(e[0])[k]      # (its digits only)
                         d[t * 32 + yy * 8 + xx] = min(used, key=lambda v: sum((a - b) ** 2 for a, b in zip(pal_rgb[v], cc)))
         print("  %s digits from card %d%s" % (what, donors[0], " (last digit removed)" if cut else ""))
         if what == "power" and plus and not plus_face(donors[0]) and len(str(power)) == 4:
@@ -344,7 +404,7 @@ def placeholder(c):
     with a large "?" (drawn at the wiki scan size, so the crops of the faces and small pictures stay the same)"""
     from PIL import ImageDraw, ImageFont
     civs = c.get("civs") or [c.get("civ", EREC(c["base"])[0])]
-    x0, y0, x1, y1 = WIKI_BOX; w, h = x1 - x0, y1 - y0
+    x0, y0, x1, y1 = art_window(c)[1]; w, h = x1 - x0, y1 - y0
     yy, xx = np.mgrid[0:h, 0:w] / np.array([h, w])[:, None, None]
     u = (xx + 0.7 * yy) / 1.7 * (len(civs) - 1)
     cols = np.array([CIVRGB[v] for v in civs], float)
@@ -362,44 +422,110 @@ NOART = []
 def load_art(c):
     if SHARE or c.get("art") == "?": return placeholder(c)
     if not c.get("art"):      # (old_edits.json without an own picture) the art window of the card's face in the full build
-        d_, pal_ = raw(EN, c["id"] - 1); x0, y0, w, h = ART_BOX
+        d_, pal_ = raw(EN, c["id"] - 1); (x0, y0, w, h), wbox, _ = art_window(c)
         im = Image.new("RGB", (w, h))
         for (x, y), v in pix(d_).items():
             if x0 <= x < x0 + w and y0 <= y < y0 + h: im.putpixel((x - x0, y - y0), rgb(pal_, v))
         card = Image.new("RGB", (735, 1037))
-        card.paste(im.resize((WIKI_BOX[2] - WIKI_BOX[0], WIKI_BOX[3] - WIKI_BOX[1]), Image.NEAREST), WIKI_BOX[:2])
+        card.paste(im.resize((wbox[2] - wbox[0], wbox[3] - wbox[1]), Image.NEAREST), wbox[:2])
         return card
     fn = os.path.join(D, "wiki_art", c["art"])
     if not os.path.exists(fn):   # no picture file (a copy of the project without pictures): the placeholder, and a count
         NOART.append(c["id"]); return placeholder(c)
-    return Image.open(fn).convert("RGB")
+    im = Image.open(fn).convert("RGB"); box = art_window(c)[1]; o = WIKI_BOX if box == WIKI_BOX_SP else WIKI_BOX_SP
+    b = im.getbbox() if im.size == (735, 1037) else None      # on an empty card in the other window (the card was a creature / a spell then)
+    if b and o[0] <= b[0] and b[1] >= o[1] and b[2] <= o[2] and b[3] <= o[3] and not (b[0] >= box[0] and b[2] <= box[2]): im = im.crop(o)
+    if abs(im.size[0] / im.size[1] - 735 / 1037) > 0.03:      # not a card scan: fitted to the picture window (as card_editor.pyw as_scan)
+        bw, bh = box[2] - box[0], box[3] - box[1]; w, h = im.size
+        if w * bh > h * bw: nw = h * bw // bh; im = im.crop(((w - nw) // 2, 0, (w - nw) // 2 + nw, h))
+        else: nh = w * bh // bw; im = im.crop((0, (h - nh) // 2, w, (h - nh) // 2 + nh))
+        card = Image.new("RGB", (735, 1037), (0, 0, 0)); card.paste(im.resize((bw, bh), Image.LANCZOS), box[:2]); im = card
+    return im
 ICON = [(16, 1), (13, 2), (13, 3), (12, 4), (28, 0), (12, 2), (17, 6), (8, 2)]   # abilities with a face icon (gen_spec.py)
-def share_frame(f, e, plus):
-    """NC_SHARE: a frame card whose face is not its own in the ROM without DM2 pictures -> the DM3 card of the same
-    civilization and type with the closest face icons (as add_cards.py chooses frames)"""
-    if f in DM3IDS: return f
+# Creatures whose picture sticks out of its window (measured on the faces; 403: the survivor mark at the left edge). A new
+# picture would leave pieces of theirs around it, so they are no frames. Evolution creatures are none either: their star
+# (left edge) comes from STAR (one face per civilization) onto the frame of an evolution card (patch_marks).
+POPOUT = {1, 2, 25, 26, 49, 50, 73, 74, 97, 98, 121, 133, 145, 157, 169, 181, 193, 205, 217, 229, 241, 256, 266, 281, 291, 301,
+          313, 325, 337, 349, 361, 362, 385, 386, 403, 409, 410, 433, 434, 457, 458, 481, 493, 505, 517, 529, 541, 553, 565, 577,
+          589, 601, 613, 625, 637, 649, 665, 666, 667, 671, 672, 674, 675}
+STAR_BOX, STAR = (5, 88, 14, 104), {0: 365, 1: 138, 2: 413, 3: 438, 4: 461}
+# the ability icons under the picture, in this order: the box of the first, each next one 16 further
+ICON_BOX = (15, 99, 31, 113)
+FACE_ICONS = [(12, 4), (28, 0), (16, 1), (12, 2), (13, 2), (13, 3), (17, 6), (13, 0)]
+face_icons = lambda r: [v for v in FACE_ICONS if r[v[0]] >> v[1] & 1 and (v == (28, 0)) == (r[2] == 1)]
+# faces with an icon that is not in the card's flags (blocker 321, 543 / slayer 330, 335, against some cards only)
+HALF_ICON = {321, 330, 335, 543}
+def frame_cards(spell, civ, own=None):
+    """the cards whose face can be the frame of a new face; own: the card whose effect it has"""
     from face import odd_icon
+    return [i for i in DM3IDS if EREC(i)[2] == (1 if spell else 0) and EREC(i)[0] == civ and EREC(i)[5] != 5
+            and i not in POPOUT and (i not in HALF_ICON or i == own) and not odd_icon(i, "\U0001F441\u263A")]
+def copy_pixels(d, pal, donor, box, inside, dx=0, mark=False):
+    """the pixels box (x0, y0, x1, y1 exclusive) of card donor's face into the face d, dx further right; mark: only the icon
+    in the box (its outline is dark). Colours the frame lacks take the place of colours that only its picture uses"""
+    dd, dp = raw(EN, donor - 1); DP = pix(dd); x0, y0, x1, y1 = box
+    dark = np.array([[sum(rgb(dp, DP[x, y])) < 200 for x in range(x0, x1)] for y in range(y0, y1)])
+    acc = np.logical_or.accumulate
+    icon = acc(dark, 0) & acc(dark[::-1], 0)[::-1] & acc(dark, 1) & acc(dark[:, ::-1], 1)[:, ::-1]
+    pal_rgb = {v: rgb(pal, v) for v in {v for k, v in pix(d).items() if not inside(k)} - {0}}
+    free = [v for v in range(1, 112) if v not in pal_rgb]
+    for t, sx_, sy_ in LAY:
+        for yy in range(8):
+            for xx in range(8):
+                x, y = sx_ - 128 + xx - dx, sy_ + yy
+                if x0 <= x < x1 and y0 <= y < y1 and (icon[y - y0, x - x0] or not mark):
+                    v0 = DP[x, y]; cc = rgb(dp, v0)        # (0: outside the card)
+                    dist = lambda v: sum((a - b) ** 2 for a, b in zip(pal_rgb[v], cc))
+                    v = v0 and min(pal_rgb, key=dist)
+                    if v and dist(v) > 800 and free:
+                        v = free.pop(); pal_rgb[v] = cc; pal[2 * v:2 * v + 2] = dp[2 * v0:2 * v0 + 2]
+                    d[t * 32 + yy * 8 + xx] = v
+def patch_marks(d, pal, frame, e, inside):
+    """the evolution star and the ability icons of the new record e, where the frame card has none or others"""
+    from face import odd_icon
+    if e[2] == 2 and EREC(frame)[2] != 2: copy_pixels(d, pal, STAR[e[0]], STAR_BOX, inside)
+    have, want = face_icons(EREC(frame)), face_icons(e)
+    if have == want: return
+    def donor(icons, civs):         # a face that shows only these icons
+        return min((i for i in DM3IDS if EREC(i)[2] == (1 if e[2] == 1 else 0) and EREC(i)[5] != 5 and EREC(i)[0] in civs
+                    and face_icons(EREC(i)) == icons and not odd_icon(i, "\U0001F441")), key=lambda i: (i in POPOUT, EREC(i)[0] != e[0], i))
+    for n in range(max(len(have), len(want))):
+        copy_pixels(d, pal, donor([], [e[0]]), ICON_BOX, inside, 16 * n)
+        if n < len(want): copy_pixels(d, pal, donor(want[n:n + 1], range(5)), ICON_BOX, inside, 16 * n, True)
+def share_frame(f, e, plus):
+    """a frame card with a picture that sticks out or a survivor mark, or one whose face is not its own in the ROM without DM2
+    pictures -> the DM3 card of the same civilization and type with the closest face icons (as add_cards.py chooses frames)"""
+    from face import odd_icon
+    if f in DM3IDS and f not in POPOUT and not odd_icon(f, "\U0001F441\u263A"): return f
     ic = lambda r: tuple(r[o] >> b & 1 for o, b in ICON)
-    near = [i for i in DM3IDS if EREC(i)[2] == EREC(f)[2] and EREC(i)[0] == EREC(f)[0] and EREC(i)[5] != 5]
+    near = frame_cards(EREC(f)[2] == 1, EREC(f)[0])
     pw = struct.unpack_from("<H", e, 6)[0]
     return min(near, key=lambda i: (sum(a != b for a, b in zip(ic(EREC(i)), ic(e))), odd_icon(i), plus_face(i) != bool(plus),
                                     EREC(i)[3] != e[3], (EPOW(i) != pw) * 2))
+
+def nearest(px, cols):
+    """for every pixel the index of the nearest colour (the first one if several are equally near)"""
+    d = (px[:, :1] - cols[:, 0]) ** 2; d += (px[:, 1:2] - cols[:, 1]) ** 2; d += (px[:, 2:] - cols[:, 2]) ** 2
+    return d.argmin(1)
+def means(px, lab, cols):
+    """k-means step: every colour cols[k] becomes the mean of the pixels with label k (labels < 0: none of these)"""
+    px, lab = px[lab >= 0], lab[lab >= 0]; n = np.bincount(lab, minlength=len(cols)); u = n > 0
+    for a in range(3): cols[u, a] = np.bincount(lab, px[:, a], len(cols))[u] / n[u]
 
 def face_for(c):
     """compose the card face: the frame card's face + the wiki art in the window (+ cost / power digits);
     returns (image 16 KB, palette)"""
     frame = c.get("frame", c["base"])
-    d, pal = raw(EN, frame - 1)
-    patch_digits(d, pal, frame, rom[DB + 32 * c["id"]:DB + 32 * c["id"] + 32], c.get("plus"))
+    d, pal = raw(EN, frame - 1); pal = bytearray(pal); e = rom[DB + 32 * c["id"]:DB + 32 * c["id"] + 32]
+    (x0, y0, w, h), wbox, inside = art_window(c)
+    patch_digits(d, pal, frame, e, c.get("plus")); patch_marks(d, pal, frame, e, inside)
     P_ = pix(d)
-    x0, y0, w, h = ART_BOX
-    inside = lambda k: x0 <= k[0] < x0 + w and y0 <= k[1] < y0 + h
     fixed = sorted(set(v for k, v in P_.items() if not inside(k)) | {0})
     col15 = lambda v: struct.unpack_from("<H", pal, 2 * v)[0] & 0x7FFF
     fixed_rgb = np.array([[(col15(v) & 31) * 8, (col15(v) >> 5 & 31) * 8, (col15(v) >> 10 & 31) * 8] for v in fixed], float)
     im = load_art(c)
     sx, sy = im.size[0] / 735, im.size[1] / 1037
-    art = np.array(im.crop((WIKI_BOX[0] * sx, WIKI_BOX[1] * sy, WIKI_BOX[2] * sx, WIKI_BOX[3] * sy))
+    art = np.array(im.crop((wbox[0] * sx, wbox[1] * sy, wbox[2] * sx, wbox[3] * sy))
                    .resize((w, h), Image.LANCZOS), float).reshape(-1, 3)
     free = [v for v in range(1, 112) if v not in fixed]
     # k-means for the free entries; the frame colours stay and may be used by the art too
@@ -407,12 +533,9 @@ def face_for(c):
     newc = art[rng.choice(len(art), len(free), replace=False)].copy()
     for _ in range(25):
         allc = np.vstack([fixed_rgb[1:], newc])
-        lab = ((art[:, None, :] - allc[None]) ** 2).sum(2).argmin(1)
-        for k in range(len(newc)):
-            m = lab == len(fixed) - 1 + k
-            if m.any(): newc[k] = art[m].mean(0)
+        means(art, nearest(art, allc) - (len(fixed) - 1), newc)
     allc = np.vstack([fixed_rgb[1:], newc])
-    lab = ((art[:, None, :] - allc[None]) ** 2).sum(2).argmin(1)
+    lab = nearest(art, allc)
     idx = fixed[1:] + free
     newpal = bytearray(pal[:224])
     for v, cc in zip(free, newc):
@@ -432,17 +555,16 @@ def multi_face(c):
     art in the window, all reduced to one 111-colour palette"""
     civs = c["civs"]; n = len(civs)
     e0 = bytes(rom[DB + 32 * c["id"]:DB + 32 * c["id"] + 32])
-    x0, y0, w, h = ART_BOX
-    inside = lambda k: x0 <= k[0] < x0 + w and y0 <= k[1] < y0 + h
+    (x0, y0, w, h), wbox, inside = art_window(c)
     layers = []
     for civ, frame in zip(civs, c["frames"]):
-        d_, pal_ = raw(EN, frame - 1)
+        d_, pal_ = raw(EN, frame - 1); pal_ = bytearray(pal_)
         e = bytearray(e0); e[0] = civ
-        patch_digits(d_, pal_, frame, bytes(e), c.get("plus"))
+        patch_digits(d_, pal_, frame, bytes(e), c.get("plus")); patch_marks(d_, pal_, frame, e, inside)
         layers.append((pix(d_), pal_))
     im = load_art(c)
     sx, sy = im.size[0] / 735, im.size[1] / 1037
-    art = np.array(im.crop((WIKI_BOX[0] * sx, WIKI_BOX[1] * sy, WIKI_BOX[2] * sx, WIKI_BOX[3] * sy))
+    art = np.array(im.crop((wbox[0] * sx, wbox[1] * sy, wbox[2] * sx, wbox[3] * sy))
                    .resize((w, h), Image.LANCZOS), float)
     keys = sorted(layers[0][0]); rgbs = []; zero = []
     for k in keys:
@@ -463,11 +585,8 @@ def multi_face(c):
     rng = np.random.default_rng(1)
     C = use[rng.choice(len(use), 111, replace=False)].copy()
     for _ in range(20):
-        lab = ((use[:, None, :] - C[None]) ** 2).sum(2).argmin(1)
-        for j in range(111):
-            m = lab == j
-            if m.any(): C[j] = use[m].mean(0)
-    lab = ((X[:, None, :] - C[None]) ** 2).sum(2).argmin(1)
+        means(use, nearest(use, C), C)
+    lab = nearest(X, C)
     d, pal = raw(EN, c["frames"][0] - 1)
     newpal = bytearray(pal[:224])
     for j in range(111):
@@ -523,12 +642,13 @@ def small_for(c):
     """960 bytes: piece 0 = the 24 x 16 hand picture (tiles 0-1 top right, 2-4 bottom; the top-left 8 x 8 is the
     cost box); pieces 1 / 2 = the same picture turned 90 degrees clockwise / anticlockwise (tapped cards), placed one
     row lower (analysis: 70 of 70 DM3 cards follow this exactly). The source is 26 x 16 (one extra column each side)."""
-    im = load_art(c)
+    im = load_art(c); wbox = art_window(c)[1]
     sx, sy = im.size[0] / 735, im.size[1] / 1037
-    x0, y0, x1, y1 = (WIKI_BOX[0] * sx, WIKI_BOX[1] * sy, WIKI_BOX[2] * sx, WIKI_BOX[3] * sy)
+    x0, y0, x1, y1 = (wbox[0] * sx, wbox[1] * sy, wbox[2] * sx, wbox[3] * sy)
     # "small": [left, top, width] as fractions of the art window (the game's own small pictures are close-ups of
     # the creature); the height follows from the 26:16 shape. Default: the middle three quarters.
-    fl, ft, fw = c.get("small", [0.12, 0.17, 0.76])
+    # (the placeholder picture always takes the default: a close-up would cut its "?")
+    fl, ft, fw = [0.12, 0.17, 0.76] if SHARE or c.get("art") == "?" else c.get("small", [0.12, 0.17, 0.76])
     w_ = (x1 - x0) * fw; h_ = w_ * 16 / 26; l_ = x0 + (x1 - x0) * fl; t_ = y0 + (y1 - y0) * ft
     from PIL import ImageOps, ImageEnhance
     sm = im.crop((l_, t_, l_ + w_, t_ + h_)).resize((26, 16), Image.LANCZOS)
@@ -584,6 +704,13 @@ def thumb_civ(c, small, civ):
     return bytes(t)
 
 ART = [0x1100000]
+WIDTHS = {int(k, 16): v for k, v in json.load(open(os.path.join(P, "build", "en_widths.json"))).items()}
+def check_rules(c):
+    """a rules line is 12 pixels + its letters; from 217 on (DM3's widest has 216) it can run under the scroll arrow, except
+    the first line"""
+    for ln in c["rules"][1:]:
+        w = 12 + sum(WIDTHS.get(ord(ch), 12) for ch in (ln[3:] if ln[:1] == "#" else ln.lstrip("*")))
+        if w > 216: print("warning: card %d %s: the rules line \"%s\" is %d pixels too wide" % (c["id"], c["full"], ln, w - 216))
 for c in CARDS:
     i, b = c["id"], c["base"]
     # record
@@ -598,8 +725,9 @@ for c in CARDS:
     card_text(SHORT, i, text_ptr(c["name"])); card_text(FULL, i, text_ptr(c["full"]))
     card_text(RULES, i, card_text_of(RULES, b))
     rom[SCR + 4 * i:SCR + 4 * i + 4] = rom[SCR + 4 * b:SCR + 4 * b + 4]
+    if rec[2] != 1: rom[SCR + 4 * i + 2] = 1 if c.get("plus") else 0        # the "+" after the power (card detail)
     if "rules" in c:        # own rules text: lines, scroll = 16 per line past 3
-        t = b""
+        check_rules(c); t = b""
         for k, ln in enumerate(c["rules"]):     # "*" opens a new bullet paragraph, "#7f" an icon line (f2 7f)
             if ln[:1] == "#":
                 t += (b"" if k == 0 else b"\xfa") + b"\xf2" + bytes.fromhex(ln[1:3]) + insert.encode(ln[3:])
@@ -631,16 +759,15 @@ for c in CARDS:
         from face import odd_icon as _odd
         def auto_frame(civ_):
             ic = lambda r: tuple(r[o] >> b_ & 1 for o, b_ in ICON)
-            near = [k for k in DM3IDS if (EREC(k)[2] == 1) == (e_[2] == 1) and EREC(k)[0] == civ_ and EREC(k)[5] != 5]
+            near = frame_cards(e_[2] == 1, civ_, c.get("effect", b))
             pw = struct.unpack_from("<H", e_, 6)[0]
             return min(near, key=lambda k: (sum(x != y for x, y in zip(ic(EREC(k)), ic(e_))), _odd(k),
                                             plus_face(k) != bool(c.get("plus")), EREC(k)[3] != e_[3], (EPOW(k) != pw) * 2))
         c = dict(c, frame=auto_frame(e_[0]))
         if len(c.get("civs", [])) > 1: c["frames"] = [auto_frame(v) for v in c["civs"]]
-    if NODM2:
-        e_ = bytes(rom[DB + 32 * i:DB + 32 * i + 32])
-        c = dict(c, frame=share_frame(c.get("frame", b), e_, c.get("plus")))
-        if "frames" in c: c["frames"] = [share_frame(f_, e_, c.get("plus")) for f_ in c["frames"]]
+    e_ = bytes(rom[DB + 32 * i:DB + 32 * i + 32])
+    c = dict(c, frame=share_frame(c.get("frame", b), e_, c.get("plus")))
+    if "frames" in c: c["frames"] = [share_frame(f_, e_, c.get("plus")) for f_ in c["frames"]]
     d, pal = multi_face(c) if len(c.get("civs", [])) > 1 else face_for(c)
     data = named_face(c, d, pal)
     cd = compress(bytes(data))
@@ -674,6 +801,7 @@ if FILL:
                  if i not in DM3IDS and i not in _have]
     if os.environ.get("NC_FILL_ONLY"): OLD = [c for c in OLD if not c.get("fill") or str(c["id"]) in os.environ["NC_FILL_ONLY"].split(",")]
     print("filler faces for %d cards without a picture of their own" % sum(1 for c in OLD if c.get("fill")))
+check_letters([c for c in OLD if not c.get("fill")])
 for c in OLD:
     i = c["id"]; assert 1 <= i <= 695 and "civs" not in c, c
     c["base"] = i
@@ -686,8 +814,9 @@ for c in OLD:
     for o, bit in c.get("clear_bits", []): rec[o] &= ~(1 << bit) & 0xFF
     rom[DB + 32 * i:DB + 32 * i + 32] = rec
     if not c.get("fill"): card_text(SHORT, i, text_ptr(c["name"])); card_text(FULL, i, text_ptr(c["full"]))
+    if "plus" in c and rec[2] != 1: rom[SCR + 4 * i + 2] = 1 if c["plus"] else 0
     if "rules" in c:
-        t = b""
+        check_rules(c); t = b""
         for k, ln in enumerate(c["rules"]):
             if ln[:1] == "#":
                 t += (b"" if k == 0 else b"\xfa") + b"\xf2" + bytes.fromhex(ln[1:3]) + insert.encode(ln[3:])
@@ -704,12 +833,12 @@ for c in OLD:
         small = _lz(bytes(rom), u32(SMALL + 4 * i) - 0x08000000)[0]
     cd_ = compress(thumb_for(c, small)); q = alloc(len(cd_)); rom[q:q + len(cd_)] = cd_
     struct.pack_into("<I", rom, THUMB + 4 * (i - 1), 0x08000000 + q)
-    if rec[0] != rec0[0] or any(rec[o] != rec0[o] for o, _ in ICON): c["frame"] = "auto"
+    if rec[0] != rec0[0] or any(rec[o] != rec0[o] for o, _ in ICON) or (c.get("art") and i in POPOUT): c["frame"] = "auto"
     if c.get("frame") == "auto":
         e_ = bytes(rec)
         from face import odd_icon as _odd
         ic = lambda r: tuple(r[o] >> b_ & 1 for o, b_ in ICON)
-        near = [k for k in DM3IDS if (EREC(k)[2] == 1) == (e_[2] == 1) and EREC(k)[0] == e_[0] and EREC(k)[5] != 5]
+        near = frame_cards(e_[2] == 1, e_[0], i)
         c["frame"] = min(near, key=lambda k: (sum(x != y for x, y in zip(ic(EREC(k)), ic(e_))), _odd(k),
                                               plus_face(k) != bool(c.get("plus", plus_face(i))), EREC(k)[3] != e_[3],
                                               (EPOW(k) != struct.unpack_from("<H", e_, 6)[0]) * 2))
@@ -1002,7 +1131,26 @@ for tab_, n_, lo_, cells_ in ((LISTA, cl.A_LEN, 4, 11), (LISTB, cl.B_LEN, 5, 10)
         ps_ = [_tp(x & 0x3FF) for x in v_]
         if None not in ps_: _R.append([a0_, cells_, v_, ps_])
 freed_pairs = []
-while len(freed_pairs) < NC_FREE_TILES:
+cmap = set(struct.unpack_from("<H", rom, a_)[0] & 0x3FF for a_ in range(cl.CHARMAP, cl.CHARMAP + 512, 2))
+def spare_tiles():
+    """blank font tiles no row, char map or list frame uses: room for pair tiles the new names need
+    (first: tiles nothing uses; then kana tiles only the deck-name keyboard's char map uses, as cardlist_gfx does)"""
+    refd = set()
+    for tab_, n_ in ((LISTA, cl.A_LEN), (LISTB, cl.B_LEN)):
+        refd |= set(v & 0x3FF for v in struct.unpack_from("<%dH" % (n_ * NIDS), rom, tab_))
+    for a_ in range(0x606ABC, 0x606CB0, 2): refd.add(struct.unpack_from("<H", rom, a_)[0] & 0x3FF)
+    ok_t = lambda t: t not in refd and t != cl.SPACE and t not in cl.SAVE_KANA and t >= 0x0B
+    return ([t for t in range(0x0B, 0x200) if ok_t(t) and t not in cmap] +
+            [t for t in range(0x0B, 0xAD) if ok_t(t) and t in cmap])
+def missing_pairs():
+    """how many pair tiles have to be drawn for this build's names and race codes (the same choices as the list rows below)"""
+    have = set(pair_tile); lay = lambda L: min(L, key=lambda l: (len(set(l) - have), cl.ugly(l), len(l)))
+    for c in CARDS + [c_ for c_ in OLD if not c_.get("fill")]:
+        for n_ in (11, 10): have |= set(lay(cl.layouts(c["name"].upper(), n_)))
+        r_ = rom[DB + 32 * c["id"] + 1]
+        if r_ > 52: have |= set(lay(cl.layouts(NEW_RACES[r_ - 53][2].upper(), 3) or [[NEW_RACES[r_ - 53][2][k:k + 2] for k in (0, 2, 4)]]))
+    return len(have) - len(pair_tile)
+while len(freed_pairs) < NC_FREE_TILES or missing_pairs() > len(spare_tiles()):      # (own names can need more than the 16)
     uses_ = collections.defaultdict(set)
     for k_, (a0_, cells_, v_, ps_) in enumerate(_R):
         for x in v_:
@@ -1029,8 +1177,9 @@ while len(freed_pairs) < NC_FREE_TILES:
         break
     if not done_: break
 print("list font: freed pair tiles %s (their DM3 names laid out without them)" % " ".join(freed_pairs))
-def row_cells(i):
+def row_cells(i, plus):
     e = rom[DB + 32 * i:DB + 32 * i + 32]
+    e[14] = e[14] & ~3 | (2 if plus else 0)              # (the "+" after the power; only for the row's picture)
     rows_b = lambda k: [struct.unpack_from("<H", rom, LISTB + 2 * (cl.B_LEN * k + j))[0] for j in range(cl.B_LEN)]
     # race cells: from any existing row of a card with the same race; new races: their code in pair tiles
     if e[1] <= 52:
@@ -1046,16 +1195,7 @@ def row_cells(i):
     a = [0xCF + e[0], cl.SPACE, cl.num_tile(e[3]), cl.SPACE] + [cl.SPACE] * 11 + pw + [cl.SPACE] + (ic + [cl.SPACE] * 3)[:3] + rc + [cl.rarity_cell(e)]
     b = [0, 0, 0, 0, cl.SPACE] + [cl.SPACE] * 10 + [0, 0, 0] + pw + (ic + [cl.SPACE] * 4)[:4] + rc + [cl.rarity_cell(e)]
     return a, b
-# blank font tiles no row, char map or list frame uses: room for pair tiles the new names need
-# (first: tiles nothing uses; then kana tiles only the deck-name keyboard's char map uses, as cardlist_gfx does)
-refd = set()
-for tab_, n_ in ((LISTA, cl.A_LEN), (LISTB, cl.B_LEN)):
-    refd |= set(v & 0x3FF for v in struct.unpack_from("<%dH" % (n_ * NIDS), rom, tab_))
-for a_ in range(0x606ABC, 0x606CB0, 2): refd.add(struct.unpack_from("<H", rom, a_)[0] & 0x3FF)
-cmap = set(struct.unpack_from("<H", rom, a_)[0] & 0x3FF for a_ in range(cl.CHARMAP, cl.CHARMAP + 512, 2))
-ok_t = lambda t: t not in refd and t != cl.SPACE and t not in cl.SAVE_KANA and t >= 0x0B
-spare = ([t for t in range(0x0B, 0x200) if ok_t(t) and t not in cmap] +
-         [t for t in range(0x0B, 0xAD) if ok_t(t) and t in cmap])
+spare = spare_tiles()
 print("list font: %d spare tiles (%d unused, the rest kana of the char map)" % (len(spare), sum(1 for t in spare if t not in cmap)))
 font = bytearray(font); font_changed = []
 def pair_cells(text, n):
@@ -1063,7 +1203,8 @@ def pair_cells(text, n):
     L = cl.layouts(text.upper(), n) or [[text.upper()[k:k + 2].ljust(2) for k in range(0, 2 * n, 2)]]
     l = min(L, key=lambda l: (len(set(l) - set(pair_tile)), cl.ugly(l), len(l)))
     for p_ in sorted(set(l) - set(pair_tile)):
-        if not spare: raise SystemExit("list: no spare font tile for %r of %r" % (p_, text))
+        if not spare: raise SystemExit("the card list's font has no free tile left for the letter pair %r of %r: choose shorter names "
+                                       "for some custom cards (list names, common letter pairs)" % (p_, text))
         t = spare.pop(0); font[t * 32:t * 32 + 32] = cl.pair_tile(p_); pair_tile[p_] = t; font_changed.append(p_)
     return [pair_tile[p_] for p_ in l] + [cl.SPACE] * (n - len(l))
 for c in CARDS + [c_ for c_ in OLD if not c_.get("fill")]:      # (filler faces: the list rows stay)
@@ -1075,11 +1216,13 @@ for c in CARDS + [c_ for c_ in OLD if not c_.get("fill")]:      # (filler faces:
             # draw the missing pairs of the layout that needs the fewest into spare tiles
             l = min(cl.layouts(nm, cells_n), key=lambda l: (len(set(l) - set(pair_tile)), cl.ugly(l), len(l)))
             for p_ in sorted(set(l) - set(pair_tile)):
-                if not spare: raise SystemExit("list row: no spare font tile for %r of %r" % (p_, nm))
+                if not spare: raise SystemExit("card %d %s: the card list's font has no free tile left for the letter pair %r of its "
+                                               "list name %r. Choose another list name for this card (shorter, fewer digits and punctuation marks)"
+                                               % (i, c["full"], p_, c["name"]))
                 t = spare.pop(0); font[t * 32:t * 32 + 32] = cl.pair_tile(p_); pair_tile[p_] = t; font_changed.append(p_)
             ok = [l]
         out.append(min(ok, key=lambda l: (cl.ugly(l), len(l), l)))
-    a, b = row_cells(i)
+    a, b = row_cells(i, c.get("plus"))
     a[4:15] = [pair_tile[p_] for p_ in out[0]] + [cl.SPACE] * (11 - len(out[0]))
     b[5:15] = [pair_tile[p_] for p_ in out[1]] + [cl.SPACE] * (10 - len(out[1]))
     struct.pack_into("<%dH" % cl.A_LEN, rom, LISTA + 2 * cl.A_LEN * (i - 1), *a)
@@ -1144,13 +1287,17 @@ def ltile(data):
 maps = {}
 for civ in range(5):
     cs = sorted((c for c in CARDS if rom[DB + 32 * c["id"]] == civ), key=lambda c: (SETOF.get(c["full"], "DM-99"), c["id"]))
-    assert cs, "an empty card file page (the cursor needs a card)"
+    if not cs: raise SystemExit("no new %s card: each civilization needs at least one (its page of the card file must not be empty)"
+                                % ("light", "water", "darkness", "fire", "nature")[civ])
     m = [0] * 60; row = 0; order = []
     for code in sorted(set(SETOF.get(c["full"], "DM-99") for c in cs)):
         grp = [c for c in cs if SETOF.get(c["full"], "DM-99") == code]
         cre = [c for c in grp if rom[DB + 32 * c["id"] + 2] != 1]; spl = [c for c in grp if rom[DB + 32 * c["id"] + 2] == 1]
         nr = max(2, -(-len(cre) // 7), -(-len(spl) // 2))
-        if row + nr > 18: raise SystemExit("card file page %d is full (%s)" % (10 + civ, code))
+        if row + nr > 18: raise SystemExit("too many new %s cards: their page of the card file is full (18 rows: 7 creatures and 2 spells "
+                                           "each, an empty row between two sets). %s need %d rows, %d are left. Remove some cards or give "
+                                           "them another civilization." % (("light", "water", "darkness", "fire", "nature")[civ],
+                                           "Your own cards" if code == "DM-99" else "The cards of " + code, nr, max(0, 18 - row)))
         for n, c in enumerate(cre): struct.pack_into("<H", rom, CFG + 2 * (((10 + civ) * 18 + row + n // 7) * 10 + n % 7), c["id"])
         for n, c in enumerate(spl): struct.pack_into("<H", rom, CFG + 2 * (((10 + civ) * 18 + row + n // 2) * 10 + 8 + n % 2), c["id"])
         if code != "DM-99":
@@ -1183,23 +1330,37 @@ q = alloc(len(msg), 1); rom[q:q + len(msg)] = msg
 struct.pack_into("<I", rom, OWN, 0x08000000 + q)
 
 if NOART: print("no picture file for %d cards (placeholder used): put pictures into wiki_art/ under the names in cards_spec.json" % len(set(NOART)))
-tmp = OUT + ".tmp"
+tmp = OUT + ".tmp"; new_ = OUT + ".new"
+if os.path.exists(new_): os.remove(new_)
 open(tmp, "wb").write(rom)
 r = subprocess.run([os.path.join(T, "armips", "armips.exe"), os.path.join(D, "newcards.asm"), "-strequ", "IN", tmp,
-                    "-strequ", "OUT", OUT, "-equ", "NC_LAST", str(NC_LAST), "-equ", "NC_MSG", "0x4C00",
+                    "-strequ", "OUT", new_, "-equ", "NC_LAST", str(NC_LAST), "-equ", "NC_MSG", "0x4C00",
                     "-equ", "NC_SEEN", str(NSEEN), "-equ", "NC_COUNT", str(NCOUNT), "-equ", "NC_EXTTMP", str(EXTTMP),
                     "-equ", "NC_MASTER", str(0x08000000 + MASTER),
                     "-equ", "NC_MULTI", str(0x08000000 + MULTI),
                     "-equ", "NC_PANELID", str(0x08000000 + PANELID), "-equ", "NC_PSPLIT", str(PSPLIT), "-equ", "NC_PANELSETS", str(0x08000000 + PANELSETS),
                     "-equ", "NC_WS", str(0x08000000 + WS), "-equ", "NC_WSREC", str(0x08000000 + WSREC), "-equ", "NC_DB", str(0x08000000 + DB),
-                    "-equ", "NC_ALIAS", str(0x08000000 + ALIAS), "-equ", "NC_SS", str(0x08000000 + SS), "-equ", "NC_TOSH", str(0x08000000 + TOSH), "-equ", "NC_RPT", str(0x08000000 + RPT), "-equ", "NC_UNTGT", str(0x08000000 + UNTGT), "-equ", "NC_SPV", str(0x08000000 + SPV), "-equ", "NC_SPF", str(0x08000000 + SPF), "-equ", "NC_SSGR", str(0x08000000 + SSGR), "-equ", "NC_PLIM", str(0x08000000 + PLIM), "-equ", "NC_SHCOND", str(0x08000000 + SHCOND), "-equ", "NC_BRKRET", str(0x08000000 + BRKRET), "-equ", "NC_SSBRK", str(0x08000000 + SSBRK), "-equ", "NC_FX", str(0x08000000 + FX), "-equ", "NC_EVO2", str(0x08000000 + EVO2), "-equ", "NC_EVO1", str(0x08000000 + EVO1), "-equ", "NC_STAT", str(0x08000000 + STAT), "-equ", "NC_STAT2", str(0x08000000 + STAT2), "-equ", "NC_STAT3", str(0x08000000 + STAT3), "-equ", "NC_DRG", str(0x08000000 + DRG), "-equ", "RACE_CV", str(RACE_CV), "-equ", "NC_TCOND", str(0x08000000 + TCOND), "-equ", "NC_MAXN", str(0x08000000 + MAXN), "-equ", "NC_GRANT", str(0x08000000 + GRANT), "-equ", "NC_AURA", str(0x08000000 + AURA), "-equ", "NC_COND", str(0x08000000 + COND), "-equ", "NC_ALIAS2", str(0x08000000 + ALIAS2), "-equ", "NC_BLKF", str(0x08000000 + BLKF), "-equ", "NC_POWB", str(0x08000000 + POWB), "-equ", "NC_BRK", str(0x08000000 + BRK), "-equ", "NC_CFGRID", str(0x08000000 + CFG), "-equ", "NC_CFCELLS", str(0x08000000 + CFC), "-equ", "NC_CFLABELS", str(0x08000000 + CFL), "-equ", "NC_CFSETMAPS", str(0x08000000 + CFS), "-equ", "NC_CFTILES", str(0x08000000 + CFT), "-equ", "NC_SPLITCOL", os.environ.get("NC_SPLIT_COL", "1"), "-equ", "NC_MSGSUB", str(0x08000000 + MSGSUB), "-equ", "NC_MAXID", str(NC_MAXID)], cwd=D)
+                    "-equ", "NC_ALIAS", str(0x08000000 + ALIAS), "-equ", "NC_SS", str(0x08000000 + SS), "-equ", "NC_TOSH", str(0x08000000 + TOSH), "-equ", "NC_RPT", str(0x08000000 + RPT), "-equ", "NC_UNTGT", str(0x08000000 + UNTGT), "-equ", "NC_SPV", str(0x08000000 + SPV), "-equ", "NC_SPF", str(0x08000000 + SPF), "-equ", "NC_SSGR", str(0x08000000 + SSGR), "-equ", "NC_PLIM", str(0x08000000 + PLIM), "-equ", "NC_SHCOND", str(0x08000000 + SHCOND), "-equ", "NC_BRKRET", str(0x08000000 + BRKRET), "-equ", "NC_SSBRK", str(0x08000000 + SSBRK), "-equ", "NC_FX", str(0x08000000 + FX), "-equ", "NC_EVO2", str(0x08000000 + EVO2), "-equ", "NC_EVO1", str(0x08000000 + EVO1), "-equ", "NC_STAT", str(0x08000000 + STAT), "-equ", "NC_STAT2", str(0x08000000 + STAT2), "-equ", "NC_STAT3", str(0x08000000 + STAT3), "-equ", "NC_DRG", str(0x08000000 + DRG), "-equ", "RACE_CV", str(RACE_CV), "-equ", "NC_TCOND", str(0x08000000 + TCOND), "-equ", "NC_MAXN", str(0x08000000 + MAXN), "-equ", "NC_GRANT", str(0x08000000 + GRANT), "-equ", "NC_AURA", str(0x08000000 + AURA), "-equ", "NC_COND", str(0x08000000 + COND), "-equ", "NC_ALIAS2", str(0x08000000 + ALIAS2), "-equ", "NC_BLKF", str(0x08000000 + BLKF), "-equ", "NC_POWB", str(0x08000000 + POWB), "-equ", "NC_BRK", str(0x08000000 + BRK), "-equ", "NC_CFGRID", str(0x08000000 + CFG), "-equ", "NC_CFCELLS", str(0x08000000 + CFC), "-equ", "NC_CFLABELS", str(0x08000000 + CFL), "-equ", "NC_CFSETMAPS", str(0x08000000 + CFS), "-equ", "NC_CFTILES", str(0x08000000 + CFT), "-equ", "NC_SPLITCOL", os.environ.get("NC_SPLIT_COL", "1"), "-equ", "NC_MSGSUB", str(0x08000000 + MSGSUB), "-equ", "NC_MAXID", str(NC_MAXID)], cwd=D, capture_output=True, text=True, errors="replace")
 os.remove(tmp)
-if r.returncode: raise SystemExit("armips failed")
+said = (r.stdout + r.stderr).strip()
+# (armips 0.11 also exits with 0 after a fatal error, for example when it can't write the ROM)
+if r.returncode or not os.path.exists(new_) or os.path.getsize(new_) != len(rom):
+    if os.path.exists(new_): os.remove(new_)
+    raise SystemExit("armips failed: %s was NOT written\n%s" % (OUT, said[-800:]))
+if said: print(said)
+try: os.replace(new_, OUT)
+except OSError:
+    try: shutil.copyfile(new_, OUT)                           # (open in an emulator that allows writing: over the old file)
+    except OSError as e:
+        os.remove(new_)
+        raise SystemExit("%s was NOT written (%s): it is open in another program. Close the emulator and build again." % (OUT, e.strerror))
+    os.remove(new_)
 print("DB %X NUM %X SCR %X PAIRS %X SMALL %X THUMB %X FLAG %X heap %X art %X" % (DB, NUM, SCR, PAIRS, SMALL, THUMB, FLAG, HEAP[0], ART[0]))
 print("written", OUT)
 if SHARE:   # what the patcher page needs to put the player's own pictures on the faces (make_share.py)
     json.dump({"db": DB, "pairs": PAIRS, "small": SMALL, "thumb": THUMB, "heap": HEAP[0], "art_end": ART[0],
                "lay": [v for e_ in LAY for v in e_], "art_box": list(ART_BOX), "wiki_box": list(WIKI_BOX),
+               "art_box_sp": list(ART_BOX_SP), "wiki_box_sp": list(WIKI_BOX_SP), "arch": list(ARCH),
                "small_idx": [int(v) for v in SMALL_IDX], "small_rgb": [int(v) for r_ in SMALL_RGB for v in r_],
                "small_clear": [int(v) for v in SMALL_CLEAR], "art_map": [[v for pr in m for v in pr] for m in oa.ART_MAP],
                "cards": [[c["id"], c["full"], c["name"], int(len(c.get("civs", [])) > 1)] + list(c.get("small", [0.12, 0.17, 0.76]))

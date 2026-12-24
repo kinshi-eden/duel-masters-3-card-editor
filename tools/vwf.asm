@@ -88,6 +88,14 @@ NEW_MSG    equ 0x0203FE80
     far_jump 0x080047F0, r2, param_10
     far_jump 0x08004808, r2, param_14
 
+; page clear 0x08004404 (fills the text area of the box with its background tile): its last instructions -> clear_frame,
+; which also takes letters out of the right frame column (see frame12)
+.org 0x08004460
+    ldr  r0, [clear_frame_lit]
+    bx   r0
+clear_frame_lit:
+    .word clear_frame + 1
+
 .include "decklib_hooks.asm"
 
 ; CPU duel heap (0x08025620: base 0x02030000, size 0x10000) ends below the duel text buffers 0x0203FE00/FE80
@@ -323,19 +331,7 @@ vwf_char:
     lsl  r1, r1, #1
     ldr  r2, [sp, #0]
     add  r1, r2
-    strh r0, [r1, #0]              ; col0 top    = t
-    add  r0, #1
-    strh r0, [r1, #2]              ; col1 top    = t+1
-    add  r0, #1
-    mov  r2, r1
-    add  r2, #64
-    strh r0, [r2, #0]              ; col0 bottom = t+2
-    add  r0, #1
-    strh r0, [r2, #2]              ; col1 bottom = t+3
-    add  r0, #1
-    strh r0, [r1, #4]              ; col2 top    = t+4
-    add  r0, #1
-    strh r0, [r2, #4]              ; col2 bottom = t+5
+    bl   map12                     ; map the three columns (not the one on the right frame of the box)
     ; fill the 6 tiles with the background rows of glyph 0 (tiles t+2, t+3, t+5 hold rows 8..15)
     lsl  r4, r4, #5
     ldr  r2, [sp, #4]
@@ -385,9 +381,7 @@ vwf_char:
 @@cols16:
     lsl  r1, r1, #1
 @@cols_done:
-    ldr  r0, [sp, #8]
-    add  r0, r1
-    str  r0, [r7, #0x4C]           ; tilemap cursor after the last column
+    bl   frame12                   ; tilemap cursor; draws the part of the glyph that lies on the right frame
 
     ; ---- draw the glyph's visible pixels
     mov  r5, #0                    ; y
@@ -448,8 +442,9 @@ vwf_char:
     bcc  @@yloop
 @@ydone:
 
-    mov  r0, r9                    ; advance x
-    add  r0, r10
+    ldr  r1, [sp, #12]             ; advance x by the glyph's width (frame12)
+    mov  r0, r9
+    add  r0, r1
     str  r0, [r7, #0x50]
 
     add  sp, #32
@@ -461,6 +456,8 @@ vwf_char:
     pop  {r4-r7}
     pop  {r0}
     bx   r0
+
+    .fill 22, 0                    ; unused: keeps the addresses of everything below (the new cards patch uses two of them)
 
 ; r0 = number of column groups covering r0 pixels (mode in [sp+16]; leaf, uses the caller's frame)
 gceil:
@@ -905,6 +902,274 @@ en_font:
 .if BASE == 0
 .include "oldcards_p2_code.asm"
 .endif
+
+.align 4
+; ---------------------------------------------------------------- right frame of the text box
+; The text boxes are 30 columns wide and their text starts right of the left border, so column 28 of a line (px 224-231)
+; is the box's right border: the middle column of the tenth tile group. The original maps that column only when its
+; 19th character is drawn; vwf_char maps whole groups and put a blank tile over the border as soon as a line passed
+; 216 px, and the page clear (28 columns) left it there with the letters of later pages in it. Now:
+; - map12 leaves the border's map entry as it is;
+; - frame12 draws the few pixels that a line of 225-228 px has there over a copy of the border tile;
+; - clear_frame puts the border back when the page is cleared.
+
+; Z set if column 28 of the line that starts at map index r0 is the right border; r2 = box config (r7 = STATE; leaf)
+framed:
+    mov  r2, #0x90
+    ldr  r2, [r7, r2]
+    ldrh r1, [r2, #0]              ; box: start, width
+    ldrh r3, [r2, #2]
+    add  r1, r3
+    sub  r1, #29                   ; border column - 28
+    sub  r1, r0
+    lsl  r1, r1, #27               ; (mod 32)
+    bx   lr
+
+; r1 = map entry on the border: if it shows a text tile of the box r2, put the border tile back (r0, r3 used; leaf)
+frame_back:
+    ldrh r0, [r1]
+    lsl  r0, r0, #22
+    lsr  r0, r0, #22
+    ldrh r3, [r2, #0x0C]           ; text tiles: first, last (a group that starts at the last one goes 5 beyond it)
+    cmp  r0, r3
+    bcc  @@keep
+    ldrh r3, [r2, #0x0E]
+    add  r3, #5
+    cmp  r0, r3
+    bhi  @@keep
+    ldrh r0, [r2, #0x1E]           ; right border tile
+    strh r0, [r1]
+@@keep:
+    bx   lr
+
+; map entries of a new 12x16 group (called from vwf_char, uses its frame): r0 = entry of tile t, r1 = map address of the
+; group's first column; keeps r4
+map12:
+    mov  r12, lr
+    mov  r5, r0
+    mov  r6, r1
+    mov  r3, r1
+    add  r3, #64
+    strh r0, [r6, #0]              ; col0 top    = t
+    add  r0, #2
+    strh r0, [r3, #0]              ; col0 bottom = t+2
+    add  r0, #2
+    strh r0, [r6, #4]              ; col2 top    = t+4
+    add  r0, #1
+    strh r0, [r3, #4]              ; col2 bottom = t+5
+    ldr  r0, [sp, #12]
+    cmp  r0, #9                    ; the tenth group: columns 27-29
+    bne  @@col1
+    ldr  r0, [sp, #8]
+    bl   framed
+    bne  @@col1
+    mov  r1, r6                    ; col1 is the border: a letter of an earlier text may still be there
+    add  r1, #2
+    bl   frame_back
+    add  r1, #64
+    bl   frame_back
+    bx   r12
+@@col1:
+    add  r0, r5, #1
+    strh r0, [r6, #2]              ; col1 top    = t+1
+    add  r0, #2
+    add  r6, #64
+    strh r0, [r6, #2]              ; col1 bottom = t+3
+    bx   r12
+
+; for every glyph, after the allocation (called from vwf_char, uses its frame): r1 = columns of the line so far. Sets the
+; tilemap cursor and [sp, #12] = the glyph's width; draws the pixels at x 224-231 if they lie on the border and cuts r10,
+; so that vwf_char draws only the rest
+frame12:
+    ldr  r0, [sp, #8]
+    add  r0, r1
+    str  r0, [r7, #0x4C]           ; tilemap cursor after the last column
+    mov  r0, r10
+    str  r0, [sp, #12]
+    ldr  r1, [sp, #16]
+    cmp  r1, #0x0C
+    bne  @@plain
+    add  r0, r9                    ; x + width
+    cmp  r0, #224
+    bhi  @@reach
+@@plain:
+    bx   lr
+@@reach:
+    mov  r12, lr
+    ldr  r0, [sp, #8]
+    bl   framed
+    bne  @@ret
+    mov  r4, #224                  ; first glyph column on the border
+    mov  r0, r9
+    sub  r4, r4, r0
+    bpl  @@cut
+    mov  r4, #0
+@@cut:
+@@xloop:
+    mov  r0, r10
+    cmp  r4, r0
+    bcs  @@xdone
+    mov  r0, r9
+    add  r0, r4
+    cmp  r0, #232
+    bcs  @@xdone
+    mov  r5, #0                    ; y
+@@yloop:
+    bl   getpix
+    cmp  r0, #0
+    beq  @@next
+    mov  r6, r0                    ; color
+    ldr  r1, [sp, #8]
+    add  r1, #28
+    cmp  r5, #8
+    bcc  @@top
+    add  r1, #32
+@@top:
+    lsl  r1, r1, #1
+    ldr  r2, [sp, #0]
+    add  r1, r2
+    bl   frame_tile                ; r1 = the column's own tile, with the border in it; r2 = its map entry
+    mov  r0, #0x90
+    ldr  r0, [r7, r0]
+    ldrh r0, [r0, #0x10]           ; text palette
+    lsr  r2, r2, #12
+    cmp  r0, r2
+    beq  @@put
+    mov  r0, #6                    ; the border's palette: 14 = white (ink), 6 = blue (outline; it has no such gray)
+    cmp  r6, #8
+    beq  @@outline
+    mov  r0, #14
+@@outline:
+    mov  r6, r0
+@@put:
+    mov  r2, #7
+    and  r2, r5
+    lsl  r2, r2, #2
+    add  r1, r2                    ; pixel row address
+    mov  r2, r9
+    add  r2, r4
+    mov  r0, #7
+    and  r2, r0
+    lsl  r2, r2, #2                ; nibble shift
+    ldr  r3, [r1]
+    mov  r0, #15
+    lsl  r0, r2
+    bic  r3, r0
+    lsl  r6, r2
+    orr  r3, r6
+    str  r3, [r1]
+@@next:
+    add  r5, #1
+    cmp  r5, #16
+    bcc  @@yloop
+    add  r4, #1
+    b    @@xloop
+@@xdone:
+    mov  r4, #224
+    mov  r0, r9
+    sub  r4, r4, r0
+    bpl  @@left
+    mov  r4, #0
+@@left:
+    mov  r10, r4
+@@ret:
+    bx   r12
+
+; r1 = map entry on the border. If it does not show the column's own text tile yet (the left neighbour's + 1: t+1, t+3),
+; copy the tile it shows into that one and map it, palette kept. Returns r1 = tile address, r2 = entry (r0, r3, r8 used;
+; leaf, uses vwf_char's frame)
+frame_tile:
+    mov  r8, r1
+    ldrh r0, [r1]
+    sub  r1, #2
+    ldrh r2, [r1]
+    add  r2, #1
+    mov  r3, r0
+    eor  r3, r2
+    lsl  r3, r3, #22
+    beq  @@have
+    push {r4-r7}
+    ldr  r7, [sp, #4 + 16]         ; VRAM tiles
+    lsl  r4, r0, #22
+    lsr  r4, r4, #17
+    add  r4, r7                    ; shown tile
+    lsl  r5, r2, #22
+    lsr  r2, r5, #22
+    lsr  r5, r5, #17
+    add  r5, r7                    ; own tile
+    lsr  r3, r0, #12
+    lsl  r3, r3, #12
+    orr  r2, r3
+    mov  r1, r8
+    strh r2, [r1]
+    mov  r6, #0                    ; row
+@@row:
+    lsl  r3, r6, #2
+    lsl  r7, r0, #20               ; entry bit 11: upside down
+    bpl  @@novf
+    mov  r7, #28
+    sub  r3, r7, r3
+@@novf:
+    ldr  r3, [r4, r3]
+    lsl  r7, r0, #21               ; entry bit 10: mirrored (the right border is the left one's tile)
+    bpl  @@nohf
+    mov  r1, #8
+@@rev:
+    lsl  r7, r7, #4
+    mov  r2, #15
+    and  r2, r3
+    orr  r7, r2
+    lsr  r3, r3, #4
+    sub  r1, #1
+    bne  @@rev
+    mov  r3, r7
+@@nohf:
+    str  r3, [r5]
+    add  r5, #4
+    add  r6, #1
+    cmp  r6, #8
+    bcc  @@row
+    pop  {r4-r7}
+@@have:
+    mov  r1, r8
+    ldrh r2, [r1]
+    lsl  r1, r2, #22
+    lsr  r1, r1, #17
+    ldr  r0, [sp, #4]
+    add  r1, r0
+    bx   lr
+
+; end of the page clear 0x08004404, with its registers still on the stack
+clear_frame:
+    ldr  r7, =STATE
+    mov  r2, #0x90
+    ldr  r2, [r7, r2]
+    ldrh r0, [r2, #6]              ; text start
+    bl   framed
+    bne  @@done
+    ldrh r4, [r2, #4]              ; rows between the top and the bottom border
+    sub  r4, #2
+    ldrh r1, [r2, #0]
+    ldrh r0, [r2, #2]
+    add  r1, r0
+    add  r1, #31                   ; right border, second row of the box
+    lsl  r1, r1, #1
+    mov  r0, #0x8C
+    ldr  r0, [r7, r0]
+    add  r1, r0
+@@row:
+    bl   frame_back
+    add  r1, #64
+    sub  r4, #1
+    bgt  @@row
+@@done:
+    pop  {r3, r4}
+    mov  r8, r3
+    mov  r9, r4
+    pop  {r4-r7}
+    pop  {r0}
+    bx   r0
+.pool
 
 .if . > 0x087BC000
 .error "VWF area overflow"

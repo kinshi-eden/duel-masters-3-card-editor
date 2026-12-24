@@ -119,8 +119,8 @@
 ・When you put this creature into
 　the battle zone, return all
 　creatures in the battle zone that
-　have power 2000 or less to its
-　owner's hand.
+　have power 2000 or less to
+　their owners' hands.
 #### 1BC648:031 @1B9103 term=FC
 ・This creature can't be blocked
 　while you have at least 2 other
@@ -545,9 +545,8 @@
 ・This creature can't be blocked.
 #### 1BC648:139 @1BA617 term=FC
 ・Whenever this creature attacks,
-　you may choose one of your
-　opponent's fire or nature
-　creatures in the battle zone and
+　you may choose a fire or nature
+　creature in the battle zone and
 　return it to its owner's hand.
 #### 1BC648:140 @1BA667 term=FC
 {K27F} Shield trigger
@@ -641,9 +640,9 @@
 #### 1BC648:159 @1BAAB1 term=FC
 {K279} Double breaker
 ・Whenever this creature attacks,
-　you may choose a creature in the
-　battle zone that has "blocker"
-　and destroy it.
+　choose one of your opponent's
+　creatures in the battle zone that
+　has "blocker" and destroy it.
 #### 1BC648:160 @1BAB09 term=FC
 ・When this creature is destroyed,
 　each player chooses 2 cards in
@@ -703,7 +702,7 @@
 ・When you put this creature into
 　the battle zone, choose up to 2
 　cards in your opponent's mana
-　zone and put it into his
+　zone and put them into his
 　graveyard.
 #### 1BC648:172 @1BAE93 term=FC
 ・When you put this creature into
@@ -779,7 +778,7 @@
 #### 1BC648:187 @1BB24C term=FC
 ・While all the cards in your mana
 　zone are light cards, this
-　creature has "Blocker"
+　creature has "blocker."
 #### 1BC648:188 @1BB28D term=FC
 {K27F} Shield trigger
 ・Put this spell into your mana
@@ -1050,7 +1049,7 @@
 ・While all the cards in your mana
 　zone are nature cards, this
 　creature gets +3000 power and
-　has "Double breaker."
+　has "double breaker."
 #### 1BC648:238 @1BC1F6 term=FC
 ・Power attacker +3000
 #### 1BC648:239 @1BC206 term=FC
@@ -1088,7 +1087,7 @@
 {K27F} Shield trigger
 ・Until the start of your next turn,
 　each of your creatures in the
-　battle zone gets "Blocker"
+　battle zone gets "blocker."
 #### 1BC648:246 @1BC42C term=FC
 {K279} Double breaker
 ・Each other light creature in the

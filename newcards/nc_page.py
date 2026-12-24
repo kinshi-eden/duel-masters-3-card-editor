@@ -19,15 +19,23 @@ def rep(a, b):
 
 rep("<title>Duel Masters 3 English Patcher</title>", "<title>Duel Masters 3 English Patcher + New Cards</title>")
 rep("<h1>Duel Masters 3 English Patcher</h1>", "<h1>Duel Masters 3 English Patcher + New Cards</h1>")
-rep("</style>", "details { margin-top:8px; font-size:13px; color:var(--mute); } details div { max-height:200px; overflow:auto; }\n[hidden] { display:none !important; }\n</style>")
-rep('<div class="step"><h2>3. Create the English ROM</h2>', '''<div class="step"><h2>3. Optional: the new cards</h2>
+rep("</style>", "details { margin-top:8px; font-size:13px; color:var(--mute); } details div { max-height:200px; overflow:auto; }\n</style>")
+# the release page says that it does not have the new cards: this one has them
+i = page.index('<p class="sub"><b>This page does not add the 236 new cards'); j = page.index("</p>\n", i) + 5
+page = page[:i] + '<p class="sub"><b>This is the page with the %d new cards</b> (sets DM-09 to DM-12).</p>\n' % len(N["cards"]) + page[j:]
+rep("every Free Duel rival. Without it you get the English translation of the game as it is. Skip this step if you\ndon't have the ROM.",
+    "every Free Duel rival. Without it, and with the new cards ticked in step 3, the old cards get placeholder pictures.\nSkip this step if you don't have the ROM.")
+rep('<div class="step"><h2>3. Create the English ROM</h2>', '''<div class="step"><h2>3. The new cards</h2>
 <p>Adds %d newer cards (sets DM-09 to DM-12) with their English names and abilities. The cards come with placeholder
 pictures. Without a Duel Masters 2 ROM in box 2 you still get the complete game: the old cards (sets 1-5) are then
-added with placeholder pictures as well, together with the old booster packs and the ultimate decks. If you have pictures of these cards yourself, pick them here, one
+added with placeholder pictures as well, together with the old booster packs and the ultimate decks. If you have pictures of the new cards yourself, pick them here, one
 file per card, named after the card (for example "%s.png"): a whole card scan or just the artwork, JPG, PNG or
-WebP. They are put on the cards here in your browser.</p>
-<label><input type="checkbox" id="nc"> Add the new cards</label>
-<p style="margin-top:10px">Your pictures (optional): <input type="file" id="f3" multiple accept="image/*"><br>
+WebP. They are put on the cards here in your browser. On a phone pick them from Files / Downloads, not from the photo
+gallery (it can hide the file names).</p>
+<label><input type="checkbox" id="nc" checked> Add the new cards</label>
+<p style="margin-top:10px">To get them in the game: DM Center &gt; Password, press R twice until the ABC tab (capital letters)
+is lit, and enter <b>NEWCARDS</b>. You get four of every new card.</p>
+<p style="margin-top:10px">Your pictures (optional): <input type="file" id="f3" multiple><br>
 or a whole folder: <input type="file" id="f3d" webkitdirectory> <button id="x3" class="small" hidden>Remove</button></p>
 <div class="st" id="s4"></div>
 <details><summary>The names of the new cards</summary><div id="ncn"></div></details></div>
@@ -49,15 +57,18 @@ page = page[:i] + r'''function ready() {
   const ok = rom3 && (has ? nc && pics.size > 0 : kind === "full" ? nc : kind !== "patched" || rom2 || nc);
   $("go").disabled = busy || reading[1] || reading[2] || !ok;
   if (busy) return;                   // the running job writes step 4; it calls ready() when it ends
+  if (typeof DecompressionStream === "undefined") { $("go").disabled = true; say("s3", "bad", "This browser is too old for this page. Use a current Chrome, Edge, Firefox or Safari (2023 or later)."); return; }
   if (reading[1] || reading[2]) { say("s3", "", "Wait until the file" + (reading[1] && reading[2] ? "s are" : " is") + " read..."); return; }
-  const more = nc ? " + the new cards" + (pics.size ? " with " + pics.size + " of your pictures" : "") : "";
+  const more = nc ? " + the new cards" + (pics.size ? " with " + pics.size + " of your pictures" : "") : ", WITHOUT the new cards (tick them in step 3)";
+  const late = kind === "ncf" && rom2 ? "This ROM was made without Duel Masters 2; its old cards cannot get their original pictures any more. Put your Japanese Duel Masters 3 ROM in box 1 instead." : "";
   if (!rom3) say("s3", "", "");       // box 1 holds no usable ROM (any more): no stale "Ready" / result text
   else if (fill) say("s3", "", "Ready: " + (kind === "patched" ? "" : "English patch + ") + "old cards with placeholder pictures (no Duel Masters 2 ROM), booster packs and ultimate decks" + more + ".");
-  else if (has) say("s3", nc && pics.size ? "" : "ok", nc && pics.size ? "Ready: your " + pics.size + " card pictures (your ROM already has the new cards)." : "Your ROM already has the new cards. Tick them in step 3 and pick pictures to add those.");
+  else if (has && nc && pics.size) say("s3", "", "Ready: your " + pics.size + " card pictures (your ROM already has the new cards)." + (late && " " + late));
+  else if (has) say("s3", late ? "" : "ok", late || "Your ROM already has the new cards. " + (nc ? "Pick pictures of them in step 3" : "Tick them in step 3 and pick pictures of them there") + " if you want to add some.");
   else if (kind === "full") say("s3", nc ? "" : "ok", nc ? "Ready:" + more.slice(2) + " (your ROM already has the old cards)." : "Your ROM is already complete. Tick the new cards in step 3 to add them.");
   else if (kind === "patched" && !rom2) say("s3", "", "Your ROM is already in English. Add the Duel Masters 2 ROM, or tick the new cards in step 3, to add the old cards, booster packs and ultimate decks.");
   else if (kind === "patched") say("s3", "", "Ready: old cards, booster packs and ultimate decks" + more + " (your ROM is already in English).");
-  else say("s3", "", rom2 ? "Ready: English patch + old cards, booster packs and ultimate decks" + more + "." : "Ready: English patch (translation only).");
+  else say("s3", "", rom2 ? "Ready: English patch + old cards, booster packs and ultimate decks" + more + "." : "Ready: English patch (translation only, WITHOUT the new cards - tick them in step 3).");
 }
 
 // ---- the new cards: the player's pictures (file name = card name), composed as build_new.py does it
@@ -85,7 +96,8 @@ function ncPick(files) {
   }
   if (!files.length) say("s4", "", "");
   else say("s4", pics.size ? "ok" : "bad", pics.size + " of the " + N.cards.length + " new cards have a picture." +
-    (other.length ? " Not a card name (left out): " + other.slice(0, 8).join(", ") + (other.length > 8 ? " and " + (other.length - 8) + " more" : "") + "." : ""));
+    (other.length ? " Not the name of a new card (left out): " + other.slice(0, 8).join(", ") + (other.length > 8 ? " and " + (other.length - 8) + " more" : "") + "." : ""));
+  if (pics.size) $("nc").checked = true;      // the pictures are only used together with the new cards
   if (!busy) say("r3", "", "");
   ready();
 }
@@ -107,8 +119,9 @@ function ncDraw(img, sx, sy, sw, sh, w, h) {
   for (let k = 0; k < w * h; k++) { o[3 * k] = d[4 * k]; o[3 * k + 1] = d[4 * k + 1]; o[3 * k + 2] = d[4 * k + 2]; }
   return o;
 }
-async function artPixels(file, card) {
-  const img = await createImageBitmap(file), W = img.width, H = img.height, [a0, b0, a1, b1] = N.wiki_box;
+const ncSpell = (rom, card) => rom[N.db + 32 * card[0] + 2] === 1;      // (a spell has another picture window)
+async function artPixels(file, card, spell) {
+  const img = await createImageBitmap(file), W = img.width, H = img.height, [a0, b0, a1, b1] = spell ? N.wiki_box_sp : N.wiki_box;
   let sx, sy, sw, sh;
   if (Math.abs(W / H - 735 / 1037) < 0.03) { sx = a0 * W / 735; sy = b0 * H / 1037; sw = (a1 - a0) * W / 735; sh = (b1 - b0) * H / 1037; }
   else { const r = (a1 - a0) / (b1 - b0); if (W / H > r) { sh = H; sw = H * r; sx = (W - sw) / 2; sy = 0; } else { sw = W; sh = W / r; sx = 0; sy = (H - sh) / 2; } }
@@ -140,9 +153,10 @@ const c15 = (r, g, b) => Math.min(31, Math.round(Math.max(0, Math.min(255, r)) /
 function ncFace(rom, card, art) {
   const id = card[0], e = N.pairs + 8 * (id - 1);
   const d = lzDecode(rom, u32(rom, e) - 0x08000000), pp = u32(rom, e + 4) - 0x08000000, pal = rom.slice(pp, pp + 224);
-  const [x0, y0, w, h] = N.art_box, L = N.lay, px = [];         // [byte, x, y] of every card pixel
+  const sp = ncSpell(rom, card), [x0, y0, w, h] = sp ? N.art_box_sp : N.art_box, L = N.lay, px = [];         // [byte, x, y] of every card pixel
   for (let j = 0; j < L.length; j += 3) for (let yy = 0; yy < 8; yy++) for (let xx = 0; xx < 8; xx++) px.push([L[j] * 32 + yy * 8 + xx, L[j + 1] - 128 + xx, L[j + 2] + yy]);
-  const inside = (x, y) => x >= x0 && x < x0 + w && y >= y0 && y < y0 + h;
+  const left = y => sp && y - y0 < N.arch.length ? N.arch[y - y0] : x0;                            // (build_new.py art_window)
+  const inside = (x, y) => y >= y0 && y < y0 + h && x >= left(y) && x < x0 + w - (left(y) - x0);
   const rgb = v => { const c = v < 112 ? (pal[2 * v] | pal[2 * v + 1] << 8) & 0x7FFF : 0x7C1F; return [(c & 31) * 8, (c >> 5 & 31) * 8, (c >> 10 & 31) * 8]; };
   const put = (v, c) => { pal[2 * v] = c & 255; pal[2 * v + 1] = c >> 8; };
   if (!card[3]) {                     // one civilization: the frame keeps its colours, the picture gets the others
@@ -206,7 +220,7 @@ async function ncPictures(rom, files, tick) {
   for (const [id, f] of files) {
     const card = N.cards.find(c => c[0] === id);
     let px;
-    try { px = await artPixels(f, card); } catch (e) { bad.push(f.name); continue; }
+    try { px = await artPixels(f, card, ncSpell(rom, card)); } catch (e) { bad.push(f.name); continue; }
     const { d, pal } = ncFace(rom, card, Float64Array.from(px.face));
     const cd = lzEncode(d), p = room(224 + cd.length);
     rom.set(pal, p); rom.set(cd, p + 224);
@@ -227,8 +241,11 @@ $("nc").onchange = () => { if (!busy) say("r3", "", ""); ready(); };
 $("f3").onchange = e => { $("f3d").value = ""; ncPick([...e.target.files]); };
 $("f3d").onchange = e => { $("f3").value = ""; ncPick([...e.target.files]); };
 $("x3").onclick = () => { $("f3").value = ""; $("f3d").value = ""; ncPick([]); };
+if (typeof addEventListener === "function") addEventListener("pageshow", () => { const l = [...$("f3").files, ...$("f3d").files]; if (l.length && !pics.size) ncPick(l); });   // as for boxes 1 and 2, below
 { const l = $("ncn"); if (l) l.textContent = N.cards.map(c => c[1]).join(" \\u00b7 "); }''')
 
+rep('$("r3").appendChild(document.createElement("br")); $("r3").appendChild(a);', '''$("r3").appendChild(document.createElement("br")); $("r3").appendChild(a);
+    if (useNc) { const p = document.createElement("div"); p.textContent = "In the game: DM Center > Password, press R twice until the ABC tab (capital letters) is lit, and enter NEWCARDS to get four of every new card."; $("r3").appendChild(p); }''')
 rep("const src3 = rom3, was = kind, src2 = rom2, at = picks;",
     "const src3 = rom3, was = kind, src2 = rom2, at = picks, useNc = $(\"nc\").checked, files = new Map(pics);")
 i = page.index("    let rom = src3;\n"); j = page.index("    $(\"pg\").value = 1;\n", i)

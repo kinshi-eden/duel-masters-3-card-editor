@@ -109,8 +109,8 @@
 ・When you put this creature into
 　the battle zone, return all
 　creatures in the battle zone that
-　have power 2000 or less to its
-　owner's hand.
+　have power 2000 or less to
+　their owners' hands.
 #### 1DD300:031
 ・This creature can't be blocked
 　while you have at least 2 other
@@ -517,9 +517,8 @@
 ・This creature can't be blocked.
 #### 1DD300:139
 ・Whenever this creature attacks,
-　you may choose one of your
-　opponent's fire or nature
-　creatures in the battle zone and
+　you may choose a fire or nature
+　creature in the battle zone and
 　return it to its owner's hand.
 #### 1DD300:140
 {K27F} Shield trigger
@@ -611,9 +610,9 @@
 #### 1DD300:159
 {K279} Double breaker
 ・Whenever this creature attacks,
-　you may choose a creature in the
-　battle zone that has "blocker"
-　and destroy it.
+　choose one of your opponent's
+　creatures in the battle zone that
+　has "blocker" and destroy it.
 #### 1DD300:160
 ・When this creature is destroyed,
 　each player chooses 2 cards in
@@ -673,7 +672,7 @@
 ・When you put this creature into
 　the battle zone, choose up to 2
 　cards in your opponent's mana
-　zone and put it into his
+　zone and put them into his
 　graveyard.
 #### 1DD300:172
 ・When you put this creature into
@@ -749,7 +748,7 @@
 #### 1DD300:187
 ・While all the cards in your mana
 　zone are light cards, this
-　creature has "Blocker"
+　creature has "blocker."
 #### 1DD300:188
 {K27F} Shield trigger
 ・Put this spell into your mana
@@ -1016,7 +1015,7 @@
 ・While all the cards in your mana
 　zone are nature cards, this
 　creature gets +3000 power and
-　has "Double breaker."
+　has "double breaker."
 #### 1DD300:238
 ・Power attacker +3000
 #### 1DD300:239
@@ -1054,7 +1053,7 @@
 {K27F} Shield trigger
 ・Until the start of your next turn,
 　each of your creatures in the
-　battle zone gets "Blocker"
+　battle zone gets "blocker."
 #### 1DD300:246
 {K279} Double breaker
 ・Each other light creature in the
@@ -1981,7 +1980,7 @@
 ・Your creatures that have
 　Dragon in their race each cost 2
 　less to summon. They can't cost
-　less than 1.
+　less than 2.
 #### 1E1728:191
 ・Destroy one of your opponent's
 　creatures that has power 3000
@@ -2012,7 +2011,7 @@
 #### 1E1728:197
 ・While you have at least one other
 　fire creature in the battle zone,
-　this creature has "Power
+　this creature has "power
 　attacker +3000."
 #### 1E1728:199
 ・Power attacker +1000
@@ -2173,7 +2172,7 @@
 　in the battle zone and tap it.
 #### 1E1728:235
 ・While you have no shields, this
-　creature has "Blocker."
+　creature has "blocker."
 #### 1E1728:236
 ・Choose one of your creatures in
 　the battle zone. This turn, it
@@ -2330,7 +2329,7 @@
 #### 1E5234:011
 ・While you have no shields, this
 　creature can attack untapped
-　creatures and has "Power
+　creatures and has "power
 　attacker +3000."
 #### 1E5234:012
 ・Charger
@@ -2344,8 +2343,8 @@
 #### 1E5234:014
 ・While you have no other
 　creatures in the battle zone, this
-　creature has "Power attacker
-　+4000" and "Double breaker."
+　creature has "power attacker
+　+4000" and "double breaker."
 #### 1E5234:015
 ・Power attacker +1000
 ・Light stealth
@@ -2614,7 +2613,7 @@
 　your Dragonoids in the battle
 　zone is an Armored Dragon in
 　addition to its other races, gets
-　+4000 power, and has "Double
+　+4000 power, and has "double
 　breaker."
 #### 1E5234:070
 ・When this creature is destroyed,
@@ -2638,7 +2637,7 @@
 #### 1E5234:075
 👁 This creature can attack
 　untapped creatures and has
-　"Power attacker +4000."
+　"power attacker +4000."
 #### 1E5234:076
 ・Each creature in the battle zone
 　that has Dragon in its race has
@@ -2759,7 +2758,7 @@
 ・Choose a race. Until the start of
 　your next turn, each of your
 　creatures in the battle zone of
-　that race gets "Blocker."
+　that race gets "blocker."
 #### 1E5234:097
 ・Whenever this creature is
 　attacking your opponent and isn't
@@ -2894,7 +2893,7 @@
 　power for each darkness
 　creature in your graveyard.
 ・While this creature has power
-　6000 or more, it has "Double
+　6000 or more, it has "double
 　breaker."
 #### 1E5234:119
 ↺ Choose a race. Each creature
@@ -2929,10 +2928,10 @@
 ・This creature gets +3000
 　power for each card in your hand.
 ・While this creature has power
-　6000 or more, it has "Double
+　6000 or more, it has "double
 　breaker."
 ・While this creature has power
-　15000 or more, it has "Triple
+　15000 or more, it has "triple
 　breaker" instead of "double
 　breaker."
 #### 1E5234:126
@@ -3135,11 +3134,11 @@
 　shield.
 #### 1E5234:159
 {K279} Double breaker
-・Whenever you put a creature,
-　you may return a creature that
-　has the same race as that
-　creature from your graveyard to
-　your hand.
+・Whenever you put a creature into
+　the battle zone, you may return a
+　creature that has the same race
+　as that creature from your
+　graveyard to your hand.
 #### 1E5234:160
 ・Each of your non-Dragon
 　creatures gets "power attacker
@@ -3154,9 +3153,9 @@
 ・Power attacker +1000
 ・Whenever this creature attacks,
 　you may reveal the top card of
-　your deck. If it's a Dragon, put
-　it. Otherwise, put it into your
-　graveyard.
+　your deck. If it's a Dragon, put it
+　into the battle zone. Otherwise,
+　put it into your graveyard.
 #### 1E5234:163
 ・This creature gets +1000 power
 　for each light card in your
@@ -3224,10 +3223,9 @@
 ・Power attacker +2000
 #### 1E5234:173
 ・When you put this creature into
-　the battle zone, choose up to 3
-　cards from a player's graveyard.
-　That player adds those cards to
-　their deck and shuffles it.
+　the battle zone, you may choose
+　up to 3 cards in your graveyard
+　and shuffle them into your deck.
 #### 1E5234:174
 ・Whenever a player casts a spell,
 　tap one of your opponent's
@@ -3236,13 +3234,17 @@
 ↺ Randomly choose a spell in your
 　mana zone and return it to your
 　hand.
-・Your spells cost 3 less to cast.
+・Your spells each cost 3 less to
+　cast. They can't cost less than
+　1.
 #### 1E5234:176
 ・When you put this creature into
 　the battle zone, draw a card.
-・At the end of your turn, return a
-　creature to its owner's hand at
-　random.
+・At the end of your turn, return
+　one of your creatures and one of
+　your opponent's creatures,
+　chosen at random, to their
+　owners' hands.
 #### 1E5234:177
 {K278} Blocker
 ・This creature can't attack.
@@ -3394,8 +3396,8 @@
 ・When you put this creature into
 　the battle zone, return all
 　creatures in the battle zone that
-　have power 2000 or less to its
-　owner's hand.
+　have power 2000 or less to
+　their owners' hands.
 #### 1BC648:031
 ・This creature can't be blocked
 　while you have at least 2 other
@@ -3802,9 +3804,8 @@
 ・This creature can't be blocked.
 #### 1BC648:139
 ・Whenever this creature attacks,
-　you may choose one of your
-　opponent's fire or nature
-　creatures in the battle zone and
+　you may choose a fire or nature
+　creature in the battle zone and
 　return it to its owner's hand.
 #### 1BC648:140
 {K27F} Shield trigger
@@ -3896,9 +3897,9 @@
 #### 1BC648:159
 {K279} Double breaker
 ・Whenever this creature attacks,
-　you may choose a creature in the
-　battle zone that has "blocker"
-　and destroy it.
+　choose one of your opponent's
+　creatures in the battle zone that
+　has "blocker" and destroy it.
 #### 1BC648:160
 ・When this creature is destroyed,
 　each player chooses 2 cards in
@@ -3958,7 +3959,7 @@
 ・When you put this creature into
 　the battle zone, choose up to 2
 　cards in your opponent's mana
-　zone and put it into his
+　zone and put them into his
 　graveyard.
 #### 1BC648:172
 ・When you put this creature into
@@ -4034,7 +4035,7 @@
 #### 1BC648:187
 ・While all the cards in your mana
 　zone are light cards, this
-　creature has "Blocker"
+　creature has "blocker."
 #### 1BC648:188
 {K27F} Shield trigger
 ・Put this spell into your mana
@@ -4301,7 +4302,7 @@
 ・While all the cards in your mana
 　zone are nature cards, this
 　creature gets +3000 power and
-　has "Double breaker."
+　has "double breaker."
 #### 1BC648:238
 ・Power attacker +3000
 #### 1BC648:239
@@ -4339,7 +4340,7 @@
 {K27F} Shield trigger
 ・Until the start of your next turn,
 　each of your creatures in the
-　battle zone gets "Blocker"
+　battle zone gets "blocker."
 #### 1BC648:246
 {K279} Double breaker
 ・Each other light creature in the
@@ -5266,7 +5267,7 @@
 ・Your creatures that have
 　Dragon in their race each cost 2
 　less to summon. They can't cost
-　less than 1.
+　less than 2.
 #### 1C0808:191
 ・Destroy one of your opponent's
 　creatures that has power 3000
@@ -5297,7 +5298,7 @@
 #### 1C0808:197
 ・While you have at least one other
 　fire creature in the battle zone,
-　this creature has "Power
+　this creature has "power
 　attacker +3000."
 #### 1C0808:199
 ・Power attacker +1000
@@ -5512,10 +5513,9 @@
 ・Power attacker +2000
 #### 1C0808:241
 ・When you put this creature into
-　the battle zone, choose up to 3
-　cards from a player's graveyard.
-　That player adds those cards to
-　their deck and shuffles it.
+　the battle zone, you may choose
+　up to 3 cards in your graveyard
+　and shuffle them into your deck.
 #### 1AC2EC:001
 ・Double breaker
 #### 1AC2EC:002
@@ -5627,8 +5627,8 @@
 ・When you put this creature into
 　the battle zone, return all
 　creatures in the battle zone that
-　have power 2000 or less to its
-　owner's hand.
+　have power 2000 or less to
+　their owners' hands.
 #### 1AC2EC:031
 ・This creature can't be blocked
 　while you have at least 2 other
@@ -6033,6 +6033,11 @@
 　Liquid People.
 ・Double breaker
 ・This creature can't be blocked.
+#### 1AC2EC:139
+・Whenever this creature attacks,
+　you may choose a fire or nature
+　creature in the battle zone and
+　return it to its owner's hand.
 #### 1AC2EC:140
 ・Shield trigger
 ・Draw a card for each of your
@@ -6123,9 +6128,9 @@
 #### 1AC2EC:159
 ・Double breaker
 ・Whenever this creature attacks,
-　you may choose a creature in the
-　battle zone that has "blocker"
-　and destroy it.
+　choose one of your opponent's
+　creatures in the battle zone that
+　has "blocker" and destroy it.
 #### 1AC2EC:160
 ・When this creature is destroyed,
 　each player chooses 2 cards in
@@ -6185,7 +6190,7 @@
 ・When you put this creature into
 　the battle zone, choose up to 2
 　cards in your opponent's mana
-　zone and put it into his
+　zone and put them into his
 　graveyard.
 #### 1AC2EC:172
 ・When you put this creature into
@@ -6261,7 +6266,7 @@
 #### 1AC2EC:187
 ・While all the cards in your mana
 　zone are light cards, this
-　creature has "Blocker"
+　creature has "blocker."
 #### 1AC2EC:188
 ・Shield trigger
 ・Put this spell into your mana
@@ -6485,14 +6490,34 @@
 ・Whenever this creature attacks,
 　return all creatures from your
 　mana zone to your hand.
+#### 1AC2EC:230
+・Evolution: Put on one of your
+　Giant Insects.
+・Whenever another of your nature
+　creatures would be put into your
+　graveyard from the battle zone,
+　put it into your mana zone
+　instead.
 #### 1AC2EC:231
 ・Double breaker
 ・This creature can't attack
 　creatures.
+#### 1AC2EC:232
+・Whenever this creature attacks,
+　you may put a nature card from
+　your graveyard into your mana
+　zone.
 #### 1AC2EC:233
 ・Choose any number of your
 　shields and put them into your
 　mana zone.
+#### 1AC2EC:234
+・This creature gets +1000 power
+　for each of your other nature
+　creatures in the battle zone.
+・This creature can't be blocked by
+　any creature that has power
+　4000 or less.
 #### 1AC2EC:235
 ・When you put this creature into
 　the battle zone, you may choose
@@ -6504,6 +6529,11 @@
 ・Shield trigger
 ・Add a card from your mana zone
 　to your shields face down.
+#### 1AC2EC:237
+・While all the cards in your mana
+　zone are nature cards, this
+　creature gets +3000 power and
+　has "double breaker."
 #### 1AC2EC:238
 ・Power attacker +3000
 #### 1AC2EC:239
@@ -6541,7 +6571,7 @@
 ・Shield trigger
 ・Until the start of your next turn,
 　each of your creatures in the
-　battle zone gets "Blocker"
+　battle zone gets "blocker."
 #### 1AC2EC:246
 ・Double breaker
 ・Each other light creature in the
@@ -6757,6 +6787,17 @@
 　creature gets +2000 power.
 #### 1AD484:034
 ・Shield trigger
+#### 1AD484:035
+・Evolution: Put on one of your
+　Horned Beasts.
+・Double breaker
+・When you put this creature into
+　the battle zone, search your
+　deck. You may take a nature
+　creature from your deck, show
+　that creature to your opponent,
+　and put it into your hand. Then
+　shuffle your deck.
 #### 1AD484:036
 ・Each Angel Command in the
 　battle zone gets "power attacker

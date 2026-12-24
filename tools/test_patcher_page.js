@@ -9,7 +9,8 @@
 //   the same with the files picked in another order, replaced, or the button pressed twice
 //   files that must be refused: Duel Masters 2 in box 1, a Duel Masters 3 ROM in box 2, modified / trimmed /
 //   padded / empty files, a modified Duel Masters 2 ROM, the ROMs of another build, an already complete ROM
-//   the messages: no "Ready" text is left when box 1 loses its ROM
+//   the messages: no "Ready" text is left when box 1 loses its ROM; a .zip file, a changed copy of Duel Masters 3 or
+//   2 and Duel Masters 1 are named as what they are; a browser without DecompressionStream is told so at once
 //   the button follows the files that are in the boxes: a file replaced while a ROM is being made, two picks in one
 //   box whose reads overlap (either order), a second click during a run, a file that cannot be read
 // and checks the page's data: the name edits hold no byte of a Duel Masters 2 picture (every stored byte differs
@@ -43,7 +44,7 @@ if (otherMain && crc(otherMain) === crc(main)) { otherMain = null; otherWhy = "b
 if (otherFull && (crc(otherFull) === crc(full) || crc(otherFull) === crc(main))) otherFull = null;
 
 // one page instance: the elements the script touches, a FileReader, and a hook on the download
-function mk() {
+function mk(old) {               // old: a browser without DecompressionStream
   const els = {};
   const el = id => els[id] || (els[id] = { id, className: "", textContent: "", hidden: false, disabled: id === "go", value: 0, children: [],
                                            appendChild(c) { this.children.push(c); } });
@@ -57,6 +58,7 @@ function mk() {
     URL: { createObjectURL: blob => { st.saved = blob; return "blob:test"; }, revokeObjectURL: () => {} },
     atob, Blob, Response, DecompressionStream, setTimeout, Uint8Array, Uint32Array, Map, Promise, Error, String, Math, console,
   };
+  if (old) delete ctx.DecompressionStream;
   vm.createContext(ctx);
   vm.runInContext(script, ctx, { filename: "patcher-page.js" });
   const settle = async id => { for (let i = 0; i < 4000; i++) { await new Promise(r => setTimeout(r, 5)); if (els[id].textContent !== "" && els[id].textContent !== "Reading...") return; } };
@@ -98,9 +100,18 @@ async function run(name, steps, want, extra) {
   await run(M + " alone (already English: nothing to do without Duel Masters 2)", [[1, main]], null);
   await run(F + " alone (already complete)", [[1, full]], null);
   const bad = Buffer.from(rev1); bad[0x1000] ^= 1;
-  await run("modified Rev 1 ROM", [[1, bad]], null);
-  await run("empty file", [[1, Buffer.alloc(0)]], null);
-  await run("Rev 1 ROM, last byte missing", [[1, rev1.subarray(0, rev1.length - 1)]], null);
+  const says = (box, re) => p => re.test(p.el("s" + box).textContent) && p.el("s" + box).className === "st bad";
+  await run("modified Rev 1 ROM", [[1, bad]], null, says(1, /^This is a changed copy of Duel Masters 3 /));
+  await run("modified Rev 1 ROM in box 2", [[2, bad]], null, says(2, /^Unknown file .*Expected Duel Masters 2/));
+  await run("empty file", [[1, Buffer.alloc(0)]], null, says(1, /^Unknown file/));
+  await run("Rev 1 ROM, last byte missing", [[1, rev1.subarray(0, rev1.length - 1)]], null, says(1, /^Unknown file .*trimmed/));
+  const zip = Buffer.concat([Buffer.from("PK\x03\x04"), rev1.subarray(4)]);
+  await run(".zip file in box 1", [[1, zip]], null, says(1, /^This is a \.zip file/));
+  await run("Rev 1 + .zip file in box 2 (box 2 refused, English ROM)", [[1, rev1], [2, zip]], main, says(2, /^This is a \.zip file/));
+  const dm1 = Buffer.from(rev1); dm1.write("AA9J", 0xAC, "latin1");      // a stand-in: only the game code of the header counts
+  await run("Duel Masters 1", [[1, dm1]], null, says(1, /^This is Duel Masters 1\./));
+  { const p = mk(true), re = /^This browser is too old/, first = re.test(p.el("s3").textContent); await p.pick(1, rev1);
+    report("browser without DecompressionStream: message at once, button off", await p.go(), null, p, () => first && re.test(p.el("s3").textContent) && p.el("go").disabled); }
   await run("Rev 1 ROM padded to 16 MB", [[1, Buffer.concat([rev1, Buffer.alloc(8388608, 0xff)])]], null);
   await run("Rev 1 + Rev 1 in box 2 (box 2 refused, English ROM)", [[1, rev1], [2, rev1]], main);
   await run("Rev 1 + " + F + " in box 2 (box 2 refused, English ROM)", [[1, rev1], [2, full]], main);
@@ -120,7 +131,8 @@ async function run(name, steps, want, extra) {
     if (otherMain) await run(OTHER + "_base.gba (another build) + Duel Masters 2", [[1, otherMain], [2, dm2]], null);
     if (otherFull) await run(OTHER + ".gba (another build) + Duel Masters 2", [[1, otherFull], [2, dm2]], null);
     const bad2 = Buffer.from(dm2); bad2[0x300000] ^= 1;
-    await run("Rev 1 + modified Duel Masters 2 (box 2 refused, English ROM)", [[1, rev1], [2, bad2]], main);
+    await run("Rev 1 + modified Duel Masters 2 (box 2 refused, English ROM)", [[1, rev1], [2, bad2]], main, says(2, /^This is a changed copy of Duel Masters 2 /));
+    await run("modified Duel Masters 2 in box 1", [[1, bad2]], null, says(1, /^This is a changed copy of Duel Masters 2 /));
     await run(M + " + modified Duel Masters 2", [[1, main], [2, bad2]], null);
     await run("Duel Masters 2, then replaced by a modified one (English ROM)", [[1, rev1], [2, dm2], [2, bad2]], main);
     // box 1 loses its ROM: nothing to save and no "Ready" left in step 3

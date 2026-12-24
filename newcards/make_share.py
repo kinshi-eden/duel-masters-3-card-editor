@@ -17,17 +17,23 @@ import bps_any
 NCD = os.path.join(B, "nc"); SHARE = os.path.join(B, "nc_share"); os.makedirs(NCD, exist_ok=True); os.makedirs(SHARE, exist_ok=True)
 crc = lambda b: "%08X" % (zlib.crc32(b) & 0xFFFFFFFF)
 FULL, MAIN = os.path.join(B, "DM3_EN.gba"), os.path.join(B, "DM3_EN_main.gba")
+missing = [what for f, what in (("oldcards_addon.json", "Duel Masters 2 ROM"), ("rev0_to_rev1.bps", "Rev 0 ROM (CRC32 D65E3E03)")) if not os.path.exists(os.path.join(B, f))]
+if missing:
+    raise SystemExit("make_share.py: the English ROM was built without your %s. The page needs data made from it: put it into the project folder and run tools/build.py again" % " and your ".join(missing))
 addon = json.load(open(os.path.join(B, "oldcards_addon.json")))
 full, main = open(FULL, "rb").read(), open(MAIN, "rb").read()
 assert crc(full) == addon["full_crc"] and crc(main) == addon["main_crc"], "build/ is not one build (run tools/build.py)"
 
-out = os.path.join(NCD, "DM3_NC.gba"), os.path.join(NCD, "DM3_NC_main.gba")
+out = os.path.join(NCD, "DM3_NC.gba"), os.path.join(NCD, "DM3_NC_main.gba"); outf = os.path.join(NCD, "DM3_NCF.gba")
 if "--skip-build" not in sys.argv:
-    for src, o in ((FULL, out[0]), (MAIN, out[1])):
-        r = subprocess.run([sys.executable, os.path.join(D, "build_new.py")], env=dict(os.environ, NC_SHARE="1", NC_SRC=src, NC_OUT=o),
-                           capture_output=True, text=True)
-        if r.returncode: print(r.stdout[-3000:], r.stderr[-3000:]); raise SystemExit("build_new.py failed for " + src)
-        print("built", o)
+    # (the third ROM is for step 4; the three builds run side by side)
+    jobs = [(o, subprocess.Popen([sys.executable, os.path.join(D, "build_new.py")], env=dict(os.environ, NC_SHARE="1", NC_SRC=src, NC_OUT=o, **more),
+                                 stdout=open(o + ".log", "w"), stderr=subprocess.STDOUT))
+            for src, o, more in ((FULL, out[0], {}), (MAIN, out[1], {}), (MAIN, outf, {"NC_FILL_OLD": "1"}))]
+    for o, r in jobs: r.wait()
+    for o, r in jobs:
+        if r.returncode: print(open(o + ".log").read()[-6000:]); raise SystemExit("build_new.py failed for " + o)
+        os.remove(o + ".log"); print("built", o)
 nc, ncm = open(out[0], "rb").read(), open(out[1], "rb").read()
 info = json.load(open(out[0] + ".json"))
 assert info == json.load(open(out[1] + ".json")), "the two share builds differ in their layout"
@@ -64,12 +70,6 @@ for k in ("heap", "art_end"): del data[k]
 # 4. without a Duel Masters 2 ROM: the new cards on build/DM3_EN_main.gba (no DM2 data in it), and the old cards that
 # have no picture there get filler faces like the new cards' (build_new.py NC_FILL_OLD). Everything this build reads
 # is DM3_EN_main.gba, so nothing of Duel Masters 2 can be in it. The page applies the patch main -> this ROM.
-outf = os.path.join(NCD, "DM3_NCF.gba")
-if "--skip-build" not in sys.argv:
-    r = subprocess.run([sys.executable, os.path.join(D, "build_new.py")], env=dict(os.environ, NC_SHARE="1", NC_FILL_OLD="1", NC_SRC=MAIN, NC_OUT=outf),
-                       capture_output=True, text=True)
-    if r.returncode: print(r.stdout[-3000:], r.stderr[-3000:]); raise SystemExit("build_new.py failed for the filler build")
-    print("built", outf)
 ncf = open(outf, "rb").read(); infof = json.load(open(outf + ".json"))
 for k in ("db", "pairs", "small", "thumb", "cards", "lay", "art_box", "wiki_box", "small_idx", "small_rgb", "small_clear", "art_map"):
     assert infof[k] == info[k], "the filler build differs from the new-cards build in %s" % k

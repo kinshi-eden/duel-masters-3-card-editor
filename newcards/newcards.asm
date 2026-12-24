@@ -30,6 +30,7 @@ SM_CARD  equ 0x02039830        ; the card whose repeats are running (set after i
 SM_AGAIN equ 0x02039834        ; the card to run once more (started by nc_ss_tick)
 SM_LEFT  equ 0x02039838        ; byte: runs left after the next one
 NC2_CARD equ 0x02039910        ; two-step summon effect (NC_ALIAS2): the card (armed by nc_trigchk)
+NC2_Q    equ 0x0203A120        ; 8 words: the player's cards whose second step still waits (several shield triggers in one turn)
 GR_N     equ 0x02039920        ; granted abilities: number of record copies (GR_IDS / GR_RECS)
 GR_IDS   equ 0x02039924        ; 16 x u16 card ids
 GR_RECS  equ 0x02039944        ; 16 x 32-byte card records with the granted bits
@@ -88,6 +89,33 @@ YW_LIST  equ 0x020398C4        ; up to 8 x (record, its own id u16)
 .error "0x08040B64 is not the original new-game clear"
 .endif
     far_jump 0x08040B64, r3, nc_newgame
+
+; ------------------------------------------------------------------ Link Trade: "does a 40-card deck remain?"
+; 0x0806B9F4 (card trade) and 0x08067F64 (deck trade) fill a u16 array of free copies per id, sized for 696 ids. Now
+; in LT_CNT with room for ids 0-NC_MAXID.
+LT_CNT   equ 0x0203A200        ; 2 * (NC_MAXID + 1) bytes
+.if readu32(IN, 0x0006BAC0) != 0x0201F8A4 || readu32(IN, 0x0006BAC8) != 0x2B7 || readu32(IN, 0x00068048) != 0x0201F0CA || readu32(IN, 0x000680A8) != 0x0201F0CA || readu32(IN, 0x00068050) != 0x2B7
+.error "Link Trade array literals"
+.endif
+.if readu32(IN, 0x00067F88) != 0x3F1E1C1F || readu32(IN, 0x00067FDC) != 0x301E1C28 || readu32(IN, 0x00068060) != 0x0201F0AC
+.error "Link Trade code"
+.endif
+.org 0x0806BAC0
+    .word LT_CNT
+.org 0x0806BAC8
+    .word NC_MAXID
+.org 0x08068048
+    .word LT_CNT
+.org 0x08068050
+    .word NC_MAXID
+.org 0x080680A8
+    .word LT_CNT
+.org 0x08067F88
+    ldr  r7, [0x08068060]                 ; (was the array - 0x1E)
+    nop
+.org 0x08067FDC
+    ldr  r0, [0x08068048]                 ; (was r5 + 0x1E)
+    nop
 
 ; ------------------------------------------------------------------ card-detail panel of a multicolored card
 ; The screen setup (0x08045E..-0x0804628x) picks its panel set by the card's DB civilization and class from two
@@ -2407,6 +2435,12 @@ nc_stub_c:
     ldrh r0, [r4, #0x18]
     bl   nc_map_effect
     mov  r1, r0
+    add  r2, sp, #12                      ; the caller's byte [sp]: 1 = "whenever this creature attacks" (record 12.5 / 12.6)
+    ldrb r2, [r2]
+    cmp  r2, #0
+    bne  @@atk
+    ldrh r1, [r4, #0x18]                  ; a card with the effect of an attack trigger, but its own trigger is another one
+@@atk:
     pop  {r0, r2}
     cmp  r1, #0xE5
     pop  {pc}
@@ -2815,7 +2849,7 @@ nc_lookmsg:
     ldr  r2, [r4]
     ldr  r5, =ACT_CARD                    ; (summon effects clear 0x02010918)
     ldr  r5, [r5]
-    ldr  r1, =0x08DE                      ; "The destroyed Daba Torre came into the battle zone.": the card is the
+    ldr  r1, =0x08DE                      ; "The discarded Dava Torey came into the battle zone.": the card is the
     cmp  r0, r1                           ; current record of the replacement queue, [0x0201090C] (set at 0x08011018,
     bne  @@cand                           ; read at 0x0803398C), not the effect card (the discard spell)
     sub  r4, #0xC
@@ -2850,6 +2884,15 @@ nc_lookmsg:
     mov  r5, #0
     cmp  r2, #0
     bne  @@cand
+    lsr  r1, r0, #8                       ; bank 0x0D ("X's tap ability ...") is shown before the ability runs:
+    cmp  r1, #0xD                         ; the creature that is tapped for it, [0x02010908]
+    bne  @@done
+    cmp  r4, #0
+    beq  @@done
+    sub  r4, #0x10
+    ldr  r2, [r4]
+    mov  r4, #0
+    b    @@cand
 @@done:
     pop  {r4, r5}
 @@look:
@@ -3846,7 +3889,38 @@ nc_two_arm:
     ldrb r1, [r2, #4]
     cmp  r1, #2
     beq  @@run                            ; its second step is being checked
-@@arm:
+    b    @@new
+@@arm:                                    ; another card whose second step still waits: keep it
+    cmp  r1, #0
+    beq  @@new
+    ldrb r3, [r2, #4]
+    cmp  r3, #2
+    bne  @@ph1
+    ldrb r3, [r2, #5]
+    cmp  r3, #0
+    bne  @@new                            ; (its second step runs right now)
+    b    @@keep
+@@ph1:
+    ldrb r3, [r1, #2]                     ; the player's spell cast in the computer's turn: still phase 1, in his
+    cmp  r3, #4                           ; graveyard
+    bne  @@new
+@@keep:
+    push {r0, r2}
+    ldr  r2, =NC2_Q
+    mov  r3, #8
+@@q:
+    ldr  r0, [r2]
+    cmp  r0, #0
+    beq  @@put
+    add  r2, #4
+    sub  r3, #1
+    bne  @@q
+    b    @@qx
+@@put:
+    str  r1, [r2]
+@@qx:
+    pop  {r0, r2}
+@@new:
     str  r0, [r2]
     mov  r1, #1
     strb r1, [r2, #4]
@@ -3886,10 +3960,39 @@ nc_two_end:
     ldr  r0, =SM_AGAIN
     str  r1, [r0]
     b    @@x
-@@clear:
-    mov  r2, #0
+@@clear:                                  ; done: the next waiting card that is still there, if any
+    push {r3}
+@@pop:
+    ldr  r1, =NC2_Q
+    ldr  r2, [r1]
     str  r2, [r0]
+    cmp  r2, #0
+    beq  @@none
+    mov  r3, #7
+    push {r2}
+@@sh:
+    ldr  r2, [r1, #4]
+    str  r2, [r1]
+    add  r1, #4
+    sub  r3, #1
+    bne  @@sh
+    str  r3, [r1]
+    pop  {r2}
+    ldrb r3, [r2, #2]
+    cmp  r3, #4
+    beq  @@go
+    cmp  r3, #8
+    bne  @@pop
+@@go:
+    mov  r3, #2
+    strb r3, [r0, #4]
+    ldr  r0, =SM_AGAIN
+    str  r2, [r0]
+    pop  {r3}
+    bx   lr
+@@none:
     strb r2, [r0, #4]
+    pop  {r3}
 @@x:
     bx   lr
 
@@ -9612,6 +9715,16 @@ nc_turnclr:
     bl   nc_turnstart
     pop  {r3}
 @@tl:
+    cmp  r3, #0x15                        ; the computer's turn starts: nothing of the player's waits any more
+    bne  @@nq                             ; (entries of a duel that ended)
+    ldr  r1, =NC2_Q
+    mov  r2, #0
+    mov  r0, #32
+@@cq:
+    sub  r0, #4
+    str  r2, [r1, r0]
+    bne  @@cq
+@@nq:
     ldr  r1, =BROKE
     mov  r2, #0
     mov  r0, #82
