@@ -8,25 +8,28 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="color-scheme" content="light dark">
 <title>{{title}}</title>
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%231c3a9f'/%3E%3Cpath d='M7 6h18v14h-2v6H9v-6H7z' fill='%23fff'/%3E%3Cpath d='M10 9h12v8H10z' fill='%23ffcf33'/%3E%3C/svg%3E">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%232f6562'/%3E%3Cpath d='M7 6h18v14h-2v6H9v-6H7z' fill='%23fff'/%3E%3Cpath d='M10 9h12v8H10z' fill='%2397492a'/%3E%3C/svg%3E">
 <style>
-/* ---- palette: a deep blue ground and one work surface for the step that is due. Every other colour has one meaning:
-   yellow = this is next, green = right / finished, red = refused, orange = Duel Masters 3, violet = Duel Masters 2 and
-   what it adds; the new cards have the five civilization colours of their pictures in the game (build_new.py CIVRGB) */
+/* ---- palette: quiet stone and moss greys, no bright area. Every colour has one meaning: teal = this is next, green =
+   right / finished, red = refused, rust = Duel Masters 3, plum = Duel Masters 2; --c0 to --c5 = the civilizations
+   (light, water, darkness, fire, nature, more than one) */
 :root {
   color-scheme: light dark;
-  --ground:#1c3a9f; --on:#fff; --on-2:#d3ddff; --on-line:#7c95e8; --panel:#142c80;
-  --work:#fff; --work-line:#fff; --ink:#121c48; --ink-2:#46527f; --line:#b9c5ea; --field:#edf1ff; --edge:#7485c4;
-  --key:#ffcf33; --key-2:#ffdd6e; --key-3:#efb90f; --key-ink:#121c48;
-  --link:#1c3a9f; --ok:#0f6236; --ok-bg:#d2f3de; --ok-line:#7fc79b; --good:#8df0b4; --pick:#dbe4ff; --bad:#a91420; --bad-bg:#fdecec;
-  --shell:#c3cbe3; --shell-2:#8d99c2; --dm3:#b8400f; --dm3-2:#c54c16; --dm2:#6a2a9e; --dm2-2:#7f3db5; --dm2-mark:#7f3db5; --label-ink:#fff; --strip:#fff; --strip-ink:#121c48;
+  --ground:#d5dbd6; --on:#232c29; --on-2:#47534e; --on-line:#a5b1aa; --panel:#e2e7e3; --later:#dce2dd;
+  --work:#f1f3f0; --work-line:#bcc7c0; --ink:#232c29; --ink-2:#4b5853; --line:#c9d2cc; --field:#e5eae6; --edge:#6d7c75;
+  --key:#2f6562; --key-2:#3a7471; --key-3:#244f4d; --key-ink:#f3f6f3; --badge:#2f6562; --badge-ink:#f3f6f3;
+  --link:#275a57; --ok:#3f6128; --ok-bg:#dde8d1; --ok-line:#a9bf93; --good:#3f6128; --pick:#d3e2dd; --bad:#94372e; --bad-bg:#f0ddd9;
+  --shell:#b7c0ba; --shell-2:#82908a; --dm3:#97492a; --dm3-2:#a25233; --dm2:#5f4a7c; --dm2-2:#6d588a; --dm2-mark:#6d588a; --label-ink:#fff; --strip:#f1f3f0; --strip-ink:#232c29;
+  --c0:#c2ab74; --c1:#6990a8; --c2:#7a6a8d; --c3:#b4644e; --c4:#6c9061; --c5:#5b6862; --none:#c9d1cb;
 }
 @media (prefers-color-scheme: dark) {
   :root {
-    --ground:#0a1440; --on:#f3f5ff; --on-2:#b9c7f5; --on-line:#5a72cc; --panel:#111e57;
-    --work:#1d2d70; --work-line:#5a72cc; --ink:#f3f5ff; --ink-2:#c3cef6; --line:#4c60ae; --field:#152259; --edge:#8a9de0;
-    --link:#c2d0ff; --ok:#93e8b0; --ok-bg:#0f4a45; --ok-line:#3f8f78; --pick:#2a3f92; --bad:#ffb9b5; --bad-bg:#46204a;
-    --dm2-mark:#cda0f5; --shell:#8f9bc6; --shell-2:#5d6a9b; --strip:#f3f5ff;
+    --ground:#181d1b; --on:#dbe2de; --on-2:#a4b1ab; --on-line:#46524d; --panel:#1f2523; --later:#1b201e;
+    --work:#262d2a; --work-line:#3f4a45; --ink:#dbe2de; --ink-2:#a9b6b0; --line:#3b4641; --field:#2e3633; --edge:#82918a;
+    --key:#7fb0a9; --key-2:#90beb7; --key-3:#6d9c96; --key-ink:#12201d; --badge:#7fb0a9; --badge-ink:#12201d;
+    --link:#9ccac3; --ok:#a9c98d; --ok-bg:#2b3724; --ok-line:#52663f; --good:#a9c98d; --pick:#2f423e; --bad:#e5a79f; --bad-bg:#402b28;
+    --shell:#7e8a84; --shell-2:#55605b; --dm3:#87432a; --dm3-2:#8f4b31; --dm2:#574573; --dm2-2:#614e7e; --dm2-mark:#a893c4; --strip:#dbe2de;
+    --c0:#a8955f; --c1:#587e95; --c2:#75658a; --c3:#a05642; --c4:#5b7d51; --c5:#8b9892; --none:#343d39;
   }
 }
 
@@ -79,15 +82,15 @@ details[open] > summary .ico { transform:rotate(90deg); }
 .num .ico { display:none; width:1.25rem; height:1.25rem; stroke-width:3; }
 .num .dash, .skipped .num .tickmark { display:none !important; }
 .step[data-s=done].skipped .num .dash { display:block !important; }
-.step[data-s=done].skipped .num { background:var(--on-line); color:#fff; }
+.step[data-s=done].skipped .num { background:var(--on-2); color:var(--panel); }
 
-.step[data-s=later] { padding:8px 18px; color:var(--on-2); }
+.step[data-s=later] { padding:14px 17px; color:var(--on-2); background:var(--later); border:1px solid var(--on-line); }
 .step[data-s=later] .body, .step:not([data-s=later]) .later-only { display:none; }
 .later-only { padding-left:2.75rem; margin-top:-2px; }
 
-.step[data-s=due] { background:var(--work); color:var(--ink); border:1px solid var(--work-line); --x:17px; --t:19px; padding:var(--t) var(--x) calc(var(--t) + 2px); box-shadow:0 10px 24px -12px rgb(0 0 0 / .5); }
+.step[data-s=due] { background:var(--work); color:var(--ink); border:1px solid var(--work-line); --x:17px; --t:19px; padding:var(--t) var(--x) calc(var(--t) + 2px); box-shadow:0 8px 20px -14px rgb(0 0 0 / .45); }
 .step[data-s=due] .head h2 { font-size:1.375rem; font-weight:700; }
-.step[data-s=due] .num { background:var(--key); border-color:var(--key); color:var(--key-ink); width:2.25rem; height:2.25rem; font-size:1.125rem; }
+.step[data-s=due] .num { background:var(--badge); border-color:var(--badge); color:var(--badge-ink); width:2.25rem; height:2.25rem; font-size:1.125rem; }
 .step[data-s=due] .body { margin-top:12px; }
 
 .step[data-s=done] { background:var(--panel); border:1px solid var(--on-line); padding:14px 17px; }
@@ -287,10 +290,38 @@ progress { display:none; }
 .now ul { display:grid; grid-template-columns:minmax(0,1fr); gap:4px; margin-top:4px; }
 .word { background:var(--field); border:1px solid var(--edge); border-radius:4px; padding:1px 7px; font-weight:700; letter-spacing:.05em; }
 
+/* ---- what goes into the ROM: one tile per card */
+.k0 { --c:var(--c0); } .k1 { --c:var(--c1); } .k2 { --c:var(--c2); } .k3 { --c:var(--c3); } .k4 { --c:var(--c4); } .k5 { --c:var(--c5); }
+.five rect[class^=k] { fill:var(--c); }
+.q1 { stroke:#1d2422; stroke-width:5; } .q2 { stroke:#f1f3f0; stroke-width:2.6; }
+.rom { margin-top:12px; padding:20px 17px 22px; background:var(--panel); border:1px solid var(--on-line); border-radius:10px; }
+.rom h2 { font-size:1.125rem; font-weight:700; }
+.count { margin-top:2px; color:var(--on-2); }
+.count b { font-size:2.5rem; line-height:1.1; font-weight:700; letter-spacing:-.02em; color:var(--on); font-variant-numeric:tabular-nums; }
+.walls { display:grid; gap:16px; margin-top:14px; }
+.grp h3 { display:flex; gap:8px; font-size:.9375rem; font-weight:400; color:var(--on-2); }
+.grp h3 b { font-variant-numeric:tabular-nums; color:var(--on); }
+.grp p { margin-top:5px; font-size:.9375rem; color:var(--on-2); }
+.wall { width:100%; height:auto; margin-top:7px; }
+.wall path { fill:var(--none); transition:fill .35s cubic-bezier(.2,.8,.2,1); }
+.wall path:nth-child(2) { transition-delay:.05s; } .wall path:nth-child(3) { transition-delay:.1s; } .wall path:nth-child(4) { transition-delay:.15s; } .wall path:nth-child(5) { transition-delay:.2s; } .wall path:nth-child(6) { transition-delay:.25s; }
+.rom [data-g] .in, [data-old=on] .rom [data-g=old] .no, [data-nc=on] .rom [data-g=new] .no, [data-pix=on] .rom [data-g=pix] .no, .rom [data-g=base] .no { display:none; }
+.rom [data-g=base] .in, [data-old=on] .rom [data-g=old] .in, [data-nc=on] .rom [data-g=new] .in, [data-pix=on] .rom [data-g=pix] .in { display:block; }
+[data-g=base] .wall path, [data-old=on] [data-g=old] .wall path, [data-nc=on] [data-g=new] .wall path { fill:var(--c); }
+.civ { display:grid; grid-template-columns:repeat(auto-fill,minmax(8.25rem,1fr)); gap:4px 16px; margin-top:18px; font-size:.9375rem; color:var(--on-2); }
+.civ li { display:flex; align-items:center; gap:8px; }
+.civ li::before { content:""; flex:none; width:10px; height:14px; border-radius:2px; background:var(--c); }
+.civ b { margin-left:auto; color:var(--on); font-weight:600; font-variant-numeric:tabular-nums; }
+.extra { margin-top:18px; border-top:1px solid var(--on-line); }
+.extra li { display:grid; grid-template-columns:1.25rem minmax(0,1fr) auto; gap:10px; align-items:center; padding:8px 0; border-bottom:1px solid var(--on-line); font-size:.9375rem; }
+.extra li:last-child { border-bottom:0; padding-bottom:0; }
+.extra .ico { width:1.25rem; height:1.25rem; stroke-width:2.5; }
+.extra .ico.in { color:var(--good); } .extra .no, .extra .is { color:var(--on-2); }
+
 .foot { margin-top:24px; padding:0 18px; color:var(--on-2); }
 
 /* ---- old browser: only the message */
-[data-run=old] .step:not(.last), [data-run=old] #go, [data-run=old] .last .num, [data-run=old] .edition, [data-run=old] .safe { display:none; }
+[data-run=old] .step:not(.last), [data-run=old] #go, [data-run=old] .last .num, [data-run=old] .edition, [data-run=old] .safe, [data-run=old] .rom { display:none; }
 
 /* ---- no script */
 .nojs { padding-bottom:0; }
@@ -312,11 +343,29 @@ progress { display:none; }
   h1 { font-size:1.875rem; }
   .step[data-s=due] { --x:27px; --t:23px; padding-bottom:27px; }
   .step[data-s=done] { padding:14px 27px; }
-  .step[data-s=later] { padding:8px 28px; }
+  .step[data-s=later] { padding:16px 27px; }
   .foot { padding:0 28px; }
   .btn.wide { width:auto; min-width:16rem; }
   .way .btn.wide { width:100%; min-width:0; }
 }
+@media (min-width:40em) and (max-width:63.99em) {
+  .rom { padding:23px 27px 27px; }
+  .more { display:grid; grid-template-columns:minmax(0,1fr) minmax(0,1.3fr); gap:32px; margin-top:18px; }
+  .civ, .extra { margin-top:0; border-top:0; align-content:start; }
+}
+/* a wide window: the steps on the left, what goes into the ROM on the right */
+@media (min-width:64em) {
+  .page { max-width:1200px; padding:40px 32px; display:grid; grid-template-columns:minmax(0,1fr) minmax(0,25.5rem); grid-template-areas:"top top" "steps rom" "foot foot"; column-gap:28px; align-items:start; }
+  .page > header { grid-area:top; display:grid; grid-template-columns:minmax(0,1fr) auto; column-gap:28px; align-items:end; }
+  .page > header .sub { grid-column:1; }
+  .page > header .safe { grid-column:2; grid-row:2; margin:0; }
+  .page > header .edition { grid-column:1 / 3; }
+  .steps { grid-area:steps; margin-top:24px; }
+  .rom { grid-area:rom; margin-top:24px; padding:23px 24px 24px; }
+  .foot { grid-area:foot; }
+  h1 { font-size:2.125rem; }
+}
+@media (min-width:64em) and (min-height:56em) { .rom { position:sticky; top:20px; } }
 @media (max-width:32.49em) {
   .step[data-s=done][data-pick=yes] { grid-template-columns:auto minmax(0,1fr); grid-template-areas:"cart text" "name act"; column-gap:14px; row-gap:8px; }
   .step[data-s=done][data-pick=yes] .fname { padding-left:0; align-self:center; grid-column:1 / 3; grid-row:2; margin-right:6.5rem; }
@@ -340,6 +389,7 @@ progress { display:none; }
 @media (forced-colors: active) {
   .step[data-s=due] { border:3px solid Highlight; }
   .num, .drop, .cart.want svg { border-color:CanvasText; }
+  .wall path, .civ li::before { forced-color-adjust:none; }
   .st::before, .dots li::before { background:CanvasText !important; forced-color-adjust:none; }
   progress::-webkit-progress-value { background:Highlight; forced-color-adjust:none; }
   progress::-moz-progress-bar { background:Highlight; forced-color-adjust:none; }
@@ -371,7 +421,7 @@ progress { display:none; }
   </section>
 </div></noscript>
 
-<main class="page app" id="app" data-run="idle" data-nc="off" data-old="off">
+<main class="page app" id="app" data-run="idle" data-nc="off" data-old="off" data-pix="off">
 <header>
   <h1>{{title}}</h1>
   <p class="sub">{{sub}}</p>
@@ -454,7 +504,7 @@ progress { display:none; }
   <p class="later-only">{{later3}}</p>
   <div class="body">
     <p class="ask due-only not-has">{{ask3}}</p>
-    <svg class="five" viewBox="0 0 168 44" aria-hidden="true" focusable="false"><rect class="frame" x="2" y="2" width="28" height="40" rx="3.5"/><rect fill="#e8ce6e" x="6" y="9" width="20" height="23" rx="1.5"/><path fill="none" stroke-linecap="round" stroke-linejoin="round" d="M12 17.2a4.3 4.3 0 1 1 6.1 3.9c-1.3.6-1.8 1.3-1.8 2.6M16.3 27.6v.1" stroke="#19191e" stroke-width="5"/><path fill="none" stroke-linecap="round" stroke-linejoin="round" d="M12 17.2a4.3 4.3 0 1 1 6.1 3.9c-1.3.6-1.8 1.3-1.8 2.6M16.3 27.6v.1" stroke="#faf8f0" stroke-width="2.6"/><rect class="frame" x="36" y="2" width="28" height="40" rx="3.5"/><rect fill="#3c82d7" x="40" y="9" width="20" height="23" rx="1.5"/><path fill="none" stroke-linecap="round" stroke-linejoin="round" d="M46 17.2a4.3 4.3 0 1 1 6.1 3.9c-1.3.6-1.8 1.3-1.8 2.6M50.3 27.6v.1" stroke="#19191e" stroke-width="5"/><path fill="none" stroke-linecap="round" stroke-linejoin="round" d="M46 17.2a4.3 4.3 0 1 1 6.1 3.9c-1.3.6-1.8 1.3-1.8 2.6M50.3 27.6v.1" stroke="#faf8f0" stroke-width="2.6"/><rect class="frame" x="70" y="2" width="28" height="40" rx="3.5"/><rect fill="#6e5087" x="74" y="9" width="20" height="23" rx="1.5"/><path fill="none" stroke-linecap="round" stroke-linejoin="round" d="M80 17.2a4.3 4.3 0 1 1 6.1 3.9c-1.3.6-1.8 1.3-1.8 2.6M84.3 27.6v.1" stroke="#19191e" stroke-width="5"/><path fill="none" stroke-linecap="round" stroke-linejoin="round" d="M80 17.2a4.3 4.3 0 1 1 6.1 3.9c-1.3.6-1.8 1.3-1.8 2.6M84.3 27.6v.1" stroke="#faf8f0" stroke-width="2.6"/><rect class="frame" x="104" y="2" width="28" height="40" rx="3.5"/><rect fill="#d7462d" x="108" y="9" width="20" height="23" rx="1.5"/><path fill="none" stroke-linecap="round" stroke-linejoin="round" d="M114 17.2a4.3 4.3 0 1 1 6.1 3.9c-1.3.6-1.8 1.3-1.8 2.6M118.3 27.6v.1" stroke="#19191e" stroke-width="5"/><path fill="none" stroke-linecap="round" stroke-linejoin="round" d="M114 17.2a4.3 4.3 0 1 1 6.1 3.9c-1.3.6-1.8 1.3-1.8 2.6M118.3 27.6v.1" stroke="#faf8f0" stroke-width="2.6"/><rect class="frame" x="138" y="2" width="28" height="40" rx="3.5"/><rect fill="#46a046" x="142" y="9" width="20" height="23" rx="1.5"/><path fill="none" stroke-linecap="round" stroke-linejoin="round" d="M148 17.2a4.3 4.3 0 1 1 6.1 3.9c-1.3.6-1.8 1.3-1.8 2.6M152.3 27.6v.1" stroke="#19191e" stroke-width="5"/><path fill="none" stroke-linecap="round" stroke-linejoin="round" d="M148 17.2a4.3 4.3 0 1 1 6.1 3.9c-1.3.6-1.8 1.3-1.8 2.6M152.3 27.6v.1" stroke="#faf8f0" stroke-width="2.6"/></svg>
+    <svg class="five" viewBox="0 0 168 44" aria-hidden="true" focusable="false"><rect class="frame" x="2" y="2" width="28" height="40" rx="3.5"/><rect class="k0" x="6" y="9" width="20" height="23" rx="1.5"/><path fill="none" stroke-linecap="round" stroke-linejoin="round" d="M12 17.2a4.3 4.3 0 1 1 6.1 3.9c-1.3.6-1.8 1.3-1.8 2.6M16.3 27.6v.1" class="q1"/><path fill="none" stroke-linecap="round" stroke-linejoin="round" d="M12 17.2a4.3 4.3 0 1 1 6.1 3.9c-1.3.6-1.8 1.3-1.8 2.6M16.3 27.6v.1" class="q2"/><rect class="frame" x="36" y="2" width="28" height="40" rx="3.5"/><rect class="k1" x="40" y="9" width="20" height="23" rx="1.5"/><path fill="none" stroke-linecap="round" stroke-linejoin="round" d="M46 17.2a4.3 4.3 0 1 1 6.1 3.9c-1.3.6-1.8 1.3-1.8 2.6M50.3 27.6v.1" class="q1"/><path fill="none" stroke-linecap="round" stroke-linejoin="round" d="M46 17.2a4.3 4.3 0 1 1 6.1 3.9c-1.3.6-1.8 1.3-1.8 2.6M50.3 27.6v.1" class="q2"/><rect class="frame" x="70" y="2" width="28" height="40" rx="3.5"/><rect class="k2" x="74" y="9" width="20" height="23" rx="1.5"/><path fill="none" stroke-linecap="round" stroke-linejoin="round" d="M80 17.2a4.3 4.3 0 1 1 6.1 3.9c-1.3.6-1.8 1.3-1.8 2.6M84.3 27.6v.1" class="q1"/><path fill="none" stroke-linecap="round" stroke-linejoin="round" d="M80 17.2a4.3 4.3 0 1 1 6.1 3.9c-1.3.6-1.8 1.3-1.8 2.6M84.3 27.6v.1" class="q2"/><rect class="frame" x="104" y="2" width="28" height="40" rx="3.5"/><rect class="k3" x="108" y="9" width="20" height="23" rx="1.5"/><path fill="none" stroke-linecap="round" stroke-linejoin="round" d="M114 17.2a4.3 4.3 0 1 1 6.1 3.9c-1.3.6-1.8 1.3-1.8 2.6M118.3 27.6v.1" class="q1"/><path fill="none" stroke-linecap="round" stroke-linejoin="round" d="M114 17.2a4.3 4.3 0 1 1 6.1 3.9c-1.3.6-1.8 1.3-1.8 2.6M118.3 27.6v.1" class="q2"/><rect class="frame" x="138" y="2" width="28" height="40" rx="3.5"/><rect class="k4" x="142" y="9" width="20" height="23" rx="1.5"/><path fill="none" stroke-linecap="round" stroke-linejoin="round" d="M148 17.2a4.3 4.3 0 1 1 6.1 3.9c-1.3.6-1.8 1.3-1.8 2.6M152.3 27.6v.1" class="q1"/><path fill="none" stroke-linecap="round" stroke-linejoin="round" d="M148 17.2a4.3 4.3 0 1 1 6.1 3.9c-1.3.6-1.8 1.3-1.8 2.6M152.3 27.6v.1" class="q2"/></svg>
     <label class="tick due-only not-has"><input type="checkbox" id="nc" aria-describedby="d3" autocomplete="off">{{tick3}}</label>
     <p class="hint due-only not-has" id="d3">{{password3}}</p>
     <p class="ask due-only only-has">{{has3}}</p>
@@ -522,6 +572,43 @@ progress { display:none; }
   </div>
 </li>
 </ol>
+
+<aside class="rom" aria-labelledby="hr">
+  <h2 id="hr">{{rom_title}}</h2>
+  <p class="count"><b id="total">395</b> {{rom_cards}}</p>
+  <div class="walls">
+    <div class="grp" data-g="base">
+      <h3><b>395</b> <span>{{rom_base}}</span></h3>
+      <svg class="wall" id="w_base" aria-hidden="true" focusable="false"></svg>
+    </div>
+    <div class="grp" data-g="old">
+      <h3><b>300</b> <span>{{rom_old}}</span></h3>
+      <svg class="wall" id="w_old" aria-hidden="true" focusable="false"></svg>
+      <p class="no">{{rom_old_how}}</p>
+    </div>
+<!--nc-->
+    <div class="grp" data-g="new">
+      <h3><b>236</b> <span>{{rom_new}}</span></h3>
+      <svg class="wall" id="w_new" aria-hidden="true" focusable="false"></svg>
+      <p class="no">{{rom_new_how}}</p>
+    </div>
+<!--/nc-->
+  </div>
+  <div class="more">
+    <ul class="civ" role="list">
+      <li class="k0">{{civ0}} <b id="v0"></b></li><li class="k1">{{civ1}} <b id="v1"></b></li><li class="k2">{{civ2}} <b id="v2"></b></li><li class="k3">{{civ3}} <b id="v3"></b></li><li class="k4">{{civ4}} <b id="v4"></b></li>
+<!--nc-->
+<li class="k5">{{civ5}} <b id="v5"></b></li>
+<!--/nc-->
+    </ul>
+    <ul class="extra" role="list">
+      <li data-g="base"><svg class="ico in" aria-hidden="true"><use href="#i-check"/></svg><svg class="ico no" aria-hidden="true"><use href="#i-dash"/></svg><span>{{rom_text}}</span><span class="is"><span class="in">{{rom_in}}</span><span class="no">{{rom_out}}</span></span></li>
+      <li data-g="old"><svg class="ico in" aria-hidden="true"><use href="#i-check"/></svg><svg class="ico no" aria-hidden="true"><use href="#i-dash"/></svg><span>{{rom_packs}}</span><span class="is"><span class="in">{{rom_in}}</span><span class="no">{{rom_out}}</span></span></li>
+      <li data-g="old"><svg class="ico in" aria-hidden="true"><use href="#i-check"/></svg><svg class="ico no" aria-hidden="true"><use href="#i-dash"/></svg><span>{{rom_decks}}</span><span class="is"><span class="in">{{rom_in}}</span><span class="no">{{rom_out}}</span></span></li>
+      <li data-g="pix"><svg class="ico in" aria-hidden="true"><use href="#i-check"/></svg><svg class="ico no" aria-hidden="true"><use href="#i-dash"/></svg><span>{{rom_pics}}</span><span class="is"><span class="in">{{rom_in}}</span><span class="no">{{rom_out}}</span></span></li>
+    </ul>
+  </div>
+</aside>
 
 <p class="foot">{{foot}}<br>{{version}}</p>
 </main>
@@ -966,6 +1053,16 @@ function ready() {
   view(p);
 }
 
+// Number of cards by civilization: light, water, darkness, fire, nature, more than one (counted in the finished ROMs).
+// base = the game's own 395 cards, old = the 300 that come with Duel Masters 2, new = the new ones. A wall = one small
+// tile per card.
+const CIV = { base: [79, 77, 79, 83, 77, 0], old: [63, 58, 63, 58, 58, 0], new: [37, 37, 38, 39, 39, 46] }, ACROSS = 40;
+for (const g in CIV) if ($("w_" + g)) {
+  let k = 0;
+  const bands = CIV[g].map((n, civ) => { let d = ""; for (const end = k + n; k < end; k++) d += "M" + k % ACROSS * 10 + " " + Math.floor(k / ACROSS) * 13 + "h8v11h-8z"; return '<path class="k' + civ + '" d="' + d + '"/>'; });
+  $("w_" + g).setAttribute("viewBox", "0 0 " + (ACROSS * 10 - 2) + " " + (Math.ceil(k / ACROSS) * 13 - 2)); $("w_" + g).innerHTML = bands.join("");
+}
+
 // Shows the state: a finished step is a line, the step that is due is the bright surface, a later one only its title.
 // The new cards and the button are due together: the tick is optional.
 let shown = "";
@@ -975,6 +1072,11 @@ function view(p) {
   const s = [fin1 ? "done" : "due", fin2 ? "done" : fin1 ? "due" : "later", !open ? "later" : over ? "done" : "due", open || last !== "idle" ? "due" : "later"];
   s.forEach((v, i) => { const li = $("p" + (i + 1)); if (!li) return; li.dataset.s = v; li.inert = busy && i < 3; if (v === "due") li.setAttribute("aria-current", "step"); else li.removeAttribute("aria-current"); });
   $("app").dataset.run = last; $("app").dataset.nc = p.nc ? "on" : "off"; $("app").dataset.old = p.nc || p.old || rom2 ? "on" : "off";
+  // the panel beside the steps: what goes into the ROM
+  $("app").dataset.pix = rom2 || kind === "full" || kind === "nc" ? "on" : "off";
+  const inside = [CIV.base, ...(p.nc || p.old || rom2 ? [CIV.old] : []), ...(p.nc ? [CIV.new] : [])], sum = i => inside.reduce((t, g) => t + g[i], 0);
+  $("total").textContent = [0, 1, 2, 3, 4, 5].reduce((t, i) => t + sum(i), 0);
+  for (let i = 0; i < 6; i++) if ($("v" + i)) $("v" + i).textContent = sum(i);
   // step 1
   $("w1").classList.toggle("refused", !!odd[1]); $("w1").classList.toggle("reading", reading[1]); $("w2").classList.toggle("reading", reading[2]);
   $("c1").className = "cart" + (fin1 ? "" : odd[1] ? " odd" : " want");

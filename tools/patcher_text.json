@@ -60,7 +60,23 @@
     "now_password_1": "Open DM Center &gt; Password.",
     "now_password_2": "Press the R button of the Game Boy Advance twice, until the ABC tab (capital letters) is lit. On a computer, the settings of the emulator show which key that is.",
     "now_password_old": "Enter <span class=\"word\">OLDCARDS</span>. You get four of every old card. This works only once.",
-    "now_packs": "Find the old booster packs: press DOWN on the pack screen of the card shop."
+    "now_packs": "Find the old booster packs: press DOWN on the pack screen of the card shop.",
+    "rom_title": "What goes into your ROM",
+    "rom_cards": "cards in the game",
+    "rom_base": "cards of Duel Masters 3",
+    "rom_old": "old cards, sets 1&nbsp;to&nbsp;5",
+    "rom_old_how": "Added with Duel Masters 2 (step&nbsp;2).",
+    "rom_text": "English translation",
+    "rom_packs": "Five old booster packs",
+    "rom_decks": "“Ultimate” decks of the rivals",
+    "rom_pics": "Pictures of the old cards",
+    "rom_in": "Included",
+    "rom_out": "Not included",
+    "civ0": "Light",
+    "civ1": "Water",
+    "civ2": "Darkness",
+    "civ3": "Fire",
+    "civ4": "Nature"
   },
   "html_nc": {
     "change": "Change",
@@ -80,7 +96,11 @@
     "names3": "Names of the 236 new cards",
     "label_nc": "+ New Cards",
     "now_password_nc": "Enter <span class=\"word\">NEWCARDS</span>. You get four of every new card.",
-    "no2_get": "The game works without it. You can still add the new cards in step&nbsp;3."
+    "no2_get": "The game works without it. You can still add the new cards in step&nbsp;3.",
+    "rom_new": "new cards, sets <span class=\"nb\">DM-09</span> to <span class=\"nb\">DM-12</span>",
+    "rom_new_how": "Added when you tick them (step&nbsp;3).",
+    "rom_old_how": "Added with Duel Masters 2 (step&nbsp;2) or with the new cards (step&nbsp;3).",
+    "civ5": "Multicolored"
   },
   "js": {
     "lang": "en",
