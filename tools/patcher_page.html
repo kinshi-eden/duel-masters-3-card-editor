@@ -9,12 +9,35 @@
 <meta name="color-scheme" content="light dark">
 <title>{{title}}</title>
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%232f6562'/%3E%3Cpath d='M7 6h18v14h-2v6H9v-6H7z' fill='%23fff'/%3E%3Cpath d='M10 9h12v8H10z' fill='%2397492a'/%3E%3C/svg%3E">
+<script>
+// light or dark: as the device has it, until the player presses the button. The choice is kept in this browser only; a
+// choice that is the same as the device's setting is dropped again, so that the page follows the device.
+(() => {
+  const root = document.documentElement, KEY = "duel-masters-patcher-theme", device = matchMedia("(prefers-color-scheme: dark)");
+  let own = null;
+  try { own = localStorage.getItem(KEY); } catch (e) {}                 // (some browsers refuse storage for a local file)
+  const show = () => {
+    root.classList.add("switching");                                    // (no colour fades: all of the page changes at once)
+    root.dataset.theme = own === "dark" || own === "light" ? own : device.matches ? "dark" : "light";
+    if (document.body) getComputedStyle(document.body).color;
+    requestAnimationFrame(() => requestAnimationFrame(() => root.classList.remove("switching")));
+  };
+  show(); device.addEventListener("change", show);
+  addEventListener("click", e => {
+    if (!e.target.closest || !e.target.closest("#theme")) return;
+    const next = root.dataset.theme === "dark" ? "light" : "dark";
+    own = next === (device.matches ? "dark" : "light") ? null : next;
+    try { if (own) localStorage.setItem(KEY, own); else localStorage.removeItem(KEY); } catch (e) {}
+    show();
+  });
+})();
+</script>
 <style>
 /* ---- palette: quiet stone and moss greys, no bright area. Every colour has one meaning: teal = this is next, green =
    right / finished, red = refused, rust = Duel Masters 3, plum = Duel Masters 2; --c0 to --c5 = the civilizations
    (light, water, darkness, fire, nature, more than one) */
 :root {
-  color-scheme: light dark;
+  color-scheme: light;
   --ground:#d5dbd6; --on:#232c29; --on-2:#47534e; --on-line:#a5b1aa; --panel:#e2e7e3; --later:#dce2dd;
   --work:#f1f3f0; --work-line:#bcc7c0; --ink:#232c29; --ink-2:#4b5853; --line:#c9d2cc; --field:#e5eae6; --edge:#6d7c75;
   --key:#2f6562; --key-2:#3a7471; --key-3:#244f4d; --key-ink:#f3f6f3; --badge:#2f6562; --badge-ink:#f3f6f3;
@@ -22,15 +45,15 @@
   --shell:#b7c0ba; --shell-2:#82908a; --dm3:#97492a; --dm3-2:#a25233; --dm2:#5f4a7c; --dm2-2:#6d588a; --dm2-mark:#6d588a; --label-ink:#fff; --strip:#f1f3f0; --strip-ink:#232c29;
   --c0:#c2ab74; --c1:#6990a8; --c2:#7a6a8d; --c3:#b4644e; --c4:#6c9061; --c5:#5b6862; --none:#c9d1cb;
 }
-@media (prefers-color-scheme: dark) {
-  :root {
-    --ground:#181d1b; --on:#dbe2de; --on-2:#a4b1ab; --on-line:#46524d; --panel:#1f2523; --later:#1b201e;
-    --work:#262d2a; --work-line:#3f4a45; --ink:#dbe2de; --ink-2:#a9b6b0; --line:#3b4641; --field:#2e3633; --edge:#82918a;
-    --key:#7fb0a9; --key-2:#90beb7; --key-3:#6d9c96; --key-ink:#12201d; --badge:#7fb0a9; --badge-ink:#12201d;
-    --link:#9ccac3; --ok:#a9c98d; --ok-bg:#2b3724; --ok-line:#52663f; --good:#a9c98d; --pick:#2f423e; --bad:#e5a79f; --bad-bg:#402b28;
-    --shell:#7e8a84; --shell-2:#55605b; --dm3:#87432a; --dm3-2:#8f4b31; --dm2:#574573; --dm2-2:#614e7e; --dm2-mark:#a893c4; --strip:#dbe2de;
-    --c0:#a8955f; --c1:#587e95; --c2:#75658a; --c3:#a05642; --c4:#5b7d51; --c5:#8b9892; --none:#343d39;
-  }
+/* (the script below sets data-theme: the setting of the device, or what the player chose with the button) */
+:root[data-theme=dark] {
+  color-scheme: dark;
+  --ground:#181d1b; --on:#dbe2de; --on-2:#a4b1ab; --on-line:#46524d; --panel:#1f2523; --later:#1b201e;
+  --work:#262d2a; --work-line:#3f4a45; --ink:#dbe2de; --ink-2:#a9b6b0; --line:#3b4641; --field:#2e3633; --edge:#82918a;
+  --key:#7fb0a9; --key-2:#90beb7; --key-3:#6d9c96; --key-ink:#12201d; --badge:#7fb0a9; --badge-ink:#12201d;
+  --link:#9ccac3; --ok:#a9c98d; --ok-bg:#2b3724; --ok-line:#52663f; --good:#a9c98d; --pick:#2f423e; --bad:#e5a79f; --bad-bg:#402b28;
+  --shell:#7e8a84; --shell-2:#55605b; --dm3:#87432a; --dm3-2:#8f4b31; --dm2:#574573; --dm2-2:#614e7e; --dm2-mark:#a893c4; --strip:#dbe2de;
+  --c0:#a8955f; --c1:#587e95; --c2:#75658a; --c3:#a05642; --c4:#5b7d51; --c5:#8b9892; --none:#343d39;
 }
 
 /* ---- base */
@@ -54,7 +77,15 @@ h2:focus { outline:none; }
 
 .page { max-width:680px; margin:0 auto; padding:28px 16px 40px; }
 
+.switching *, .switching *::before, .switching *::after { transition:none !important; }
+
 /* ---- top */
+.top { display:flex; justify-content:space-between; align-items:flex-start; gap:16px; }
+.top h1 { min-width:0; }
+.theme { flex:none; display:inline-flex; align-items:center; justify-content:center; gap:8px; min-width:44px; min-height:44px; margin-top:-4px; padding:8px; border:1px solid var(--edge); border-radius:8px; background:transparent; color:var(--on); font:inherit; font-weight:600; line-height:1.25; cursor:pointer; }
+.theme:hover { background:var(--panel); border-color:var(--on-2); }
+.theme:active { background:var(--field); }
+[data-theme=dark] .to-dark, :root:not([data-theme=dark]) .to-light { display:none; }
 h1 { font-size:1.75rem; font-weight:700; letter-spacing:-.01em; }
 .sub { margin-top:6px; font-size:1.0625rem; }
 .safe { display:flex; gap:10px; margin-top:12px; color:var(--on-2); }
@@ -357,6 +388,7 @@ progress { display:none; }
 @media (min-width:64em) {
   .page { max-width:1200px; padding:40px 32px; display:grid; grid-template-columns:minmax(0,1fr) minmax(0,25.5rem); grid-template-areas:"top top" "steps rom" "foot foot"; column-gap:28px; align-items:start; }
   .page > header { grid-area:top; display:grid; grid-template-columns:minmax(0,1fr) auto; column-gap:28px; align-items:end; }
+  .page > header .top { grid-column:1 / 3; }
   .page > header .sub { grid-column:1; }
   .page > header .safe { grid-column:2; grid-row:2; margin:0; }
   .page > header .edition { grid-column:1 / 3; }
@@ -366,6 +398,8 @@ progress { display:none; }
   h1 { font-size:2.125rem; }
 }
 @media (min-width:64em) and (min-height:56em) { .rom { position:sticky; top:20px; } }
+@media (min-width:40em) { .theme { padding:8px 14px 8px 12px; } }
+@media (max-width:39.99em) { .word-theme { position:absolute; width:1px; height:1px; overflow:hidden; clip-path:inset(50%); white-space:nowrap; } .theme { position:relative; } }
 @media (max-width:32.49em) {
   .step[data-s=done][data-pick=yes] { grid-template-columns:auto minmax(0,1fr); grid-template-areas:"cart text" "name act"; column-gap:14px; row-gap:8px; }
   .step[data-s=done][data-pick=yes] .fname { padding-left:0; align-self:center; grid-column:1 / 3; grid-row:2; margin-right:6.5rem; }
@@ -400,6 +434,8 @@ progress { display:none; }
 <body>
 <svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
   <symbol id="i-check" viewBox="0 0 24 24"><path d="M5 12.6l4.4 4.4L19 7.4"/></symbol>
+  <symbol id="i-moon" viewBox="0 0 24 24"><path d="M19.5 14.2A8 8 0 0 1 9.8 4.5a8 8 0 1 0 9.7 9.7z"/></symbol>
+  <symbol id="i-sun" viewBox="0 0 24 24"><path d="M12 8a4 4 0 1 0 0 8 4 4 0 0 0 0-8zM12 2.5v2M12 19.5v2M2.5 12h2M19.5 12h2M5.3 5.3l1.4 1.4M17.3 17.3l1.4 1.4M5.3 18.7l1.4-1.4M17.3 6.7l1.4-1.4"/></symbol>
   <symbol id="i-dash" viewBox="0 0 24 24"><path d="M6 12h12"/></symbol>
   <symbol id="i-more" viewBox="0 0 24 24"><path d="M9 5.5l6.5 6.5L9 18.5"/></symbol>
   <symbol id="i-file" viewBox="0 0 24 24"><path d="M6 3h8l4.5 4.5V21H6zM14 3v4.5h4.5M12.2 17.5v-6M9.4 14.2l2.8-2.8 2.8 2.8"/></symbol>
@@ -423,7 +459,10 @@ progress { display:none; }
 
 <main class="page app" id="app" data-run="idle" data-nc="off" data-old="off" data-pix="off">
 <header>
-  <h1>{{title}}</h1>
+  <div class="top">
+    <h1>{{title}}</h1>
+    <button type="button" class="theme" id="theme"><svg class="ico to-dark" aria-hidden="true"><use href="#i-moon"/></svg><svg class="ico to-light" aria-hidden="true"><use href="#i-sun"/></svg><span class="word-theme to-dark">{{to_dark}}</span><span class="word-theme to-light">{{to_light}}</span></button>
+  </div>
   <p class="sub">{{sub}}</p>
   <p class="safe"><svg class="ico" aria-hidden="true"><use href="#i-safe"/></svg>{{safe}}</p>
 <!--plain-->

@@ -76,7 +76,9 @@
     "civ1": "Water",
     "civ2": "Darkness",
     "civ3": "Fire",
-    "civ4": "Nature"
+    "civ4": "Nature",
+    "to_dark": "Dark mode",
+    "to_light": "Light mode"
   },
   "html_nc": {
     "change": "Change",
