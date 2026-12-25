@@ -10,21 +10,23 @@
 <title>{{title}}</title>
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%231c3a9f'/%3E%3Cpath d='M7 6h18v14h-2v6H9v-6H7z' fill='%23fff'/%3E%3Cpath d='M10 9h12v8H10z' fill='%23ffcf33'/%3E%3C/svg%3E">
 <style>
-/* ---- palette: a deep blue ground, one work surface for the step that is due, yellow only for "this is next" */
+/* ---- palette: a deep blue ground and one work surface for the step that is due. Every other colour has one meaning:
+   yellow = this is next, green = right / finished, red = refused, orange = Duel Masters 3, violet = Duel Masters 2 and
+   what it adds; the new cards have the five civilization colours of their pictures in the game (build_new.py CIVRGB) */
 :root {
   color-scheme: light dark;
   --ground:#1c3a9f; --on:#fff; --on-2:#d3ddff; --on-line:#7c95e8; --panel:#142c80;
   --work:#fff; --work-line:#fff; --ink:#121c48; --ink-2:#46527f; --line:#b9c5ea; --field:#edf1ff; --edge:#7485c4;
   --key:#ffcf33; --key-2:#ffdd6e; --key-3:#efb90f; --key-ink:#121c48;
-  --link:#1c3a9f; --ok:#11663a; --ok-bg:#e3f5e9; --bad:#a91420; --bad-bg:#fdecec;
-  --shell:#c3cbe3; --shell-2:#8d99c2; --dm3:#b8400f; --dm3-2:#c54c16; --dm2:#17693f; --dm2-2:#2a8454; --label-ink:#fff; --strip:#fff; --strip-ink:#121c48;
+  --link:#1c3a9f; --ok:#0f6236; --ok-bg:#d2f3de; --ok-line:#7fc79b; --good:#8df0b4; --pick:#dbe4ff; --bad:#a91420; --bad-bg:#fdecec;
+  --shell:#c3cbe3; --shell-2:#8d99c2; --dm3:#b8400f; --dm3-2:#c54c16; --dm2:#6a2a9e; --dm2-2:#7f3db5; --dm2-mark:#7f3db5; --label-ink:#fff; --strip:#fff; --strip-ink:#121c48;
 }
 @media (prefers-color-scheme: dark) {
   :root {
     --ground:#0a1440; --on:#f3f5ff; --on-2:#b9c7f5; --on-line:#5a72cc; --panel:#111e57;
     --work:#1d2d70; --work-line:#5a72cc; --ink:#f3f5ff; --ink-2:#c3cef6; --line:#4c60ae; --field:#152259; --edge:#8a9de0;
-    --link:#c2d0ff; --ok:#93e8b0; --ok-bg:#143f43; --bad:#ffb9b5; --bad-bg:#46204a;
-    --shell:#8f9bc6; --shell-2:#5d6a9b; --strip:#f3f5ff;
+    --link:#c2d0ff; --ok:#93e8b0; --ok-bg:#0f4a45; --ok-line:#3f8f78; --pick:#2a3f92; --bad:#ffb9b5; --bad-bg:#46204a;
+    --dm2-mark:#cda0f5; --shell:#8f9bc6; --shell-2:#5d6a9b; --strip:#f3f5ff;
   }
 }
 
@@ -83,13 +85,13 @@ details[open] > summary .ico { transform:rotate(90deg); }
 .step[data-s=later] .body, .step:not([data-s=later]) .later-only { display:none; }
 .later-only { padding-left:2.75rem; margin-top:-2px; }
 
-.step[data-s=due] { background:var(--work); color:var(--ink); border:1px solid var(--work-line); padding:19px 17px 21px; box-shadow:0 10px 24px -12px rgb(0 0 0 / .5); }
+.step[data-s=due] { background:var(--work); color:var(--ink); border:1px solid var(--work-line); --x:17px; --t:19px; padding:var(--t) var(--x) calc(var(--t) + 2px); box-shadow:0 10px 24px -12px rgb(0 0 0 / .5); }
 .step[data-s=due] .head h2 { font-size:1.375rem; font-weight:700; }
 .step[data-s=due] .num { background:var(--key); border-color:var(--key); color:var(--key-ink); width:2.25rem; height:2.25rem; font-size:1.125rem; }
 .step[data-s=due] .body { margin-top:12px; }
 
 .step[data-s=done] { background:var(--panel); border:1px solid var(--on-line); padding:14px 17px; }
-.step[data-s=done] .num { width:1.5rem; height:1.5rem; border:0; background:var(--on); color:var(--panel); border-radius:5px; }
+.step[data-s=done] .num { width:1.5rem; height:1.5rem; border:0; background:var(--good); color:var(--panel); border-radius:5px; }
 .step[data-s=done] .num::before { content:none; }
 .step[data-s=done] .num .ico { display:block; width:1.125rem; height:1.125rem; }
 .step[data-s=done] .head { gap:8px; }
@@ -113,6 +115,8 @@ details[open] > summary .ico { transform:rotate(90deg); }
 .fname:empty { display:none; }
 .step[data-s=done] .fname { grid-area:name; align-self:start; padding-left:2.125rem; color:var(--on-2); font-size:.9375rem; min-width:0; white-space:nowrap; overflow:hidden; text-overflow:ellipsis; }
 .step[data-s=done][data-pick=yes] .st { align-self:end; }
+.step[data-s=done] .st.ok::before { background:var(--good); }
+.step[data-s=done] .st.ok strong { color:var(--good); }
 .step[data-s=done][data-pick=no] .fname { display:none; }
 
 /* ---- the drawn cartridge */
@@ -202,6 +206,7 @@ input[type=file] { position:absolute; width:1px; height:1px; opacity:0; overflow
 .step[data-s=due] .way .fname:not(:empty) { margin-top:14px; }
 .step[data-s=due] .way .fname:not(:empty) + .st { margin-top:6px; }
 .way ul { display:grid; gap:6px; margin-top:4px; }
+.way .dots li::before { background:var(--dm2-mark); }
 .hint strong { color:var(--ink); font-weight:600; }
 .way .hint { margin-top:12px; }
 .way-no { border-top:1px solid var(--line); margin-top:22px; padding-top:20px; }
@@ -217,6 +222,16 @@ input[type=file] { position:absolute; width:1px; height:1px; opacity:0; overflow
 
 /* ---- the new cards */
 .tick { display:flex; gap:12px; align-items:center; margin-top:14px; padding:12px 14px; min-height:52px; background:var(--field); border:2px solid var(--edge); border-radius:8px; font-weight:600; cursor:pointer; }
+[data-nc=on] .tick { background:var(--pick); border-color:var(--link); }
+/* five drawn cards: only the picture while the box is not ticked, whole cards when it is */
+.five { width:12.5rem; max-width:100%; height:auto; margin-top:14px; }
+.five .frame { fill:none; stroke:var(--edge); stroke-width:1.5; stroke-dasharray:3.5 3; transition:fill .18s; }
+[data-nc=on] .five .frame { fill:var(--shell); stroke:var(--shell-2); stroke-dasharray:none; }
+.step[data-s=done] .five { display:none; }
+@media (min-width:36em) {
+  #p3[data-s=done]:not(.skipped) { grid-template-columns:auto minmax(0,1fr) auto; grid-template-areas:"five head act" "five text act"; }
+  #p3[data-s=done]:not(.skipped) .five { display:block; grid-area:five; width:7.75rem; margin:0; }
+}
 .tick input { width:1.375rem; height:1.375rem; margin:0; flex:none; accent-color:var(--link); }
 .own { margin-top:8px; }
 .own > div { padding-left:0 !important; }
@@ -245,18 +260,25 @@ progress { display:none; }
 [data-run=idle] .last [data-on~=idle], [data-run=busy] .last [data-on~=busy], [data-run=done] .last [data-on~=done], [data-run=fail] .last [data-on~=fail], [data-run=none] .last [data-on~=none], [data-run=old] .last [data-on~=old] { display:revert; }
 [data-run=fail] #r3, [data-run=idle] #r3 { margin-bottom:16px; }
 [data-run=done] .last .num, [data-run=none] .last .num { background:var(--ok); border-color:var(--ok); color:var(--work); }
+/* finished: the upper part of the step turns green, down to the line above "What to do now" */
+[data-run=done] .last .head { margin:calc(-1*var(--t)) calc(-1*var(--x)) 0; padding:var(--t) var(--x) 0; background:var(--ok-bg); border-radius:9px 9px 0 0; }
+[data-run=done] .last .body { margin-top:0; }
+[data-run=none] .last { background:var(--ok-bg); }
 [data-run=done] .last .num::before, [data-run=none] .last .num::before { content:none; }
 [data-run=done] .last .num .ico, [data-run=none] .last .num .ico { display:block; width:1.5rem; height:1.5rem; }
 .saved { display:grid; gap:14px 20px; align-items:center; }
 .saved .cart { display:none; width:11rem; }
-[data-run=done] .saved { grid-template-columns:auto minmax(0,1fr); margin-top:4px; }
+[data-run=done] .saved { grid-template-columns:auto minmax(0,1fr); margin:0 calc(-1*var(--x)); padding:16px var(--x) 20px; background:var(--ok-bg); border-bottom:1px solid var(--ok-line); }
+[data-run=done] .saved strong { color:var(--ok); }
+[data-run=done] .saved .dl { background:var(--work); border-color:var(--ok); color:var(--ok); }
+[data-run=done] .saved .dl:hover { background:var(--ok-bg); }
 [data-run=done] .saved .cart { display:block; }
 [data-run=done] #r3.st.ok { padding-left:0; color:var(--ink); }
 [data-run=done] #r3.st.ok::before { content:none; }
 .saved .cart b { font-size:1.0625rem; }
 .saved .cart i { font-size:.75rem; }
 .dl { margin-top:12px; min-height:44px; padding:8px 16px; }
-.now { margin-top:22px; padding-top:18px; border-top:1px solid var(--line); }
+.now { margin-top:20px; }
 .now h3 { font-size:1.125rem; font-weight:700; }
 .now ol { counter-reset:now; display:grid; grid-template-columns:minmax(0,1fr); gap:12px; margin-top:12px; }
 .now ol > li { counter-increment:now; position:relative; padding-left:1.875rem; }
@@ -288,7 +310,7 @@ progress { display:none; }
 @media (min-width:40em) {
   .page { padding-top:44px; }
   h1 { font-size:1.875rem; }
-  .step[data-s=due] { padding:23px 27px 27px; }
+  .step[data-s=due] { --x:27px; --t:23px; padding-bottom:27px; }
   .step[data-s=done] { padding:14px 27px; }
   .step[data-s=later] { padding:8px 28px; }
   .foot { padding:0 28px; }
@@ -432,6 +454,7 @@ progress { display:none; }
   <p class="later-only">{{later3}}</p>
   <div class="body">
     <p class="ask due-only not-has">{{ask3}}</p>
+    <svg class="five" viewBox="0 0 168 44" aria-hidden="true" focusable="false"><rect class="frame" x="2" y="2" width="28" height="40" rx="3.5"/><rect fill="#e8ce6e" x="6" y="9" width="20" height="23" rx="1.5"/><path fill="none" stroke-linecap="round" stroke-linejoin="round" d="M12 17.2a4.3 4.3 0 1 1 6.1 3.9c-1.3.6-1.8 1.3-1.8 2.6M16.3 27.6v.1" stroke="#19191e" stroke-width="5"/><path fill="none" stroke-linecap="round" stroke-linejoin="round" d="M12 17.2a4.3 4.3 0 1 1 6.1 3.9c-1.3.6-1.8 1.3-1.8 2.6M16.3 27.6v.1" stroke="#faf8f0" stroke-width="2.6"/><rect class="frame" x="36" y="2" width="28" height="40" rx="3.5"/><rect fill="#3c82d7" x="40" y="9" width="20" height="23" rx="1.5"/><path fill="none" stroke-linecap="round" stroke-linejoin="round" d="M46 17.2a4.3 4.3 0 1 1 6.1 3.9c-1.3.6-1.8 1.3-1.8 2.6M50.3 27.6v.1" stroke="#19191e" stroke-width="5"/><path fill="none" stroke-linecap="round" stroke-linejoin="round" d="M46 17.2a4.3 4.3 0 1 1 6.1 3.9c-1.3.6-1.8 1.3-1.8 2.6M50.3 27.6v.1" stroke="#faf8f0" stroke-width="2.6"/><rect class="frame" x="70" y="2" width="28" height="40" rx="3.5"/><rect fill="#6e5087" x="74" y="9" width="20" height="23" rx="1.5"/><path fill="none" stroke-linecap="round" stroke-linejoin="round" d="M80 17.2a4.3 4.3 0 1 1 6.1 3.9c-1.3.6-1.8 1.3-1.8 2.6M84.3 27.6v.1" stroke="#19191e" stroke-width="5"/><path fill="none" stroke-linecap="round" stroke-linejoin="round" d="M80 17.2a4.3 4.3 0 1 1 6.1 3.9c-1.3.6-1.8 1.3-1.8 2.6M84.3 27.6v.1" stroke="#faf8f0" stroke-width="2.6"/><rect class="frame" x="104" y="2" width="28" height="40" rx="3.5"/><rect fill="#d7462d" x="108" y="9" width="20" height="23" rx="1.5"/><path fill="none" stroke-linecap="round" stroke-linejoin="round" d="M114 17.2a4.3 4.3 0 1 1 6.1 3.9c-1.3.6-1.8 1.3-1.8 2.6M118.3 27.6v.1" stroke="#19191e" stroke-width="5"/><path fill="none" stroke-linecap="round" stroke-linejoin="round" d="M114 17.2a4.3 4.3 0 1 1 6.1 3.9c-1.3.6-1.8 1.3-1.8 2.6M118.3 27.6v.1" stroke="#faf8f0" stroke-width="2.6"/><rect class="frame" x="138" y="2" width="28" height="40" rx="3.5"/><rect fill="#46a046" x="142" y="9" width="20" height="23" rx="1.5"/><path fill="none" stroke-linecap="round" stroke-linejoin="round" d="M148 17.2a4.3 4.3 0 1 1 6.1 3.9c-1.3.6-1.8 1.3-1.8 2.6M152.3 27.6v.1" stroke="#19191e" stroke-width="5"/><path fill="none" stroke-linecap="round" stroke-linejoin="round" d="M148 17.2a4.3 4.3 0 1 1 6.1 3.9c-1.3.6-1.8 1.3-1.8 2.6M152.3 27.6v.1" stroke="#faf8f0" stroke-width="2.6"/></svg>
     <label class="tick due-only not-has"><input type="checkbox" id="nc" aria-describedby="d3" autocomplete="off">{{tick3}}</label>
     <p class="hint due-only not-has" id="d3">{{password3}}</p>
     <p class="ask due-only only-has">{{has3}}</p>
