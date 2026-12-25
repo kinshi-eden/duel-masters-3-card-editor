@@ -84,7 +84,7 @@ LAST = {}                            # of the last process() call: "ops" (Card.o
 _PALRGB = {}                         # palette -> the (r, g, b) of its entries 1-111
 def nearest_index(pal, k):
     """palette entry 1-111 of a card picture (112 colours) nearest to the 15-bit colour k (ties: the lowest index). The
-    patcher page has the same function (make_patcher_html.py nearestIndex)."""
+    patcher page has the same function (patcher_page.html nearestIndex)."""
     pal = bytes(pal[:224]); r, g, b = k & 31, k >> 5 & 31, k >> 10 & 31
     if pal not in _PALRGB: _PALRGB[pal] = [(c & 31, c >> 5 & 31, c >> 10 & 31) for c in struct.unpack("<112H", pal)[1:]]
     dist = [abs(x - r) + abs(y - g) + abs(z - b) for x, y, z in _PALRGB[pal]]

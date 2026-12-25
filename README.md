@@ -8,8 +8,9 @@ a desktop editor for changing those cards or making your own.
   ("draw 2 cards when it enters", "destroy all creatures with power 3000 or less", ...). Its Build button makes the ROM.
 - `newcards/build_new.py` – adds the cards of `newcards/cards_spec.json` (236 cards of the sets DM-09 to DM-12) to
   the English ROM; `newcards/newcards.asm` is the game code for them.
-- `newcards/make_share.py` – makes the patcher page with the new cards that is published in
-  [duel-masters-3-english](https://github.com/kinshi-eden/duel-masters-3-english) under `release/new-cards/`.
+- `newcards/make_share.py` – makes the patcher page `Duel Masters 3 English Patcher.html` that is published in
+  [duel-masters-3-english](https://github.com/kinshi-eden/duel-masters-3-english) under `release/`: the English patch
+  with the new cards as an optional step. `node newcards/test_nc_page.js` tests it.
   It needs an English ROM that was built with your Duel Masters 2 ROM and your Rev 0 ROM of Duel Masters 3 (CRC32
   `D65E3E03`, any file name) in the repository root.
 

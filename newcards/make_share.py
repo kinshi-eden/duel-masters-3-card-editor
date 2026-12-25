@@ -6,8 +6,9 @@
  2. the DM2 check: every byte the new cards change in the full build must equal the same byte of the check build
     (which holds no DM2 data at all), except the old cards' entries of the three picture tables build_new.py copies
     (pointers: they point at the DM2 pictures the player's patcher page made).
- 3. build/nc/DM3_NC.bps (full build -> new cards) and the page build/nc_share/Duel Masters 3 English Patcher (New
-    Cards).html: the release page (tools/make_patcher_html.py, unchanged) + the new-cards step (nc_page.py).
+ 3. build/nc/DM3_NC.bps (full build -> new cards) and the page build/nc_share/Duel Masters 3 English Patcher.html, the
+    English page that is published: tools/make_patcher_html.py with the data of the new cards, which adds the step
+    "The new cards" (not ticked when the page opens; test_nc_page.js tests it).
 Nothing here reads wiki_art/ pictures (build_new.py load_art in share mode) or writes into build/share or build/private."""
 import sys, os, json, subprocess, zlib, struct, gzip, base64
 import numpy as np
@@ -83,11 +84,8 @@ data["fill"] = dict(bps=base64.b64encode(gzip.compress(pf, 9, mtime=0)).decode()
 print("filler patch %d bytes; ROM %s; free for pictures %X-%X (%.1f MB)" % (len(pf), crc(ncf), freef[0], freef[1], (freef[1] - freef[0]) / 2 ** 20))
 json.dump(data, open(os.path.join(NCD, "nc_page_data.json"), "w"))
 
-tmp = os.path.join(NCD, "release_page.html")
-subprocess.run([sys.executable, "-I", os.path.join(T, "make_patcher_html.py"), "DM3_EN", os.path.join(B, "oldcards_addon.json"), tmp], check=True)
-subprocess.run([sys.executable, "-I", os.path.join(D, "nc_page.py"), tmp, os.path.join(NCD, "nc_page_data.json"),
-                os.path.join(SHARE, "Duel Masters 3 English Patcher (New Cards).html")], check=True)
-os.remove(tmp)
+subprocess.run([sys.executable, "-I", os.path.join(T, "make_patcher_html.py"), "DM3_EN", os.path.join(B, "oldcards_addon.json"),
+                os.path.join(SHARE, "Duel Masters 3 English Patcher.html"), os.path.join(NCD, "nc_page_data.json")], check=True)
 rd = open(os.path.join(D, "share_readme.txt"), encoding="utf-8").read()
 rd = rd.replace("__FULL__", crc(full)).replace("__NC__", crc(nc)).replace("__NCF__", crc(ncf)).replace("__EXAMPLE__", data["cards"][0][1])
 open(os.path.join(SHARE, "README (New Cards).txt"), "w", encoding="utf-8", newline="\r\n").write(rd)

@@ -133,7 +133,7 @@ PW_SHEET_SLOT equ 0x087B5FFC
 ; ---------------------------------------------------------------- old cards, phase 2 (rows, card file, Enchanted Soil)
 ; BASE (armips -equ BASE 0 / 1, set by build.py): 1 = the translation-only ROM. It has no old cards (sets 1-5), no
 ; OLDCARDS password, no old booster packs and no ultimate decks; those are the "extras" patch, which the patcher
-; page applies only together with the player's Duel Masters 2 ROM.
+; page applies together with the player's Duel Masters 2 ROM or with the new cards.
 .if BASE == 0
 .include "oldcards_p2.asm"
 .endif

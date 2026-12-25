@@ -1,39 +1,46 @@
-Duel Masters 3 - English translation + new cards (fan patch)
-============================================================
+Duel Masters 3 - the 236 new cards (fan patch)
+==============================================
 
-This page makes the English Duel Masters 3 with all its extras and adds 236 newer cards (sets DM-09 to DM-12)
-with their English names and abilities.
+The new cards are now part of the normal patcher page. There is no separate page for them any more. You find it one
+folder up:
+
+  Duel Masters 3 English Patcher.html
+  (github.com/kinshi-eden/duel-masters-3-english, folder "release")
+
+It makes the English Duel Masters 3 and, if you tick a box, adds 236 newer cards (sets DM-09 to DM-12) with their
+English names and abilities.
 
 How to patch
-  1. Open "Duel Masters 3 English Patcher (New Cards).html" in your browser (on GitHub: click the file, then "Download
-     raw file", and open the downloaded file). It works offline; nothing is uploaded.
-  2. Box 1: your Japanese Duel Masters 3 ROM (either release).
-  3. Box 2 (optional): your Duel Masters 2 ROM (Duel Masters 2 - Kirifuda Shoubu Ver. (Japan), CRC32 4D6A5E1D).
-     With it the old cards (sets 1-5) get their original pictures. Without it they get placeholder pictures like
-     the new cards; the old booster packs and the ultimate decks are in the game either way.
-  4. Step 3: leave "Add the new cards" ticked.
-  5. Optional: pick your own pictures of the new cards (see below).
-  6. Click "Create English ROM" and save "Duel Masters 3 (English) (New Cards).gba".
-  A ROM made by the regular patcher page with Duel Masters 2 (CRC32 __FULL__) can be put in box 1 instead.
+  1. Open the page in your browser (on GitHub: click the file, then "Download raw file", and open the downloaded file).
+     It works offline; nothing is uploaded.
+  2. Follow the steps on the page:
+     Step 1: your Japanese Duel Masters 3 ROM (either release).
+     Step 2 (optional): your Duel Masters 2 ROM (Duel Masters 2 - Kirifuda Shoubu Ver. (Japan), CRC32 4D6A5E1D).
+             With it the old cards (sets 1-5) get their original pictures. Without it 300 of them show a "?" like
+             the new cards. With the new cards, the old booster packs and the ultimate decks are in the game either
+             way.
+     Step 3: tick "Add the 236 new cards". If you like, choose your own pictures of them (see below).
+     Step 4: click "Create English ROM". The page saves "Duel Masters 3 (English) (New Cards).gba".
+  An English ROM that you made with this version of the page can be chosen in step 1 instead of the Japanese one.
   Android: open the page with Chrome or Firefox, not with "HTML Viewer". iPhone / iPad: the Files preview cannot run
   it; use a computer, or an app that runs local web pages (for example Documents by Readdle).
 
 The ROM with the new cards has CRC32 __NC__ (32 MB) when made with the Duel Masters 2 ROM and __NCF__ when made
 without it. With your own pictures the CRC differs.
 A ROM made without the Duel Masters 2 ROM cannot be given the original old-card pictures later: start again from
-your Japanese ROM with both ROMs in the boxes.
+your Japanese ROM and choose both ROMs.
 
 The new cards' pictures
   This patch contains no card artwork. Every new card shows a placeholder: its civilization's colour and a "?".
-  If you have pictures of these cards yourself, pick them in step 3, one file per card, named after the card's
-  English name (for example "__EXAMPLE__.png"; case, spaces and punctuation do not matter, "(DM-09)" and the like
-  at the end are ignored). A whole card scan is cut to its picture window; any other picture is cut to the shape
-  of that window (about 6:5). JPG, PNG and WebP work. The page tells you how many cards it matched; the list of names
-  is on the page.
-  On a phone pick the pictures from Files / Downloads, not from the photo gallery (it can hide the file names).
+  If you have pictures of these cards yourself, choose them in step 3 (open "Use your own card pictures"), one file
+  per card, named after the card's English name (for example "__EXAMPLE__.png"; case, spaces and punctuation do not
+  matter, "(DM-09)" and the like at the end are ignored). A whole card scan is cut to its picture window; any other
+  picture is cut to the shape of that window (about 6:5). JPG, PNG and WebP work. The page tells you how many cards it
+  matched; the list of names is on the page.
+  On a phone choose the pictures from Files / Downloads, not from the photo gallery (it can hide the file names).
 
-  You can also put pictures on later: pick the ROM with the new cards (CRC32 __NC__ or __NCF__) in box 1, leave the
-  new cards ticked, pick the pictures.
+  You can also put pictures on later: choose the ROM with the new cards (CRC32 __NC__ or __NCF__) in step 1, then the
+  pictures in step 3.
 
 Save files
   A save of the regular English ROM works in the ROM with the new cards. Give the save file the same name as the new
@@ -41,10 +48,12 @@ Save files
   Not the other way round: in the regular ROM a deck with a new card breaks the deck screens, and once you save there
   all your new cards are gone (the password NEWCARDS gives four of each again). If you want to go back, take the new
   cards out of your decks first and keep a copy of the save file.
+  Use the save file (.sav), not a quick save (save state) of the emulator. A quick save of another ROM can lose all
+  your cards. Save inside the game before you change the ROM.
   Trade new cards only with someone who also plays the ROM with the new cards.
 
 Get the new cards in the game
-  In the game go to DM Center > Password, press R twice until the ABC tab (capital letters) is lit, and enter NEWCARDS:
+  In the game go to DM Center > Password, press the R button twice until the ABC tab (capital letters) is lit, and enter NEWCARDS:
   you get four of every new card. You can enter it again for more (up to 9 of each card).
   The password OLDCARDS gives four of every old and new card, but only once. If you already used it in an earlier
   version, use NEWCARDS.
@@ -52,7 +61,8 @@ Get the new cards in the game
 
 Changes since the version of 15 December 2026
   Saves keep working. The changes of the regular English patch are in here too.
-  - The new cards are ticked when the page opens, and the page names the password NEWCARDS.
+  - One patcher page instead of two: the new cards are a box to tick in the normal page. The page has a new design,
+    and it names the password NEWCARDS.
   - Emergency Typhoon and Siren Concerto work when several shield triggers come up at once. Gett's Sling and Cannabis
     work with the new cards. Abilities for "when you put this creature into the battle zone" no longer run again when
     the creature attacks.

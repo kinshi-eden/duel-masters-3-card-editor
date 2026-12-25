@@ -2,7 +2,7 @@
 The pictures of the five old-set booster packs (oldpacks_hooks.asm / oldpacks_gfx.py) from the player's own Duel
 Masters 2 ROM, which sells the same five sets in its shop. Optional, like oldart_gfx.py: without the Duel Masters 2
 ROM the plain packs of oldpacks_gfx.py stay. Nothing of Duel Masters 2 is stored in the tools or in the add-on data:
-the patcher page (make_patcher_html.py, addOldPacks) redoes these steps on the player's ROM, and --addon only adds
+the patcher page (patcher_page.html, addOldPacks) redoes these steps on the player's ROM, and --addon only adds
 the addresses below to ADDON.json ("packs").
 
 Duel Masters 2 (found Dec 6 by running its shop in the emulator, emu/ult/shop/dm2run; the shop needs the story
