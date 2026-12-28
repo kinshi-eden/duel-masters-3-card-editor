@@ -59,6 +59,10 @@ Get the new cards in the game
   version, use NEWCARDS.
   The card file has five more pages for the new cards.
 
+Changes since the version of 25 December 2026
+  Saves keep working.
+  - Bombazar, Dragon of Destiny now gives its extra turn, and you lose the game at the end of that turn.
+
 Changes since the version of 15 December 2026
   Saves keep working. The changes of the regular English patch are in here too.
   - One patcher page instead of two: the new cards are a box to tick in the normal page. The page has a new design,
@@ -78,7 +82,7 @@ Differences from the printed cards
   The rules text shows the printed ability, but some new cards do less in this game or choose for you:
   - Without their special ability: Meloppe, Bluum Erkis (a plain double breaker), Glais Mejicula, Evil Incarnate,
     and Tropic Crawler and Ikaz (nothing happens when they block).
-  - Partly missing: Bombazar (no extra turn, and you do not lose), Miraculous Rebirth (no search), Zero Nemesis (only
+  - Partly missing: Miraculous Rebirth (no search), Zero Nemesis (only
     when it is the attacker), Dolmarks (your opponent keeps their mana card), Agira (no card for a block), Nemonex (no
     mana cards), Comet Eye (nothing untaps), Ryudmila (not shuffled into the deck), Techno Totem (no power attacker for
     the others; its text leaves this out), Warped Lunatron (no paying to untap; its text leaves this out; the computer's
@@ -88,7 +92,8 @@ Differences from the printed cards
     creature goes to the mana zone), Time Scout (also shows your opponent's hand), Jagraveen (destroyed after any battle
     in your opponent's turn), Deklowaz (you do not see your opponent's hand), Ularus (you look at the shields, they are
     not turned up), Live and Breathe (always takes the creature), Miraculous Meltdown (you can always cast it, but it
-    does nothing unless your opponent has more shields).
+    does nothing unless your opponent has more shields), Bombazar (no extra turn if it enters in your opponent's
+    turn).
   - The computer's Emergency Typhoon, Siren Concerto, Dolmarks and other cards with two steps do only the first step.
   - Vortex evolutions (Cruel Naga, Death Phoenix, Aura Pegasus, Wise Starnoid, Soul Phoenix) go on one creature of
     either race. Nothing happens when they leave the battle zone.

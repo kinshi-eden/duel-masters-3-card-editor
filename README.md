@@ -98,7 +98,7 @@ picture is cropped to the window's shape.
 ## Differences from the printed cards
 
 The rules text shows the printed ability, but some of the 236 cards do less in this game or choose for you. A few have
-no special ability (Meloppe, Bluum Erkis), some have only a part of it (Bombazar gives no extra turn), vortex
+no special ability (Meloppe, Bluum Erkis), some have only a part of it (Miraculous Rebirth does not search), vortex
 evolutions go on one creature, and a card with two races counts only as the first one. The full list is in
 `newcards/share_readme.txt` under "Differences from the printed cards". The card screen shows "PROMO" as the set of all
 new cards; the card file groups them under DM-09 to DM-12.

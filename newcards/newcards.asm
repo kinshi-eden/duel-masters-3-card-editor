@@ -543,6 +543,16 @@ ST223    equ readu32(IN, 0x00009B18)    ; state 223's handler
 .endif
     far_jump 0x08003B9C, r2, nc_lookmsg
 
+; ------------------------------------------------------------------ extra turns (Bombazar, Dragon of Destiny)
+; DM3's turn change (0x0800F6B2, both players): the byte [0x02010860 + 0x335] counts extra turns (Balesk Baj 638 adds
+; 1 at 0x08023894); when it is not 0 it goes down by 1, the player whose turn ends takes the next turn too, and
+; [+0x260] |= 8. The byte's two top bits are Bombazar's now (nc_xturn / nc_xtchg): bit 7 = the next extra turn is
+; Bombazar's, bit 6 = the turn that runs is that extra turn: at its end its player loses the duel.
+.if readu32(IN, 0x0000F6B4) != 0x78081899 || readu32(IN, 0x0000F6B8) != 0xD00E2800
+.error "0x0800F6B4 is not the extra-turn counter of the turn change"
+.endif
+    far_jump 0x0800F6B4, r2, nc_xtchg
+
 
 ; ------------------------------------------------------------------ "can't be chosen" (NC_UNTGT, e.g. Yuliana)
 ; DM3 keeps Petrova (id 601) out of the opponent's choices by comparing record ids with 601 in these routines
@@ -2844,6 +2854,16 @@ nc_ss_done:
 .pool
 ; (0x08003B9C) r0 = message id -> r0 = its text (bank table: the literal 0x08003BB4)
 nc_lookmsg:
+    ldr  r1, =0x0819                      ; "Attack on X! Y wins!" at the end of a duel that Bombazar's extra turn
+    cmp  r0, r1                           ; ended ([0x02010860 + 0xA3] bit 7, nc_xtchg): its own text
+    bne  @@nxt
+    ldr  r1, =0x02010860 + 0xA3
+    ldrb r1, [r1]
+    lsr  r1, r1, #7
+    beq  @@nxt
+    ldr  r0, =NC_XTMSG
+    b    @@look
+@@nxt:
     push {r4, r5}
     ldr  r4, =0x02010918                  ; the current effect card, then the card of the last targeted action
     ldr  r2, [r4]
@@ -5088,6 +5108,15 @@ nc_st405:
     ldr  r0, =0x02010918
     ldr  r0, [r0]
     ldrb r2, [r1]
+    cmp  r2, #0x41                        ; mark code 0x41 with b = 1 (Bombazar): its owner also takes an extra turn
+    bne  @@nxt                            ; and loses at the end of that turn
+    ldrb r3, [r1, #2]
+    cmp  r3, #0
+    beq  @@nxt
+    push {r0-r2}
+    bl   nc_xturn
+    pop  {r0-r2}
+@@nxt:
     cmp  r2, #0x40
     bhs  @@fxmark
     bl   nc_fxrun
@@ -5979,6 +6008,95 @@ nc_fxmove:
 @@x:
     pop  {r4-r6}
     pop  {r0}
+    bx   r0
+
+.pool
+
+
+; ------------------------------------------------------------------ Bombazar's extra turn (see the hook 0x0800F6B4)
+; nc_xturn(r0 = the card's record), from state 405: if it is its owner's turn, one more extra turn (the game's own
+; counter) and bit 7 = that turn is Bombazar's. (Put into the battle zone in the opponent's turn: nothing.)
+nc_xturn:
+    ldrb r1, [r0, #2]
+    mov  r2, #1
+    and  r1, r2                           ; owner
+    ldr  r2, =0x02010860 + 0xA1           ; the mode: up to 0x13 = the player's turn
+    ldrb r2, [r2]
+    mov  r3, #0
+    cmp  r2, #0x13
+    bls  @@t
+    mov  r3, #1
+@@t:
+    cmp  r1, r3
+    bne  @@x
+    ldr  r1, =0x02010860 + 0x335
+    ldrb r2, [r1]
+    add  r2, #1
+    mov  r3, #0x80
+    orr  r2, r3
+    strb r2, [r1]
+@@x:
+    bx   lr
+
+.pool
+
+; (0x0800F6B4, in the turn change: r6 = the mode byte's address, [sp + 8] = 1 if the computer's turn comes next;
+; back to 0x0800F6DA) the game's extra-turn step with Bombazar's two bits. Bit 6 set: the turn that ends was
+; Bombazar's extra turn: its player loses - [+0xA3] = 0x80 (the reason, for nc_lookmsg) + 1 if the player lost,
+; state 15 (the duel's end, as the deck-out check 0x080346EC does) and out of the state function.
+nc_xtchg:
+    ldr  r1, =0x02010860 + 0x335
+    ldrb r0, [r1]
+    mov  r2, #0x40
+    tst  r0, r2
+    beq  @@na
+    mov  r0, #0
+    strb r0, [r1]
+    ldrb r0, [r6]
+    mov  r2, #0x81
+    cmp  r0, #0x13
+    bls  @@pl
+    mov  r2, #0x80
+@@pl:
+    ldr  r1, =0x02010860 + 0xA3
+    strb r2, [r1]
+    mov  r0, #15
+    ldr  r3, =0x080256D9
+    bl   bx_r3
+    ldr  r1, =0x03000CA0
+    mov  r0, #0
+    str  r0, [r1, #0x5C]
+    ldr  r0, =0x08025216
+    mov  pc, r0
+@@na:
+    mov  r2, #0x3F
+    and  r2, r0
+    beq  @@none
+    sub  r0, #1
+    mov  r2, #0x80
+    tst  r0, r2
+    beq  @@st
+    bic  r0, r2                           ; Bombazar's extra turn starts
+    mov  r2, #0x40
+    orr  r0, r2
+@@st:
+    strb r0, [r1]
+    add  r2, sp, #8                       ; the same player again
+    ldrb r0, [r2]
+    mov  r1, #1
+    eor  r0, r1
+    strb r0, [r2]
+    ldr  r2, =0x02010860 + 0x260
+    ldrb r0, [r2]
+    mov  r1, #8
+    orr  r0, r1
+    strb r0, [r2]
+    b    @@ret
+@@none:
+    mov  r0, #0                           ; (no extra turn left: no mark either)
+    strb r0, [r1]
+@@ret:
+    ldr  r0, =0x0800F6DB
     bx   r0
 
 .pool
