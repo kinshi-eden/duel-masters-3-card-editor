@@ -211,6 +211,68 @@ m_ = insert.encode("The extra turn is over.\n<CMD 0B> wins!") + b"\xF8"
 q_ = alloc(len(m_), 1); rom[q_:q_ + len(m_)] = m_
 struct.pack_into("<I", rom, OWN + 4 * _k, 0x08000000 + q_)
 XTMSG = 0x4C00 + _k; _k += 1
+# host entries: triggered-effect entries that no card owns (list id 0x4000 | k). A card of the player runs one when a
+# card of the computer makes him choose (newcards.asm nc_dqpush with DQ_RUN = 0x4000 | k): (k, entry, own message
+# or None = the entry's DM3 message, end code of nc_fxend2 or 0 = DM3's own action)
+HOSTS = [(1, "00 00 00 00 01 02 01 01 00 00", "Static Warp: choose one of your\ncreatures. The rest is tapped.", 17),
+         (2, "9a 08 00 00 01 30 01 01 00 00", None, 0),      # Slash and Burn: a card of his mana zone -> his graveyard
+         (3, "c2 08 00 00 01 42 01 01 00 00", None, 0),      # Slash and Burn: one of his shields -> his graveyard
+         (4, "b0 08 00 00 01 3a 01 01 00 00", None, 35),      # Miraculous Meltdown: one of his shields -> his hand
+         (5, "00 00 00 00 01 35 01 02 00 00", "Choose 2 cards in your\nopponent's mana zone.", 20),
+         (6, "00 00 00 00 01 02 01 01 00 00", "Miraculous Plague: choose your\ncreature that returns to your hand.", 21),
+         (7, "00 00 00 00 01 17 01 01 00 00", "Plague: choose one of your most\nexpensive mana cards. It returns.", 22),
+         (8, "d1 08 00 00 01 46 01 01 00 00", None, 0),      # Gigandura: a card of the opponent's mana zone -> his hand
+         (9, "00 00 23 08 01 7f 00 02 00 00", "Zaltan: discard up to 2 cards\nfrom your hand.", 23),
+         (10, "90 08 00 00 01 06 00 00 00 00", None, 0),     # Zaltan: a creature in the battle zone -> its owner's hand
+         # the number / civilization of a spell: the player picks a card that shows it
+         (11, "00 00 00 00 01 06 00 00 00 00", "Breath: choose a creature. All that\nhave its power are destroyed.", 26),
+         (12, "00 00 23 08 01 46 01 01 00 00", "Roulette of Ruin: the cost of a card\nin your opponent's mana zone?", 25),
+         (13, "00 00 23 08 01 32 01 01 00 00", "Roulette of Ruin: the cost of a card\nin your hand?", 25),
+         (14, "00 00 23 08 01 46 01 01 00 00", "Truce: the civilization of a card\nin your opponent's mana zone?", 27),
+         (15, "00 00 23 08 01 06 00 00 00 00", "Truce: the civilization of a\ncreature in the battle zone?", 27),
+         (16, "00 00 00 00 01 02 01 01 00 00", "Choose the second creature to\nput under the evolution creature.", 28),
+         # asked in an attack (newcards.asm nc_st64), run by the Dolzark / Bubble Scarab itself
+         (17, "00 00 23 08 01 06 00 01 00 00", "Dolzark: put a creature (5000 or\nless) into your opponent's mana?", 29),
+         (18, "00 00 23 08 01 32 01 01 00 00", "Bubble Scarab: discard a card for\n+3000 power for your creature?", 30),
+         (19, "00 00 00 00 01 36 01 02 00 00", "Warped Lunatron: choose 2 of your\nuntapped mana cards to tap.", 31),
+         (20, "00 00 23 08 01 46 00 01 00 00", "Gigandura: put a card from your\nopponent's hand into his mana?", 32),
+         (21, "00 00 23 08 02 07 00 01 00 00", "Cosmic Darts: this shield is a\nspell. Cast it for no cost?", 0),
+         (22, "00 00 00 00 02 07 01 01 00 00", "Cosmic Darts: this shield is not\na spell. It stays where it is.", 0),
+         (23, "00 00 00 00 01 3f 01 01 00 00", "Cosmic Darts: choose one of your\nopponent's shields.", 34),
+         # a number / civilization that no card shows: asked one by one (newcards.asm VAL_STEP: nc_lookmsg shows the
+         # message of the step, the texts follow the entry's own one)
+         (24, "00 00 23 08 02 07 00 01 00 00", "Roulette of Ruin: is the number 1?", 0,
+          ["Roulette of Ruin: is the number %d?" % n_ for n_ in range(2, 11)]),
+         (25, "00 00 23 08 02 07 00 01 00 00", "Miraculous Truce: choose Light?", 0,
+          ["Miraculous Truce: choose %s?" % n_ for n_ in ("Water", "Darkness", "Fire", "Nature")]),
+         # "may" abilities and choices that used to be made for the player (newcards.asm nc_hostfx: code 23)
+         (26, "00 00 23 08 02 07 00 01 00 00", "Agira: draw a card?", 0),
+         (27, "00 00 23 08 02 07 00 01 00 00", "Funky Wizard: draw a card?", 0),
+         (28, "00 00 23 08 02 07 00 01 00 00", "Live and Breathe: put the same\ncreature from your deck into play?", 0),
+         (29, "00 00 23 08 01 02 00 01 00 00", "Comet Eye: untap one of your\nWild Veggies or Rainbow Phantoms?", 36),
+         (30, "00 00 00 00 01 06 00 00 00 00", "Bronks: choose the creature with\nthe lowest power to destroy.", 37),
+         (31, "00 00 00 00 01 32 01 01 00 00", "Wily Carpenter: discard one more\ncard from your hand.", 1),
+         (32, "00 00 00 00 01 46 01 01 00 00", "Deklowaz: look at your opponent's\nhand. Choose any card to go on.", 38),
+         (33, "00 00 00 00 01 02 01 01 00 00", "Soderlight: choose one of your\ncreatures. It is destroyed.", 40),
+         (34, "00 00 23 08 02 07 00 01 00 00", "Pinpoint Lunatron: return a mana\ncard instead of a creature?", 0),
+         (35, "00 00 00 00 01 30 01 01 00 00", "Pinpoint Lunatron: choose a mana\ncard. It returns to its owner.", 41),
+         (36, "00 00 00 00 01 02 01 01 00 00", "Miraculous Rebirth: choose the\ncreature it evolves from.", 42)]
+HOST_T = []
+for hk_, htrig_, htext_, hend_, *hmore_ in HOSTS:
+    if htext_:
+        assert _k < 250
+        m_ = own_msg({"id": 0, "full": "host entry %d" % hk_}, htext_)
+        q_ = alloc(len(m_), 1); rom[q_:q_ + len(m_)] = m_
+        struct.pack_into("<I", rom, OWN + 4 * _k, 0x08000000 + q_)
+        htrig_ = "%02x %02x " % ((0x4C00 + _k) & 0xFF, 0x4C) + htrig_[6:]; _k += 1
+        for t_ in (hmore_[0] if hmore_ else []):
+            assert _k < 250
+            m_ = own_msg({"id": 0, "full": "host entry %d" % hk_}, t_)
+            q_ = alloc(len(m_), 1); rom[q_:q_ + len(m_)] = m_
+            struct.pack_into("<I", rom, OWN + 4 * _k, 0x08000000 + q_); _k += 1
+    HOST_T.append((hk_, htrig_, hend_))
+HOSTEND = alloc(64, 4); rom[HOSTEND:HOSTEND + 64] = bytes(64)
+for hk_, htrig_, hend_ in HOST_T: rom[HOSTEND + hk_] = hend_
 MSGSUB = alloc(6 * len(MSGSUB_L) + 6, 4)
 rom[MSGSUB:MSGSUB + 6 * len(MSGSUB_L) + 6] = b"".join(struct.pack("<3H", *t) for t in MSGSUB_L) + b"\0" * 6
 for b, t in ((0x33, FULL[3]), (0x44, SHORT[0]), (0x45, SHORT[1]), (0x46, SHORT[2]), (0x47, SHORT[3]),
@@ -978,6 +1040,9 @@ for c in CARDS:
 STAT3 = alloc(NC_MAXID - 696, 4); rom[STAT3:STAT3 + NC_MAXID - 696] = bytes(NC_MAXID - 696)    # spec "stat3"
 for c in CARDS:
     if c.get("stat3"): rom[STAT3 + c["id"] - 697] = c["stat3"]
+STAT4 = alloc(NC_MAXID - 696, 4); rom[STAT4:STAT4 + NC_MAXID - 696] = bytes(NC_MAXID - 696)    # spec "stat4"
+for c in CARDS:
+    if c.get("stat4"): rom[STAT4 + c["id"] - 697] = c["stat4"]
 # "has Dragon in its race": 1 byte per card id 0..NC_MAXID (newcards.asm nc_isdragon: Dolzark, Rollicking Totem)
 _isdrg = lambda r_: bool(r_) and 0 < r_ <= len(ALL_RACES) and re.search(r"\bDragon\b", ALL_RACES[r_ - 1]) is not None
 DRG = alloc(NC_MAXID + 1, 4); rom[DRG:DRG + NC_MAXID + 1] = bytes(NC_MAXID + 1)
@@ -991,6 +1056,17 @@ RACE_CV = ALL_RACES.index("Cyber Virus") + 1
 EVO2 = alloc(NC_MAXID - 696, 4); rom[EVO2:EVO2 + NC_MAXID - 696] = bytes(NC_MAXID - 696)
 for c in CARDS:
     if c.get("evo2"): rom[EVO2 + c["id"] - 697] = ALL_RACES.index(c["evo2"]) + 1 if isinstance(c["evo2"], str) else c["evo2"]
+# the set of a new card for the card screen's label: 1 byte per id, 9..12 = DM-09..DM-12, 0 = the game's own label
+# (newcards.asm nc_setlbl; card_sets.json {full card name: "DM-09"})
+SETNO = alloc(NC_MAXID - 696, 4); rom[SETNO:SETNO + NC_MAXID - 696] = bytes(NC_MAXID - 696)
+_sets = json.load(open(os.path.join(D, "card_sets.json"), encoding="utf-8")) if os.path.exists(os.path.join(D, "card_sets.json")) else {}
+for c in CARDS:
+    m_ = re.match(r"DM-(\d\d)$", _sets.get(c["full"], ""))
+    if m_ and 9 <= int(m_.group(1)) <= 12: rom[SETNO + c["id"] - 697] = int(m_.group(1))
+# a creature's second race: 1 byte per id (newcards.asm nc_race2of; spec "race2": race name or byte)
+RACE2 = alloc(NC_MAXID - 696, 4); rom[RACE2:RACE2 + NC_MAXID - 696] = bytes(NC_MAXID - 696)
+for c in CARDS:
+    if c.get("race2"): rom[RACE2 + c["id"] - 697] = ALL_RACES.index(c["race2"]) + 1 if isinstance(c["race2"], str) else c["race2"]
 EVO1 = alloc(NC_MAXID - 696, 4); rom[EVO1:EVO1 + NC_MAXID - 696] = bytes(NC_MAXID - 696)      # spec "evo1"
 for c in CARDS:
     if c.get("evo1"): rom[EVO1 + c["id"] - 697] = ALL_RACES.index(c["evo1"]) + 1 if isinstance(c["evo1"], str) else c["evo1"]
@@ -1092,6 +1168,7 @@ def extend_list(addr, stride, refs, what):
             add.append(struct.pack("<H", c["id"]) + bytes.fromhex(c["trig"])); continue
         for e in ents:
             if struct.unpack_from("<H", e)[0] == eff: add.append(struct.pack("<H", c["id"]) + e[2:])
+    if stride == 12: add += [struct.pack("<H", 0x4000 | hk_) + bytes.fromhex(htrig_) for hk_, htrig_, hend_ in HOST_T]
     if not add: return
     data = b"".join(ents + add) + b"\0" * stride
     q = alloc(len(data)); rom[q:q + len(data)] = data
@@ -1347,7 +1424,7 @@ r = subprocess.run([os.path.join(T, "armips", "armips.exe"), os.path.join(D, "ne
                     "-equ", "NC_MULTI", str(0x08000000 + MULTI),
                     "-equ", "NC_PANELID", str(0x08000000 + PANELID), "-equ", "NC_PSPLIT", str(PSPLIT), "-equ", "NC_PANELSETS", str(0x08000000 + PANELSETS),
                     "-equ", "NC_WS", str(0x08000000 + WS), "-equ", "NC_WSREC", str(0x08000000 + WSREC), "-equ", "NC_DB", str(0x08000000 + DB),
-                    "-equ", "NC_ALIAS", str(0x08000000 + ALIAS), "-equ", "NC_SS", str(0x08000000 + SS), "-equ", "NC_TOSH", str(0x08000000 + TOSH), "-equ", "NC_RPT", str(0x08000000 + RPT), "-equ", "NC_UNTGT", str(0x08000000 + UNTGT), "-equ", "NC_SPV", str(0x08000000 + SPV), "-equ", "NC_SPF", str(0x08000000 + SPF), "-equ", "NC_SSGR", str(0x08000000 + SSGR), "-equ", "NC_PLIM", str(0x08000000 + PLIM), "-equ", "NC_SHCOND", str(0x08000000 + SHCOND), "-equ", "NC_BRKRET", str(0x08000000 + BRKRET), "-equ", "NC_SSBRK", str(0x08000000 + SSBRK), "-equ", "NC_FX", str(0x08000000 + FX), "-equ", "NC_EVO2", str(0x08000000 + EVO2), "-equ", "NC_EVO1", str(0x08000000 + EVO1), "-equ", "NC_STAT", str(0x08000000 + STAT), "-equ", "NC_STAT2", str(0x08000000 + STAT2), "-equ", "NC_STAT3", str(0x08000000 + STAT3), "-equ", "NC_DRG", str(0x08000000 + DRG), "-equ", "RACE_CV", str(RACE_CV), "-equ", "NC_TCOND", str(0x08000000 + TCOND), "-equ", "NC_MAXN", str(0x08000000 + MAXN), "-equ", "NC_GRANT", str(0x08000000 + GRANT), "-equ", "NC_AURA", str(0x08000000 + AURA), "-equ", "NC_COND", str(0x08000000 + COND), "-equ", "NC_ALIAS2", str(0x08000000 + ALIAS2), "-equ", "NC_BLKF", str(0x08000000 + BLKF), "-equ", "NC_POWB", str(0x08000000 + POWB), "-equ", "NC_BRK", str(0x08000000 + BRK), "-equ", "NC_CFGRID", str(0x08000000 + CFG), "-equ", "NC_CFCELLS", str(0x08000000 + CFC), "-equ", "NC_CFLABELS", str(0x08000000 + CFL), "-equ", "NC_CFSETMAPS", str(0x08000000 + CFS), "-equ", "NC_CFTILES", str(0x08000000 + CFT), "-equ", "NC_SPLITCOL", os.environ.get("NC_SPLIT_COL", "1"), "-equ", "NC_MSGSUB", str(0x08000000 + MSGSUB), "-equ", "NC_XTMSG", str(XTMSG), "-equ", "NC_MAXID", str(NC_MAXID)], cwd=D, capture_output=True, text=True, errors="replace")
+                    "-equ", "NC_HOSTEND", str(0x08000000 + HOSTEND), "-equ", "NC_ALIAS", str(0x08000000 + ALIAS), "-equ", "NC_SS", str(0x08000000 + SS), "-equ", "NC_TOSH", str(0x08000000 + TOSH), "-equ", "NC_RPT", str(0x08000000 + RPT), "-equ", "NC_UNTGT", str(0x08000000 + UNTGT), "-equ", "NC_SPV", str(0x08000000 + SPV), "-equ", "NC_SPF", str(0x08000000 + SPF), "-equ", "NC_SSGR", str(0x08000000 + SSGR), "-equ", "NC_PLIM", str(0x08000000 + PLIM), "-equ", "NC_SHCOND", str(0x08000000 + SHCOND), "-equ", "NC_BRKRET", str(0x08000000 + BRKRET), "-equ", "NC_SSBRK", str(0x08000000 + SSBRK), "-equ", "NC_FX", str(0x08000000 + FX), "-equ", "NC_EVO2", str(0x08000000 + EVO2), "-equ", "NC_EVO1", str(0x08000000 + EVO1), "-equ", "NC_RACE2", str(0x08000000 + RACE2), "-equ", "NC_SETNO", str(0x08000000 + SETNO), "-equ", "NC_STAT", str(0x08000000 + STAT), "-equ", "NC_STAT2", str(0x08000000 + STAT2), "-equ", "NC_STAT3", str(0x08000000 + STAT3), "-equ", "NC_STAT4", str(0x08000000 + STAT4), "-equ", "NC_DRG", str(0x08000000 + DRG), "-equ", "RACE_CV", str(RACE_CV), "-equ", "NC_TCOND", str(0x08000000 + TCOND), "-equ", "NC_MAXN", str(0x08000000 + MAXN), "-equ", "NC_GRANT", str(0x08000000 + GRANT), "-equ", "NC_AURA", str(0x08000000 + AURA), "-equ", "NC_COND", str(0x08000000 + COND), "-equ", "NC_ALIAS2", str(0x08000000 + ALIAS2), "-equ", "NC_BLKF", str(0x08000000 + BLKF), "-equ", "NC_POWB", str(0x08000000 + POWB), "-equ", "NC_BRK", str(0x08000000 + BRK), "-equ", "NC_CFGRID", str(0x08000000 + CFG), "-equ", "NC_CFCELLS", str(0x08000000 + CFC), "-equ", "NC_CFLABELS", str(0x08000000 + CFL), "-equ", "NC_CFSETMAPS", str(0x08000000 + CFS), "-equ", "NC_CFTILES", str(0x08000000 + CFT), "-equ", "NC_SPLITCOL", os.environ.get("NC_SPLIT_COL", "1"), "-equ", "NC_MSGSUB", str(0x08000000 + MSGSUB), "-equ", "NC_XTMSG", str(XTMSG), "-equ", "NC_MAXID", str(NC_MAXID)], cwd=D, capture_output=True, text=True, errors="replace")
 os.remove(tmp)
 said = (r.stdout + r.stderr).strip()
 # (armips 0.11 also exits with 0 after a fatal error, for example when it can't write the ROM)

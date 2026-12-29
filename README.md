@@ -88,8 +88,10 @@ picture is cropped to the window's shape.
   another list name.
 - Tested on one Windows machine only. The placeholder pictures need the Arial Bold font (`arialbd.ttf`).
 - Adjustable effects marked "not tried in a duel yet" in the editor are built from tested parts but were not
-  played. Silent Skill effects work for the player only, not for the computer opponent.
-- New effects that use random choices do nothing in a link duel.
+  played. A Silent Skill you give to a card of your own works for the player only; the computer uses only the
+  Silent Skills of the cards listed in `newcards/share_readme.txt`.
+- New effects that use random choices do nothing in a link duel, and six cards have no special ability there
+  (see `newcards/share_readme.txt`).
 - A ROM built without the Duel Masters 2 ROM cannot be given the original old-card pictures afterwards; rebuild
   with the ROM in place.
 - A save of the English ROM works in the ROM with the new cards, but not the other way round: in the English ROM a deck
@@ -97,11 +99,11 @@ picture is cropped to the window's shape.
 
 ## Differences from the printed cards
 
-The rules text shows the printed ability, but some of the 236 cards do less in this game or choose for you. A few have
-no special ability (Meloppe, Bluum Erkis), some have only a part of it (Miraculous Rebirth does not search), vortex
-evolutions go on one creature, and a card with two races counts only as the first one. The full list is in
-`newcards/share_readme.txt` under "Differences from the printed cards". The card screen shows "PROMO" as the set of all
-new cards; the card file groups them under DM-09 to DM-12.
+The rules text shows the printed ability, and nearly all of the 236 cards now follow it when you play them. What
+still differs:
+the number or civilization a spell asks for is set by picking a card that shows it or by yes / no questions, some
+choices are asked a moment later than on the card, and the computer's own choices are made by simple rules. The
+full list is in `newcards/share_readme.txt` under "Differences from the printed cards".
 
 ## Notes
 

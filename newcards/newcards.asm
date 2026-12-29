@@ -64,6 +64,55 @@ NC2_PH   equ 0x02039914        ; byte: 1 = its first step runs, 2 = its second s
 YW_DEPTH equ 0x02039840        ; "can't be chosen" wrappers: nesting depth; entry d (1..14) at YW_DEPTH + 8 * d
 YW_N     equ 0x020398C0        ; number of swapped records
 YW_LIST  equ 0x020398C4        ; up to 8 x (record, its own id u16)
+BLK_GONE equ 0x02039E3A        ; byte: 1 = a block trigger sent the attacker away (no battle)
+BLU_SHOW equ 0x02039F40        ; byte: 1 = the shield that the player's Bluum Erkis broke is shown (it goes to the hand)
+BLU_SAVE equ 0x02039F48        ; 0x48 bytes: the spare record as it was before Bluum Erkis' cast (DM3 uses it as the "attack the player" target)
+BLU_PEND equ 0x02039F38        ; Bluum Erkis: +0 u16 the spell's id, +2 u8 1 = to cast / 2 = being cast, +3 u8 its owner, +4 the +0xA8 before
+PUT_Q    equ 0x02039FB8        ; 4 words: creatures a card put into the battle zone whose "enters" ability still waits (idle)
+CR_N     equ 0x02039FD0        ; nc_cpustep2: the hand size of a two-step card's owner when it was armed
+RR_OK    equ 0x02039FD1        ; Rapid Reincarnation (NC_STAT4 128): 1 = the player's creature was destroyed, his choice in the hand is open
+DQ       equ 0x0203A140        ; 4 x 12 bytes (card, u16 execution alias, u16 key, -): the player's triggers and choices that wait for an idle (nc_dqpush)
+HOST_CARD equ 0x0203A170       ; the card that runs a host entry now (list id 0x4000 | HOST_K, build_new.py HOSTS); +4 byte HOST_K
+WARP_SKIP equ 0x0203A175       ; byte: nc_warp leaves the player's creatures alone (he chooses: host entry 1)
+DQ_REP   equ 0x0203A176        ; byte: how many times the next nc_dqpush's entry runs (0 = once)
+PLG      equ 0x0203A178        ; Miraculous Plague of the computer: the player's 2 creatures, +8 his 2 mana cards (host entries 6 / 7)
+VX_PICK  equ 0x0203A188        ; the creature the player chose as a vortex evolution's second one (-1: the weakest); +4 byte: candidates
+                               ; nc_vxother found, +5 byte: VX_PICK is one of them; +8 VX_BASE: the creature the evolution went on
+ATK_SAVE equ 0x0203A19C        ; the attacker, while +0xA4 holds the player's Bubble Scarab for its question (nc_st246 puts it back)
+MELT_Q   equ 0x0203A1B8        ; 8 words: the shields Miraculous Meltdown put into a hand - their shield triggers may be used (nc_meltpop, state 450)
+VAL_STEP equ 0x0203A1B5        ; byte: the step of host entries 24 / 25 (the number - 1 / the civilization that is asked now)
+ULEX_CARD equ 0x0203A1DC       ; the effect card whose start nc_ulexsnap saw (0 = none); +4 ULEX_SNAP: 11 bytes, bit k = record k was untapped then
+ULEX_SNAP equ 0x0203A1E0
+SETBUF   equ 0x0203A1F6        ; 5 u16: the set label of a new card on the card screen (nc_setlbl)
+GIANT_HIT equ 0x0203A1EB       ; 11 bytes: bit k = record k (a Bodacious Giant) was attacked this turn (cleared at the turn change)
+RS_LAT   equ 0x0203A1DA        ; byte: 1 = Rise and Shine's cards were put back (state 355): state 301 takes the "blocker" card
+RET9     equ 0x0203A1D9        ; byte: the mode (3 main step, 9 attack step) in which a waiting effect was started at the player's idle; 0 = none
+WILY_H   equ 0x0203A1D8        ; byte: the player's hand cards when a two-step card's second step starts (Wily Carpenter)
+MELT_RUN equ 0x0203A1B4        ; byte: 1 = the shield trigger chain (state 450) runs for one of them (nc_st76 / nc_st257 end it)
+CD_CPU   equ 0x0203A1A8        ; Cosmic Darts (the computer's): its shield spell to cast in its main step (nc_st214); +4 byte: 1 = its targets are being chosen (nc_st223); +5 byte: 1 = the cast runs; +8 the spell
+CD_TGT   equ 0x0203A1A4        ; Cosmic Darts: the DM3 spell whose targets the player chooses first (state 158, nc_st158)
+CD_LOOK  equ 0x0203A1A0        ; Cosmic Darts: the player's shield that is face up while he looks at it (host entries 21 / 22)
+ATK_ASK  equ 0x0203A198        ; this attack's questions to the player (nc_st64): byte 0 Dolzarks, byte 1 Bubble Scarabs still to ask
+DQ_RUN   equ 0x02039FDE        ; u16: the key of the next nc_dqpush: 0 the card's own entry, an id = that card's entry (EI_SWAP), 0x4000 | k = host entry k
+LN_Q     equ 0x02039FDD        ; byte: 1 = Warped Lunatron's paid untaps of this turn start are still to be asked (nc_lnxfer)
+CB_Q     equ 0x02039FE0        ; 4 words: the computer's creatures whose Silent Skill shield break waits for its attack step (nc_st215)
+CM_DONE  equ 0x02039FDC        ; byte: Comet Eye's end-of-turn untap already ran in this turn's untap step (nc_comet1)
+CG_PEND  equ 0x02039FD8        ; the computer's Silent Skill grant (a TG_LIST entry) until its turn-start work is done
+VX_PEND  equ 0x02039FD4        ; a vortex evolution that is leaving its battle zone (nc_vxpre / nc_vxpost)
+MR_COST  equ 0x02039FC8        ; byte: 1 + the cost of the creature Miraculous Rebirth destroyed (0 = none); +4 MR_TGT the creature
+                               ; it chose (until that one goes to the graveyard)
+BLKLAT   equ 0x02039FB0        ; the blocker whose block's state 290 ran (Agira once per block); +4 NEMLAT the attacker whose
+                               ; unblocked attack's state 950 ran (Nemonex once per attack)
+BLU_HIDE equ 0x02039FA8        ; the shield whose spell Bluum Erkis' owner casts, while it is in no zone; +4 u8 its graveyard zone byte
+MEL_SAVE equ 0x02039FA0        ; the player chooses for the computer's effect (Meloppe) until state 223: byte 1, the mode, [r9+0x33]; +4 the +0xAC card
+MEL_CPU  equ 0x02039F94        ; byte: 1 = the player's effect chooses the computer's shields and a Meloppe is out: the
+                               ; computer picks them (nc_st160)
+IKZ_PEND equ 0x02039F98        ; the creature that Ikaz' block untaps after the battle (state 138), or 0
+EI_LAT   equ 0x02039F41        ; byte: 1 = this turn's Evil Incarnate effects were started
+EI_RES   equ 0x02039F42        ; byte: 1 = the player's turn start (state 45) waits for them, 2 = back to it
+EI_SWAP  equ 0x02039F30        ; a card that runs another card's entry under that card's id; +4 u16 its own id, +6 u16 0, or
+                               ; that card's id once the choice began and it has its own id again (nc_eishow)
+EI_Q     equ 0x02039F20        ; word: how many Evil Incarnate triggers of the player's turn start are left; +4 u16 the card's id
 
 .macro far_jump, at, reg, target
 .org at
@@ -379,6 +428,39 @@ tramp_f:
 ST63     equ readu32(IN, 0x00009898)    ; state 63's handler (an attack: the attacker and its target are set)
 .org 0x08009898
     .word nc_st63
+ST76     equ readu32(IN, 0x000098CC)    ; state 76 / 257: the end of a shield trigger chain in the player's / computer's turn
+.org 0x080098CC
+    .word nc_st76
+ST257    equ readu32(IN, 0x00009BA0)
+.org 0x08009BA0
+    .word nc_st257
+ST50     equ readu32(IN, 0x00009864)    ; state 50 (the player pressed A on a hand card: "Use X.")
+.org 0x08009864
+    .word nc_st50
+ST355    equ readu32(IN, 0x00009D28)    ; state 355 (the top cards of a deck are put back in an order)
+.org 0x08009D28
+    .word nc_st355
+ST323    equ readu32(IN, 0x00009CA8)    ; state 323 (a two-part "look": the next part)
+.org 0x08009CA8
+    .word nc_st323
+ST65     equ readu32(IN, 0x000098A0)    ; state 65's handler (the player's attack, after the attacker's "whenever this creature attacks")
+.org 0x080098A0
+    .word nc_st65
+ST246    equ readu32(IN, 0x00009B74)    ; state 246's handler (the same in the computer's attack)
+.org 0x08009B74
+    .word nc_st246
+ST214    equ readu32(IN, 0x00009AF4)    ; state 214: the computer's main step, between its actions
+.org 0x08009AF4
+    .word nc_st214
+ST215    equ readu32(IN, 0x00009AF8)    ; state 215: the computer's attack step, between its attacks
+.org 0x08009AF8
+    .word nc_st215
+ST290    equ readu32(IN, 0x00009C24)    ; state 290: a block (the blocker at +0xAC)
+.org 0x08009C24
+    .word nc_st290
+ST950    equ readu32(IN, 0x0000A674)    ; state 950: an attack that was not blocked
+.org 0x0800A674
+    .word nc_st950
 .org 0x08021298
     bl   tramp_th                         ; was bl 0x0803A70C(602 Glena Vuele, 8 | the trigger user's opponent, &n)
 
@@ -413,6 +495,12 @@ tramp_j:
 .if . > 0x08033328
 .error "Silent Skill trampolines overflow"
 .endif
+.if readu16(IN, 0x00015D14) != 0x2101 || readu32(IN, 0x00015D16) != 0xF83DF016
+.error "the computer's untap step moved"
+.endif
+.org 0x08015D14                          ; state 203: the computer's tapped card r0 = r7 is untapped - Terradragon
+    bl   tramp_cuntap                     ; Cusdalf / Warped Lunatron
+    nop
 .org 0x0800B30A
     bl   tramp_g                          ; r0 = r7 = tapped card -> untap it or queue its Silent Skill
     nop
@@ -431,6 +519,40 @@ tramp_j:
 .endif
 .org 0x08009C58                          ; state 303 (the marked cards move)
     .word nc_st303
+.if readu32(IN, 0x00009C50) != 0x0801A1F4
+.error "state table entry of state 301 moved"
+.endif
+.org 0x08009C50                          ; state 301 (an effect ends): a block trigger whose target the computer chose
+    .word nc_st301
+.if readu32(IN, 0x000098D0) != 0x0800CF50 || readu32(IN, 0x00009BA4) != 0x080184B6
+.error "state table entries of states 77 / 258 moved"
+.endif
+.if readu32(IN, 0x00009EA8) != 0x08021080
+.error "state table entry of state 451 moved"
+.endif
+.org 0x08009EA8                          ; state 451 (the "use the shield trigger?" question)
+    .word nc_st451
+.if readu32(IN, 0x00009850) != 0x0800B392 || readu32(IN, 0x00009AD0) != 0x08015DAA
+.error "state table entries of states 45 / 205 moved"
+.endif
+.org 0x08009850                          ; state 45 / 205 (the player's / computer's draw after the untap): Evil Incarnate
+    .word nc_st40
+.org 0x08009AD0
+    .word nc_st200
+.if readu32(IN, 0x000099C4) != 0x0800E83A
+.error "state table entry of state 138 moved"
+.endif
+.if readu32(IN, 0x00009A1C) != 0x08015120
+.error "state table entry of state 160 moved"
+.endif
+.org 0x08009A1C                          ; state 160 (the computer's pick): Meloppe
+    .word nc_st160
+.org 0x080099C4                          ; state 138 (an attack is over): Ikaz' untap after the battle
+    .word nc_st138
+.org 0x080098D0                          ; state 77 / 258 (after a broken shield, the player's / computer's attack):
+    .word nc_st77                         ; Bluum Erkis' owner casts the shield trigger spell
+.org 0x08009BA4
+    .word nc_st258
 ; spell numbers (in the old triggered-effect list 0x08213418, unused since build_new.py moved it): case 524 of the
 ; spell switch 0x0801A616 (one creature +2000 until the end of the turn: counter step 0x100000 in +0x24 bits 20-23)
 ; and case 120 / 479 of 0x0801886E (deck search: filter [sp + 0xC] = 1 creature) -> the card's own step / filter
@@ -470,6 +592,12 @@ tramp_cm:                                 ; from 0x08015568 (r7 = the CPU's pick
 .align 4
 @@pcm:
     .word nc_cpumark + 1
+tramp_hl:                                 ; from 0x0801136E (the cursor is on the computer's hand)
+    ldr  r0, [@@phl]
+    bx   r0
+.align 4
+@@phl:
+    .word nc_handlbl + 1
 tramp_tf:                                 ; from 0x080081A4 (the target filter switch; r5 = the candidate)
     ldr  r0, [@@ptf]
     bx   r0
@@ -482,6 +610,98 @@ tramp_th:                                 ; from 0x08021298 (a shield trigger wa
 .align 4
 @@pth:
     .word nc_thorn + 1
+tramp_mel:                                ; from 0x0800C990 / 0x08017FC4 (does the defender choose the shield?)
+    ldr  r3, [@@pmel]
+    bx   r3
+.align 4
+@@pmel:
+    .word nc_meloppe + 1
+tramp_cuntap:                             ; from 0x08015D14 (the computer's untap step)
+    ldr  r3, [@@pcu]
+    bx   r3
+.align 4
+@@pcu:
+    .word nc_cuntap + 1
+tramp_b87:                                ; from 0x0800CDA0 / 0x080183D2
+    ldr  r3, [@@pb87]
+    bx   r3
+.align 4
+@@pb87:
+    .word nc_b87 + 1
+tramp_303id:                              ; from 0x0801B428
+    ldr  r3, [@@p303]
+    bx   r3
+.align 4
+@@p303:
+    .word nc_303id + 1
+tramp_blushow:                            ; from 0x0802103C
+    ldr  r3, [@@pbsh]
+    bx   r3
+.align 4
+@@pbsh:
+    .word nc_blushow + 1
+tramp_blumsg:                             ; from 0x08021064
+    ldr  r3, [@@pbmsg]
+    bx   r3
+.align 4
+@@pbmsg:
+    .word nc_blumsg + 1
+tramp_bluai:                              ; from 0x08021036
+    ldr  r3, [@@pbai]
+    bx   r3
+.align 4
+@@pbai:
+    .word nc_bluai + 1
+tramp_pt:                                 ; from the three checks of DB 23.5 (0x0803364C(record, 0x20000000))
+    ldr  r2, [@@ppt]
+    bx   r2
+.align 4
+@@ppt:
+    .word nc_pulsar + 1
+.if readu32(IN, 0x0000C990) != 0xFD4EF01A || readu32(IN, 0x00017FC4) != 0xFA34F00F
+.error "0x0800C990 / 0x08017FC4 are not calls of 0x08027430"
+.endif
+.org 0x0800C990
+    bl   tramp_mel                        ; the player's attack on a shield (state 530): Kyuroro / Meloppe
+.org 0x08017FC4
+    bl   tramp_mel                        ; the computer's attack on a shield (state 560)
+.if readu32(IN, 0x000089FC) != 0xFE26F02A || readu32(IN, 0x00027A7E) != 0xFDE5F00B || readu32(IN, 0x0003CEA0) != 0xFBD4F7F6
+.error "0x080089FC / 0x08027A7E / 0x0803CEA0 are not calls of 0x0803364C"
+.endif
+.org 0x080089FC
+    bl   tramp_pt                         ; "instead of a shield" (Pulsar Tree): the player's choice filter
+.org 0x08027A7E
+    bl   tramp_pt                         ; is there one
+.org 0x0803CEA0
+    bl   tramp_pt                         ; the computer's choice
+.if readu32(IN, 0x0000CDA0) != 0x20D98B01 || readu32(IN, 0x000183D2) != 0x20D98B01
+.error "the Bolmeteus id checks of the shield break (states 87 / 253) moved"
+.endif
+.if readu32(IN, 0x0001B428) != 0xF9CEF014
+.error "state 303's id lookup moved"
+.endif
+.org 0x0801B428                          ; state 303: the id that decides how the chosen card moves (was bl 0x0802F7C8)
+    bl   tramp_303id
+.org 0x0800CDA0                          ; state 87 (the player's attacker breaks a shield): "is it Bolmeteus (434)?"
+    bl   tramp_b87                        ; -> r0 = 0: the shield goes to the graveyard (also Bluum Erkis)
+    cmp  r0, #0
+    nop
+.org 0x080183D2                          ; the same for the computer's attacker
+    bl   tramp_b87
+    cmp  r0, #0
+    nop
+.if readu32(IN, 0x00021036) != 0x28009808
+.error "state 450's shield trigger decision moved"
+.endif
+.org 0x08021036                          ; state 450: "is the shield trigger used?" (was ldr r0, [sp, #0x20]; cmp r0, #0)
+    bl   tramp_bluai
+.if readu32(IN, 0x0002103C) != 0x30334648 || readu32(IN, 0x00021064) != 0xFC88F00B
+.error "state 450's not-used / used paths moved"
+.endif
+.org 0x0802103C                          ; state 450, trigger not used: "whose shield?" (was mov r0, r9; add r0, #0x33)
+    bl   tramp_blushow                    ; -> r0 = the address of that byte
+.org 0x08021064                          ; state 450, trigger used: the "went to the hand" message (0x0802C978)
+    bl   tramp_blumsg
 .org 0x0801B1F6
     bl   tramp_spv                        ; was movs r1, #0x80; lsls r1, #13
 .org 0x08019F54
@@ -508,9 +728,20 @@ tramp_th:                                 ; from 0x08021298 (a shield trigger wa
 .if readu32(IN, 0x00009A14) != 0x080131C4 || readu32(IN, 0x00015568) != 0x21406878
 .error "state 158 entry / 0x08015568 changed"
 .endif
+.if readu32(IN, 0x0001136E) != 0x31344649 || readu16(IN, 0x00011372) != 0x2002
+.error "0x0801136E (the cursor's area: the opponent's hand) changed"
+.endif
+.org 0x0801136E
+    bl   tramp_hl                         ; was mov r1, sb; adds r1, #0x34; movs r0, #2
+    mov  r8, r8
 .org 0x08009A14                          ; state 158 (choose the targets)
     .word nc_st158
 ST223    equ readu32(IN, 0x00009B18)    ; state 223's handler
+.if readu32(IN, 0x00009B1C) != 0x08016774
+.error "state table entry of state 224 moved"
+.endif
+.org 0x08009B1C                          ; state 224 (the choice's other end: actions that look at cards): Meloppe
+    .word nc_st224
 .org 0x08009B18                          ; state 223 (back from the target choice)
     .word nc_st223
 .org 0x08015568
@@ -543,11 +774,22 @@ ST223    equ readu32(IN, 0x00009B18)    ; state 223's handler
 .endif
     far_jump 0x08003B9C, r2, nc_lookmsg
 
+; ------------------------------------------------------------------ the set label of the card screen
+; 0x08046220: movs r2, #5; movs r3, #1; bl 0x0803DC78 draws the 5 tiles of frame r1 (0x0803DEDC: DM-05..DM-08 by id,
+; "PROMO" from id 661) of the panel set's "set" map r0. A new card with NC_SETNO 9..12 gets "DM-09".."DM-12": the
+; frame's "DM-" tiles and digits of the same panel set's "digits" map (its entry d is the digit d), in SETBUF.
+.if readu32(IN, 0x00046220) != 0x23012205 || readu32(IN, 0x00046224) != 0xFD28F7F7
+.error "0x08046220 is not the set label's draw call"
+.endif
+    far_jump 0x08046220, r2, nc_setlbl
+
 ; ------------------------------------------------------------------ extra turns (Bombazar, Dragon of Destiny)
 ; DM3's turn change (0x0800F6B2, both players): the byte [0x02010860 + 0x335] counts extra turns (Balesk Baj 638 adds
 ; 1 at 0x08023894); when it is not 0 it goes down by 1, the player whose turn ends takes the next turn too, and
 ; [+0x260] |= 8. The byte's two top bits are Bombazar's now (nc_xturn / nc_xtchg): bit 7 = the next extra turn is
-; Bombazar's, bit 6 = the turn that runs is that extra turn: at its end its player loses the duel.
+; Bombazar's, bit 6 = the turn that runs is that extra turn: at its end its player loses the duel; bits 4 / 5 = the
+; player's / the computer's next turn is that extra turn (a Bombazar put into the battle zone in the opponent's
+; turn). The counter is the low 4 bits.
 .if readu32(IN, 0x0000F6B4) != 0x78081899 || readu32(IN, 0x0000F6B8) != 0xD00E2800
 .error "0x0800F6B4 is not the extra-turn counter of the turn change"
 .endif
@@ -1930,6 +2172,234 @@ nc_civpaid:
 
 .pool
 
+; nc_rstake(r0 = Rise and Shine, after its owner put the top 4 cards of his deck back in his order - state 355, the
+; first one he picked is the lowest of them): the first one he picked that has "blocker" (0x08031AB0) goes to his
+; hand, the others go to the bottom of his deck in that order
+nc_rstake:
+    push {r4-r7, lr}
+    ldrb r7, [r0, #2]
+    mov  r1, #1
+    and  r7, r1
+    mov  r1, #0x80
+    orr  r7, r1                           ; his deck's zone byte
+    mov  r0, r7
+    bl   nc_zcount
+    mov  r6, r0                           ; cards in it
+    mov  r5, #4
+    cmp  r6, r5
+    bhs  @@n4
+    mov  r5, r6
+@@n4:                                     ; r5 = the revealed cards (places 0 .. r5 - 1)
+    mov  r4, r5
+@@f:
+    sub  r4, #1
+    bmi  @@rest
+    mov  r0, r4
+    bl   @@at
+    cmp  r0, #0
+    beq  @@f
+    push {r0}
+    ldr  r3, =0x08031AB1
+    bl   bx_r3
+    lsl  r1, r0, #24
+    pop  {r0}
+    cmp  r1, #0
+    beq  @@f
+    mov  r1, #0x7F
+    and  r1, r7
+    mov  r2, #0x40
+    orr  r1, r2
+    bl   nc_fromdeck
+    sub  r5, #1
+    sub  r6, #1
+@@rest:
+    cmp  r5, #0
+    beq  @@x
+    cmp  r6, r5
+    bls  @@x
+    ldr  r4, =0x020113BC
+    mov  r2, #82
+@@r:
+    ldrb r0, [r4, #2]
+    cmp  r0, r7
+    bne  @@rn
+    ldrb r0, [r4, #0x1A]
+    cmp  r0, r5
+    bhs  @@up
+    add  r0, r6
+    sub  r0, r5
+    b    @@st
+@@up:
+    sub  r0, r5
+@@st:
+    strb r0, [r4, #0x1A]
+@@rn:
+    add  r4, #0x48
+    sub  r2, #1
+    bne  @@r
+@@x:
+    mov  r0, #0x7F
+    and  r0, r7
+    mov  r1, #0x40
+    orr  r0, r1
+    bl   nc_zrepaint
+    pop  {r4-r7}
+    pop  {r0}
+    bx   r0
+@@at:                                     ; r0 = a place -> r0 = the card of the deck r7 there (0 = none)
+    ldr  r1, =0x020113BC
+    mov  r2, #82
+@@al:
+    ldrb r3, [r1, #2]
+    cmp  r3, r7
+    bne  @@an
+    ldrb r3, [r1, #0x1A]
+    cmp  r3, r0
+    bne  @@an
+    mov  r0, r1
+    bx   lr
+@@an:
+    add  r1, #0x48
+    sub  r2, #1
+    bne  @@al
+    mov  r0, #0
+    bx   lr
+
+.pool
+
+; ------------------------------------------------------------------ Ulex and "tap all" effects
+; Ulex (NC_STAT 4) can't be tapped by its opponent's spells and abilities. Targeted taps can't choose it (nc_tfilt);
+; an effect that taps all creatures does tap it - so: nc_ulexsnap(r0 = the effect card at state 300, kept) notes
+; once per effect which records are untapped, and nc_ulexfix (the next idle frame, or the computer's next step)
+; untaps every Ulex of the effect owner's opponent that was untapped then.
+nc_ulexsnap:
+    push {r0, r4-r6, lr}
+    ldr  r1, =ULEX_CARD
+    ldr  r2, [r1]
+    cmp  r2, r0
+    beq  @@x
+    str  r0, [r1]
+    ldr  r5, =ULEX_SNAP
+    mov  r0, #0
+    str  r0, [r5]
+    str  r0, [r5, #4]
+    strh r0, [r5, #8]                     ; (11 bytes: GIANT_HIT follows)
+    strb r0, [r5, #10]
+    ldr  r4, =0x020113BC
+    mov  r6, #0
+@@l:
+    ldrb r0, [r4, #1]
+    lsl  r0, r0, #29
+    bmi  @@n
+    lsr  r1, r6, #3
+    ldrb r0, [r5, r1]
+    mov  r2, #7
+    and  r2, r6
+    mov  r3, #1
+    lsl  r3, r2
+    orr  r0, r3
+    strb r0, [r5, r1]
+@@n:
+    add  r4, #0x48
+    add  r6, #1
+    cmp  r6, #82
+    blo  @@l
+@@x:
+    pop  {r0, r4-r6}
+    pop  {r1}
+    bx   r1
+
+nc_ulexfix:
+    push {r4-r7, lr}
+    ldr  r0, =ULEX_CARD
+    ldr  r7, [r0]
+    cmp  r7, #0
+    beq  @@x
+    mov  r1, #0
+    str  r1, [r0]
+    ldrb r7, [r7, #2]
+    mov  r1, #1
+    and  r7, r1                           ; the effect's owner
+    ldr  r4, =0x020113BC
+    mov  r5, #0
+    mov  r6, #0
+@@l:
+    ldrb r0, [r4, #2]
+    lsr  r1, r0, #1
+    cmp  r1, #4
+    bne  @@n
+    mov  r1, #1
+    and  r0, r1
+    cmp  r0, r7
+    beq  @@n
+    ldrb r0, [r4, #0x1A]
+    cmp  r0, #0
+    bne  @@n
+    ldrb r0, [r4, #1]
+    lsl  r0, r0, #29
+    bpl  @@n
+    ldr  r1, =ULEX_SNAP
+    lsr  r2, r5, #3
+    ldrb r1, [r1, r2]
+    mov  r2, #7
+    and  r2, r5
+    lsr  r1, r2
+    lsl  r1, r1, #31
+    beq  @@n
+    ldrh r0, [r4, #0x18]
+    ldr  r2, =697
+    sub  r0, r0, r2
+    bmi  @@n
+    ldr  r2, =NC_MAXID - 697
+    cmp  r0, r2
+    bhi  @@n
+    ldr  r2, =NC_STAT
+    ldrb r0, [r2, r0]
+    mov  r2, #4
+    tst  r0, r2
+    beq  @@n
+    ldrb r0, [r4, #1]
+    bic  r0, r2
+    strb r0, [r4, #1]
+    mov  r6, #1
+@@n:
+    add  r4, #0x48
+    add  r5, #1
+    cmp  r5, #82
+    blo  @@l
+    cmp  r6, #0
+    beq  @@x
+    mov  r0, #8
+    bl   nc_zrepaint
+    mov  r0, #9
+    bl   nc_zrepaint
+@@x:
+    pop  {r4-r7}
+    pop  {r0}
+    bx   r0
+
+.pool
+
+; state 355 (the player puts the top cards of his deck back in his order): for Rise and Shine (867), RS_LAT = 1
+nc_st355:
+    ldr  r0, =0x02010918
+    ldr  r0, [r0]
+    ldr  r1, =0x02000000
+    cmp  r0, r1
+    blo  @@orig
+    ldrh r0, [r0, #0x18]
+    ldr  r1, =867
+    cmp  r0, r1
+    bne  @@orig
+    ldr  r1, =RS_LAT
+    mov  r0, #1
+    strb r0, [r1]
+@@orig:
+    ldr  r0, =ST355
+    mov  pc, r0
+
+.pool
+
 ; (was 0x08027D74) r0 = record, r1 = zone: the original move, then a multicolored card in a mana zone is tapped
 nc_tozone:
     push {r4, r5, lr}
@@ -2056,9 +2526,31 @@ nc_tozone:
     sub  r0, #1
     strb r0, [r2, r1]
 @@mv2:
+    mov  r0, r4                           ; a vortex evolution that leaves the battle zone
+    mov  r1, r5
+    ldr  r3, =nc_vxpre + 1
+    bl   bx_r3
+    cmp  r0, #0
+    beq  @@vgo
+    b    @@ret                            ; (a card under a Soul Phoenix: it stays)
+@@vgo:
+    mov  r0, r4                           ; Rapid Reincarnation's choice in the hand: into the battle zone
+    mov  r1, r5
+    bl   nc_rrdest
+    mov  r5, r0
+    mov  r0, r4                           ; Miraculous Rebirth's deck search: the creature goes into the battle zone
+    mov  r1, r5
+    bl   nc_mrdest
+    mov  r5, r0
     mov  r0, r4
     mov  r1, r5
     bl   @@orig
+    mov  r0, r4
+    mov  r1, r5
+    bl   nc_mrput
+    mov  r0, r4
+    ldr  r3, =nc_vxpost + 1
+    bl   bx_r3
     ldr  r0, =0x02010901                  ; the computer's draw / mana step (mode 0x14 / 0x15): the first move there
     ldrb r0, [r0]                         ; (normally his turn-start draw) starts his turn's turn-start work (once:
     cmp  r0, #0x14                        ; TURNLAT)
@@ -2247,6 +2739,18 @@ nc_ws_count:
 nc_trigchk:
     push {r4, lr}
     mov  r4, r0
+    ldr  r1, =HOST_CARD                   ; a card that runs a host entry: always (whatever abilities it has)
+    ldr  r2, [r1]
+    cmp  r2, r4
+    bne  @@nhost
+    ldrb r1, [r1, #4]
+    cmp  r1, #0
+    beq  @@nhost
+    mov  r0, #1
+    pop  {r4}
+    pop  {r1}
+    bx   r1
+@@nhost:
     bl   nc_two_arm                       ; a two-step summon effect: NC2_CARD / phase
     mov  r0, r4
     bl   nc_trigcond                      ; NC_COND: "destroy a creature that has blocker" needs one
@@ -2504,6 +3008,7 @@ nc_rpt_of:
 nc_ss_untap:
     push {r4, lr}
     mov  r4, r0
+    bl   nc_comet1
     ldr  r1, =0x020113BC                  ; its owner's new turn: it has not broken a shield this turn (BROKE)
     mov  r2, #0
 @@bk:
@@ -2575,7 +3080,45 @@ nc_ss_untap:
 ; (state 400 with the card at [0x02010918]) instead of this idle frame
 nc_ss_tick:
     push {r0-r2, r4, r5, lr}
+    bl   nc_ulexfix                       ; (an effect that tapped the opponent's Ulex: untapped again)
     bl   nc_grant_update                  ; granted abilities for this frame (blocker / slayer / speed attacker)
+    ldr  r2, =EI_RES                      ; the player's turn start waits for his Evil Incarnate choices (nc_st40)
+    ldrb r1, [r2]
+    cmp  r1, #1
+    bne  @@nres
+    ldr  r1, =0x02010901                  ; (the turn start's mode, or 3 after an effect: none is running, no
+    ldrb r1, [r1]                         ; card is being chosen)
+    cmp  r1, #3
+    beq  @@resgo
+    ldrb r0, [r2, #3]
+    cmp  r1, r0
+    bne  @@nres
+@@resgo:
+    ldr  r1, =EI_Q
+    ldr  r1, [r1]
+    cmp  r1, #0
+    beq  @@rdone
+    b    @@ncd
+@@rdone:
+    push {r2, r3}                         ; (then Warped Lunatron's paid untaps, through the same queue)
+    bl   nc_lnxfer
+    pop  {r2, r3}
+    cmp  r0, #0
+    beq  @@rd2
+    b    @@ncd
+@@rd2:
+    mov  r1, #2                           ; all done: the turn start again, in its own mode
+    strb r1, [r2]
+    ldrb r1, [r2, #3]
+    ldr  r0, =0x02010901
+    strb r1, [r0]
+    mov  r0, #45
+    ldr  r3, =0x080256D9
+    bl   bx_r3
+    pop  {r0-r2, r4, r5}
+    pop  {r3}
+    bx   r3
+@@nres:
     ldr  r2, =SB_ACT                      ; a Silent Skill shield break is over (the battle flow ends in mode 9)?
     ldrb r1, [r2]
     cmp  r1, #0
@@ -2601,6 +3144,9 @@ nc_ss_tick:
     mov  r0, r3
     bl   nc_turnclr
     pop  {r3}
+    ldr  r1, =RET9
+    mov  r2, #0
+    strb r2, [r1]
 @@nclr:
     cmp  r3, #2                           ; (outside the mana steps: the turn-start latch opens again)
     beq  @@nl
@@ -2616,8 +3162,19 @@ nc_ss_tick:
     cmp  r3, #9                           ; (the attack step's idle too: a summon that empties the hand goes there)
     beq  @@m3
     cmp  r3, #3
-    bne  @@orig
+    beq  @@m3
+    b    @@orig
 @@m3:
+    ldr  r2, =RET9                        ; a waiting effect that was started at an idle has ended: the step it
+    ldrb r1, [r2]                         ; started in again (DM3 ends some in the main step's mode 3, some in the
+    cmp  r1, #0                           ; attack step's mode 9)
+    beq  @@m3b
+    mov  r3, r1
+    mov  r1, #0
+    strb r1, [r2]
+    ldr  r1, =0x02010901
+    strb r3, [r1]
+@@m3b:
     ldr  r2, =NC2_CARD                    ; a two-step card's step still marked running at the Main idle: its end
     ldr  r1, [r2]                         ; event was not seen (a mandatory summon effect ends through 136-138, not
     cmp  r1, #0                           ; 0x080370CE) - end it now (phase 2 / SM_AGAIN)
@@ -2629,6 +3186,15 @@ nc_ss_tick:
     bl   nc_two_end
     pop  {r0, r3}
 @@n2e:
+    push {r0, r3}                         ; Miraculous Meltdown: the computer may use a shield's trigger
+    bl   nc_meltpop
+    mov  r1, r0
+    pop  {r0, r3}
+    cmp  r1, #0
+    beq  @@nmelt
+    ldr  r0, =450
+    b    @@cdst
+@@nmelt:
     ldr  r2, =CD_PEND                     ; Cosmic Darts: cast the chosen shield spell (still the player's shield)
     ldr  r5, [r2]
     cmp  r5, #0
@@ -2639,9 +3205,27 @@ nc_ss_tick:
     cmp  r1, #0x10
     bne  @@ncd
     mov  r0, r5                           ; (a DM3 spell that needs a target is not cast - "you may": its targets
-    bl   nc_cdok                          ; are chosen before state 300, which this cast starts at)
-    cmp  r0, #0
+    bl   nc_cdok                          ; are chosen before state 300: state 158 first, as DM3's shield trigger
+    mov  r4, r0                           ; cast 454 does - if it has a target, 0x0802D1C8; else it is not cast)
+    cmp  r4, #0
+    bne  @@cdgo
+    mov  r0, r5
+    ldr  r3, =0x0802D1C9
+    bl   bx_r3
+    lsl  r0, r0, #24
     beq  @@ncd
+    ldr  r1, =CD_TGT
+    str  r5, [r1]
+    ldr  r1, =0x02010860 + 0xA4
+    str  r5, [r1]
+    ldr  r1, =0x02010860 + 0xAC
+    str  r5, [r1]
+    ldr  r1, =0x02010860 + 0x25C          ; (bit 0x10, as state 405 sets it for a triggered effect: state 223 goes
+    ldr  r0, [r1]                         ; on to the effect, not to the cost)
+    mov  r2, #0x10
+    orr  r0, r2
+    str  r0, [r1]
+@@cdgo:
     ldr  r1, =0x02010918
     str  r5, [r1]
     mov  r0, r5                           ; into the casting zone 2 (as a spell played from the hand: after it
@@ -2649,12 +3233,94 @@ nc_ss_tick:
     mov  r2, #0
     bl   nc_fxmove
     ldr  r0, =300                         ; (the spell's effect directly: no cost step)
+    cmp  r4, #0
+    bne  @@cdst
+    mov  r0, #158
+@@cdst:
     ldr  r3, =0x080256D9
     bl   bx_r3
     pop  {r0-r2, r4, r5}
     pop  {r3}
     bx   r3
 @@ncd:
+    ldr  r2, =EI_Q                        ; Evil Incarnate: the player destroys one of his creatures (state 400 with
+    ldr  r5, [r2]                         ; the Evil Incarnate; at his turn start, see nc_st40)
+    cmp  r5, #0
+    beq  @@nei
+    ldr  r1, =0x02010901
+    ldrb r1, [r1]
+    cmp  r1, #3
+    beq  @@eigo
+    ldr  r1, =EI_RES
+    ldrb r1, [r1]
+    cmp  r1, #1
+    bne  @@nei
+@@eigo:
+    sub  r5, #1                           ; one of the turn start's triggers (EI_Q: how many are left; +4 the
+    str  r5, [r2]                         ; Evil Incarnate's id) - they stay when their Evil Incarnate has left
+    mov  r0, #0
+    bl   nc_bzcount
+    cmp  r0, #0
+    bne  @@eihas
+    ldr  r2, =EI_Q                        ; (no creature left: the rest does nothing)
+    str  r0, [r2]
+    b    @@nei
+@@eihas:
+    ldr  r5, =EI_Q                        ; (Warped Lunatron's entry: always one of his creatures under its id)
+    ldrh r5, [r5, #4]
+    ldr  r4, =873
+    cmp  r5, r4
+    beq  @@eisw
+    ldr  r5, =0x020113BC                  ; the effect card: one of the player's Evil Incarnates, else one of his
+    mov  r4, #40                          ; creatures, which runs the Evil Incarnate's entry under its id
+@@eio:                                    ; (EI_SWAP: "your creatures" are the effect card's owner's)
+    ldrb r1, [r5, #2]
+    cmp  r1, #8
+    bne  @@eion
+    ldrb r1, [r5, #0x1A]
+    cmp  r1, #0
+    bne  @@eion
+    ldrh r0, [r5, #0x18]
+    bl   nc_stat2of
+    mov  r1, #32
+    tst  r0, r1
+    bne  @@eist
+@@eion:
+    add  r5, #0x48
+    sub  r4, #1
+    bne  @@eio
+@@eisw:
+    ldr  r0, =0x020113BC
+    mov  r1, #40
+@@eic:
+    ldrb r2, [r0, #2]
+    cmp  r2, #8
+    bne  @@ein
+    ldrb r2, [r0, #0x1A]
+    cmp  r2, #0
+    beq  @@eif
+@@ein:
+    add  r0, #0x48
+    sub  r1, #1
+    bne  @@eic
+    b    @@nei
+@@eif:
+    ldr  r1, =EI_SWAP
+    str  r0, [r1]
+    ldrh r2, [r0, #0x18]
+    strh r2, [r1, #4]
+    mov  r2, #0
+    strh r2, [r1, #6]
+    ldr  r2, =EI_Q
+    ldrh r2, [r2, #4]
+    strh r2, [r0, #0x18]
+    mov  r5, r0
+@@eist:
+    ldr  r1, =0x02010860 + 0xA4           ; (the card whose owner chooses, state 158: +0xAC, set from +0xA4 - at a
+    str  r5, [r1]                         ; turn's start still the last turn's card)
+    str  r5, [r1, #8]
+    b    @@start2
+@@nei:
     ldr  r2, =SM_AGAIN                    ; run a repeated summon effect once more?
     ldr  r5, [r2]
     cmp  r5, #0
@@ -2663,7 +3329,28 @@ nc_ss_tick:
     str  r5, [r1]
     ldr  r1, =EFF_OVR
     str  r5, [r1]
-    b    @@nsm
+    push {r3}                             ; a creature that a card put into the battle zone: its "when you put this
+    bl   nc_putpop                        ; creature into the battle zone" ability runs now
+    pop  {r3}
+    cmp  r0, #0
+    bne  @@puth
+    push {r3}                             ; a trigger of the player that waited for this idle (DQ: Pharzi, Turtle
+    bl   nc_dqpop                         ; Horn)
+    pop  {r3}
+    cmp  r0, #0
+    beq  @@nsm
+@@puth:
+    mov  r2, r3                           ; RET9 = the step it starts in (a Silent Skill run passes through mode 9
+    ldr  r1, =SS_CUR                      ; in the main step: 3)
+    ldr  r1, [r1]
+    cmp  r1, #0
+    beq  @@puth2
+    mov  r2, #3
+@@puth2:
+    ldr  r1, =RET9
+    strb r2, [r1]
+    mov  r5, r0
+    b    @@start2
 @@smh:
     mov  r1, #0
     str  r1, [r2]
@@ -2741,6 +3428,19 @@ nc_ss_tick:
 ; (0x08021852) r0 = 406 (the triggered effect is not used): a running Silent Skill that was declined -> untap
 nc_ss_406:
     push {r0, r4, lr}
+    bl   nc_funkyno
+    bl   nc_pinno
+    bl   nc_valno
+    ldr  r1, =EI_Q                        ; Warped Lunatron's paid untap declined: he is not asked again this turn
+    ldrh r2, [r1, #4]
+    ldr  r3, =873
+    cmp  r2, r3
+    bne  @@nln
+    mov  r2, #0
+    str  r2, [r1]
+@@nln:
+    bl   nc_eirest
+    bl   nc_rrclr
     ldr  r1, =ACT_CARD
     mov  r2, #0
     str  r2, [r1]
@@ -2785,6 +3485,8 @@ nc_ss_406:
 ; (0x080370D0) r0 = 3: a triggered effect is over -> no Silent Skill is running
 nc_ss_done:
     push {r0, r4, lr}
+    bl   nc_eirest
+    bl   nc_rrclr
     ldr  r1, =ACT_CARD
     mov  r2, #0
     str  r2, [r1]
@@ -2847,6 +3549,14 @@ nc_ss_done:
     pop  {r0}
     ldr  r3, =0x080256D9
     bl   bx_r3
+    ldr  r1, =EI_RES                      ; an Evil Incarnate's choice at the turn start: the step stays the turn
+    ldrb r0, [r1]                         ; start's (not 3, Main)
+    cmp  r0, #1
+    bne  @@nres
+    ldrb r0, [r1, #3]
+    ldr  r1, =0x02010901
+    strb r0, [r1]
+@@nres:
     pop  {r4}
     pop  {r0}
     bx   r0
@@ -2864,6 +3574,22 @@ nc_lookmsg:
     ldr  r0, =NC_XTMSG
     b    @@look
 @@nxt:
+    lsr  r1, r0, #8                       ; host entries 24 / 25 (a number / civilization, asked one by one): the
+    cmp  r1, #0x4C                        ; own message of the step VAL_STEP
+    bne  @@nstep
+    ldr  r1, =HOST_CARD
+    ldr  r2, [r1]
+    cmp  r2, #0
+    beq  @@nstep
+    ldrb r1, [r1, #4]
+    cmp  r1, #24
+    blo  @@nstep
+    cmp  r1, #25
+    bhi  @@nstep
+    ldr  r1, =VAL_STEP
+    ldrb r1, [r1]
+    add  r0, r0, r1
+@@nstep:
     push {r4, r5}
     ldr  r4, =0x02010918                  ; the current effect card, then the card of the last targeted action
     ldr  r2, [r4]
@@ -3947,6 +4673,20 @@ nc_two_arm:
     ldr  r3, =LAST_GY                     ; (a new two-step run: no graveyard return seen yet)
     mov  r1, #0
     strh r1, [r3]
+    push {r0, r2}                         ; CR_N: its owner's hand now (nc_cpustep2, the computer's Crawler)
+    mov  r1, lr
+    push {r1}
+    ldrb r0, [r0, #2]
+    mov  r1, #1
+    and  r0, r1
+    mov  r1, #0x40
+    orr  r0, r1
+    bl   nc_zcount
+    ldr  r1, =CR_N
+    strb r0, [r1]
+    pop  {r1}
+    mov  lr, r1
+    pop  {r0, r2}
 @@run:
     mov  r1, #1
     strb r1, [r2, #5]                     ; a step runs (the next end event belongs to it)
@@ -3970,6 +4710,24 @@ nc_two_end:
     cmp  r2, #1
     bne  @@clear
     ldrb r2, [r1, #2]
+    lsl  r3, r2, #31
+    beq  @@pl
+    lsr  r2, r2, #1                       ; the computer's card, in its battle zone (a spell: in its graveyard): its
+    cmp  r2, #4                           ; second step is done at once, without the game's menus (nc_cpustep2)
+    beq  @@c2
+    cmp  r2, #2
+    bne  @@clear
+@@c2:
+    push {r0-r3}
+    mov  r0, lr
+    push {r0}
+    mov  r0, r1
+    bl   nc_cpustep2
+    pop  {r0}
+    mov  lr, r0
+    pop  {r0-r3}
+    b    @@clear
+@@pl:
     cmp  r2, #8
     beq  @@two
     cmp  r2, #4                           ; (or the player's spell, in his graveyard by now)
@@ -3979,8 +4737,26 @@ nc_two_end:
     strb r2, [r0, #4]
     ldr  r0, =SM_AGAIN
     str  r1, [r0]
+    push {r0-r3}                          ; (Wily Carpenter: the hand before its discard, nc_dolend)
+    mov  r0, lr
+    push {r0}
+    mov  r0, #0x40
+    bl   nc_zcount
+    ldr  r1, =WILY_H
+    strb r0, [r1]
+    pop  {r0}
+    mov  lr, r0
+    pop  {r0-r3}
     b    @@x
 @@clear:                                  ; done: the next waiting card that is still there, if any
+    push {r0-r3}                          ; (Dolmarks: the mana cards of its last part)
+    mov  r0, lr
+    push {r0}
+    mov  r0, r1
+    bl   nc_dolend
+    pop  {r0}
+    mov  lr, r0
+    pop  {r0-r3}
     push {r3}
 @@pop:
     ldr  r1, =NC2_Q
@@ -4042,6 +4818,15 @@ nc_actset:
     strb r2, [r0]
     ldr  r0, =ACT_CARD
     str  r1, [r0]
+    ldr  r0, =HOST_CARD                   ; a card that runs a host entry: the entry's action as it is - not the
+    ldr  r3, [r0]                         ; card's own NC_MAXN, NC_TCOND zone or Ularus's zone
+    cmp  r3, r1
+    bne  @@nhost
+    ldrb r0, [r0, #4]
+    cmp  r0, #0
+    beq  @@nhost
+    b    @@nula
+@@nhost:
     ldrh r0, [r1, #0x18]
     ldr  r2, =697
     sub  r0, r0, r2
@@ -4146,6 +4931,83 @@ nc_actset:
     mov  r0, #0x83
     strb r0, [r2]
 @@x2:
+    ldr  r0, =ACT_CARD                    ; Ularus (923): the shields of both players (zone 0x82)
+    ldr  r0, [r0]
+    ldrh r2, [r0, #0x18]
+    ldr  r3, =923
+    cmp  r2, r3
+    bne  @@nula
+    ldr  r2, =ACT_NUM
+    ldrb r2, [r2]
+    cmp  r2, #0x11
+    bne  @@nula
+    ldr  r2, =0x03000CD0
+    mov  r0, #0x82
+    strb r0, [r2]
+@@nula:
+    ldr  r0, =HOST_CARD                   ; host entry 35 (Pinpoint Lunatron's mana card): both mana zones (0x81)
+    ldrb r2, [r0, #4]
+    cmp  r2, #35
+    bne  @@npin
+    ldr  r0, [r0]
+    ldr  r2, =ACT_CARD
+    ldr  r2, [r2]
+    cmp  r0, r2
+    bne  @@npin
+    ldr  r2, =0x03000CD0
+    mov  r0, #0x81
+    strb r0, [r2]
+@@npin:
+    ldr  r0, =HOST_CARD                   ; host entry 17 (Dolzark): action 6 ("a creature in the battle zone"), the
+    ldrb r2, [r0, #4]                     ; opponent's creatures only (zone 9) - tapped ones too
+    cmp  r2, #17
+    bne  @@ndz
+    ldr  r0, [r0]
+    ldr  r2, =ACT_CARD
+    ldr  r2, [r2]
+    cmp  r0, r2
+    bne  @@ndz
+    ldr  r2, =ACT_NUM
+    ldrb r2, [r2]
+    cmp  r2, #6
+    bne  @@ndz
+    ldr  r2, =0x03000CD0
+    mov  r0, #9
+    strb r0, [r2]
+@@ndz:
+    ldr  r0, =ACT_CARD                    ; Rollicking Totem (924): its owner chooses a Dragon in his mana zone
+    ldr  r0, [r0]                         ; (RR_OK 4 + owner; DM3's "mana zone -> hand" is redirected, nc_rrdest)
+    ldrh r2, [r0, #0x18]
+    ldr  r3, =924
+    cmp  r2, r3
+    bne  @@nt
+    ldrb r0, [r0, #2]
+    mov  r2, #1
+    and  r0, r2
+    add  r0, #4
+    ldr  r2, =RR_OK
+    strb r0, [r2]
+@@nt:
+    ldr  r0, =RR_OK                       ; Soulswap's second step: the mana zone the creature went to (1 the
+    ldrb r0, [r0]                         ; player's, 7 the computer's)
+    cmp  r0, #2
+    blo  @@x3
+    cmp  r0, #3
+    bhi  @@x3
+    ldr  r2, =NC2_CARD
+    ldrb r2, [r2, #4]
+    cmp  r2, #2
+    bne  @@x3
+    ldr  r2, =0x03000CD0
+    cmp  r0, #3
+    beq  @@op
+    mov  r0, #1
+    strb r0, [r2]
+    b    @@x3
+@@op:
+    mov  r0, #7
+    strb r0, [r2]
+@@x3:
     pop  {r0, r3}
     bx   r3
 
@@ -4223,6 +5085,18 @@ nc_sick:
 nc_scanid:
     pop  {r3}
     push {r2, r3, lr}
+    ldr  r2, =HOST_CARD                   ; a card that runs a host entry: list id 0x4000 | k
+    ldr  r3, [r2]
+    cmp  r3, r7
+    bne  @@nh
+    ldrb r0, [r2, #4]
+    cmp  r0, #0
+    beq  @@nh
+    mov  r3, #0x40
+    lsl  r3, r3, #8
+    orr  r0, r3
+    b    @@c
+@@nh:
     ldrh r0, [r7, #0x18]
     ldr  r2, =NC2_CARD
     ldr  r3, [r2]
@@ -4248,13 +5122,21 @@ nc_scanid:
 nc_trigcond:
     push {r4-r6, lr}
     mov  r4, r0
+    bl   nc_rrgate
+    cmp  r0, #0
+    beq  @@g0
+    b    @@fail
+@@g0:
     ldrh r1, [r4, #0x18]
     ldr  r2, =697
     sub  r1, r1, r2
-    bmi  @@ok
+    bmi  @@okj
     ldr  r2, =NC_MAXID - 697
     cmp  r1, r2
-    bhi  @@ok
+    bls  @@new
+@@okj:
+    b    @@ok
+@@new:
     ldr  r2, =NC_SHCOND                   ; NC_SHCOND: 0x80 the opponent's shields (else its owner's), 0x40 at
     ldrb r5, [r2, r1]                     ; most (else at least), bits 0-5 how many
     cmp  r5, #0
@@ -4293,6 +5175,13 @@ nc_trigcond:
     ldr  r2, =697
     sub  r1, r1, r2
 @@nsh:
+    push {r1}                             ; (the second step of a two-step card: the limit was the first step's)
+    mov  r0, r4
+    bl   nc_isph2
+    mov  r0, r1
+    pop  {r1}
+    cmp  r0, #0
+    bne  @@npl
     ldr  r2, =NC_PLIM                     ; NC_PLIM n: needs an opponent's creature with power n * 1000 or less
     ldrb r5, [r2, r1]
     cmp  r5, #0
@@ -4691,8 +5580,8 @@ nc_grant_force:
     add  r5, #1
     cmp  r5, #82
     blt  @@f
-    ldr  r4, =0x020113BC                  ; NC_STAT 128 (Necrodragon Jagraveen): during its owner's opponent's turn
-    mov  r5, #82                          ; (= when it blocks) it is destroyed after it battles (DB 17.5)
+    ldr  r4, =0x020113BC                  ; NC_STAT 128 (Necrodragon Jagraveen): when it blocks, it is destroyed
+    mov  r5, #82                          ; after it battles (DB 17.5)
 @@j:
     ldrb r0, [r4, #2]
     lsr  r1, r0, #1
@@ -4713,17 +5602,10 @@ nc_grant_force:
     mov  r2, #128
     tst  r1, r2
     beq  @@jn
-    mov  r1, #1
-    and  r0, r1
-    ldr  r1, =0x02010901
-    ldrb r1, [r1]
-    mov  r2, #0
-    cmp  r1, #0x13
-    blo  @@jw
-    mov  r2, #1
-@@jw:
-    cmp  r2, r0
-    beq  @@jn
+    ldr  r1, =BLKLAT                      ; it is the blocker of the running battle (nc_agira, state 290; cleared
+    ldr  r1, [r1]                         ; by the next attack, nc_atk - both update the grants)
+    cmp  r1, r4
+    bne  @@jn
     ldrh r0, [r4, #0x18]
     ldr  r1, =256
     bl   nc_grant_add
@@ -4757,6 +5639,13 @@ nc_grant_force:
     mov  r2, #1
     tst  r1, r2
     beq  @@tn
+    push {r0}                             ; (Bodacious Giant: not once it has been attacked this turn)
+    mov  r0, r4
+    bl   nc_gianthit
+    mov  r1, r0
+    pop  {r0}
+    cmp  r1, #0
+    bne  @@tn
     mov  r7, #1
     and  r7, r0                           ; owner
     ldr  r1, =0x02010901
@@ -4973,6 +5862,14 @@ nc_auraof:
     cmp  r4, r6
     beq  @@n
 @@self:
+    mov  r0, #32                          ; flag 32: only while the granter is tapped (Techno Totem)
+    tst  r2, r0
+    beq  @@ntp
+    ldrb r0, [r4, #1]
+    mov  r1, #4
+    tst  r0, r1
+    beq  @@n
+@@ntp:
     mov  r0, #2
     tst  r2, r0
     beq  @@att
@@ -5032,6 +5929,11 @@ nc_auraof:
 @@add:
     ldrb r0, [r3, #1]
     ldr  r1, =1000
+    ldrb r2, [r3, #2]                     ; flag 64: the amount counts 500s
+    lsl  r2, r2, #25
+    bpl  @@a1k
+    lsr  r1, r1, #1
+@@a1k:
     mul  r0, r1
     add  r7, r0
 @@n:
@@ -5453,6 +6355,40 @@ nc_filt:
     mov  lr, r2
     ldr  r2, =0x02010AC1
     ldrb r2, [r2]
+    cmp  r2, #0x30                        ; 0x30: a non-evolution creature that costs MR_COST - 1 (Miraculous Rebirth)
+    bne  @@n30
+    push {r4, lr}
+    lsl  r4, r0, #16
+    lsr  r4, r4, #16
+    mov  r0, r4
+    bl   nc_dbrec
+    ldrb r1, [r0, #3]
+    add  r1, #1
+    ldr  r2, =MR_COST
+    ldrb r2, [r2]
+    cmp  r1, r2
+    bne  @@mrno
+    ldrb r1, [r0, #2]
+    cmp  r1, #0
+    beq  @@mryes
+    cmp  r1, #2                           ; an evolution creature: only if one of the player's creatures can be
+    bne  @@mrno                           ; its base
+    mov  r0, r4
+    mov  r1, #8
+    mov  r2, #0
+    bl   nc_mrbase
+    cmp  r0, #0
+    beq  @@mrno
+@@mryes:
+    mov  r0, #1
+    b    @@mrx
+@@mrno:
+    mov  r0, #0
+@@mrx:
+    pop  {r4}
+    pop  {r1}
+    bx   r1
+@@n30:
     cmp  r2, #0x40
     blo  @@orig
     push {r4, r5, lr}
@@ -5577,7 +6513,46 @@ nc_spfilt:
 ; ------------------------------------------------------------------ own effect code (NC_FX: code, a, b, c per id)
 ; r0 = record -> r0 = its NC_FX entry (0 = none)
 nc_fxof:
+    ldr  r2, =HOST_CARD                   ; (a card that runs a host entry: not its own effect code)
+    ldr  r1, [r2]
+    cmp  r1, r0
+    bne  @@nh
+    ldrb r1, [r2, #4]
+    cmp  r1, #0
+    beq  @@nh
+    cmp  r1, #21                          ; (host entries 21 / 22, Cosmic Darts' look: code 21)
+    blo  @@no
+    cmp  r1, #22
+    bls  @@cdf
+    cmp  r1, #24                          ; (24 / 25, a number / civilization by questions: code 22)
+    blo  @@no
+    cmp  r1, #25
+    bhi  @@h26
+    ldr  r0, =nc_valfx
+    b    @@ret
+@@h26:
+    cmp  r1, #34                          ; (26-28, 34: code 23, nc_hostfx)
+    beq  @@hf
+    cmp  r1, #28
+    bhi  @@no
+@@hf:
+    ldr  r0, =nc_hfx
+    b    @@ret
+@@cdf:
+    ldr  r0, =nc_cdfx
+    b    @@ret
+@@nh:
     ldrh r1, [r0, #0x18]
+    ldr  r2, =EI_SWAP
+    ldr  r2, [r2]
+    cmp  r2, r0
+    bne  @@na
+    ldr  r2, =EI_SWAP
+    ldrh r2, [r2, #6]
+    cmp  r2, #0
+    beq  @@na
+    mov  r1, r2
+@@na:
     ldr  r2, =697
     sub  r1, r1, r2
     bmi  @@no
@@ -5596,6 +6571,15 @@ nc_fxof:
     bx   lr
 
 .pool
+.align 4
+nc_cdfx:
+    .byte 21, 0, 0, 0
+nc_valfx:
+    .byte 22, 0, 0, 0
+nc_hfx:
+    .byte 23, 0, 0, 0
+nc_dekfx:
+    .byte 0x4A, 3, 0, 0
 ; nc_fxrun(r0 = the card's record, r1 = its NC_FX entry). Codes:
 ;   1 draw: a cards; b = 0 its owner, 1 the opponent, 2 each player (owner first)
 ;   2 top a cards of the deck into the mana zone; b as for 1
@@ -5607,9 +6591,9 @@ nc_fxrun:
     mov  r0, #1
     and  r6, r0                           ; r6 = owner
     ldrb r0, [r5]
-    cmp  r0, #13                          ; codes 13-20: nc_fxrun2
+    cmp  r0, #13                          ; codes 13-23: nc_fxrun2
     blo  @@old
-    cmp  r0, #20
+    cmp  r0, #23
     bhi  @@old
     mov  r0, r4
     mov  r1, r5
@@ -5715,7 +6699,8 @@ nc_fxrun:
     bl   nc_rdiscard
     ldrb r0, [r5, #2]
     cmp  r0, #2
-    bne  @@x
+    beq  @@rdo
+    b    @@x
 @@rdo:
     mov  r0, r6
     mov  r1, #1
@@ -5727,7 +6712,9 @@ nc_fxrun:
     ldr  r0, =LAST_GY
     ldrh r7, [r0]
     cmp  r7, #0
-    beq  @@x
+    bne  @@gyn1
+    b    @@x
+@@gyn1:
     ldr  r4, =0x020113BC
     mov  r0, #82
     push {r0}
@@ -5837,6 +6824,25 @@ nc_fxrun:
     mov  r0, r6
     bl   nc_topto
     ldrb r0, [r5, #2]
+    cmp  r0, #3                           ; b = 3 (Funky Wizard, "each player may"): the computer draws; the player
+    bne  @@nb3                            ; is asked at the next idle (host entry 27)
+    cmp  r6, #0
+    beq  @@topo
+    bl   nc_plhost
+    cmp  r0, #0
+    beq  @@topo
+    ldr  r1, =DQ_RUN
+    ldr  r2, =0x401B
+    strh r2, [r1]
+    ldr  r1, =DQ_REP                      ; (each one is a question of its own)
+    mov  r2, #1
+    strb r2, [r1]
+    mov  r1, #0
+    bl   nc_dqpush
+    cmp  r0, #0
+    beq  @@topo
+    b    @@tl
+@@nb3:
     cmp  r0, #2
     bne  @@tl
 @@topo:
@@ -6015,7 +7021,7 @@ nc_fxmove:
 
 ; ------------------------------------------------------------------ Bombazar's extra turn (see the hook 0x0800F6B4)
 ; nc_xturn(r0 = the card's record), from state 405: if it is its owner's turn, one more extra turn (the game's own
-; counter) and bit 7 = that turn is Bombazar's. (Put into the battle zone in the opponent's turn: nothing.)
+; counter) and bit 7 = that turn is Bombazar's. In the opponent's turn: bit 4 / 5 (its owner's next turn).
 nc_xturn:
     ldrb r1, [r0, #2]
     mov  r2, #1
@@ -6028,14 +7034,21 @@ nc_xturn:
     mov  r3, #1
 @@t:
     cmp  r1, r3
-    bne  @@x
+    bne  @@opp
     ldr  r1, =0x02010860 + 0x335
     ldrb r2, [r1]
     add  r2, #1
     mov  r3, #0x80
     orr  r2, r3
     strb r2, [r1]
-@@x:
+    bx   lr
+@@opp:                                    ; in the opponent's turn: the extra turn comes after that turn - its owner's
+    mov  r3, #0x10                        ; next turn is the extra turn (bit 4 the player's, bit 5 the computer's)
+    lsl  r3, r1
+    ldr  r1, =0x02010860 + 0x335
+    ldrb r2, [r1]
+    orr  r2, r3
+    strb r2, [r1]
     bx   lr
 
 .pool
@@ -6045,6 +7058,13 @@ nc_xturn:
 ; Bombazar's extra turn: its player loses - [+0xA3] = 0x80 (the reason, for nc_lookmsg) + 1 if the player lost,
 ; state 15 (the duel's end, as the deck-out check 0x080346EC does) and out of the state function.
 nc_xtchg:
+    ldr  r1, =GIANT_HIT                   ; (a new turn: no Bodacious Giant has been attacked)
+    mov  r0, #0
+    mov  r2, #10
+@@gh:
+    strb r0, [r1, r2]
+    sub  r2, #1
+    bpl  @@gh
     ldr  r1, =0x02010860 + 0x335
     ldrb r0, [r1]
     mov  r2, #0x40
@@ -6069,7 +7089,7 @@ nc_xtchg:
     ldr  r0, =0x08025216
     mov  pc, r0
 @@na:
-    mov  r2, #0x3F
+    mov  r2, #0x0F
     and  r2, r0
     beq  @@none
     sub  r0, #1
@@ -6093,7 +7113,18 @@ nc_xtchg:
     strb r0, [r2]
     b    @@ret
 @@none:
-    mov  r0, #0                           ; (no extra turn left: no mark either)
+    mov  r2, #0x30                        ; (no extra turn left: no mark either) - but the player whose turn comes
+    and  r0, r2                           ; now put a Bombazar into the battle zone in his opponent's turn (bit 4 /
+    add  r2, sp, #8                       ; 5): this turn is that extra turn
+    ldrb r2, [r2]
+    mov  r3, #0x10
+    lsl  r3, r2
+    tst  r0, r3
+    beq  @@nst
+    bic  r0, r3
+    mov  r2, #0x40
+    orr  r0, r2
+@@nst:
     strb r0, [r1]
 @@ret:
     ldr  r0, =0x0800F6DB
@@ -6119,16 +7150,57 @@ nc_fxmark:
     ldrb r0, [r5]
     cmp  r0, #0x42
     bne  @@n42
+    cmp  r6, #0                           ; the player's Bronks, a tie: he chooses at the next idle (host entry 30,
+    bne  @@low                            ; nc_bronkend) - no mark now
+    bl   nc_minpow
+    cmp  r1, #2
+    blt  @@low
+    ldr  r1, =DQ_RUN
+    ldr  r2, =0x401E
+    strh r2, [r1]
+    mov  r0, r4
+    mov  r1, #0
+    bl   nc_dqpush
+    cmp  r0, #0
+    beq  @@low
+    b    @@x
+@@low:
     bl   nc_lowest
     b    @@one
 @@n42:
     cmp  r0, #0x4A                        ; 0x4A: first his opponent's hand creatures with power <= a * 1000 are
-    bne  @@n4a                            ; discarded (Deklowaz; the "look at the hand" part is not shown)
+    bne  @@n4a                            ; discarded (Deklowaz). The player's: the hand is shown face up, and they
+    cmp  r6, #0                           ; go when he has seen it (host entry 32, nc_hostfx)
+    bne  @@hp
+    ldr  r1, =DQ_RUN
+    ldr  r2, =0x4020
+    strh r2, [r1]
+    mov  r0, r4
+    mov  r1, #0
+    bl   nc_dqpush
+    cmp  r0, #0
+    beq  @@hp
+    mov  r0, #0x80
+    bl   nc_handflip
+    b    @@scan
+@@hp:
     bl   nc_handpow
     b    @@scan
 @@n4a:
     cmp  r0, #0x45
     bne  @@scan
+    cmp  r6, #0                           ; the player's Mechadragon's Breath: he picks a creature for the number
+    bne  @@bpa                            ; at the next idle (host entry 11, nc_valend) - no marks now
+    ldr  r1, =DQ_RUN
+    ldr  r2, =0x400B
+    strh r2, [r1]
+    mov  r0, r4
+    mov  r1, #0
+    bl   nc_dqpush
+    cmp  r0, #0
+    beq  @@bpa
+    b    @@x
+@@bpa:
     bl   nc_bestpow                       ; -> r0 = p (0: none)
     cmp  r0, #0
     beq  @@x
@@ -6153,6 +7225,34 @@ nc_fxmark:
     push {r0}
     bne  @@l
     pop  {r0}
+    ldrb r0, [r5]                         ; 0x46 (Royal Durian): only the top card of each evolution creature goes -
+    cmp  r0, #0x46                        ; the cards under it get a place of their own and are creatures again
+    bne  @@x
+    ldr  r7, =0x020113BC
+    mov  r6, #82
+@@sp:
+    ldrb r0, [r7, #2]
+    lsr  r0, r0, #1
+    cmp  r0, #4
+    bne  @@spn
+    ldrb r0, [r7, #0x1A]
+    cmp  r0, #0
+    bne  @@spn
+    ldr  r0, [r7, #4]
+    mov  r1, #0x40
+    tst  r0, r1
+    beq  @@spn
+    mov  r0, r7
+    mov  r1, #0xFE
+    bl   nc_vxpre
+@@spn:
+    add  r7, #0x48
+    sub  r6, #1
+    bne  @@sp
+    mov  r0, #8
+    bl   nc_zrepaint
+    mov  r0, #9
+    bl   nc_zrepaint
     b    @@x
 @@one:
     cmp  r0, #0
@@ -6434,7 +7534,21 @@ nc_st300:
     ldr  r0, =0x02010918
     ldr  r0, [r0]
     cmp  r0, #0
-    beq  @@orig
+    bne  @@card
+    b    @@orig
+@@card:
+    bl   nc_ulexsnap
+    ldrh r1, [r0, #0x18]                  ; the computer's Rise and Shine (no state 355): RS_LAT = 1 here
+    ldr  r2, =867
+    cmp  r1, r2
+    bne  @@nrs
+    ldrb r1, [r0, #2]
+    lsl  r1, r1, #31
+    beq  @@nrs
+    ldr  r1, =RS_LAT
+    mov  r2, #1
+    strb r2, [r1]
+@@nrs:
     bl   nc_end2of                        ; a creature's targeted trigger with its own end code: after the target
     cmp  r1, #0
     beq  @@n2
@@ -6468,7 +7582,9 @@ nc_st300:
     bne  @@orig
     bl   nc_fxof
     cmp  r0, #0
-    beq  @@orig
+    bne  @@fx
+    b    @@orig
+@@fx:
     mov  r5, r0
     ldrb r2, [r5]
     cmp  r2, #0x3E                        ; (a creature running a DM3 spell's case)
@@ -6481,6 +7597,7 @@ nc_st300:
     ldr  r1, [r1]
     cmp  r1, r0
     bne  @@pre
+    bl   nc_mrtgt                         ; (Miraculous Rebirth: the chosen creature)
     bl   nc_end2of                        ; back after its target: own end code instead of DM3's case?
     cmp  r1, #0
     beq  @@ovr
@@ -6489,8 +7606,28 @@ nc_st300:
     bl   nc_powcheck
     b    @@ovr
 @@e3n:
+    cmp  r1, #11                          ; 11 / 12: block triggers (Tropic Crawler, Ikaz): back to the battle
+    beq  @@blk
+    cmp  r1, #12
+    beq  @@blk
+    cmp  r1, #14                          ; 14: Glais Mejicula's discards, then on as after the "instead" choice (303)
+    bne  @@e14n
+    bl   nc_glaisend
+    mov  r2, #0
+    ldr  r1, =SP_RUN
+    str  r2, [r1]
+    ldr  r1, =EFF_OVR
+    str  r2, [r1]
+    ldr  r1, =ACT_CARD
+    str  r2, [r1]
+    ldr  r0, =303
+    b    @@set
+@@e14n:
     bl   nc_fxend2
     b    @@s301
+@@blk:
+    ldr  r2, =nc_blkfin + 1
+    bx   r2
     cmp  r2, #0x3F                        ; a "trig" spell back at 300 after its target was chosen: DM3's own case
     bne  @@pre
     ldr  r0, =0x02010918
@@ -6520,6 +7657,20 @@ nc_st300:
     bl   nc_fxrun
     b    @@s301
 @@trig:                                   ; 0x3F: the spell's own "trig" entry runs as a creature's triggered effect
+    bl   nc_end2of
+    cmp  r1, #11
+    beq  @@trb
+    cmp  r1, #12
+    bne  @@tr1
+@@trb:
+    ldr  r2, =0x02010860 + 0x9E           ; (a link duel: Tropic Crawler's and Ikaz' block triggers do nothing)
+    ldrb r2, [r2]
+    cmp  r2, #0
+    bne  @@s301
+    cmp  r1, #11
+    bne  @@tr1
+    bl   nc_blkswap                       ; (Tropic Crawler: the attacker runs it for its owner)
+@@tr1:
     ldr  r1, =SP_RUN                      ; (state 400 finds it in the list by the card's id; its end, state 301,
     str  r0, [r1]                         ; is the spell's own; SP_RUN: see above)
     ldr  r0, =400
@@ -6560,7 +7711,28 @@ nc_st300:
 nc_end2of:
     push {r0, lr}
     mov  r1, #0
+    ldr  r2, =HOST_CARD                   ; a card that runs a host entry: that entry's end code (NC_HOSTEND)
+    ldr  r3, [r2]
+    cmp  r3, r0
+    bne  @@nh
+    ldrb r3, [r2, #4]
+    cmp  r3, #0
+    beq  @@nh
+    ldr  r2, =NC_HOSTEND
+    ldrb r1, [r2, r3]
+    b    @@x
+@@nh:
     ldrh r2, [r0, #0x18]
+    ldr  r3, =EI_SWAP
+    ldr  r3, [r3]
+    cmp  r3, r0
+    bne  @@na
+    ldr  r3, =EI_SWAP
+    ldrh r3, [r3, #6]
+    cmp  r3, #0
+    beq  @@na
+    mov  r2, r3
+@@na:
     ldr  r3, =697
     sub  r2, r2, r3
     bmi  @@x
@@ -6585,13 +7757,27 @@ nc_end2of:
     ldrh r2, [r2, r3]
     cmp  r2, #0
     beq  @@x                              ; one step
-    ldr  r2, =NC2_CARD
-    ldr  r3, [r2]
-    cmp  r3, r0
-    bne  @@no
-    ldrb r3, [r2, #4]
-    cmp  r3, #2
+    push {r0, r1}                         ; (NC_STAT4 128, Rapid Reincarnation: the code belongs to its first step)
+    ldrh r0, [r0, #0x18]
+    bl   nc_stat4of
+    lsr  r2, r0, #7
+    pop  {r0, r1}
+    ldr  r3, =NC2_CARD
+    push {r4}
+    ldr  r4, [r3]
+    cmp  r4, r0
+    bne  @@p1
+    ldrb r4, [r3, #4]
+    cmp  r4, #2
+    bne  @@p1
+    pop  {r4}
+    cmp  r2, #0
     beq  @@x
+    b    @@no
+@@p1:
+    pop  {r4}
+    cmp  r2, #0
+    bne  @@x
 @@no:
     mov  r1, #0
 @@x:
@@ -6603,6 +7789,117 @@ nc_end2of:
 ;   1 discard the marked cards of the card owner's hand (0x08027F24(card, 4 | owner))
 ;   2 the marked creatures "attack if able" until the card owner's next turn (FORCE = 1 + owner)
 nc_fxend2:
+    cmp  r1, #13                          ; 13: nc_blkend
+    bne  @@n13
+    ldr  r2, =nc_blkend + 1
+    bx   r2
+@@n13:
+    cmp  r1, #15                          ; 15: nc_lunend
+    bne  @@n15
+    ldr  r2, =nc_lunend + 1
+    bx   r2
+@@n15:
+    cmp  r1, #16                          ; 16: nc_spinend
+    bne  @@n16
+    ldr  r2, =nc_spinend + 1
+    bx   r2
+@@n16:
+    cmp  r1, #17                          ; 17: nc_warpend
+    bne  @@n17
+    ldr  r2, =nc_warpend + 1
+    bx   r2
+@@n17:
+    cmp  r1, #36                          ; 36: nc_cometend
+    bne  @@n36
+    ldr  r2, =nc_cometend + 1
+    bx   r2
+@@n36:
+    cmp  r1, #41                          ; 41: nc_pinend
+    bne  @@n41
+    ldr  r2, =nc_pinend + 1
+    bx   r2
+@@n41:
+    cmp  r1, #42                          ; 42: nc_mrevend
+    bne  @@n42
+    ldr  r2, =nc_mrevend + 1
+    bx   r2
+@@n42:
+    cmp  r1, #40                          ; 40 (Soderlight's host entry 33): nc_bronkend
+    bne  @@n40
+    ldr  r2, =nc_bronkend + 1
+    bx   r2
+@@n40:
+    cmp  r1, #39                          ; 39: nc_ulaend
+    bne  @@n39
+    ldr  r2, =nc_ulaend + 1
+    bx   r2
+@@n39:
+    cmp  r1, #38                          ; 38: nc_dekend
+    bne  @@n38
+    ldr  r2, =nc_dekend + 1
+    bx   r2
+@@n38:
+    cmp  r1, #37                          ; 37: nc_bronkend
+    bne  @@n37
+    ldr  r2, =nc_bronkend + 1
+    bx   r2
+@@n37:
+    cmp  r1, #35                          ; 35: nc_meltend
+    bne  @@n35
+    ldr  r2, =nc_meltend + 1
+    bx   r2
+@@n35:
+    cmp  r1, #34                          ; 34: nc_cdcpuend
+    bne  @@n34
+    ldr  r2, =nc_cdcpuend + 1
+    bx   r2
+@@n34:
+    cmp  r1, #33                          ; 33: nc_cdlook
+    bne  @@n33
+    ldr  r2, =nc_cdlook + 1
+    bx   r2
+@@n33:
+    cmp  r1, #32                          ; 32: nc_gghand
+    bne  @@n32
+    ldr  r2, =nc_gghand + 1
+    bx   r2
+@@n32:
+    cmp  r1, #31                          ; 31: nc_lunmana
+    bne  @@n31
+    ldr  r2, =nc_lunmana + 1
+    bx   r2
+@@n31:
+    cmp  r1, #29                          ; 29 / 30: nc_atkend
+    blo  @@n29
+    cmp  r1, #30
+    bhi  @@n29
+    ldr  r2, =nc_atkend + 1
+    bx   r2
+@@n29:
+    cmp  r1, #28                          ; 28: nc_vxend
+    bne  @@n28
+    ldr  r2, =nc_vxend + 1
+    bx   r2
+@@n28:
+    cmp  r1, #25                          ; 25-27: nc_valend
+    blo  @@n25
+    cmp  r1, #27
+    bhi  @@n25
+    ldr  r2, =nc_valend + 1
+    bx   r2
+@@n25:
+    cmp  r1, #23                          ; 23: nc_zalend
+    bne  @@n23
+    ldr  r2, =nc_zalend + 1
+    bx   r2
+@@n23:
+    cmp  r1, #20                          ; 20-22: nc_plgend
+    blo  @@n20
+    cmp  r1, #22
+    bhi  @@n20
+    ldr  r2, =nc_plgend + 1
+    bx   r2
+@@n20:
     cmp  r1, #6                           ; codes 6-10: nc_fxend3
     blo  @@old
     cmp  r1, #10
@@ -6622,11 +7919,13 @@ nc_fxend2:
 @@k:
     cmp  r1, #4
     bne  @@n4
-    b    nc_cascade
+    ldr  r3, =nc_cascade + 1
+    bx   r3
 @@n4:
     cmp  r1, #5
     bne  @@n5
-    b    nc_warp
+    ldr  r3, =nc_warp + 1
+    bx   r3
 @@n5:
     push {r4-r7, lr}
     mov  r7, r1
@@ -6683,10 +7982,46 @@ nc_st303:
     ldr  r0, [r0]
     cmp  r0, #0
     beq  @@orig
+    bl   nc_glais                         ; Glais Mejicula chosen instead of a shield: 2 hand cards go, not it
+    cmp  r1, #1                           ; (the player chooses them first: state 400 is set)
+    bne  @@ngl
+    ldr  r0, =0x08025216
+    mov  pc, r0
+@@ngl:
+    ldr  r1, =ACT_CARD                    ; (a host entry's card first: its end code runs also on chosen shields)
+    ldr  r1, [r1]
+    cmp  r1, #0
+    beq  @@nhs
+    ldr  r2, =HOST_CARD
+    ldr  r2, [r2]
+    cmp  r2, r1
+    bne  @@nhs
+    mov  r0, r1
+    b    @@own
+@@nhs:
+    ldrb r1, [r0, #2]                     ; state 1011 makes each CHOSEN card +0xB8 before 303: a card that is a
+    mov  r2, #0xFE                        ; shield, or is not the running action's card, is one that moves, not
+    and  r1, r2                           ; the effect's card - its own end code must not run (an Ikaz shield
+    cmp  r1, #0x10                        ; chosen by Core-Crash Lizard looped 1011 -> 303 -> 301)
+    beq  @@orig
+    ldr  r1, =ACT_CARD
+    ldr  r1, [r1]
+    cmp  r1, #0
+    beq  @@own
+    cmp  r1, r0
+    beq  @@own
+    ldr  r2, =HOST_CARD                   ; (a host entry's card: its end code runs on the chosen cards)
+    ldr  r2, [r2]
+    cmp  r2, r1
+    bne  @@orig
+    mov  r0, r1
+@@own:
     bl   nc_end2of
     cmp  r1, #0
     beq  @@orig
     cmp  r1, #3                           ; (code 3 only checks before DM3's case: the marks move natively)
+    beq  @@orig
+    cmp  r1, #14                          ; (Glais Mejicula's code runs at state 300)
     beq  @@orig
     bl   nc_fxend2                        ; (r0 = card, r1 = code)
     ldr  r0, =301
@@ -6746,12 +8081,163 @@ nc_tfilt:
     eor  r0, r2
     mov  r2, #1
     tst  r0, r2
-    bne  @@fail0
+    beq  @@nul
+@@failn:
+    b    @@fail0
 @@nul:
     ldr  r0, =ACT_CARD
     ldr  r0, [r0]
     cmp  r0, #0
-    beq  @@ok
+    bne  @@hasact
+    b    @@ok
+@@hasact:
+    bl   nc_end2of                        ; end code 15 (Warped Lunatron's paid untap): a tapped creature only
+    cmp  r1, #15
+    bne  @@e15
+    ldrb r1, [r5, #1]
+    lsl  r1, r1, #29
+    bpl  @@failn
+    b    @@e16
+@@e15:
+    cmp  r1, #16                          ; end code 16 (Spinal Parasite's choice): a creature that can attack
+    bne  @@e16
+    push {r0}
+    mov  r0, r5
+    bl   nc_canatk
+    mov  r1, r0
+    pop  {r0}
+    cmp  r1, #0
+    beq  @@failn
+@@e16:
+    cmp  r1, #21                          ; end codes 21 / 22 (Miraculous Plague of the computer): one of the 2
+    blo  @@e22                            ; creatures (PLG) / mana cards (PLG + 8) it chose
+    cmp  r1, #22
+    bhi  @@e22
+    bne  @@e21c
+    push {r0-r3}                          ; (22: any of his mana cards that costs at least as much as the
+    ldr  r2, =PLG                         ; computer's second pick - he can't see the picks)
+    ldr  r0, [r2, #12]
+    ldrh r0, [r0, #0x18]
+    bl   nc_dbrec
+    ldrb r0, [r0, #3]
+    push {r0}
+    ldrh r0, [r5, #0x18]
+    bl   nc_dbrec
+    ldrb r1, [r0, #3]
+    pop  {r0}
+    cmp  r1, r0
+    pop  {r0-r3}
+    bhs  @@e22
+    b    @@fail0
+@@e21c:
+    push {r0, r2}
+    ldr  r2, =PLG - 8 * 21
+    lsl  r1, r1, #3
+    add  r2, r2, r1
+    ldr  r1, [r2]
+    ldr  r2, [r2, #4]
+    cmp  r1, r5
+    beq  @@e21ok
+    cmp  r2, r5
+    beq  @@e21ok
+    pop  {r0, r2}
+    b    @@fail0
+@@e21ok:
+    pop  {r0, r2}
+@@e22:
+    cmp  r1, #26                          ; end code 26 (Mechadragon's Breath): a creature with power 6000 or less
+    bne  @@e26
+    push {r0-r3}
+    mov  r0, r5
+    bl   nc_powof
+    ldr  r1, =6000
+    cmp  r0, r1
+    pop  {r0-r3}
+    bls  @@e26
+    b    @@fail0
+@@e26:
+    cmp  r1, #28                          ; end code 28 (a vortex evolution's second creature): one nc_vxother allows
+    bne  @@e28
+    push {r0-r3}
+    ldr  r2, =VX_PICK
+    str  r5, [r2]
+    ldr  r0, [r2, #8]
+    ldr  r1, =HOST_CARD
+    ldr  r1, [r1]
+    ldrh r1, [r1, #0x18]
+    bl   nc_vxother
+    ldr  r2, =VX_PICK
+    mov  r1, #0
+    str  r1, [r2]
+    cmp  r0, r5
+    pop  {r0-r3}
+    beq  @@e28
+    b    @@fail0
+@@e28:
+    cmp  r1, #29                          ; end code 29 (Dolzark): power 5000 or less
+    bne  @@e29
+@@e29a:
+    push {r1-r3}
+    mov  r0, r5
+    bl   nc_powof
+    ldr  r1, =5000
+    cmp  r0, r1
+    pop  {r1-r3}
+    bls  @@e29
+    b    @@fail0
+@@e29:
+    cmp  r1, #33                          ; end code 33 (Cosmic Darts): the shield he is shown
+    bne  @@e33
+    ldr  r0, =CD_LOOK
+    ldr  r0, [r0]
+    cmp  r0, r5
+    beq  @@e33
+    b    @@fail0
+@@e33:
+    cmp  r1, #31                          ; end code 31 (Warped Lunatron's payment): an untapped mana card
+    bne  @@e31
+    ldrb r0, [r5, #1]
+    lsl  r0, r0, #29
+    bpl  @@e31
+    b    @@fail0
+@@e31:
+    cmp  r1, #36                          ; end code 36 (Comet Eye): a tapped creature one of his Comet Eyes covers
+    bne  @@e36
+    ldrb r2, [r5, #1]
+    lsl  r2, r2, #29
+    bpl  @@f36
+    push {r0-r3}
+    mov  r0, #8
+    mov  r1, r5
+    mov  r2, #0
+    bl   nc_stat4cnt
+    cmp  r0, #0
+    pop  {r0-r3}
+    bne  @@e36
+@@f36:
+    b    @@fail0
+@@e36:
+    cmp  r1, #37                          ; end code 37 (Bronks' tie): a creature with the lowest power
+    bne  @@e37
+    push {r0-r3}
+    mov  r0, r5
+    bl   nc_powof
+    push {r0}
+    bl   nc_minpow
+    pop  {r1}
+    cmp  r0, r1
+    pop  {r0-r3}
+    beq  @@e37
+    b    @@fail0
+@@e37:
+    ldr  r2, =HOST_CARD                   ; (a card that runs a host entry: the entry's rules only, not the
+    ldr  r1, [r2]                         ; card's own NC_TCOND)
+    cmp  r1, r0
+    bne  @@e37h
+    ldrb r1, [r2, #4]
+    cmp  r1, #0
+    bne  @@ok
+@@e37h:
     ldrh r1, [r0, #0x18]
     ldr  r2, =697
     sub  r1, r1, r2
@@ -6773,6 +8259,25 @@ nc_tfilt:
     eor  r7, r3
     mov  r3, #1
     and  r7, r3                           ; r7 = 1: the opponent's card
+    mov  r0, #128                         ; 128 (Rapid Reincarnation's second step only): a non-evolution creature
+    tst  r4, r0                           ; that costs <= its owner's mana cards, after a creature was destroyed
+    beq  @@n32
+    ldr  r0, =RR_OK
+    ldrb r0, [r0]
+    cmp  r0, #4
+    bhs  @@f128
+    ldr  r0, =ACT_CARD
+    ldr  r0, [r0]
+    bl   nc_isph2
+    cmp  r1, #0
+    beq  @@n32
+@@f128:
+    mov  r0, r5
+    bl   nc_rrfit
+    cmp  r0, #0
+    bne  @@n32
+    b    @@fail
+@@n32:
     mov  r0, #8
     tst  r4, r0
     beq  @@n8
@@ -6888,6 +8393,92 @@ nc_lookn:
 .pool
 
 
+; r0 = a record -> r0 = 1: the player's creature on top in his battle zone that can attack (untapped, not summoned
+; this turn)
+nc_canatk:
+    ldrb r1, [r0, #2]
+    cmp  r1, #8
+    bne  @@no
+    ldrb r1, [r0, #0x1A]
+    cmp  r1, #0
+    bne  @@no
+    ldrb r1, [r0, #1]
+    lsl  r1, r1, #29
+    bmi  @@no
+    ldr  r1, [r0, #4]
+    lsl  r1, r1, #18
+    bmi  @@no
+    mov  r0, #1
+    bx   lr
+@@no:
+    mov  r0, #0
+    bx   lr
+
+; -> r0 = how many of the player's creatures can attack; nc_canfirst -> r0 = the first of them (0 = none)
+nc_cancount:
+    push {r4-r6, lr}
+    mov  r6, #0
+    b    nc_canloop
+nc_canfirst:
+    push {r4-r6, lr}
+    mov  r6, #1
+nc_canloop:
+    ldr  r4, =0x020113BC
+    mov  r5, #0
+    mov  r3, #41
+@@l:
+    push {r3}
+    mov  r0, r4
+    bl   nc_canatk
+    pop  {r3}
+    cmp  r0, #0
+    beq  @@n
+    cmp  r6, #1
+    beq  @@first
+    add  r5, #1
+@@n:
+    add  r4, #0x48
+    sub  r3, #1
+    bne  @@l
+    mov  r0, r5
+    b    @@x
+@@first:
+    mov  r0, r4
+@@x:
+    pop  {r4-r6}
+    pop  {r1}
+    bx   r1
+
+; (end code 16, r0 = the card that ran Spinal Parasite's entry) the player's marked creature "attacks if able" this
+; turn (FORCE = 2: the computer's effect)
+nc_spinend:
+    push {r4, r5, lr}
+    ldr  r4, =0x020113BC
+    mov  r5, #0
+@@l:
+    ldr  r0, [r4, #4]
+    mov  r1, #0x40
+    tst  r0, r1
+    beq  @@n
+    bic  r0, r1
+    str  r0, [r4, #4]
+    ldrb r0, [r4, #2]
+    cmp  r0, #8
+    bne  @@n
+    ldr  r0, =FORCE
+    mov  r1, #2
+    strb r1, [r0, r5]
+@@n:
+    add  r4, #0x48
+    add  r5, #1
+    cmp  r5, #82
+    blt  @@l
+    pop  {r4, r5}
+    pop  {r1}
+    bx   r1
+
+.pool
+
 ; r0 = the player whose turn starts: for each NC_STAT 2 creature (Spinal Parasite) of his opponent in a battle zone,
 ; his first creature that can attack (untapped, not summoned this turn: +4 bit 0x2000 clear) "attacks if able"
 ; this turn (FORCE = 1 + the Parasite's owner; cleared at that player's next turn). Chosen for him (no choice).
@@ -6937,6 +8528,30 @@ nc_spinal:
     add  r1, #1
     cmp  r1, #82
     blt  @@q
+    cmp  r7, #0                           ; the player with 2 or more creatures that can attack chooses (his first
+    bne  @@auto                           ; one runs card 869's entry at his next idle: nc_dqpush, end code 16)
+    bl   nc_cancount
+    cmp  r0, #2
+    blt  @@auto
+    ldr  r0, =0x02010860 + 0x9E
+    ldrb r0, [r0]
+    cmp  r0, #0
+    bne  @@auto
+    ldr  r0, =DQ_RUN
+    ldr  r1, =869
+    strh r1, [r0]
+    bl   nc_canfirst
+    mov  r1, #0
+    bl   nc_dqpush
+    ldr  r1, =DQ_RUN
+    mov  r2, #0
+    strh r2, [r1]
+    cmp  r0, #0
+    beq  @@auto
+    pop  {r4-r7}
+    pop  {r0}
+    bx   r0
+@@auto:
     ldr  r2, =0x020113BC                  ; his first creature that can attack
     mov  r1, #0
 @@c:
@@ -6977,6 +8592,2029 @@ nc_spinal:
 
 .pool
 
+
+; ------------------------------------------------------------------ the player's waiting triggers and choices (DQ)
+; nc_dqpush(r0 = the player's card, r1 = the DM3 card whose case executes the entry, 0 = none; DQ_RUN = the key: 0
+; the card's own "trig" entry, an id = that card's entry (as Evil Incarnate: EI_SWAP), 0x4000 | k = host entry k)
+; -> r0 = 1: it waits for the next idle (the player's: nc_ss_tick; the computer's main step: nc_st214) -> nc_dqpop
+; -> state 400 with the card; 0: not queued (the computer's card, a link duel, the queue is full) - the caller then
+; does it without a choice. DQ_RUN is 0 afterwards.
+nc_dqpush:
+    push {r4-r6, lr}
+    ldr  r3, =DQ_RUN
+    ldrh r4, [r3]                         ; r4 = key
+    mov  r2, #0
+    strh r2, [r3]
+    ldrb r2, [r0, #2]
+    lsl  r2, r2, #31
+    bne  @@no
+    ldr  r2, =0x02010860 + 0x9E
+    ldrb r2, [r2]
+    cmp  r2, #0
+    bne  @@no
+    ldr  r2, =DQ
+    mov  r5, #4
+@@l:
+    ldr  r3, [r2]
+    cmp  r3, #0
+    beq  @@put
+    cmp  r3, r0
+    bne  @@n
+    ldrh r6, [r2, #6]
+    cmp  r6, r4
+    bne  @@n
+    ldr  r3, =DQ_REP                      ; the same card and key wait already: a caller that gave a count (DQ_REP)
+    ldrb r1, [r3]                         ; has another activation - the counts add up; without one it is the
+    cmp  r1, #0                           ; same event seen again
+    beq  @@yes
+    ldrb r6, [r2, #8]
+    cmp  r6, #0
+    bne  @@acc
+    mov  r6, #1
+@@acc:
+    add  r6, r6, r1
+    strb r6, [r2, #8]
+    b    @@yes
+@@n:
+    add  r2, #12
+    sub  r5, #1
+    bne  @@l
+@@no:
+    mov  r0, #0
+    b    @@x
+@@put:
+    str  r0, [r2]
+    strh r1, [r2, #4]
+    strh r4, [r2, #6]
+    ldr  r3, =DQ_REP
+    ldrb r1, [r3]
+    strb r1, [r2, #8]
+@@yes:
+    mov  r0, #1
+@@x:
+    ldr  r3, =DQ_REP
+    mov  r1, #0
+    strb r1, [r3]
+    pop  {r4-r6}
+    pop  {r1}
+    bx   r1
+
+; -> r0 = the next waiting card (the player's: in his battle zone or graveyard; for a host entry anywhere), set up
+; for state 400 (EFF_OVR; EI_SWAP or HOST_CARD; +0xA4 / +0xAC = the card whose owner chooses); 0 = none
+nc_dqpop:
+    push {r4-r6, lr}
+@@again:
+    ldr  r1, =DQ
+    ldr  r4, [r1]
+    cmp  r4, #0
+    beq  @@x
+    ldrh r5, [r1, #4]                     ; alias
+    ldrh r6, [r1, #6]                     ; key
+    ldrb r0, [r1, #8]                     ; more runs: the entry stays (while its card is still the player's)
+    cmp  r0, #1
+    bls  @@sh0
+    ldrb r2, [r4, #2]
+    lsl  r3, r2, #31
+    bne  @@sh0
+    cmp  r2, #0
+    beq  @@sh0
+    sub  r0, #1
+    strb r0, [r1, #8]
+    b    @@kept
+@@sh0:
+    mov  r2, #0
+@@sh:
+    ldr  r0, [r1, #12]
+    str  r0, [r1]
+    add  r1, #4
+    add  r2, #1
+    cmp  r2, #9
+    blt  @@sh
+    mov  r0, #0
+    str  r0, [r1]
+    str  r0, [r1, #4]
+    str  r0, [r1, #8]
+@@kept:
+    ldrb r0, [r4, #2]
+    lsl  r1, r0, #31
+    bne  @@again
+    cmp  r0, #0
+    beq  @@again
+    lsr  r1, r6, #14
+    bne  @@ok                             ; (a host entry: any zone)
+    cmp  r0, #8
+    beq  @@ok
+    cmp  r0, #4
+    bne  @@again
+@@ok:
+    cmp  r6, #0
+    beq  @@own
+    lsr  r1, r6, #14
+    beq  @@swap
+    ldr  r1, =HOST_CARD
+    str  r4, [r1]
+    strb r6, [r1, #4]
+    b    @@who
+@@swap:
+    ldrh r0, [r4, #0x18]
+    cmp  r0, r6
+    beq  @@own
+    ldr  r1, =EI_SWAP
+    str  r4, [r1]
+    strh r0, [r1, #4]
+    mov  r0, #0
+    strh r0, [r1, #6]
+    strh r6, [r4, #0x18]
+@@who:
+    ldr  r1, =0x02010860 + 0xA4
+    str  r4, [r1]
+    str  r4, [r1, #8]
+@@own:
+    cmp  r5, #0
+    beq  @@x
+    ldr  r1, =EFF_OVR
+    str  r4, [r1]
+    strh r5, [r1, #4]
+@@x:
+    mov  r0, r4
+    pop  {r4-r6}
+    pop  {r1}
+    bx   r1
+
+; (end code 28, host entry 16; r0 = the player's vortex evolution) the marked creature (none: the weakest) goes under it
+nc_vxend:
+    push {r4, lr}
+    mov  r4, r0
+    bl   nc_takemarks
+    ldr  r0, =FX_BUF
+    ldr  r0, [r0]
+    cmp  r0, #0
+    bne  @@p
+    sub  r0, #1
+@@p:
+    ldr  r1, =VX_PICK
+    str  r0, [r1]
+    mov  r0, r4
+    bl   nc_vxmerge
+    ldr  r1, =VX_PICK
+    mov  r0, #0
+    str  r0, [r1]
+    pop  {r4}
+    pop  {r1}
+    bx   r1
+
+; (from 0x0801136E) the cursor's area when it is on the computer's hand: 2 ("Opponent's hand"); while the player
+; chooses Gigandura's card there (host entry 20): 0, as on the computer's mana zone (the card's name and values)
+nc_handlbl:
+    mov  r1, r9
+    add  r1, #0x34
+    ldr  r0, =HOST_CARD
+    push {r2}
+    ldr  r2, [r0]
+    ldrb r0, [r0, #4]
+    cmp  r2, #0
+    beq  @@two
+    cmp  r0, #32                          ; (and Deklowaz's look, host entry 32)
+    beq  @@zero
+    cmp  r0, #20
+    bne  @@two
+@@zero:
+    mov  r0, #0
+    b    @@x
+@@two:
+    mov  r0, #2
+@@x:
+    pop  {r2}
+    bx   lr
+
+.pool
+
+; r0 = 0x80 / 0x02: the computer's hand cards are turned face up / face down, its hand is drawn again
+nc_handflip:
+    push {r4-r5, lr}
+    ldr  r4, =0x020113BC + 0x48 * 41
+    mov  r5, #41
+@@l:
+    ldrb r1, [r4, #2]
+    cmp  r1, #0x41
+    bne  @@n
+    strb r0, [r4, #1]
+@@n:
+    add  r4, #0x48
+    sub  r5, #1
+    bne  @@l
+    mov  r0, #0x41
+    bl   nc_zrepaint
+    pop  {r4-r5}
+    pop  {r1}
+    bx   r1
+
+; (end code 33, host entries 21 / 22: the player has chosen the shield Cosmic Darts shows him, or - r0 = 0, from
+; nc_valno - has not) the shield is face down again; chosen under entry 21: it is cast at the next idle (CD_PEND)
+nc_cdlook:
+    push {r4-r6, lr}
+    mov  r6, r0
+    ldr  r1, =CD_LOOK
+    ldr  r4, [r1]
+    mov  r0, #0
+    str  r0, [r1]
+    cmp  r4, #0
+    beq  @@x
+    ldr  r0, [r4, #4]
+    mov  r1, #0x40
+    mov  r5, r0
+    and  r5, r1                           ; chosen?
+    bic  r0, r1
+    str  r0, [r4, #4]
+    ldrb r0, [r4, #2]
+    cmp  r0, #0x10
+    bne  @@x
+    mov  r0, #0x02
+    strb r0, [r4, #1]
+    mov  r0, #0x10
+    bl   nc_zrepaint
+    cmp  r6, #0
+    beq  @@x
+    cmp  r5, #0
+    beq  @@x
+    ldr  r0, =HOST_CARD
+    ldrb r0, [r0, #4]
+    cmp  r0, #21
+    bne  @@x
+    ldr  r0, =CD_PEND
+    str  r4, [r0]
+@@x:
+    pop  {r4-r6}
+    pop  {r1}
+    bx   r1
+
+; ------------------------------------------------------------------ Miraculous Meltdown's shield triggers
+; A shield that the spell puts into a hand may be used as a shield trigger: MELT_Q holds them; at the player's Main
+; idle (nc_ss_tick) / in the computer's main step (nc_st214) the game's own chain (state 450, the card at +0xA8, as
+; for a broken shield) runs for each that is still in a hand and has the ability. The chain ends through state 85
+; with +0x25C bit 0x40 -> state 76 / 257 (the attack goes on); with MELT_RUN these go to state 85 again, which
+; now ends as an effect does.
+nc_meltq:                                 ; r0 = the card
+    ldr  r1, =MELT_Q
+    mov  r2, #8
+@@l:
+    ldr  r3, [r1]
+    cmp  r3, #0
+    beq  @@put
+    add  r1, #4
+    sub  r2, #1
+    bne  @@l
+    bx   lr
+@@put:
+    str  r0, [r1]
+    bx   lr
+
+nc_meltpop:                               ; -> r0 = the next card whose chain runs now (MELT_RUN = 1), 0 = none
+    push {r4-r6, lr}
+    ldr  r4, =MELT_Q
+    mov  r5, #8
+@@l:
+    ldr  r6, [r4]
+    cmp  r6, #0
+    beq  @@n
+    mov  r0, #0
+    str  r0, [r4]
+    ldrb r0, [r6, #2]
+    lsr  r0, r0, #1
+    cmp  r0, #0x20
+    bne  @@n
+    mov  r0, r6
+    ldr  r3, =0x08030889
+    bl   bx_r3
+    lsl  r0, r0, #24
+    beq  @@n
+    ldr  r1, =MELT_RUN
+    mov  r0, #1
+    strb r0, [r1]
+    ldr  r1, =0x02010860 + 0xA8
+    str  r6, [r1]
+    mov  r0, r6
+    b    @@x
+@@n:
+    add  r4, #4
+    sub  r5, #1
+    bne  @@l
+    mov  r0, #0
+@@x:
+    pop  {r4-r6}
+    pop  {r1}
+    bx   r1
+
+; state 50 (the player pressed A on a hand card, before "Use X."): Miraculous Meltdown (918) can only be cast while
+; his opponent has more shields than he has - else nothing is asked and the main step goes on
+nc_st50:
+    ldr  r0, =0x02010860 + 0xA4
+    ldr  r0, [r0]
+    ldr  r1, =0x02000000
+    cmp  r0, r1
+    blo  @@orig
+    ldrh r1, [r0, #0x18]
+    ldr  r2, =918
+    cmp  r1, r2
+    bne  @@orig
+    ldrb r1, [r0, #2]
+    cmp  r1, #0x40
+    bne  @@orig
+    push {r4, r5}
+    mov  r5, r0
+    mov  r0, #0x10
+    bl   nc_zcount
+    mov  r4, r0
+    mov  r0, #0x11
+    bl   nc_zcount
+    cmp  r0, r4
+    bhi  @@ok
+    pop  {r4, r5}
+    ldr  r0, =0x08024B12
+    mov  pc, r0
+@@ok:
+    pop  {r4, r5}
+@@orig:
+    ldr  r0, =ST50
+    mov  pc, r0
+
+.pool
+
+; state 323 (after the first part of DM3's "look at the top card of your opponent's deck and their hand", effect
+; 558): Time Scout (862) only looks at the deck - its effect ends here
+nc_st323:
+    ldr  r0, =0x02010918
+    ldr  r0, [r0]
+    ldr  r1, =0x02000000
+    cmp  r0, r1
+    blo  @@orig
+    ldrh r0, [r0, #0x18]
+    ldr  r1, =862
+    cmp  r0, r1
+    bne  @@orig
+    mov  r0, #85
+    ldr  r3, =0x080256D9
+    bl   bx_r3
+    ldr  r0, =0x08025216
+    mov  pc, r0
+@@orig:
+    ldr  r0, =ST323
+    mov  pc, r0
+
+.pool
+
+nc_st76:
+    ldr  r2, =ST76
+    b    nc_meltchain
+nc_st257:
+    ldr  r2, =ST257
+nc_meltchain:
+    ldr  r1, =MELT_RUN
+    ldrb r0, [r1]
+    cmp  r0, #0
+    bne  @@end
+    mov  pc, r2
+@@end:
+    mov  r0, #0
+    strb r0, [r1]
+    mov  r0, #85
+    ldr  r3, =0x080256D9
+    bl   bx_r3
+    ldr  r0, =0x08025216
+    mov  pc, r0
+
+; (end code 35, host entry 4: the computer's Miraculous Meltdown) the player's marked shields go to his hand
+nc_meltend:
+    push {r4-r5, lr}
+    ldr  r4, =0x020113BC
+    mov  r5, #41
+@@l:
+    ldr  r0, [r4, #4]
+    mov  r1, #0x40
+    tst  r0, r1
+    beq  @@n
+    bic  r0, r1
+    str  r0, [r4, #4]
+    ldrb r0, [r4, #2]
+    cmp  r0, #0x10
+    bne  @@n
+    mov  r0, r4
+    mov  r1, #0x40
+    mov  r2, #0
+    bl   nc_fxmove
+    mov  r0, r4
+    bl   nc_meltq
+@@n:
+    add  r4, #0x48
+    sub  r5, #1
+    bne  @@l
+    mov  r0, #0x10
+    bl   nc_zrepaint
+    mov  r0, #0x40
+    bl   nc_zrepaint
+    pop  {r4-r5}
+    pop  {r1}
+    bx   r1
+
+.pool
+
+; (end code 34, host entry 23) the marked shield of the computer: Cosmic Darts shows it to the computer; a spell
+; is cast in its main step (CD_CPU, nc_cdcpu)
+nc_cdcpuend:
+    push {r4-r5, lr}
+    ldr  r4, =0x020113BC + 0x48 * 41
+    mov  r5, #41
+@@l:
+    ldr  r0, [r4, #4]
+    mov  r1, #0x40
+    tst  r0, r1
+    beq  @@n
+    bic  r0, r1
+    str  r0, [r4, #4]
+    ldrb r0, [r4, #2]
+    cmp  r0, #0x11
+    bne  @@n
+    ldrh r0, [r4, #0x18]
+    bl   nc_dbrec
+    ldrb r0, [r0, #2]
+    cmp  r0, #1
+    bne  @@n
+    ldr  r0, =CD_CPU
+    str  r4, [r0]
+@@n:
+    add  r4, #0x48
+    sub  r5, #1
+    bne  @@l
+    pop  {r4-r5}
+    pop  {r1}
+    bx   r1
+
+; (nc_st214) -> r0 = the state that casts the computer's shield spell for Cosmic Darts now (300, or 158 for a DM3
+; spell with targets: as the player's, nc_ss_tick), 0 = none
+nc_cdcpu:
+    push {r4-r5, lr}
+    ldr  r1, =CD_CPU
+    ldrb r0, [r1, #5]                     ; (the cast is over: the spell is in the computer's graveyard - state 301
+    cmp  r0, #0                           ; put it into the player's)
+    beq  @@nov
+    mov  r0, #0
+    strb r0, [r1, #5]
+    strb r0, [r1, #4]
+    ldr  r0, [r1, #8]
+    ldrb r2, [r0, #2]
+    cmp  r2, #4
+    bne  @@nov
+    mov  r1, #5
+    mov  r2, #0
+    bl   nc_fxmove
+@@nov:
+    ldr  r1, =CD_CPU
+    ldr  r5, [r1]
+    mov  r0, #0
+    cmp  r5, #0
+    beq  @@x
+    str  r0, [r1]
+    ldrb r1, [r5, #2]
+    cmp  r1, #0x11
+    bne  @@x
+    mov  r0, r5
+    bl   nc_cdok
+    mov  r4, r0
+    cmp  r4, #0
+    bne  @@go
+    mov  r0, r5
+    ldr  r3, =0x0802D1C9
+    bl   bx_r3
+    lsl  r0, r0, #24
+    lsr  r0, r0, #24
+    beq  @@x
+    ldr  r1, =CD_TGT
+    str  r5, [r1]
+    ldr  r1, =CD_CPU
+    mov  r0, #1
+    strb r0, [r1, #4]
+    ldr  r1, =0x02010860 + 0xA4
+    str  r5, [r1]
+    ldr  r1, =0x02010860 + 0xAC
+    str  r5, [r1]
+@@go:
+    ldr  r1, =CD_CPU
+    mov  r0, #1
+    strb r0, [r1, #5]
+    str  r5, [r1, #8]
+    ldr  r1, =0x02010860 + 0x25C          ; (bit 0x10 of an earlier effect: see nc_st158)
+    ldr  r0, [r1]
+    mov  r2, #0x10
+    bic  r0, r2
+    str  r0, [r1]
+    ldr  r1, =0x02010918
+    str  r5, [r1]
+    mov  r0, r5
+    mov  r1, #3
+    mov  r2, #0
+    bl   nc_fxmove
+    ldr  r1, =0x02010901
+    mov  r2, #0x18
+    strb r2, [r1]
+    ldr  r0, =300
+    cmp  r4, #0
+    bne  @@x
+    mov  r0, #158
+@@x:
+    pop  {r4-r5}
+    pop  {r1}
+    bx   r1
+
+.pool
+
+; (end code 32, host entry 20, r0 = the player's Gigandura) the marked card of the computer's hand -> its mana
+; zone, its hand is face down again; then the player chooses the mana card that returns (host entry 8)
+nc_gghand:
+    push {r4-r7, lr}
+    mov  r6, r0
+    ldr  r4, =0x020113BC + 0x48 * 41
+    mov  r5, #41
+    mov  r7, #0
+@@l:
+    ldr  r0, [r4, #4]
+    mov  r1, #0x40
+    tst  r0, r1
+    beq  @@n
+    bic  r0, r1
+    str  r0, [r4, #4]
+    ldrb r0, [r4, #2]
+    cmp  r0, #0x41
+    bne  @@n
+    mov  r7, r4
+@@n:
+    add  r4, #0x48
+    sub  r5, #1
+    bne  @@l
+    mov  r0, #0x02
+    bl   nc_handflip
+    cmp  r7, #0
+    beq  @@x
+    mov  r0, r7
+    mov  r1, #0x21
+    mov  r2, #0
+    bl   nc_fxmove
+    ldrb r0, [r7, #1]                     ; (face up in the mana zone; a multicolored card keeps its tapped 0x24)
+    cmp  r0, #0x24
+    beq  @@fu
+    mov  r0, #0x80
+    strb r0, [r7, #1]
+@@fu:
+    mov  r0, #0x21
+    bl   nc_zrepaint
+    ldr  r1, =DQ_RUN
+    ldr  r2, =0x4008
+    strh r2, [r1]
+    mov  r0, r6
+    ldr  r1, =391
+    bl   nc_dqpush
+@@x:
+    pop  {r4-r7}
+    pop  {r1}
+    bx   r1
+
+.pool
+
+; (nc_ss_406) a host entry that asked for a spell's number / civilization was not used (or had nothing to choose):
+; the next way to choose it (12 -> 13, 14 -> 15), after the last one the automatic choice
+nc_valno:
+    push {r4-r7, lr}
+    ldr  r1, =HOST_CARD
+    ldr  r4, [r1]
+    ldrb r5, [r1, #4]
+    cmp  r4, #0
+    beq  @@x
+    cmp  r5, #12
+    beq  @@next
+    cmp  r5, #14
+    beq  @@next
+    mov  r6, #0
+    ldr  r7, =VAL_STEP
+    cmp  r5, #13                          ; (no card for the number / civilization: it is asked, entries 24 / 25)
+    bne  @@n13
+    mov  r5, #23
+    strb r6, [r7]
+    b    @@next
+@@n13:
+    cmp  r5, #15
+    bne  @@n15
+    mov  r5, #24
+    strb r6, [r7]
+    b    @@next
+@@n15:
+    cmp  r5, #24                          ; (not this number: the next one, after 10 the automatic choice)
+    bne  @@n24
+    ldrb r0, [r7]
+    add  r0, #1
+    strb r0, [r7]
+    mov  r5, #23
+    cmp  r0, #10
+    blo  @@next
+    bl   nc_roulette_auto
+    b    @@rep
+@@n24:
+    cmp  r5, #25                          ; (not this civilization: the next one, after the 5th the automatic one)
+    bne  @@n25
+    ldrb r0, [r7]
+    add  r0, #1
+    strb r0, [r7]
+    mov  r5, #24
+    cmp  r0, #5
+    blo  @@next
+    bl   nc_truce_auto
+    b    @@x
+@@n25:
+    cmp  r5, #21                          ; (Cosmic Darts' shield: face down again, not cast)
+    beq  @@cdn
+    cmp  r5, #22
+    bne  @@ncd
+@@cdn:
+    mov  r0, #0
+    bl   nc_cdlook
+    b    @@x
+@@ncd:
+    cmp  r5, #32                          ; (Deklowaz's look could not run: the discards, the hand face down again)
+    bne  @@n32
+    mov  r0, r4
+    mov  r1, #38
+    bl   nc_dekend
+    b    @@x
+@@n32:
+    cmp  r5, #20                          ; (Gigandura's hand card: nothing moves, the hand is face down again)
+    bne  @@n20
+    mov  r0, #0x02
+    bl   nc_handflip
+    b    @@x
+@@n20:
+    cmp  r5, #19                          ; (Warped Lunatron's payment: his last untapped mana cards)
+    bne  @@n19
+    mov  r0, #0
+    bl   nc_tap2
+    b    @@x
+@@n19:
+    cmp  r5, #16                          ; (a vortex evolution's second creature: the weakest one)
+    bne  @@x
+    mov  r0, r4
+    mov  r1, #28
+    bl   nc_vxend
+    b    @@x
+@@next:
+    ldr  r1, =DQ_RUN
+    mov  r2, #0x40
+    lsl  r2, r2, #8
+    add  r2, r5
+    add  r2, #1
+    strh r2, [r1]
+    mov  r0, r4
+    mov  r1, #0
+    bl   nc_dqpush
+    b    @@x
+@@rep:
+    mov  r0, #0x40
+    bl   nc_zrepaint
+    mov  r0, #0x41
+    bl   nc_zrepaint
+@@x:
+    pop  {r4-r7}
+    pop  {r0}
+    bx   r0
+
+; r0 = a cost: each player discards every card of that cost from his hand (Roulette of Ruin)
+nc_discost:
+    push {r4-r7, lr}
+    mov  r7, r0
+    ldr  r4, =0x020113BC
+    mov  r5, #82
+@@d:
+    ldrb r1, [r4, #2]
+    mov  r2, #0xFE
+    and  r2, r1
+    cmp  r2, #0x40
+    bne  @@dn
+    ldrh r0, [r4, #0x18]
+    ldr  r3, =0x08038A69
+    bl   bx_r3
+    ldrb r0, [r0, #3]
+    cmp  r0, r7
+    bne  @@dn
+    mov  r0, r4
+    bl   nc_keepdisc
+    cmp  r0, #0
+    bne  @@dn
+    ldrb r1, [r4, #2]
+    mov  r0, #1
+    and  r1, r0
+    mov  r0, #4
+    orr  r1, r0
+    mov  r0, r4
+    ldr  r3, =0x08027F25
+    bl   bx_r3
+@@dn:
+    add  r4, #0x48
+    sub  r5, #1
+    bne  @@d
+    mov  r0, #0x40
+    bl   nc_zrepaint
+    mov  r0, #0x41
+    bl   nc_zrepaint
+    pop  {r4-r7}
+    pop  {r0}
+    bx   r0
+
+.pool
+
+; (end codes 25-27, r0 = the spell that ran the host entry, r1 = code; the marked card shows the value)
+;   25 Roulette of Ruin: each player discards every card of that card's cost from his hand
+;   26 Mechadragon's Breath: every creature that has that creature's power is destroyed
+;   27 Miraculous Truce: that card's (first) civilization -> TRUCE[0]
+nc_valend:
+    push {r4-r7, lr}
+    mov  r6, r1
+    bl   nc_takemarks
+    ldr  r0, =FX_BUF
+    ldr  r4, [r0]
+    cmp  r4, #0
+    beq  @@x
+    cmp  r6, #26
+    beq  @@br
+    cmp  r6, #27
+    beq  @@tr
+    ldrh r0, [r4, #0x18]                  ; 25
+    ldr  r3, =0x08038A69
+    bl   bx_r3
+    ldrb r7, [r0, #3]
+    ldr  r4, =0x020113BC
+    mov  r5, #82
+@@d:
+    ldrb r1, [r4, #2]
+    mov  r2, #0xFE
+    and  r2, r1
+    cmp  r2, #0x40
+    bne  @@dn
+    ldrh r0, [r4, #0x18]
+    ldr  r3, =0x08038A69
+    bl   bx_r3
+    ldrb r0, [r0, #3]
+    cmp  r0, r7
+    bne  @@dn
+    mov  r0, r4
+    bl   nc_keepdisc
+    cmp  r0, #0
+    bne  @@dn
+    ldrb r1, [r4, #2]
+    mov  r0, #1
+    and  r1, r0
+    mov  r0, #4
+    orr  r1, r0
+    mov  r0, r4
+    ldr  r3, =0x08027F25
+    bl   bx_r3
+@@dn:
+    add  r4, #0x48
+    sub  r5, #1
+    bne  @@d
+    mov  r0, #0x40
+    bl   nc_zrepaint
+    mov  r0, #0x41
+    bl   nc_zrepaint
+    b    @@x
+@@br:
+    mov  r0, r4
+    bl   nc_powof
+    mov  r7, r0
+    ldr  r4, =0x020113BC
+    mov  r5, #82
+@@b:
+    ldrb r0, [r4, #2]
+    lsr  r0, r0, #1
+    cmp  r0, #4
+    bne  @@bn
+    ldrb r0, [r4, #0x1A]
+    cmp  r0, #0
+    bne  @@bn
+    mov  r0, r4
+    bl   nc_powof
+    cmp  r0, r7
+    bne  @@bn
+    mov  r0, r4
+    bl   nc_kill
+@@bn:
+    add  r4, #0x48
+    sub  r5, #1
+    bne  @@b
+    b    @@x
+@@tr:
+    ldrh r0, [r4, #0x18]
+    bl   nc_civmask
+    neg  r1, r0
+    and  r0, r1
+    ldr  r1, =TRUCE
+    strb r0, [r1]
+@@x:
+    pop  {r4-r7}
+    pop  {r0}
+    bx   r0
+
+.pool
+
+; (end code 23, host entry 9; r0 = the player's Zaltan) his marked hand cards are discarded; for each of them he
+; chooses a creature that returns to its owner's hand (host entry 10: Unicorn Fish's case, once per card)
+nc_zalend:
+    push {r4-r6, lr}
+    mov  r4, r0
+    ldr  r2, =0x020113BC
+    mov  r3, #41
+    mov  r5, #0
+@@c:
+    ldrb r0, [r2, #2]
+    cmp  r0, #0x40
+    bne  @@cn
+    ldr  r0, [r2, #4]
+    lsl  r1, r0, #25
+    bpl  @@cn
+    cmp  r5, #2                           ; (DM3's choice lets him mark 3: 2 at most count)
+    blt  @@c1
+    mov  r1, #0x40
+    bic  r0, r1
+    str  r0, [r2, #4]
+    b    @@cn
+@@c1:
+    add  r5, #1
+@@cn:
+    add  r2, #0x48
+    sub  r3, #1
+    bne  @@c
+    mov  r0, r4
+    mov  r1, #1
+    bl   nc_fxend2
+    cmp  r5, #0
+    beq  @@x
+    ldr  r1, =DQ_REP
+    strb r5, [r1]
+    ldr  r1, =DQ_RUN
+    ldr  r2, =0x400A
+    strh r2, [r1]
+    mov  r0, r4
+    mov  r1, #32
+    bl   nc_dqpush
+    mov  r0, #0x40
+    bl   nc_zrepaint
+@@x:
+    pop  {r4-r6}
+    pop  {r1}
+    bx   r1
+
+.pool
+
+; (end codes 20-22, r0 = the card that ran the host entry, r1 = code) Miraculous Plague:
+;   20 (the player's cast) his marked cards of the computer's mana zone: the more expensive -> its hand, the other ->
+;      its graveyard (the computer's choice)
+;   21 (the computer's cast) the player's marked creature of PLG -> his hand, the other one is destroyed
+;   22 his marked mana card of PLG + 8 -> his hand, the other one -> his graveyard
+nc_plgend:
+    push {r4-r7, lr}
+    mov  r7, r1
+    bl   nc_takemarks
+    ldr  r4, =FX_BUF
+    ldr  r5, [r4]                         ; first marked
+    ldr  r6, [r4, #4]                     ; second marked (20 only)
+    cmp  r5, #0
+    beq  @@x
+    cmp  r7, #20
+    bne  @@n20
+    cmp  r6, #0
+    beq  @@h1
+    ldrh r0, [r5, #0x18]
+    bl   nc_dbrec
+    ldrb r0, [r0, #3]
+    push {r0}
+    ldrh r0, [r6, #0x18]
+    bl   nc_dbrec
+    ldrb r1, [r0, #3]
+    pop  {r0}
+    cmp  r0, r1
+    bge  @@k
+    mov  r0, r5
+    mov  r5, r6
+    mov  r6, r0
+@@k:
+    ldrb r0, [r6, #2]
+    cmp  r0, #0x21
+    bne  @@h1
+    mov  r0, r6
+    mov  r1, #5
+    ldr  r3, =0x08027F25
+    bl   bx_r3
+@@h1:
+    ldrb r0, [r5, #2]
+    cmp  r0, #0x21
+    bne  @@x
+    mov  r0, r5
+    mov  r1, #0x41
+    mov  r2, #0
+    bl   nc_fxmove
+    b    @@x
+@@n20:
+    ldr  r4, =PLG
+    cmp  r7, #22
+    bne  @@cr
+    add  r4, #8
+@@cr:
+    ldr  r6, [r4]                         ; r6 = the other one
+    cmp  r6, r5
+    bne  @@oth
+    ldr  r6, [r4, #4]
+@@oth:
+    mov  r0, #0
+    str  r0, [r4]
+    str  r0, [r4, #4]
+    cmp  r7, #22
+    beq  @@mana
+    ldrb r0, [r6, #2]
+    cmp  r0, #8
+    bne  @@c1
+    mov  r0, r6
+    bl   nc_kill
+@@c1:
+    ldrb r0, [r5, #2]
+    cmp  r0, #8
+    bne  @@x
+    mov  r0, r5
+    mov  r1, #0x40
+    bl   nc_stackto
+    b    @@x
+@@mana:
+    ldrb r0, [r6, #2]
+    cmp  r0, #0x20
+    bne  @@m1
+    mov  r0, r6
+    mov  r1, #4
+    ldr  r3, =0x08027F25
+    bl   bx_r3
+@@m1:
+    ldrb r0, [r5, #2]
+    cmp  r0, #0x20
+    bne  @@x
+    mov  r0, r5
+    mov  r1, #0x40
+    mov  r2, #0
+    bl   nc_fxmove
+@@x:
+    pop  {r4-r7}
+    pop  {r1}
+    bx   r1
+
+.pool
+
+; (end code 17, host entry 1; r0 = the player's card that ran it) Static Warp cast by the computer: the player's
+; marked creature stays, his other creatures are tapped (not an Ulex, NC_STAT 4)
+nc_warpend:
+    push {r4, r5, lr}
+    ldr  r4, =0x020113BC
+    mov  r5, #41
+@@l:
+    ldrb r0, [r4, #2]
+    cmp  r0, #8
+    bne  @@n
+    ldr  r0, [r4, #4]
+    mov  r1, #0x40
+    tst  r0, r1
+    beq  @@tap
+    bic  r0, r1
+    str  r0, [r4, #4]
+    b    @@n
+@@tap:
+    ldrb r0, [r4, #0x1A]
+    cmp  r0, #0
+    bne  @@n
+    mov  r0, #4
+    mov  r1, r4
+    bl   @@stat
+    cmp  r0, #0
+    bne  @@n
+    ldrb r0, [r4, #1]
+    mov  r1, #4
+    orr  r0, r1
+    strb r0, [r4, #1]
+@@n:
+    add  r4, #0x48
+    sub  r5, #1
+    bne  @@l
+    mov  r0, #8
+    bl   nc_zrepaint
+    pop  {r4, r5}
+    pop  {r1}
+    bx   r1
+@@stat:                                   ; r0 = flag, r1 = record -> r0 != 0: its NC_STAT has the flag
+    ldrh r1, [r1, #0x18]
+    ldr  r2, =697
+    sub  r1, r1, r2
+    bmi  @@s0
+    ldr  r2, =NC_MAXID - 697
+    cmp  r1, r2
+    bhi  @@s0
+    ldr  r2, =NC_STAT
+    ldrb r1, [r2, r1]
+    and  r0, r1
+    bx   lr
+@@s0:
+    mov  r0, #0
+    bx   lr
+
+.pool
+
+; ------------------------------------------------------------------ Warped Lunatron's paid untaps
+; "When each player untaps his cards at the start of his turn, he may then tap any number of cards in his mana zone.
+; For every 2 cards he taps this way, he untaps one of his creatures in the battle zone."
+; The player: nc_st40 sets LN_Q; when the Evil Incarnate queue is empty nc_lnxfer loads it with nc_lncount runs of
+; card 873's entry (optional, action 2 "one of your creatures", end code 15): one of his creatures runs it under
+; that id (EI_SWAP), nc_tfilt lets him choose a tapped creature only, nc_lunend untaps it and taps 2 of his mana
+; cards (the last untapped ones - he does not choose them). "Don't use" ends the asking (nc_ss_406).
+; The computer: nc_lncpu at its turn start. Not in a link duel.
+; -> r0 = how many times the player can pay now (0: no Warped Lunatron in a battle zone)
+nc_lncount:
+    push {r4-r6, lr}
+    ldr  r0, =0x02010860 + 0x9E
+    ldrb r0, [r0]
+    cmp  r0, #0
+    bne  @@no
+    mov  r0, #32
+    mov  r1, #0xFF
+    bl   nc_statcnt
+    cmp  r0, #0
+    beq  @@no
+    ldr  r4, =0x020113BC
+    mov  r5, #0                           ; his tapped creatures
+    mov  r6, #0                           ; his untapped mana cards
+    mov  r3, #41
+@@l:
+    ldrb r0, [r4, #2]
+    ldrb r1, [r4, #1]
+    lsl  r1, r1, #29
+    cmp  r0, #8
+    bne  @@nb
+    ldrb r2, [r4, #0x1A]
+    cmp  r2, #0
+    bne  @@n
+    cmp  r1, #0
+    bge  @@n
+    add  r5, #1
+    b    @@n
+@@nb:
+    cmp  r0, #0x20
+    bne  @@n
+    cmp  r1, #0
+    blt  @@n
+    add  r6, #1
+@@n:
+    add  r4, #0x48
+    sub  r3, #1
+    bne  @@l
+    lsr  r0, r6, #1
+    cmp  r0, r5
+    bls  @@x
+    mov  r0, r5
+    b    @@x
+@@no:
+    mov  r0, #0
+@@x:
+    pop  {r4-r6}
+    pop  {r1}
+    bx   r1
+
+; -> r0 = 1: the queue (EI_Q) now holds Warped Lunatron's runs (LN_Q was set and he can pay)
+nc_lnxfer:
+    push {lr}
+    ldr  r1, =LN_Q
+    ldrb r0, [r1]
+    cmp  r0, #0
+    beq  @@x
+    mov  r0, #0
+    strb r0, [r1]
+    bl   nc_lncount
+    cmp  r0, #0
+    beq  @@x
+    ldr  r1, =EI_Q
+    str  r0, [r1]
+    ldr  r2, =873
+    strh r2, [r1, #4]
+    mov  r0, #1
+@@x:
+    pop  {r1}
+    bx   r1
+
+; r0 = player: 2 of his untapped mana cards (the last ones) are tapped, his mana zone is drawn again
+nc_tap2:
+    mov  r1, #2
+nc_tapn:                                  ; (r1 = how many)
+    push {r4-r6, lr}
+    mov  r6, #0x20
+    orr  r6, r0
+    ldr  r4, =0x020113BC + 0x48 * 81
+    mov  r5, r1
+    mov  r3, #82
+    cmp  r5, #0
+    beq  @@d
+@@l:
+    ldrb r0, [r4, #2]
+    cmp  r0, r6
+    bne  @@n
+    ldrb r0, [r4, #1]
+    mov  r1, #4
+    tst  r0, r1
+    bne  @@n
+    orr  r0, r1
+    strb r0, [r4, #1]
+    sub  r5, #1
+    beq  @@d
+@@n:
+    sub  r4, #0x48
+    sub  r3, #1
+    bne  @@l
+@@d:
+    mov  r0, r6
+    bl   nc_zrepaint
+    pop  {r4-r6}
+    pop  {r1}
+    bx   r1
+
+; (end code 15, r0 = the card that ran the entry) the marked tapped creature of its owner: untapped, 2 mana tapped
+nc_lunend:
+    push {r4-r7, lr}
+    push {r0}
+    ldrb r6, [r0, #2]
+    mov  r1, #1
+    and  r6, r1
+    ldr  r4, =0x020113BC
+    mov  r5, #82
+    mov  r7, #0
+@@l:
+    ldr  r0, [r4, #4]
+    mov  r1, #0x40
+    tst  r0, r1
+    beq  @@n
+    bic  r0, r1
+    str  r0, [r4, #4]
+    ldrb r2, [r4, #2]
+    mov  r3, #8
+    orr  r3, r6
+    cmp  r2, r3
+    bne  @@n
+    ldrb r2, [r4, #1]
+    lsl  r2, r2, #29
+    bpl  @@n
+    cmp  r7, #0
+    bne  @@n
+    mov  r7, #1
+    mov  r0, r4
+    mov  r1, #1
+    ldr  r3, =0x0802BD95
+    bl   bx_r3
+@@n:
+    add  r4, #0x48
+    sub  r5, #1
+    bne  @@l
+    cmp  r7, #0
+    beq  @@x
+    cmp  r6, #0                           ; the player chooses the 2 mana cards at the next idle (host entry 19,
+    bne  @@auto                           ; nc_lunmana)
+    ldr  r1, =DQ_RUN
+    ldr  r2, =0x4013
+    strh r2, [r1]
+    ldr  r0, [sp]
+    mov  r1, #0
+    bl   nc_dqpush
+    cmp  r0, #0
+    bne  @@x
+@@auto:
+    mov  r0, r6
+    bl   nc_tap2
+@@x:
+    pop  {r0}
+    pop  {r4-r7}
+    pop  {r1}
+    bx   r1
+
+; (end code 31, host entry 19) the player's marked untapped mana cards (2 at most) are tapped; what is missing of
+; the 2: his last untapped ones
+nc_lunmana:
+    push {r4-r6, lr}
+    ldr  r4, =0x020113BC
+    mov  r5, #41
+    mov  r6, #0
+@@l:
+    ldr  r0, [r4, #4]
+    mov  r1, #0x40
+    tst  r0, r1
+    beq  @@n
+    bic  r0, r1
+    str  r0, [r4, #4]
+    ldrb r0, [r4, #2]
+    cmp  r0, #0x20
+    bne  @@n
+    cmp  r6, #2
+    bhs  @@n
+    ldrb r0, [r4, #1]
+    mov  r1, #4
+    tst  r0, r1
+    bne  @@n
+    orr  r0, r1
+    strb r0, [r4, #1]
+    add  r6, #1
+@@n:
+    add  r4, #0x48
+    sub  r5, #1
+    bne  @@l
+    mov  r1, #2
+    sub  r1, r1, r6
+    mov  r0, #0
+    bl   nc_tapn
+    pop  {r4-r6}
+    pop  {r1}
+    bx   r1
+
+; The computer's turn start: while a Warped Lunatron is out and it has 6 or more untapped mana cards, it pays 2 for
+; its strongest tapped creature.
+nc_lncpu:
+    push {r4-r7, lr}
+    ldr  r0, =0x02010860 + 0x9E
+    ldrb r0, [r0]
+    cmp  r0, #0
+    bne  @@x
+    mov  r0, #32
+    mov  r1, #0xFF
+    bl   nc_statcnt
+    cmp  r0, #0
+    beq  @@x
+@@again:
+    ldr  r4, =0x020113BC + 0x48 * 41
+    mov  r5, #41
+    mov  r6, #0                           ; untapped mana cards
+    mov  r7, #0                           ; the strongest tapped creature
+@@l:
+    ldrb r0, [r4, #2]
+    ldrb r1, [r4, #1]
+    lsl  r1, r1, #29
+    cmp  r0, #0x21
+    bne  @@nm
+    cmp  r1, #0
+    blt  @@n
+    add  r6, #1
+    b    @@n
+@@nm:
+    cmp  r0, #9
+    bne  @@n
+    cmp  r1, #0
+    bge  @@n
+    ldrb r0, [r4, #0x1A]
+    cmp  r0, #0
+    bne  @@n
+    cmp  r7, #0
+    beq  @@take
+    mov  r0, r7
+    bl   nc_powof
+    push {r0}
+    mov  r0, r4
+    bl   nc_powof
+    pop  {r1}
+    cmp  r0, r1
+    ble  @@n
+@@take:
+    mov  r7, r4
+@@n:
+    add  r4, #0x48
+    sub  r5, #1
+    bne  @@l
+    cmp  r7, #0
+    beq  @@x
+    cmp  r6, #6
+    blt  @@x
+    ldrb r0, [r7, #1]
+    mov  r1, #4
+    bic  r0, r1
+    strb r0, [r7, #1]
+    mov  r0, #1
+    bl   nc_tap2
+    mov  r0, #9
+    bl   nc_zrepaint
+    b    @@again
+@@x:
+    pop  {r4-r7}
+    pop  {r1}
+    bx   r1
+
+.pool
+
+; State 215 (the computer's attack step, between its attacks): a queued Silent Skill shield break (CB_Q) first -
+; the battle flow's "ability breaks" path as for the player (nc_st405): state 234 -> 232 -> 560 (the computer picks
+; the shields, the player's shield triggers as in an attack) ... -> 259 -> 215 again.
+nc_st215:
+    bl   nc_ulexfix
+    ldr  r0, =0x02010860 + 0x9E
+    ldrb r0, [r0]
+    cmp  r0, #0
+    bne  @@orig
+    ldr  r3, =0x0802BEA5                  ; (still busy: as the state itself checks)
+    bl   bx_r3
+    lsl  r0, r0, #24
+    bne  @@orig
+    bl   nc_cbpop
+    cmp  r0, #0
+    beq  @@orig
+    mov  r0, #234
+    ldr  r3, =0x080256D9
+    bl   bx_r3
+    ldr  r0, =0x08025216
+    mov  pc, r0
+@@orig:
+    ldr  r0, =ST215
+    mov  pc, r0
+
+; -> r0 = 1: the next queued creature (still tapped in the computer's battle zone) is set up as the breaker
+nc_cbpop:
+    push {r4-r7, lr}
+    ldr  r5, =CB_Q
+    mov  r6, #0
+@@l:
+    ldr  r4, [r5, r6]
+    cmp  r4, #0
+    beq  @@n
+    mov  r0, #0
+    str  r0, [r5, r6]
+    ldrb r0, [r4, #2]
+    cmp  r0, #9
+    bne  @@n
+    ldrb r0, [r4, #1]
+    lsl  r0, r0, #29
+    bpl  @@n
+    ldrb r0, [r4, #0x1A]
+    cmp  r0, #0
+    bne  @@n
+    mov  r0, r4
+    bl   nc_ssbrk_set
+    cmp  r0, #0
+    bne  @@yes
+@@n:
+    add  r6, #4
+    cmp  r6, #16
+    blt  @@l
+    mov  r0, #0
+    b    @@x
+@@yes:
+    mov  r0, #1
+@@x:
+    pop  {r4-r7}
+    pop  {r1}
+    bx   r1
+
+; nc_ssbrk_set(r0 = a creature with NC_SSBRK n) -> r0 = 1: the "ability breaks" fields are set (+0xA4 the breaker,
+; +0xA8 a shield of its opponent, +0xCC 0, +0x277 n or his number of shields), 0: nothing to break
+nc_ssbrk_set:
+    push {r4-r7, lr}
+    mov  r4, r0
+    ldrh r1, [r4, #0x18]
+    ldr  r2, =697
+    sub  r1, r1, r2
+    bmi  @@no
+    ldr  r2, =NC_MAXID - 697
+    cmp  r1, r2
+    bhi  @@no
+    ldr  r2, =NC_SSBRK
+    ldrb r7, [r2, r1]
+    cmp  r7, #0
+    beq  @@no
+    ldrb r0, [r4, #2]
+    mov  r2, #1
+    and  r0, r2
+    eor  r0, r2
+    mov  r2, #0x10
+    orr  r0, r2
+    ldr  r2, =0x020113BC
+    mov  r3, #0
+    mov  r5, #0
+    mov  r6, #82
+@@sh:
+    ldrb r1, [r2, #2]
+    cmp  r1, r0
+    bne  @@shn
+    add  r3, #1
+    cmp  r5, #0
+    bne  @@shn
+    mov  r5, r2
+@@shn:
+    add  r2, #0x48
+    sub  r6, #1
+    bne  @@sh
+    cmp  r3, #0
+    beq  @@no
+    cmp  r7, r3
+    bls  @@n
+    mov  r7, r3
+@@n:
+    ldr  r0, =0x02010860
+    mov  r1, r0
+    add  r1, #0xA4
+    str  r4, [r1]
+    mov  r1, r0
+    add  r1, #0xA8
+    str  r5, [r1]
+    mov  r1, r0
+    add  r1, #0xCC
+    mov  r2, #0
+    str  r2, [r1]
+    ldr  r1, =0x277
+    add  r1, r0, r1
+    strb r7, [r1]
+    ldr  r1, =0x03000CD2
+    strb r2, [r1]
+    mov  r0, #1
+    b    @@x
+@@no:
+    mov  r0, #0
+@@x:
+    pop  {r4-r7}
+    pop  {r1}
+    bx   r1
+
+.pool
+
+; nc_comet1(r0 = a card in its owner's untap step; r0 kept): the end-of-turn untap of his opponent's Comet Eyes now,
+; once (CM_DONE), so that it comes before this turn's Silent Skills (a Flohdani taps what Comet Eye has untapped,
+; not the other way round); nc_turnstart then skips it
+nc_comet1:
+    push {r4, lr}
+    mov  r4, r0
+    ldr  r1, =CM_DONE
+    ldrb r2, [r1]
+    cmp  r2, #0
+    bne  @@x
+    mov  r2, #1
+    strb r2, [r1]
+    ldrb r0, [r4, #2]
+    mov  r1, #1
+    and  r0, r1
+    eor  r0, r1
+    bl   nc_comet
+@@x:
+    mov  r0, r4
+    pop  {r4}
+    pop  {r1}
+    bx   r1
+
+.pool
+
+; (tramp_cuntap, state 203) r0 = the computer's tapped card in its untap step: untapped (0x0802BD94(card, 1)), but
+; not a mana card while it has a Terradragon Cusdalf (NC_STAT 8) and not a creature while a Warped Lunatron (NC_STAT
+; 32) is in a battle zone - as nc_ss_untap for the player
+nc_cuntap:
+    push {r4, lr}
+    mov  r4, r0
+    bl   nc_comet1
+    ldrb r0, [r4, #2]
+    mov  r1, #0xFE
+    and  r1, r0
+    cmp  r1, #0x20
+    bne  @@nm
+    mov  r1, #1
+    and  r1, r0
+    mov  r0, #8
+    bl   nc_statcnt
+    cmp  r0, #0
+    bne  @@ret
+    b    @@go
+@@nm:
+    lsr  r1, r0, #1
+    cmp  r1, #4
+    bne  @@go
+    mov  r0, #32
+    mov  r1, #0xFF
+    bl   nc_statcnt
+    cmp  r0, #0
+    bne  @@ret
+    mov  r0, r4                           ; its Silent Skill: used = it stays tapped
+    bl   nc_cpuss
+    cmp  r0, #0
+    bne  @@ret
+@@go:
+    mov  r0, r4
+    mov  r1, #1
+    ldr  r3, =0x0802BD95
+    bl   bx_r3
+@@ret:
+    pop  {r4}
+    pop  {r0}
+    bx   r0
+
+; nc_cpuss(r0 = a creature of the computer at its untap step) -> r0 = 1: it used its Silent Skill (and stays
+; tapped). Only the skills that need no choice of the game's menus, whenever they can do something (@@tab: id, what):
+; 1 the top card of its deck into its mana zone, 2 into its hand, 3 to its shields (not its last 2 cards),
+; 4 the most expensive creature of its graveyard into its hand, 5 of its deck, 6 the player discards his most
+; expensive card. Not in a link duel.
+nc_cpuss:
+    push {r4-r7, lr}
+    mov  r4, r0
+    ldrb r0, [r4, #2]
+    cmp  r0, #9
+    bne  @@no
+    ldrb r0, [r4, #1]
+    lsl  r0, r0, #29
+    bpl  @@no                             ; not tapped
+    ldrb r0, [r4, #0x1A]
+    cmp  r0, #0
+    bne  @@no
+    ldr  r0, =0x02010860 + 0x9E
+    ldrb r0, [r0]
+    cmp  r0, #0
+    bne  @@no
+    ldrh r0, [r4, #0x18]
+    ldr  r1, =@@tab
+@@f:
+    ldrh r2, [r1]
+    cmp  r2, #0
+    beq  @@no
+    cmp  r2, r0
+    beq  @@hit
+    add  r1, #4
+    b    @@f
+@@hit:
+    ldrb r5, [r1, #2]
+    ldrb r6, [r1, #3]
+    cmp  r5, #3
+    bhi  @@n3
+    mov  r0, #0x81
+    bl   nc_zcount
+    cmp  r0, #2
+    bls  @@no
+    cmp  r5, #3
+    beq  @@sh
+    mov  r7, #0x20
+    cmp  r5, #1
+    beq  @@top
+    mov  r7, #0x40
+@@top:
+    mov  r0, #1
+    bl   nc_topto
+    b    @@yes
+@@sh:
+    mov  r0, #0x11
+    ldr  r3, =0x08027FBD
+    bl   bx_r3
+    b    @@yes
+@@n3:
+    cmp  r5, #4
+    bne  @@n4
+    mov  r0, #0x05
+    mov  r1, #99
+    mov  r2, #8
+    bl   nc_pick
+    cmp  r0, #0
+    beq  @@no
+    mov  r1, #0x41
+    mov  r2, #0
+    bl   nc_fxmove
+    b    @@yes
+@@n4:
+    cmp  r5, #5
+    bne  @@n5
+    mov  r0, #0x81
+    mov  r1, #99
+    mov  r2, #8
+    bl   nc_pick
+    cmp  r0, #0
+    beq  @@no
+    mov  r1, #0x41
+    bl   nc_fromdeck
+    b    @@yes
+@@n5:
+    cmp  r5, #6
+    bne  @@n6
+    mov  r0, #0x40
+    mov  r1, #99
+    mov  r2, #0
+    bl   nc_pick
+    cmp  r0, #0
+    beq  @@no
+    mov  r1, #4
+    ldr  r3, =0x08027F25
+    bl   bx_r3
+    b    @@yes
+@@n6:
+    mov  r0, r4
+    mov  r1, r5
+    mov  r2, r6
+    bl   nc_cpuss2
+    cmp  r0, #0
+    beq  @@no
+@@yes:
+    mov  r0, #1
+    b    @@x
+@@no:
+    mov  r0, #0
+@@x:
+    pop  {r4-r7}
+    pop  {r1}
+    bx   r1
+.align 4
+@@tab:
+    .halfword 754
+    .byte 1, 0
+    .halfword 758
+    .byte 2, 0
+    .halfword 772
+    .byte 3, 0
+    .halfword 773
+    .byte 3, 0
+    .halfword 759
+    .byte 4, 0
+    .halfword 756
+    .byte 5, 0
+    .halfword 852
+    .byte 6, 0
+    .halfword 753
+    .byte 7, 0
+    .halfword 760
+    .byte 8, 2
+    .halfword 761
+    .byte 9, 3
+    .halfword 769
+    .byte 9, 2
+    .halfword 876
+    .byte 10, 0
+    .halfword 924
+    .byte 11, 0
+    .halfword 814
+    .byte 12, 0
+    .halfword 815
+    .byte 12, 0
+    .halfword 802
+    .byte 13, 0
+    .halfword 803
+    .byte 13, 0
+    .halfword 768
+    .byte 14, 0
+    .halfword 771
+    .byte 15, 3
+    .halfword 755
+    .byte 16, 0
+    .halfword 0, 0
+
+.pool
+
+; nc_cpuss2(r0 = the computer's tapped Silent Skill creature, r1 = code, r2 = parameter) -> r0 = 1: used
+;  7 Brad: destroys the player's strongest creature that has "blocker" (0x08031AB0)
+;  8 Flohdani: taps the player's strongest untapped creatures, up to r2
+;  9 Minelord Skyterror / Vorg's Engine: destroys all creatures with power <= r2 * 1000, if the player loses more
+;    of them than the computer
+; 10 Pinpoint Lunatron: the player's most expensive creature back to his hand
+; 11 Rollicking Totem: the most expensive non-evolution Dragon of its mana zone into the battle zone
+; 12 Baraid / Gankloak: the grant of NC_SSGR for this turn (TG_LIST), if it has another creature
+; 13 Venom Capsule / Kejila: queued (CB_Q); its shield breaks (NC_SSBRK) run when its attack step starts (nc_st215)
+; 14 Charge Whipper: its most expensive hand card, if it costs more than its mana + 2, becomes a shield and a random
+;    shield goes to its hand
+; 15 Squawking Lunatron: with an empty hand and more than 5 mana cards, up to r2 of them return to its hand
+; Then the battle zones are drawn again (nc_zrepaint).
+nc_cpuss2:
+    push {r4-r7, lr}
+    mov  r4, r0
+    mov  r5, r1
+    mov  r7, r2
+    cmp  r5, #7
+    bne  @@n7
+    mov  r0, #1
+    bl   @@best
+    cmp  r0, #0
+    beq  @@no1
+    bl   nc_kill
+    b    @@yes
+@@no1:
+    b    @@no
+    .pool
+@@n7:
+    cmp  r5, #8
+    bne  @@n8
+    mov  r5, #0
+@@t:
+    mov  r0, #2
+    bl   @@best
+    cmp  r0, #0
+    beq  @@td
+    ldrb r1, [r0, #1]                     ; (no animation: 0x0802BD94 only toggles, and its animation ends later)
+    mov  r2, #4
+    orr  r1, r2
+    strb r1, [r0, #1]
+    add  r5, #1
+    cmp  r5, r7
+    blt  @@t
+@@td:
+    cmp  r5, #0
+    beq  @@no1
+    b    @@yes
+@@n8:
+    cmp  r5, #9
+    bne  @@n9
+    mov  r0, #250                         ; r7 = the power limit
+    lsl  r0, r0, #2
+    mul  r7, r0
+    mov  r5, #0                           ; the player's - the computer's
+    ldr  r6, =0x020113BC
+@@c:
+    mov  r0, r6
+    bl   @@low
+    cmp  r0, #0
+    beq  @@cn
+    ldrb r0, [r6, #2]
+    lsl  r0, r0, #31
+    bne  @@cm
+    add  r5, #1
+    b    @@cn
+@@cm:
+    sub  r5, #1
+@@cn:
+    add  r6, #0x48
+    ldr  r0, =0x020113BC + 0x48 * 82
+    cmp  r6, r0
+    blo  @@c
+    cmp  r5, #0
+    bgt  @@kgo
+    b    @@no
+@@kgo:
+    ldr  r6, =0x020113BC
+@@k:
+    mov  r0, r6
+    bl   @@low
+    cmp  r0, #0
+    beq  @@kn
+    mov  r0, r6
+    bl   nc_kill
+@@kn:
+    add  r6, #0x48
+    ldr  r0, =0x020113BC + 0x48 * 82
+    cmp  r6, r0
+    blo  @@k
+    b    @@yes
+@@n9:
+    cmp  r5, #10
+    bne  @@n10
+    mov  r0, #0x08
+    mov  r1, #99
+    mov  r2, #8
+    bl   nc_pick
+    cmp  r0, #0
+    beq  @@no13
+    mov  r1, #0x40
+    bl   nc_stackto
+    b    @@yes
+@@n10:
+    cmp  r5, #11
+    bne  @@n11
+    mov  r0, #0x21
+    mov  r1, #99
+    mov  r2, #6
+    bl   nc_pick
+    cmp  r0, #0
+    beq  @@no13
+    bl   nc_putbz
+    b    @@yes
+@@n11:
+    cmp  r5, #13
+    bne  @@n13
+    mov  r0, #0x10                        ; the player has a shield: queued for its attack step (CB_Q)
+    bl   nc_zcount
+    cmp  r0, #0
+    beq  @@no13
+    ldr  r1, =CB_Q
+    mov  r2, #0
+@@cq:
+    ldr  r0, [r1, r2]
+    cmp  r0, #0
+    beq  @@cqp
+    add  r2, #4
+    cmp  r2, #16
+    blt  @@cq
+    b    @@no
+@@cqp:
+    str  r4, [r1, r2]
+    mov  r0, #1
+    b    @@x
+@@no13:
+    b    @@no
+@@n13:
+    cmp  r5, #14
+    bne  @@n14
+    mov  r0, #0x11                        ; Charge Whipper: a hand card that it cannot pay for soon (cost > its
+    bl   nc_zcount                        ; mana + 2) becomes a shield, another shield goes to its hand
+    cmp  r0, #0
+    beq  @@no14
+    mov  r0, #0x41
+    mov  r1, #99
+    mov  r2, #0
+    bl   nc_pick
+    mov  r6, r0
+    cmp  r6, #0
+    beq  @@no14
+    ldrh r0, [r6, #0x18]
+    ldr  r3, =0x08038A69
+    bl   bx_r3
+    ldrb r7, [r0, #3]
+    mov  r0, #0x21
+    bl   nc_zcount
+    add  r0, #2
+    cmp  r7, r0
+    bls  @@no14
+    mov  r0, #0x11
+    bl   nc_randz
+    mov  r5, r0
+    cmp  r5, #0
+    beq  @@no14
+    mov  r0, r6
+    mov  r1, #0x11
+    mov  r2, #0
+    bl   nc_fxmove
+    mov  r0, #2
+    strb r0, [r6, #1]
+    mov  r0, r5
+    mov  r1, #0x41
+    mov  r2, #0
+    bl   nc_fxmove
+    b    @@yes14
+@@no14:
+    b    @@no
+@@n14:
+    cmp  r5, #15
+    bne  @@n15
+    mov  r0, #0x41                        ; Squawking Lunatron: with an empty hand, mana cards above the 5th (up to
+    bl   nc_zcount                        ; r7) return to its hand, the most expensive creatures first
+    cmp  r0, #0
+    bne  @@no14
+    mov  r0, #0x21
+    bl   nc_zcount
+    sub  r6, r0, #5
+    cmp  r6, #0
+    ble  @@no14
+    cmp  r6, r7
+    ble  @@l15
+    mov  r6, r7
+@@l15:
+    mov  r0, #0x21
+    mov  r1, #99
+    mov  r2, #8
+    bl   nc_pick
+    cmp  r0, #0
+    bne  @@m15
+    mov  r0, #0x21
+    mov  r1, #99
+    mov  r2, #0
+    bl   nc_pick
+    cmp  r0, #0
+    beq  @@yes14
+@@m15:
+    mov  r1, #0x41
+    mov  r2, #0
+    bl   nc_fxmove
+    sub  r6, #1
+    bne  @@l15
+@@yes14:
+    mov  r0, #0x11
+    bl   nc_zrepaint
+    mov  r0, #0x41
+    bl   nc_zrepaint
+    b    @@yes
+    .pool
+@@n15:
+    cmp  r5, #16
+    bne  @@n16
+    mov  r0, #8                           ; Soderlight: the player chooses one of his creatures at his next free
+    bl   nc_zcount                        ; moment (host entry 33); it is destroyed
+    cmp  r0, #0
+    beq  @@no16
+    bl   nc_plhost
+    cmp  r0, #0
+    beq  @@no16
+    ldr  r1, =DQ_RUN
+    ldr  r2, =0x4021
+    strh r2, [r1]
+    ldr  r1, =DQ_REP                      ; (each Soderlight is one choice of its own)
+    mov  r2, #1
+    strb r2, [r1]
+    mov  r1, #0
+    bl   nc_dqpush
+    cmp  r0, #0
+    beq  @@no16
+    mov  r0, #1
+    b    @@x
+@@no16:
+    b    @@no
+@@n16:
+    mov  r0, #9                           ; another creature of its own?
+    bl   nc_zcount
+    cmp  r0, #2
+    blt  @@no
+    ldrh r1, [r4, #0x18]
+    ldr  r2, =697
+    sub  r1, r1, r2
+    lsl  r1, r1, #1
+    ldr  r2, =NC_SSGR
+    add  r1, r1, r2
+    ldrb r0, [r1]
+    cmp  r0, #0
+    beq  @@no
+@@tgput:
+    ldr  r3, =CG_PEND                     ; (TG_LIST is cleared by the turn-start work, which comes after the untap
+    mov  r0, #1                           ; step: it takes this entry then)
+    strb r0, [r3]
+    ldrb r0, [r1]
+    strb r0, [r3, #1]
+    ldrb r0, [r1, #1]
+    strb r0, [r3, #2]
+    mov  r0, #1
+    b    @@x
+@@yes:
+    mov  r0, #8
+    bl   nc_zrepaint
+    mov  r0, #9
+    bl   nc_zrepaint
+    mov  r0, #0x40
+    bl   nc_zrepaint
+    mov  r0, #0x21
+    bl   nc_zrepaint
+    mov  r0, #1
+    b    @@x
+@@no:
+    mov  r0, #0
+@@x:
+    pop  {r4-r7}
+    pop  {r1}
+    bx   r1
+@@low:                                    ; r0 = a record -> 1: a creature on top in a battle zone, power <= r7
+    push {r4, lr}
+    mov  r4, r0
+    ldrb r0, [r4, #2]
+    lsr  r0, r0, #1
+    cmp  r0, #4
+    bne  @@l0
+    ldrb r0, [r4, #0x1A]
+    cmp  r0, #0
+    bne  @@l0
+    mov  r0, r4
+    bl   nc_powof
+    cmp  r0, r7
+    bgt  @@l0
+    mov  r0, #1
+    b    @@l1
+@@l0:
+    mov  r0, #0
+@@l1:
+    pop  {r4}
+    pop  {r1}
+    bx   r1
+@@best:                                   ; r0 = 1: has "blocker" / 2: untapped -> the player's strongest such
+    push {r4-r7, lr}                      ; creature (0 = none)
+    mov  r7, r0
+    mov  r5, #0
+    mov  r6, #0
+    sub  r6, #1                           ; best power
+    ldr  r4, =0x020113BC
+@@b:
+    ldrb r0, [r4, #2]
+    cmp  r0, #8
+    bne  @@bn
+    ldrb r0, [r4, #0x1A]
+    cmp  r0, #0
+    bne  @@bn
+    cmp  r7, #1
+    bne  @@bu
+    mov  r0, r4
+    ldr  r3, =0x08031AB1
+    bl   bx_r3
+    lsl  r0, r0, #24
+    beq  @@bn
+    b    @@bp
+@@bu:
+    ldrb r0, [r4, #1]
+    lsl  r0, r0, #29
+    bmi  @@bn
+@@bp:
+    mov  r0, r4
+    bl   nc_powof
+    cmp  r0, r6
+    ble  @@bn
+    mov  r6, r0
+    mov  r5, r4
+@@bn:
+    add  r4, #0x48
+    ldr  r0, =0x020113BC + 0x48 * 41
+    cmp  r4, r0
+    blo  @@b
+    mov  r0, r5
+    pop  {r4-r7}
+    pop  {r1}
+    bx   r1
+
+.pool
 
 ; nc_statcnt(r0 = NC_STAT flag, r1 = player, 0xFF = either) -> r0 = number of such creatures in the battle zones
 nc_statcnt:
@@ -7075,21 +10713,39 @@ nc_cost:
 nc_racematch:
     push {r4, r5, lr}
     mov  r4, r0
+    push {r1}
     ldrh r0, [r1, #0x18]
     ldr  r3, =0x08038A69
     bl   bx_r3
     ldrb r5, [r0, #1]
+    pop  {r1}
+    ldrh r0, [r1, #0x18]
+    bl   nc_race2of
+    lsl  r0, r0, #8
+    orr  r5, r0                           ; r5 = the creature's race | its second race << 8
     ldrh r0, [r4, #0x18]
     ldr  r3, =0x08038A69
     bl   bx_r3
     ldrb r0, [r0, #1]
-    cmp  r0, r5
+    lsl  r1, r5, #24
+    lsr  r1, r1, #24
+    cmp  r0, r1
     beq  @@y
+    lsr  r1, r5, #8                       ; (the creature's second race, NC_RACE2)
+    beq  @@n2
+    cmp  r0, r1
+    beq  @@y
+@@n2:
     ldrh r0, [r4, #0x18]
     bl   nc_evo2of
     cmp  r0, #0
     beq  @@x
-    cmp  r0, r5
+    lsl  r1, r5, #24
+    lsr  r1, r1, #24
+    cmp  r0, r1
+    beq  @@y
+    lsr  r1, r5, #8
+    cmp  r0, r1
     beq  @@y
     mov  r0, #0
     b    @@x
@@ -7099,6 +10755,21 @@ nc_racematch:
     pop  {r4, r5}
     pop  {r1}
     bx   r1
+
+; r0 = id -> r0 = its second race (NC_RACE2; 0 = none)
+nc_race2of:
+    ldr  r1, =697
+    sub  r0, r0, r1
+    bmi  @@z
+    ldr  r1, =NC_MAXID - 697
+    cmp  r0, r1
+    bhi  @@z
+    ldr  r1, =NC_RACE2
+    ldrb r0, [r1, r0]
+    bx   lr
+@@z:
+    mov  r0, #0
+    bx   lr
 
 ; r0 = id -> r0 = its NC_EVO2 race (0 = none)
 nc_evo2of:
@@ -7121,6 +10792,31 @@ nc_evocheck:
     push {r4, r5, lr}
     mov  r4, r0                           ; r4 = the creature, r5 = the evolution card
     mov  r5, r1
+    ldrh r0, [r4, #0x18]                  ; the creature's second race (NC_RACE2): the evolution's race, or one
+    bl   nc_race2of                       ; of its NC_EVO2 / NC_EVO1 races
+    cmp  r0, #0
+    beq  @@nr2
+    push {r0}
+    ldrh r0, [r5, #0x18]
+    ldr  r3, =0x08038A69
+    bl   bx_r3
+    ldrb r0, [r0, #1]
+    pop  {r1}
+    cmp  r0, r1
+    beq  @@ok
+    push {r1}
+    ldrh r0, [r5, #0x18]
+    bl   nc_evo2of
+    pop  {r1}
+    cmp  r0, r1
+    beq  @@ok
+    push {r1}
+    ldrh r0, [r5, #0x18]
+    bl   nc_evo1of
+    pop  {r1}
+    cmp  r0, r1
+    beq  @@ok
+@@nr2:
     ldrh r0, [r5, #0x18]
     bl   nc_evo2of
     cmp  r0, #0
@@ -7145,7 +10841,19 @@ nc_evocheck:
     cmp  r0, r1
     bne  @@orig0
 @@ok:
+    ldrh r0, [r5, #0x18]                  ; a vortex evolution (NC_EVO1) goes on two creatures: another creature of
+    bl   nc_evo1of                        ; the other race must be there too (nc_vxmerge puts it under)
+    cmp  r0, #0
+    beq  @@x
+    mov  r0, r4
+    ldrh r1, [r5, #0x18]
+    bl   nc_vxother
+    cmp  r0, #0
+    beq  @@cant
     mov  r0, #0
+    b    @@x
+@@cant:
+    mov  r0, #1
     b    @@x
 @@orig0:
     mov  r0, r4
@@ -7165,6 +10873,577 @@ nc_evocheck:
 
 .pool
 
+
+; ------------------------------------------------------------------ vortex evolutions (NC_EVO1 + NC_EVO2)
+; Cards under an evolution creature: the same zone and x / y (+8 / +0xC), +0x1A != 0 and +4 bit 24. A vortex
+; evolution is summoned on one creature (DM3's flow); nc_vxmerge then puts a creature of the other race under it
+; too (the weakest one; its cards get +0x1A + 0x40, so the two groups can be told apart). When the top card leaves
+; the battle zone (nc_vxpre before the move, nc_vxpost after it): 898 Cruel Naga destroys all creatures, 899 Death
+; Phoenix: the opponent discards his hand, 900 Aura Pegasus: the top card of the deck into the battle zone (a
+; non-evolution creature) or the hand, 901 Wise Starnoid: the top card to the shields, 902 Soul Phoenix: the cards
+; under it stay as two creatures (nc_vxsplit).
+; r0 = id -> r0 = its NC_EVO1 race (0 = none)
+nc_evo1of:
+    ldr  r1, =697
+    sub  r0, r0, r1
+    bmi  @@z
+    ldr  r1, =NC_MAXID - 697
+    cmp  r0, r1
+    bhi  @@z
+    ldr  r1, =NC_EVO1
+    ldrb r0, [r1, r0]
+    bx   lr
+@@z:
+    mov  r0, #0
+    bx   lr
+
+; nc_vxother(r0 = the creature a vortex evolution goes / went on, r1 = the evolution's id) -> r0 = the weakest
+; other creature of the same battle zone (a top card) that has the other one of its two races (0 = none)
+nc_vxother:
+    push {r4-r7, lr}
+    mov  r4, r0
+    mov  r5, r1
+    ldrh r0, [r4, #0x18]
+    bl   nc_dbrec
+    ldrb r6, [r0, #1]                     ; its race
+    mov  r0, r5
+    bl   nc_evo2of
+    mov  r7, r0
+    cmp  r6, r7
+    beq  @@w1
+    mov  r0, r5                           ; (its first race is the NC_EVO1 race: the NC_EVO2 race is wanted)
+    bl   nc_evo1of
+    cmp  r0, r6
+    beq  @@w
+    ldrh r0, [r4, #0x18]                  ; (its second race, NC_RACE2, is the NC_EVO2 race: as @@w1)
+    bl   nc_race2of
+    cmp  r0, r7
+    bne  @@w
+@@w1:
+    mov  r0, r5
+    bl   nc_evo1of
+    mov  r7, r0
+@@w:                                      ; r7 = the race wanted
+    mov  r5, #0                           ; best
+    ldr  r6, =VX_PICK
+    strh r5, [r6, #4]
+    ldr  r6, =0x020113BC
+@@l:
+    cmp  r6, r4
+    beq  @@n
+    ldrb r0, [r6, #2]
+    ldrb r1, [r4, #2]
+    cmp  r0, r1
+    bne  @@n
+    ldrb r0, [r6, #0x1A]
+    cmp  r0, #0
+    bne  @@n
+    ldrh r0, [r6, #0x18]
+    bl   nc_dbrec
+    ldrb r0, [r0, #1]
+    cmp  r0, r7
+    beq  @@cnt
+    ldrh r0, [r6, #0x18]                  ; (or its second race)
+    bl   nc_race2of
+    cmp  r0, r7
+    bne  @@n
+@@cnt:
+    ldr  r1, =VX_PICK                     ; (counted; the player's own choice wins)
+    ldrb r0, [r1, #4]
+    add  r0, #1
+    strb r0, [r1, #4]
+    ldr  r0, [r1]
+    cmp  r0, r6
+    bne  @@nh
+    mov  r0, #1
+    strb r0, [r1, #5]
+@@nh:
+    cmp  r5, #0
+    beq  @@take
+    mov  r0, r6
+    bl   nc_powof
+    push {r0}
+    mov  r0, r5
+    bl   nc_powof
+    pop  {r1}
+    cmp  r1, r0
+    bge  @@n
+@@take:
+    mov  r5, r6
+@@n:
+    add  r6, #0x48
+    ldr  r0, =0x020113BC + 0x48 * 82
+    cmp  r6, r0
+    blo  @@l
+    ldr  r1, =VX_PICK
+    ldrb r0, [r1, #5]
+    cmp  r0, #0
+    beq  @@ret
+    ldr  r5, [r1]
+@@ret:
+    mov  r0, r5
+    pop  {r4-r7}
+    pop  {r1}
+    bx   r1
+
+.pool
+
+; nc_vxmerge(r0 = an evolution creature that just entered a battle zone, nc_evoseen)
+nc_vxmerge:
+    push {r4-r7, lr}
+    mov  r4, r8
+    push {r4}
+    mov  r4, r0
+    ldrh r0, [r4, #0x18]
+    bl   nc_evo1of
+    cmp  r0, #0
+    beq  @@x
+    mov  r5, #0                           ; the creature it was put on
+    ldr  r6, =0x020113BC
+@@f:
+    cmp  r6, r4
+    beq  @@fn
+    mov  r0, r6
+    bl   @@under
+    cmp  r0, #0
+    beq  @@fn
+    ldrb r0, [r6, #0x1A]
+    cmp  r0, #0x40
+    bhs  @@x                              ; (done already)
+    cmp  r0, #1
+    bne  @@fn
+    mov  r5, r6
+@@fn:
+    add  r6, #0x48
+    ldr  r0, =0x020113BC + 0x48 * 82
+    cmp  r6, r0
+    blo  @@f
+    cmp  r5, #0
+    beq  @@x
+    mov  r0, r5
+    ldrh r1, [r4, #0x18]
+    bl   nc_vxother
+    cmp  r0, #0
+    beq  @@x
+    push {r0}                             ; the player's, 2 or more creatures to choose from: he chooses at the
+    ldrb r0, [r4, #2]                     ; next idle (host entry 16, nc_vxend), nothing goes under it yet
+    lsl  r0, r0, #31
+    bne  @@nask
+    ldr  r1, =VX_PICK
+    ldr  r0, [r1]
+    cmp  r0, #0
+    bne  @@nask
+    ldrb r0, [r1, #4]
+    cmp  r0, #2
+    blo  @@nask
+    ldr  r1, =DQ_RUN
+    ldr  r2, =0x4010
+    strh r2, [r1]
+    mov  r0, r4
+    mov  r1, #0
+    bl   nc_dqpush
+    cmp  r0, #0
+    beq  @@nask
+    ldr  r1, =VX_PICK
+    str  r5, [r1, #8]
+    pop  {r0}
+    b    @@x
+@@nask:
+    pop  {r0}
+    ldr  r5, [r0, #8]                     ; its place: it and the cards under it go under the evolution
+    ldr  r7, [r0, #0xC]
+    mov  r0, #0
+    mov  r8, r0
+    ldr  r6, =0x020113BC
+@@m:
+    cmp  r6, r4
+    beq  @@mn
+    ldrb r0, [r6, #2]
+    ldrb r1, [r4, #2]
+    cmp  r0, r1
+    bne  @@mn
+    ldr  r0, [r6, #8]
+    cmp  r0, r5
+    bne  @@mn
+    ldr  r0, [r6, #0xC]
+    cmp  r0, r7
+    bne  @@mn
+    ldr  r0, [r4, #8]
+    str  r0, [r6, #8]
+    ldr  r0, [r4, #0xC]
+    str  r0, [r6, #0xC]
+    ldrb r0, [r6, #0x1A]
+    add  r0, #0x40
+    strb r0, [r6, #0x1A]
+    ldrb r0, [r6, #1]                     ; (as DM3's 0x08033348 does for the cards under an evolution)
+    mov  r1, #0xF1
+    and  r0, r1
+    strb r0, [r6, #1]
+    ldr  r0, [r6, #4]
+    ldr  r1, =0xFFFE000F
+    and  r0, r1
+    mov  r1, #1
+    lsl  r1, r1, #24
+    orr  r0, r1
+    str  r0, [r6, #4]
+    mov  r0, #1
+    mov  r8, r0
+@@mn:
+    add  r6, #0x48
+    ldr  r0, =0x020113BC + 0x48 * 82
+    cmp  r6, r0
+    blo  @@m
+    mov  r0, r8
+    cmp  r0, #0
+    beq  @@x
+    ldrb r0, [r4, #2]
+    bl   nc_zrepaint
+@@x:
+    pop  {r3}
+    mov  r8, r3
+    pop  {r4-r7}
+    pop  {r0}
+    bx   r0
+@@under:                                  ; r0 = a record -> r0 = 1: it is under r4 (same zone, place; +0x1A != 0)
+    ldrb r1, [r0, #2]
+    ldrb r2, [r4, #2]
+    cmp  r1, r2
+    bne  @@u0
+    ldrb r1, [r0, #0x1A]
+    cmp  r1, #0
+    beq  @@u0
+    ldr  r1, [r0, #8]
+    ldr  r2, [r4, #8]
+    cmp  r1, r2
+    bne  @@u0
+    ldr  r1, [r0, #0xC]
+    ldr  r2, [r4, #0xC]
+    cmp  r1, r2
+    bne  @@u0
+    mov  r0, #1
+    bx   lr
+@@u0:
+    mov  r0, #0
+    bx   lr
+
+.pool
+
+; nc_zrepaint(r0 = a zone byte): the zone's cards are drawn again (DM3 draws the cards into a tile map when a state
+; handler asks for it: 0x080394A0 clears the zone's band, 0x080394F4 draws every card of the zone - not the cards
+; under an evolution, +0x1A != 0 -, 0x08039530 shows it), as 0x0800B25E does
+nc_zrepaint:
+    push {r4, lr}
+    mov  r4, r0
+    ldr  r3, =0x080394A1
+    bl   bx_r3
+    mov  r0, r4
+    ldr  r3, =0x080394F5
+    bl   bx_r3
+    mov  r0, r4
+    ldr  r3, =0x08039531
+    bl   bx_r3
+    pop  {r4}
+    pop  {r0}
+    bx   r0
+
+.pool
+
+; nc_vxpre(r0 = a record that is about to move, r1 = the zone it goes to; 0xFF: its graveyard): a vortex
+; evolution (the top card) leaving its battle zone -> VX_PEND; Soul Phoenix's cards are separated first
+nc_vxpre:
+    push {r4, r5, lr}
+    mov  r4, r0
+    cmp  r1, #0xFE                        ; (r1 = 0xFE: only separate the cards under r0, any evolution creature)
+    beq  @@sp2
+    lsr  r1, r1, #1
+    cmp  r1, #4
+    beq  @@x
+    ldrb r0, [r4, #2]
+    lsr  r0, r0, #1
+    cmp  r0, #4
+    bne  @@x
+    ldrb r0, [r4, #0x1A]
+    cmp  r0, #0
+    bne  @@und
+    ldrh r0, [r4, #0x18]
+    bl   nc_evo1of
+    cmp  r0, #0
+    beq  @@x
+    ldr  r1, =VX_PEND
+    str  r4, [r1]
+    ldrh r0, [r4, #0x18]
+    ldr  r1, =902
+    cmp  r0, r1
+    bne  @@x
+@@sp2:
+    mov  r0, #1
+    bl   @@split
+    mov  r0, #0x40
+    bl   @@split
+@@x:
+    mov  r0, #0
+@@x1:
+    pop  {r4, r5}
+    pop  {r1}
+    bx   r1
+@@und:                                    ; a card under a Soul Phoenix that leaves (DM3 moves the whole pile,
+    ldr  r5, =0x020113BC                  ; 0x08027E9C, in record order): it stays - r0 = 1, no move
+@@ul:
+    ldrb r0, [r5, #2]
+    ldrb r1, [r4, #2]
+    cmp  r0, r1
+    bne  @@un
+    ldrb r0, [r5, #0x1A]
+    cmp  r0, #0
+    bne  @@un
+    ldr  r0, [r5, #8]
+    ldr  r1, [r4, #8]
+    cmp  r0, r1
+    bne  @@un
+    ldr  r0, [r5, #0xC]
+    ldr  r1, [r4, #0xC]
+    cmp  r0, r1
+    bne  @@un
+    ldrh r0, [r5, #0x18]
+    ldr  r1, =902
+    cmp  r0, r1
+    bne  @@x
+    mov  r4, r5
+    mov  r0, #1
+    bl   @@split
+    mov  r0, #0x40
+    bl   @@split
+    mov  r0, #1
+    b    @@x1
+@@un:
+    add  r5, #0x48
+    ldr  r0, =0x020113BC + 0x48 * 82
+    cmp  r5, r0
+    blo  @@ul
+    b    @@x
+@@split:                                  ; r0 = 1 / 0x40: the cards under r4 with +0x1A from there (up to + 0x3E)
+    push {r4-r7, lr}                      ; get a free place of their own; the first one is a creature again
+    mov  r7, r0
+    ldrb r0, [r4, #2]
+    lsl  r0, r0, #31
+    ldr  r5, =0                           ; the player's places: 0, 0x20, ...; the computer's: 0x4E0, 0x4C0, ...
+    beq  @@s0
+    ldr  r5, =0x4E0
+@@s0:
+    ldr  r6, =0x020113BC
+@@su:
+    ldrb r0, [r6, #2]
+    ldrb r1, [r4, #2]
+    cmp  r0, r1
+    bne  @@sn
+    ldrb r0, [r6, #0x1A]
+    cmp  r0, #0
+    bne  @@sn
+    ldr  r0, [r6, #8]
+    cmp  r0, r5
+    bne  @@sn
+    ldrb r0, [r4, #2]                     ; taken: the next place
+    lsl  r0, r0, #31
+    beq  @@sp
+    sub  r5, #0x20
+    b    @@s0
+@@sp:
+    add  r5, #0x20
+    b    @@s0
+@@sn:
+    add  r6, #0x48
+    ldr  r0, =0x020113BC + 0x48 * 82
+    cmp  r6, r0
+    blo  @@su
+    ldr  r6, =0x020113BC
+@@sm:
+    cmp  r6, r4
+    beq  @@smn
+    ldrb r0, [r6, #2]
+    ldrb r1, [r4, #2]
+    cmp  r0, r1
+    bne  @@smn
+    ldr  r0, [r6, #8]
+    ldr  r1, [r4, #8]
+    cmp  r0, r1
+    bne  @@smn
+    ldr  r0, [r6, #0xC]
+    ldr  r1, [r4, #0xC]
+    cmp  r0, r1
+    bne  @@smn
+    ldrb r0, [r6, #0x1A]
+    cmp  r0, r7
+    blo  @@smn
+    mov  r1, r7
+    add  r1, #0x3E
+    cmp  r0, r1
+    bhi  @@smn
+    sub  r0, r0, r7
+    strb r0, [r6, #0x1A]
+    str  r5, [r6, #8]
+    cmp  r0, #0
+    bne  @@smd
+    ldr  r0, [r6, #4]
+    mov  r1, #1
+    lsl  r1, r1, #24
+    bic  r0, r1
+    str  r0, [r6, #4]
+    ldrb r0, [r6, #1]                     ; (tapped like the creature it was under)
+    mov  r1, #4
+    bic  r0, r1
+    ldrb r2, [r4, #1]
+    and  r2, r1
+    orr  r0, r2
+    strb r0, [r6, #1]
+@@smd:
+@@smn:
+    add  r6, #0x48
+    ldr  r0, =0x020113BC + 0x48 * 82
+    cmp  r6, r0
+    blo  @@sm
+    pop  {r4-r7}
+    pop  {r0}
+    bx   r0
+
+.pool
+
+; nc_vxpost(r0 = a record that has just moved): the vortex evolution of nc_vxpre has left its battle zone
+nc_vxpost:
+    push {r4-r7, lr}
+    mov  r4, r0
+    ldr  r1, =VX_PEND
+    ldr  r0, [r1]
+    cmp  r0, r4
+    bne  @@x
+    mov  r0, #0
+    str  r0, [r1]
+    ldrb r0, [r4, #2]
+    lsr  r1, r0, #1
+    cmp  r1, #4
+    beq  @@x
+    mov  r5, #1
+    and  r5, r0                           ; its owner
+    ldrh r0, [r4, #0x18]
+    ldr  r1, =898
+    sub  r0, r0, r1
+    cmp  r0, #0
+    beq  @@naga
+    cmp  r0, #1
+    beq  @@dp
+    cmp  r0, #2
+    beq  @@ap
+    cmp  r0, #4
+    beq  @@sph
+    cmp  r0, #3
+    bne  @@x
+    mov  r0, #0x10                        ; Wise Starnoid
+    orr  r0, r5
+    ldr  r3, =0x08027FBD
+    bl   bx_r3
+    b    @@x
+@@sph:                                    ; Soul Phoenix: its creatures stayed (nc_vxpre); DM3 marked the pile
+    ldr  r6, =0x020113BC                  ; (+4) before the move
+@@sl:
+    ldrb r0, [r6, #2]
+    mov  r1, #8
+    orr  r1, r5
+    cmp  r0, r1
+    bne  @@sn
+    ldrb r0, [r6, #0x1A]
+    cmp  r0, #0
+    bne  @@sn
+    ldr  r0, [r6, #4]
+    ldr  r1, =0x01010000                  ; (bit 16: set on the pile's cards when it is destroyed)
+    bic  r0, r1
+    str  r0, [r6, #4]
+@@sn:
+    add  r6, #0x48
+    ldr  r0, =0x020113BC + 0x48 * 82
+    cmp  r6, r0
+    blo  @@sl
+    mov  r0, #8
+    orr  r0, r5
+    bl   nc_zrepaint
+    b    @@x
+@@naga:
+    ldr  r6, =0x020113BC
+@@nl:
+    ldrb r0, [r6, #2]
+    lsr  r0, r0, #1
+    cmp  r0, #4
+    bne  @@nn
+    ldrb r0, [r6, #0x1A]
+    cmp  r0, #0
+    bne  @@nn
+    mov  r0, r6
+    bl   nc_kill
+@@nn:
+    add  r6, #0x48
+    ldr  r0, =0x020113BC + 0x48 * 82
+    cmp  r6, r0
+    blo  @@nl
+    b    @@x
+@@dp:
+    mov  r7, #1
+    eor  r7, r5
+    ldr  r6, =0x020113BC
+@@dl:
+    ldrb r0, [r6, #2]
+    mov  r1, #0x40
+    orr  r1, r7
+    cmp  r0, r1
+    bne  @@dn
+    mov  r0, r6
+    mov  r1, #4
+    orr  r1, r7
+    ldr  r3, =0x08027F25
+    bl   bx_r3
+@@dn:
+    add  r6, #0x48
+    ldr  r0, =0x020113BC + 0x48 * 82
+    cmp  r6, r0
+    blo  @@dl
+    b    @@x
+@@ap:
+    ldr  r6, =0x020113BC
+@@al:
+    ldrb r0, [r6, #2]
+    mov  r1, #0x80
+    orr  r1, r5
+    cmp  r0, r1
+    bne  @@an
+    ldrb r0, [r6, #0x1A]
+    cmp  r0, #0
+    beq  @@atop
+@@an:
+    add  r6, #0x48
+    ldr  r0, =0x020113BC + 0x48 * 82
+    cmp  r6, r0
+    blo  @@al
+    b    @@x
+@@atop:
+    ldrh r0, [r6, #0x18]
+    bl   nc_dbrec
+    ldrb r0, [r0, #2]
+    cmp  r0, #0
+    bne  @@ahand
+    mov  r0, r6
+    mov  r1, #0x40
+    orr  r1, r5
+    bl   nc_fromdeck
+    mov  r0, r6
+    bl   nc_putbz
+    b    @@x
+@@ahand:
+    mov  r7, #0x40
+    mov  r0, r5
+    bl   nc_topto
+@@x:
+    pop  {r4-r7}
+    pop  {r0}
+    bx   r0
+
+.pool
 
 ; nc_rand(r0 = n) -> r0 = 0..n-1 (LCG in RNG, stirred with the scanline counter)
 nc_rand:
@@ -7407,11 +11686,88 @@ nc_isph2:
 .pool
 
 
+; (nc_turnstart) a turn that starts with no card in a mana zone, battle zone or graveyard: a new duel - nothing of
+; the last duel waits any more (there is no hook at a duel's start; the queues hold record pointers)
+nc_duelinit:
+    push {r4-r6, lr}
+    ldr  r4, =@@zt
+@@z:
+    ldrb r0, [r4]
+    cmp  r0, #0xFF
+    beq  @@clr
+    bl   nc_zcount
+    cmp  r0, #0
+    bne  @@x
+    add  r4, #1
+    b    @@z
+@@clr:
+    ldr  r4, =@@tab
+@@t:
+    ldr  r1, [r4]
+    cmp  r1, #0
+    beq  @@x
+    ldr  r2, [r4, #4]
+    mov  r0, #0
+@@b:
+    sub  r2, #1
+    strb r0, [r1, r2]
+    bne  @@b
+    add  r4, #8
+    b    @@t
+@@x:
+    pop  {r4-r6}
+    pop  {r0}
+    bx   r0
+.pool
+@@zt:
+    .db 0x20, 0x21, 8, 9, 4, 5, 0xFF, 0
+.align 4
+@@tab:
+    .dw SS_PEND, 0x3C
+    .dw NC2_Q, 0x20
+    .dw DQ, 0x38
+    .dw PLG, 0x10
+    .dw ATK_ASK, 0x15
+    .dw MELT_RUN, 0x24
+    .dw WILY_H, 0x1E
+    .dw PUT_Q, 0x10
+    .dw MR_COST, 8
+    .dw VX_PEND, 12
+    .dw CD_PEND, 4
+    .dw EI_Q, 8
+    .dw BLU_PEND, 8
+    .dw EI_LAT, 2
+    .dw BLKLAT, 8
+    .dw ATKLAT, 4
+    .dw 0, 0
+
 ; nc_turnstart(r0 = the player whose turn starts; once, at his mana step): his Miraculous Truce ends; his NC_STAT2 4
 ; creatures (Wingeye Moth): if one of his creatures has more power than each of his opponent's, he draws a card
 nc_turnstart:
     push {r4-r7, lr}
     mov  r6, r0
+    bl   nc_duelinit
+    mov  r0, r6
+    mov  r1, #1
+    eor  r0, r1
+    ldr  r1, =CM_DONE                     ; (the end of his opponent's turn - unless the untap step did it already)
+    ldrb r2, [r1]
+    mov  r3, #0
+    strb r3, [r1]
+    cmp  r2, #0
+    bne  @@ncm
+    bl   nc_comet
+@@ncm:
+    cmp  r6, #0                           ; the player's turn: no Silent Skill shield break of the computer waits
+    bne  @@ncb
+    ldr  r1, =CB_Q
+    mov  r2, #0
+    str  r2, [r1]
+    str  r2, [r1, #4]
+    str  r2, [r1, #8]
+    str  r2, [r1, #12]
+@@ncb:
+    mov  r0, r6
     ldr  r3, =nc_gigav + 1                ; Gigavrand (the turn that ended), then the draw counts restart
     bl   bx_r3
     ldr  r1, =SP_RUN                      ; (a tap ability next turn: nothing of the last resolution is pending)
@@ -7422,6 +11778,17 @@ nc_turnstart:
     ldr  r1, =TRUCE
     mov  r2, #0
     strb r2, [r1, r6]
+    mov  r0, r6
+    ldr  r1, =EI_LAT                      ; (the next turn start runs the Evil Incarnates again)
+    mov  r2, #0
+    strb r2, [r1]
+    ldr  r1, =IKZ_PEND
+    str  r2, [r1]
+    ldr  r1, =MEL_CPU
+    strb r2, [r1]
+    ldr  r1, =BLU_SHOW
+    strb r2, [r1]
+    bl   nc_bluclean
     mov  r0, #4
     ldr  r1, =NC_STAT2
     mov  r2, r6
@@ -7561,6 +11928,38 @@ nc_warp:
     ldrb r6, [r0, #2]
     mov  r1, #1
     and  r6, r1
+    ldr  r1, =WARP_SKIP
+    mov  r0, #0
+    strb r0, [r1]
+    cmp  r6, #0                           ; the computer's cast, the player has 2 or more creatures: he chooses the
+    beq  @@nsk                            ; one that stays at the next idle (host entry 1, nc_warpend)
+    mov  r0, #0
+    bl   nc_bzcount
+    cmp  r0, #2
+    blt  @@nsk
+    ldr  r0, =0x020113BC
+    mov  r1, #41
+@@fp:
+    ldrb r2, [r0, #2]
+    cmp  r2, #8
+    bne  @@fpn
+    ldrb r2, [r0, #0x1A]
+    cmp  r2, #0
+    beq  @@fpd
+@@fpn:
+    add  r0, #0x48
+    sub  r1, #1
+    bne  @@fp
+    b    @@nsk
+@@fpd:
+    ldr  r1, =DQ_RUN
+    ldr  r2, =0x4001
+    strh r2, [r1]
+    mov  r1, #0
+    bl   nc_dqpush
+    ldr  r1, =WARP_SKIP
+    strb r0, [r1]
+@@nsk:
     mov  r7, #0                           ; the opponent's best creature
     mov  r5, #0
     ldr  r4, =0x020113BC
@@ -7608,6 +12007,14 @@ nc_warp:
     lsr  r0, r0, #1
     cmp  r0, #4
     bne  @@tn
+    ldr  r0, =WARP_SKIP                   ; (the player's creatures: after his choice)
+    ldrb r0, [r0]
+    cmp  r0, #0
+    beq  @@nws
+    ldrb r0, [r4, #2]
+    cmp  r0, #8
+    beq  @@tn
+@@nws:
     ldrb r0, [r4, #2]                     ; the opponent's Ulex (NC_STAT 4) can't be tapped by it
     mov  r1, #1
     and  r0, r1
@@ -7641,6 +12048,21 @@ nc_warp:
 ; (fx code 10, r4 = card, r6 = owner) Roulette of Ruin: the cost c whose hand cards are the opponent's most (his
 ; minus own, a tie: the higher c; chosen for the player) - each player discards every card of cost c from his hand
 nc_roulette:
+    cmp  r6, #0                           ; the player's: he picks a card for the number at the next idle (host
+    bne  nc_roulette_auto                 ; entries 12 / 13, nc_valend; all declined: nc_valno -> the automatic one)
+    push {lr}
+    ldr  r1, =DQ_RUN
+    ldr  r2, =0x400C
+    strh r2, [r1]
+    mov  r0, r4
+    mov  r1, #0
+    bl   nc_dqpush
+    pop  {r3}
+    mov  lr, r3
+    cmp  r0, #0
+    beq  nc_roulette_auto
+    bx   lr
+nc_roulette_auto:
     push {r4-r7, lr}
     mov  r7, #0                           ; best c
     mov  r5, #0                           ; best score (must be > 0)
@@ -7735,6 +12157,21 @@ nc_roulette:
 ; (fx code 11, r6 = owner) Miraculous Truce: the civilization the opponent has most creatures of (battle zone and
 ; hand; chosen for the player) -> TRUCE[owner] until his next turn
 nc_truce:
+    cmp  r6, #0                           ; the player's: he picks a card for the civilization (host entries 14 / 15)
+    bne  nc_truce_auto
+    push {lr}
+    ldr  r1, =DQ_RUN
+    ldr  r2, =0x400E
+    strh r2, [r1]
+    mov  r0, r4
+    mov  r1, #0
+    bl   nc_dqpush
+    pop  {r3}
+    mov  lr, r3
+    cmp  r0, #0
+    beq  nc_truce_auto
+    bx   lr
+nc_truce_auto:
     push {r4-r7, lr}
     sub  sp, #8
     mov  r0, #0
@@ -7843,6 +12280,9 @@ nc_evoseen:
     bl   nc_enterhook                     ; (r4 = the evolution: "another creature is put into the battle zone")
     mov  r0, r4                           ; Zaltan: an evolved Cyber Virus
     ldr  r3, =nc_zaltan + 1
+    bl   bx_r3
+    mov  r0, r4                           ; a vortex evolution: its second creature
+    ldr  r3, =nc_vxmerge + 1
     bl   bx_r3
 @@n:
     add  r4, #0x48
@@ -8022,7 +12462,144 @@ nc_st158:
     ldr  r0, =0x02010860 + 0x9E           ; (a link duel: the other side's picks come from the link - native)
     ldrb r0, [r0]
     cmp  r0, #0
-    bne  @@orig
+    beq  @@nlink
+    ldr  r0, =0x080131C4
+    mov  pc, r0
+@@nlink:
+    ldr  r0, =CD_TGT                      ; Cosmic Darts casts a DM3 spell with targets: its choice is set up as
+    ldr  r1, [r0]                         ; state 454 does for a shield trigger (0x08035410)
+    cmp  r1, #0
+    beq  @@ncdt
+    mov  r2, #0
+    str  r2, [r0]
+    mov  r0, r1
+    ldr  r3, =0x08035411
+    bl   bx_r3
+    mov  r0, r9
+    add  r0, #0x32
+    mov  r1, #0
+    strb r1, [r0]
+    ldr  r0, =0x02010918
+    ldr  r0, [r0]
+    ldrb r0, [r0, #2]
+    lsl  r0, r0, #31
+    bne  @@ncdt                           ; (the computer's: its picks below)
+    ldr  r0, =0x080131C4
+    mov  pc, r0
+@@ncdt:
+    ldr  r0, =CD_CPU                      ; the computer casts its shield spell for Cosmic Darts (CD_CPU + 5): its
+    ldrb r1, [r0, #5]                     ; own selector has no list for a cast out of turn order (as Bluum Erkis'
+    cmp  r1, #0                           ; spell below) - nc_cpupick / nc_cpurand (filter 0x10) choose
+    beq  @@ncc
+    ldr  r0, =0x02010918
+    ldr  r0, [r0]
+    cmp  r0, #0
+    beq  @@ncc
+    ldrb r1, [r0, #2]
+    lsl  r1, r1, #31
+    beq  @@ncc
+    mov  r1, r9
+    add  r1, #0x35
+    ldrb r1, [r1]
+    cmp  r1, #0x10
+    beq  @@ccr
+    b    @@cpu
+@@ccr:
+    bl   nc_cpurand
+    ldr  r0, =224
+    ldr  r3, =0x080256D9
+    bl   bx_r3
+    ldr  r0, =0x08025216
+    mov  pc, r0
+@@ncc:
+    bl   nc_eishow
+    ldr  r0, =HOST_CARD                   ; host entry 20 (Gigandura's hand card): the choice is in the opponent's
+    ldr  r1, [r0]                         ; hand (zone code 6; DM3 has no action for it)
+    cmp  r1, #0
+    beq  @@nh20
+    ldrb r0, [r0, #4]
+    cmp  r0, #32                          ; (and Deklowaz's look, host entry 32)
+    beq  @@h20
+    cmp  r0, #20
+    bne  @@nh20
+@@h20:
+    mov  r0, r9
+    add  r0, #0x30
+    mov  r1, #6
+    strb r1, [r0]
+@@nh20:
+    mov  r0, r9                           ; Meloppe: an effect's choice of an opponent's shield (zone code 8) is
+    add  r0, #0x30                        ; the shield owner's. The player's effect: the computer picks (states
+    ldrb r0, [r0]                         ; 160 / 161 with nc_st160's shield); the computer's effect: the player
+    cmp  r0, #8                           ; chooses among his own shields (@@melp)
+    bne  @@nmel
+    ldr  r0, =MEL_CPU
+    mov  r1, #0
+    strb r1, [r0]
+    ldr  r2, =0x02010860 + 0xAC
+    ldr  r3, [r2]
+    cmp  r3, #0
+    beq  @@nmel
+    ldrb r1, [r3, #2]
+    lsl  r1, r1, #31
+    bne  @@melp
+    bl   nc_melany
+    cmp  r0, #0
+    beq  @@nmel
+    ldr  r1, =MEL_CPU                     ; its picks: states 160 / 161 with nc_st160's shield
+    mov  r0, #1
+    strb r0, [r1]
+    mov  r0, #0
+    ldr  r1, =0x02010860 + 0x263
+    strb r0, [r1]
+    mov  r0, #160
+    ldr  r3, =0x080256D9
+    bl   bx_r3
+    ldr  r0, =0x08025216
+    mov  pc, r0
+@@melp:
+    bl   nc_melany                        ; the computer's effect, the player's shields: the player chooses. State
+    cmp  r0, #0                           ; 158 opens his choice when the step's mode is one of his turn (<= 0x13)
+    beq  @@nmel                           ; and the work struct's byte +0x33 is 0 (1: the computer picks).
+    ldr  r2, =0x02010860 + 0xA1           ; nc_melrest (state 223) puts everything back (MEL_SAVE)
+    ldrb r0, [r2]
+    ldr  r3, =MEL_SAVE
+    strb r0, [r3, #1]
+    cmp  r0, #0x13
+    bls  @@mpl
+    mov  r0, #3
+    strb r0, [r2]
+@@mpl:
+    mov  r1, r9
+    add  r1, #0x33
+    ldrb r0, [r1]
+    strb r0, [r3, #2]
+    mov  r0, #0
+    strb r0, [r1]
+    mov  r0, #1
+    strb r0, [r3]
+    ldr  r2, =0x02010860 + 0xAC           ; (his own shields, zone code 2, seen from his spare record: the
+    ldr  r0, [r2]                         ; selection's checks take the zone from the player's side)
+    str  r0, [r3, #4]
+    ldr  r0, =0x020113BC + 0x48 * 40
+    str  r0, [r2]
+    mov  r1, r9
+    add  r1, #0x30
+    mov  r0, #2
+    strb r0, [r1]
+    ldr  r0, =0x080131C4                  ; (native: not nc_cpupick)
+    mov  pc, r0
+@@nmel:
+    ldr  r0, =BLU_PEND                    ; the spell that the computer's Bluum Erkis casts: nc_cpupick chooses (the
+    ldrb r1, [r0, #2]                     ; CPU's own selector finds nothing for a shield trigger in its own turn)
+    cmp  r1, #2
+    bne  @@nblu
+    ldrb r1, [r0, #3]
+    cmp  r1, #1
+    bne  @@nblu
+    ldr  r0, =0x020113BC + 0x48 * 81
+    b    @@cpu
+@@nblu:
     mov  r0, r9                           ; a random pick (filter 0x10, Cloned Nightmare): the CPU-owned card's picks
     add  r0, #0x35                        ; are made here at random (its queue is empty), then the native completion
     ldrb r0, [r0]                         ; through 224 discards them; the player's: native
@@ -8037,6 +12614,7 @@ nc_st158:
     tst  r1, r2
     beq  @@orig
     ldrh r1, [r0, #0x18]
+    bl   nc_alias1
     ldr  r2, =697
     sub  r1, r1, r2
     bmi  @@orig
@@ -8056,6 +12634,7 @@ nc_st158:
     tst  r1, r2
     beq  @@orig                           ; (the player's)
     ldrh r1, [r0, #0x18]
+    bl   nc_alias1
     ldr  r2, =697
     sub  r1, r1, r2
     bmi  @@orig
@@ -8112,6 +12691,7 @@ nc_tcheck:
     cmp  r0, #0
     beq  @@ok
     ldrh r1, [r0, #0x18]
+    bl   nc_alias1
     ldr  r2, =697
     sub  r1, r1, r2
     bmi  @@ok
@@ -8195,7 +12775,27 @@ nc_tcheck:
 ; state 223: a CPU-owned 0x3F card whose bit 0x10 nc_st158 cleared (SP_RUN = it: its redirected entry runs) gets it
 ; back, so 223 resumes at state 300 as for any redirected trigger (without it a CPU cast goes 223 -> 222 -> 217,
 ; the mana payment)
+nc_st224:
+    bl   nc_melrest
+    ldr  r0, =0x08016774
+    mov  pc, r0
+
+.pool
+
 nc_st223:
+    ldr  r0, =CD_CPU                      ; (the computer has chosen the targets of Cosmic Darts' spell: +0x25C bit
+    ldrb r1, [r0, #4]                     ; 0x10 now - the effect, not the cost; see nc_st158's note on the bit)
+    cmp  r1, #0
+    beq  @@ncp
+    mov  r1, #0
+    strb r1, [r0, #4]
+    ldr  r1, =0x02010860 + 0x25C
+    ldr  r0, [r1]
+    mov  r2, #0x10
+    orr  r0, r2
+    str  r0, [r1]
+@@ncp:
+    bl   nc_melrest
     ldr  r0, =0x02010918
     ldr  r0, [r0]
     cmp  r0, #0
@@ -8240,9 +12840,14 @@ nc_cpupick:
     bne  @@lim
     mov  r0, #1
 @@lim:
+    push {r0}
+    mov  r0, r7
     ldrh r1, [r7, #0x18]
+    bl   nc_alias1
+    pop  {r0}
     ldr  r2, =697
     sub  r1, r1, r2
+    bmi  @@l0                             ; (a DM3 card: Bluum Erkis' cast)
     ldr  r2, =NC_MAXN
     ldrb r1, [r2, r1]
     cmp  r1, #0xFD
@@ -8346,6 +12951,10 @@ nc_cpucand:
     bl   nc_cpuprot                       ; action's untapped-only target
     cmp  r0, #0
     bne  @@no
+    mov  r0, r4                           ; DM3's own target rule of the action's filter
+    bl   nc_natfilt
+    cmp  r0, #0
+    beq  @@no
     ldrh r0, [r4, #0x18]
     ldr  r3, =0x08038A69
     bl   bx_r3
@@ -8389,6 +12998,119 @@ nc_cpucand:
 ; (nc_cpucand: r7 = the acting card) r0 = candidate -> r0 = 1 if a native rule forbids picking it: the opponent's
 ; creature that can't be chosen (NC_UNTGT, or DM3 card 601 Petrova), or for a tap action (filters 0x08 0x0A 0x0C
 ; 0x43 0x5D) a tapped creature or the opponent's Ulex (NC_STAT 4)
+; nc_natfilt(r0 = record) -> r0 = 1 if DM3's target rule of the running choice's filter ([r9 + 0x35]) allows it. The
+; rules are those of the player's selection (jump table 0x080081C8, index filter - 3), for the filters of the shield
+; trigger spells - which the computer's Bluum Erkis casts with nc_cpupick - and of the cards that copy them:
+;   0x13 0x14 0x26 0x6A 0x6B power <= 4000 / 2000 / 6000 / 3000 / 6000    0x19 0x62 0x6B "blocker" (0x08031AB0)
+;   0x1B a spell    0x22 no spell, cost >= 6    0x2A no spell, darkness    0x6C an evolution creature
+;   0x79 light or nature, untapped
+nc_natfilt:
+    push {r4-r6, lr}
+    mov  r4, r0
+    mov  r0, r9
+    add  r0, #0x35
+    ldrb r5, [r0]
+    ldrh r0, [r4, #0x18]
+    ldr  r3, =0x08038A69
+    bl   bx_r3
+    mov  r6, r0                           ; the card's data: +0 civilization, +2 type, +3 cost
+    mov  r1, #0
+    cmp  r5, #0x13
+    bne  @@p14
+    ldr  r1, =4000
+@@p14:
+    cmp  r5, #0x14
+    bne  @@p26
+    ldr  r1, =2000
+@@p26:
+    cmp  r5, #0x26
+    beq  @@p6
+    cmp  r5, #0x6B
+    bne  @@p6a
+@@p6:
+    ldr  r1, =6000
+@@p6a:
+    cmp  r5, #0x6A
+    bne  @@pw
+    ldr  r1, =3000
+@@pw:
+    cmp  r1, #0
+    beq  @@blk
+    push {r1}
+    mov  r0, r4
+    bl   nc_powof
+    pop  {r1}
+    cmp  r0, r1
+    bgt  @@no
+@@blk:
+    cmp  r5, #0x19
+    beq  @@b
+    cmp  r5, #0x62
+    beq  @@b
+    cmp  r5, #0x6B
+    bne  @@typ
+@@b:
+    mov  r0, r4
+    ldr  r3, =0x08031AB1
+    bl   bx_r3
+    lsl  r0, r0, #24
+    beq  @@no
+@@typ:
+    ldrb r0, [r6, #2]
+    cmp  r5, #0x1B
+    bne  @@t22
+    lsl  r0, r0, #31
+    beq  @@no
+    b    @@yes
+@@t22:
+    cmp  r5, #0x22
+    bne  @@t2a
+    lsl  r0, r0, #31
+    bne  @@no
+    ldrb r0, [r6, #3]
+    cmp  r0, #5
+    bls  @@no
+    b    @@yes
+@@t2a:
+    cmp  r5, #0x2A
+    bne  @@t6c
+    lsl  r0, r0, #31
+    bne  @@no
+    ldrb r0, [r6]
+    cmp  r0, #2
+    bne  @@no
+    b    @@yes
+@@t6c:
+    cmp  r5, #0x6C
+    bne  @@t79
+    cmp  r0, #2
+    bne  @@no
+    b    @@yes
+@@t79:
+    cmp  r5, #0x79
+    bne  @@yes
+    ldrb r0, [r6]
+    cmp  r0, #0
+    beq  @@u
+    cmp  r0, #4
+    bne  @@no
+@@u:
+    ldrb r0, [r4, #1]
+    mov  r1, #4
+    tst  r0, r1
+    bne  @@no
+@@yes:
+    mov  r0, #1
+    b    @@x
+@@no:
+    mov  r0, #0
+@@x:
+    pop  {r4-r6}
+    pop  {r1}
+    bx   r1
+
+.pool
+
 nc_cpuprot:
     push {r4, r5, lr}
     mov  r4, r0
@@ -8738,6 +13460,13 @@ nc_pick:
     ldr  r1, [sp]
     cmp  r0, r1
     bne  @@n
+    lsr  r0, r0, #1                       ; (a battle zone: not the cards under an evolution creature)
+    cmp  r0, #4
+    bne  @@top
+    ldrb r0, [r4, #0x1A]
+    cmp  r0, #0
+    bne  @@n
+@@top:
     ldr  r2, [sp, #8]
     mov  r3, #16
     tst  r2, r3
@@ -8939,6 +13668,8 @@ nc_putbz:
     ldr  r0, =PUTLAT
     mov  r1, #0
     strb r1, [r0]
+    mov  r0, r4
+    bl   nc_putq
     pop  {r4}
     pop  {r0}
     bx   r0
@@ -9084,16 +13815,58 @@ nc_fxrun2:
     mov  r0, #1
     and  r6, r0                           ; owner
     ldrb r0, [r1]
+    cmp  r0, #21                          ; 21 (host entries 21 / 22): Cosmic Darts' shield is face down again;
+    bne  @@n21                            ; entry 21 was used: it is cast at the next idle (CD_PEND)
+    ldr  r1, =CD_LOOK
+    ldr  r5, [r1]
+    mov  r0, #0
+    bl   nc_cdlook
+    ldr  r0, =HOST_CARD
+    ldrb r0, [r0, #4]
+    cmp  r0, #21
+    bne  @@x21
+    ldr  r0, =CD_PEND
+    str  r5, [r0]
+@@x21:
+    pop  {r4-r7}
+    pop  {r0}
+    bx   r0
+@@n21:
+    cmp  r0, #23                          ; 23 (host entries 26-28, 32): nc_hostfx
+    bne  @@n23
+    bl   nc_hostfx
+    b    @@x21
+@@n23:
+    cmp  r0, #22                          ; 22 (host entries 24 / 25): the asked number / civilization was chosen
+    bne  @@n22
+    ldr  r1, =VAL_STEP
+    ldrb r5, [r1]
+    ldr  r0, =HOST_CARD
+    ldrb r0, [r0, #4]
+    cmp  r0, #25
+    beq  @@civ
+    add  r0, r5, #1
+    bl   nc_discost
+    b    @@x21
+@@civ:
+    mov  r0, #1
+    lsl  r0, r5
+    ldr  r1, =TRUCE
+    strb r0, [r1]
+    b    @@x21
+@@n22:
     ldr  r2, =0x02010860 + 0x9E           ; a link duel: 14, 16 and 18 do nothing (their random choices and the
     ldrb r2, [r2]                         ; player-only Cosmic Darts would differ between the two consoles)
     cmp  r2, #0
     beq  @@nlk
     cmp  r0, #14
-    beq  @@x
+    beq  @@xl
     cmp  r0, #16
-    beq  @@x
+    beq  @@xl
     cmp  r0, #18
-    beq  @@x
+    bne  @@nlk
+@@xl:
+    b    @@x
 @@nlk:
     cmp  r0, #13
     bne  @@n13
@@ -9117,8 +13890,9 @@ nc_fxrun2:
     mov  r2, #6
     bl   nc_pick
     cmp  r0, #0
-    beq  @@x
+    beq  @@xm
     bl   nc_putbz
+@@xm:
     b    @@x
 @@n15:
     cmp  r0, #16
@@ -9129,45 +13903,151 @@ nc_fxrun2:
     mov  r5, r0                           ; own shields
     mov  r7, #1
     eor  r7, r6                           ; opponent
+    cmp  r7, #0                           ; the computer's cast: the player chooses the shields that go, one by one
+    bne  @@ml                             ; (host entry 4, Baraga's case, as many times as he has shields too many)
+    mov  r0, #0x10
+    bl   nc_zcount
+    sub  r0, r0, r5
+    ble  @@xm
+    ldr  r1, =DQ_REP
+    strb r0, [r1]
+    ldr  r1, =DQ_RUN
+    ldr  r2, =0x4004
+    strh r2, [r1]
+    mov  r0, #0x10
+    bl   nc_randz
+    cmp  r0, #0
+    beq  @@xm
+    mov  r1, #211
+    bl   nc_dqpush
+    cmp  r0, #0
+    bne  @@xm
 @@ml:
     mov  r0, #0x10
     orr  r0, r7
     bl   nc_zcount
     cmp  r0, r5
-    ble  @@x
+    bgt  @@t12726
+    b    @@x
+@@t12726:
     mov  r0, #0x10
     orr  r0, r7
     bl   nc_randz
     cmp  r0, #0
-    beq  @@x
+    bne  @@t12731
+    b    @@x
+@@t12731:
+    push {r0}
     mov  r1, #0x40
     orr  r1, r7
     mov  r2, #0
     bl   nc_fxmove
+    pop  {r0}
+    bl   nc_meltq
     b    @@ml
 @@n16:
     cmp  r0, #18
     bne  @@n18
     cmp  r6, #0
-    bne  @@x
+    bne  @@cdcpu
     mov  r0, #0x10
     bl   nc_randz
     cmp  r0, #0
-    beq  @@x
+    beq  @@cdx
+    mov  r5, r0
+    ldrh r0, [r5, #0x18]
+    bl   nc_dbrec
+    ldrb r0, [r0, #2]
+    mov  r7, r0
+    ldr  r1, =DQ_RUN                      ; he looks at it (face up) at the next idle: a spell - host entry 21 (he
+    ldr  r2, =0x4016                      ; may cast it), else 22
+    cmp  r7, #1
+    bne  @@cdk
+    sub  r2, #1
+@@cdk:
+    strh r2, [r1]
+    mov  r0, r4
+    mov  r1, #0
+    bl   nc_dqpush
+    cmp  r0, #0
+    beq  @@cdold
+    ldr  r0, =CD_LOOK
+    str  r5, [r0]
+    mov  r0, #0x80
+    strb r0, [r5, #1]
+    mov  r0, #0x10
+    bl   nc_zrepaint
+@@cdx:
+    b    @@x
+@@cdold:
+    cmp  r7, #1
+    bne  @@cdx
+    ldr  r0, =CD_PEND
+    str  r5, [r0]
+    b    @@x
+@@cdcpu:                                  ; the computer's: the player chooses one of its shields at the next idle
+    mov  r0, #0x11                        ; (host entry 23, run by any card of his; nc_cdcpuend)
+    bl   nc_zcount
+    cmp  r0, #0
+    beq  @@cdx2
+    ldr  r0, =0x020113BC
+    mov  r1, #41
+@@cdf:
+    ldrb r2, [r0, #2]
+    cmp  r2, #0
+    bne  @@cdh
+    add  r0, #0x48
+    sub  r1, #1
+    bne  @@cdf
+    b    @@cdr
+@@cdh:
+    ldr  r1, =DQ_RUN
+    ldr  r2, =0x4017
+    strh r2, [r1]
+    mov  r1, #0
+    bl   nc_dqpush
+    cmp  r0, #0
+    bne  @@cdx2
+@@cdr:
+    mov  r0, #0x11
+    bl   nc_randz
+    cmp  r0, #0
+    beq  @@cdx2
     mov  r5, r0
     ldrh r0, [r5, #0x18]
     bl   nc_dbrec
     ldrb r0, [r0, #2]
     cmp  r0, #1
-    bne  @@x
-    ldr  r0, =CD_PEND
+    bne  @@cdx2
+    ldr  r0, =CD_CPU
     str  r5, [r0]
+@@cdx2:
     b    @@x
 @@n18:
     cmp  r0, #17
     bne  @@x
     mov  r7, #1
     eor  r7, r6
+    cmp  r6, #0                           ; the player's Gigandura: he looks at the hand (face up) and may choose
+    bne  @@ggold                          ; the card at the next idle (host entry 20, nc_gghand)
+    mov  r0, #0x41
+    bl   nc_zcount
+    cmp  r0, #0
+    bne  @@gghas
+    b    @@x
+@@gghas:
+    ldr  r1, =DQ_RUN
+    ldr  r2, =0x4014
+    strh r2, [r1]
+    mov  r0, r4
+    mov  r1, #0
+    bl   nc_dqpush
+    cmp  r0, #0
+    beq  @@ggold
+    mov  r0, #0x80
+    bl   nc_handflip
+    b    @@x
+@@ggold:
     mov  r0, #0x40
     orr  r0, r7
     mov  r1, #99
@@ -9180,6 +14060,18 @@ nc_fxrun2:
     orr  r1, r7
     mov  r2, #0
     bl   nc_fxmove
+    cmp  r6, #0                           ; the player's Gigandura: he chooses the mana card that returns at the
+    bne  @@ggau                           ; next idle (host entry 8: Midnight Crawler's case)
+    ldr  r1, =DQ_RUN
+    ldr  r2, =0x4008
+    strh r2, [r1]
+    mov  r0, r4
+    ldr  r1, =391
+    bl   nc_dqpush
+    cmp  r0, #0
+    beq  @@ggau
+    b    @@x
+@@ggau:
     ldr  r0, [r5, #4]                     ; (marked while the other one is picked)
     mov  r1, #0x40
     orr  r0, r1
@@ -9290,6 +14182,10 @@ nc_fxend3:
 @@x0:
     b    @@x
 @@sw:                                     ; 7
+    ldr  r0, =RR_OK
+    mov  r1, #0
+    strb r1, [r0]
+@@swl:
     ldr  r0, [r4]
     cmp  r0, #0
     beq  @@x0
@@ -9297,7 +14193,7 @@ nc_fxend3:
     ldrb r1, [r0, #2]
     lsr  r2, r1, #1
     cmp  r2, #4
-    bne  @@sw
+    bne  @@swl
     mov  r2, #1
     and  r1, r2
     mov  r6, r1                           ; that player
@@ -9305,6 +14201,18 @@ nc_fxend3:
     mov  r2, #0x20
     orr  r1, r2
     bl   nc_stackto
+    cmp  r5, #0                           ; the player's Soulswap (not in a link duel): he chooses the creature
+    bne  @@swa                            ; himself in the card's second step (RR_OK 2: his mana zone, 3: the
+    ldr  r0, =0x02010860 + 0x9E           ; computer's)
+    ldrb r0, [r0]
+    cmp  r0, #0
+    bne  @@swa
+    mov  r0, #2
+    add  r0, r6
+    ldr  r1, =RR_OK
+    strb r0, [r1]
+    b    @@x0
+@@swa:
     ldr  r0, [r7, #4]                     ; marked: the opponent's pick skips the creature just moved
     mov  r1, #0x40
     orr  r0, r1
@@ -9326,11 +14234,13 @@ nc_fxend3:
     bic  r1, r2
     str  r1, [r7, #4]
     cmp  r0, #0
-    beq  @@sw
+    beq  @@swl
     bl   nc_putbz
-    b    @@sw
+    b    @@swl
 @@rr:                                     ; 8
     mov  r6, #0
+    ldr  r0, =RR_OK
+    strb r6, [r0]
 @@rrl:
     ldr  r0, [r4]
     cmp  r0, #0
@@ -9347,6 +14257,17 @@ nc_fxend3:
 @@rr2:
     cmp  r6, #0
     beq  @@rx
+    cmp  r5, #0                           ; the player's (not in a link duel): he chooses the creature himself in
+    bne  @@rra                            ; the card's second step (RR_OK, nc_rrgate / nc_tfilt 128 / nc_rrdest)
+    ldr  r0, =0x02010860 + 0x9E
+    ldrb r0, [r0]
+    cmp  r0, #0
+    bne  @@rra
+    ldr  r0, =RR_OK
+    mov  r1, #1
+    strb r1, [r0]
+    b    @@x
+@@rra:
     mov  r0, #0x20
     orr  r0, r5
     bl   nc_zcount
@@ -9390,6 +14311,20 @@ nc_fxend3:
     beq  @@plm
     cmp  r7, #0
     beq  @@one
+    cmp  r5, #0                           ; the computer's cast: the player chooses which of the two returns (host
+    beq  @@pauto                          ; entry 6, nc_plgend)
+    ldr  r0, =PLG
+    str  r6, [r0]
+    str  r7, [r0, #4]
+    ldr  r1, =DQ_RUN
+    ldr  r2, =0x4006
+    strh r2, [r1]
+    mov  r0, r6
+    mov  r1, #0
+    bl   nc_dqpush
+    cmp  r0, #0
+    bne  @@plm
+@@pauto:
     ldrh r0, [r6, #0x18]
     bl   nc_dbrec
     ldrb r0, [r0, #3]
@@ -9416,6 +14351,57 @@ nc_fxend3:
 @@plm:
     mov  r6, #1
     eor  r6, r5                           ; the opponent
+    cmp  r5, #0
+    bne  @@plc
+    ldr  r1, =DQ_RUN                      ; the player's cast: he chooses the 2 mana cards at the next idle (host
+    ldr  r2, =0x4005                      ; entry 5, Fortress Shell's choice, run by the spell in his graveyard)
+    strh r2, [r1]
+    ldr  r0, =0x02010918
+    ldr  r0, [r0]
+    cmp  r0, #0
+    beq  @@plc
+    mov  r1, #0
+    bl   nc_dqpush
+    cmp  r0, #0
+    beq  @@plc
+    b    @@x
+@@plc:
+    cmp  r5, #0                           ; the computer's cast: its 2 picks, the player chooses which returns
+    beq  @@pla                            ; (host entry 7)
+    mov  r0, #0x20
+    mov  r1, #99
+    mov  r2, #0
+    bl   nc_pick
+    cmp  r0, #0
+    beq  @@pla
+    mov  r7, r0
+    ldr  r0, [r7, #4]
+    mov  r1, #0x40
+    orr  r0, r1
+    str  r0, [r7, #4]
+    mov  r0, #0x20
+    mov  r1, #99
+    mov  r2, #16
+    bl   nc_pick
+    ldr  r1, [r7, #4]
+    mov  r2, #0x40
+    bic  r1, r2
+    str  r1, [r7, #4]
+    cmp  r0, #0
+    beq  @@pla
+    ldr  r1, =PLG
+    str  r7, [r1, #8]
+    str  r0, [r1, #12]
+    ldr  r1, =DQ_RUN
+    ldr  r2, =0x4007
+    strh r2, [r1]
+    mov  r0, r7
+    mov  r1, #0
+    bl   nc_dqpush
+    cmp  r0, #0
+    beq  @@pla
+    b    @@x
+@@pla:
     mov  r0, #0x20
     orr  r0, r6
     mov  r1, #99
@@ -9500,6 +14486,1142 @@ nc_fxend3:
 .pool
 
 
+; ------------------------------------------------------------------ Dec 28: Meloppe, Glais Mejicula, Evil Incarnate,
+; Tropic Crawler, Ikaz, Bluum Erkis
+; r0 = id -> r0 = its NC_STAT2 byte (uses r1)
+nc_stat2of:
+    ldr  r1, =697
+    sub  r0, r0, r1
+    bmi  @@no
+    ldr  r1, =NC_MAXID - 697
+    cmp  r0, r1
+    bhi  @@no
+    ldr  r1, =NC_STAT2
+    ldrb r0, [r1, r0]
+    ldr  r1, =0x02010860 + 0x9E           ; a link duel: Meloppe (8), Evil Incarnate (32) and Bluum Erkis (64) have
+    ldrb r1, [r1]                         ; no ability - their choices for "the computer's side" would differ
+    cmp  r1, #0                           ; between the two consoles (Glais Mejicula, 16: nc_pulsar)
+    beq  @@ret
+    mov  r1, #0x68
+    bic  r0, r1
+@@ret:
+    bx   lr
+@@no:
+    mov  r0, #0
+    bx   lr
+
+; (replaces bl 0x08027430(r0 = the defender's battle zone, r1 = 393 Kyuroro, r2) in states 530 / 560) -> r0 = the
+; card that lets the defender choose the shield (0 = none): his Kyuroro, or a Meloppe (NC_STAT2 8) of either player
+; ("your opponent would choose one of your shields: you choose" / "you would choose one of his: he chooses")
+nc_meloppe:
+    push {r4-r6, lr}
+    ldr  r3, =0x08027431
+    bl   bx_r3
+    cmp  r0, #0
+    bne  @@x
+    ldr  r4, =0x020113BC
+    mov  r5, #82
+@@l:
+    ldrb r1, [r4, #2]
+    lsr  r1, r1, #1
+    cmp  r1, #4
+    bne  @@n
+    ldrb r1, [r4, #0x1A]
+    cmp  r1, #0
+    bne  @@n
+    ldrh r0, [r4, #0x18]
+    bl   nc_stat2of
+    mov  r1, #8
+    tst  r0, r1
+    beq  @@n
+    mov  r0, r4
+    b    @@x
+@@n:
+    add  r4, #0x48
+    sub  r5, #1
+    bne  @@l
+    mov  r0, #0
+@@x:
+    pop  {r4-r6}
+    pop  {r1}
+    bx   r1
+
+; (replaces bl 0x0803364C(r0 = record, r1 = 0x20000000): "may be destroyed instead of a shield", DB 23.5) the same,
+; but Glais Mejicula (NC_STAT2 16: 2 hand cards instead) only while its owner has 2 or more cards in his hand
+nc_pulsar:
+    push {r4, lr}
+    mov  r4, r0
+    ldr  r3, =0x0803364D
+    bl   bx_r3
+    lsl  r0, r0, #24
+    cmp  r0, #0
+    beq  @@x
+    ldrh r0, [r4, #0x18]
+    bl   nc_stat2of
+    mov  r1, #16
+    tst  r0, r1
+    beq  @@one
+    ldr  r0, =0x02010860 + 0x9E           ; (a link duel: Glais Mejicula can't be chosen instead)
+    ldrb r0, [r0]
+    cmp  r0, #0
+    bne  @@none
+    ldrb r0, [r4, #2]
+    mov  r1, #1
+    and  r0, r1
+    mov  r1, #0x40
+    orr  r0, r1
+    bl   nc_zcount
+    cmp  r0, #2
+    bhs  @@one
+@@none:
+    mov  r0, #0
+    b    @@x
+@@one:
+    mov  r0, #1
+@@x:
+    pop  {r4}
+    pop  {r1}
+    bx   r1
+
+; (state 303, r0 = the effect card; r0 kept) Glais Mejicula that was chosen instead of a shield (marked, +4 bit 6):
+; it stays, 2 cards of its owner's hand go to his graveyard: the player chooses them (-> r1 = 1: state 400 is set),
+; the computer's 2 cheapest go now (r1 = 0)
+nc_glais:
+    push {r0, r4-r7, lr}
+    mov  r4, r0
+    ldr  r1, [r4, #4]
+    mov  r2, #0x40
+    tst  r1, r2
+    beq  @@x
+    ldrb r1, [r4, #2]
+    lsr  r1, r1, #1
+    cmp  r1, #4
+    bne  @@x
+    ldrh r0, [r4, #0x18]
+    bl   nc_stat2of
+    mov  r1, #16
+    tst  r0, r1
+    beq  @@x
+    ldr  r1, [r4, #4]
+    mov  r2, #0x40
+    bic  r1, r2
+    str  r1, [r4, #4]
+    ldrb r6, [r4, #2]
+    mov  r1, #1
+    and  r6, r1
+    bne  @@cpu
+    ldr  r1, =SP_RUN                      ; the player's: he chooses the 2 cards (its "trig" entry, state 400; then
+    str  r4, [r1]                         ; state 300 -> nc_glaisend)
+    ldr  r0, =400
+    ldr  r3, =0x080256D9
+    bl   bx_r3
+    mov  r1, #1
+    b    @@x1
+@@cpu:
+    mov  r0, r4
+    bl   nc_glaisend
+@@x:
+    mov  r1, #0
+@@x1:
+    pop  {r0, r4-r7}
+    pop  {r2}
+    bx   r2
+
+; nc_glaisend(r0 = Glais Mejicula): its owner's marked hand cards go to his graveyard, then his cheapest ones until 2
+; went (the computer's: nothing is marked)
+nc_glaisend:
+    push {r4-r7, lr}
+    ldrb r6, [r0, #2]
+    mov  r1, #1
+    and  r6, r1
+    mov  r7, #2
+    ldr  r4, =0x020113BC
+    mov  r5, #82
+@@l:
+    ldr  r0, [r4, #4]
+    mov  r1, #0x40
+    tst  r0, r1
+    beq  @@n
+    bic  r0, r1
+    str  r0, [r4, #4]
+    ldrb r2, [r4, #2]
+    mov  r3, #0x40
+    orr  r3, r6
+    cmp  r2, r3
+    bne  @@n
+    cmp  r7, #0
+    beq  @@n
+    mov  r0, r4
+    mov  r1, #4
+    orr  r1, r6
+    ldr  r3, =0x08027F25
+    bl   bx_r3
+    sub  r7, #1
+@@n:
+    add  r4, #0x48
+    sub  r5, #1
+    bne  @@l
+@@two:
+    cmp  r7, #0
+    beq  @@x
+    mov  r0, #0x40
+    orr  r0, r6
+    mov  r1, #99
+    mov  r2, #1
+    bl   nc_pick
+    cmp  r0, #0
+    beq  @@x
+    mov  r1, #4
+    orr  r1, r6
+    ldr  r3, =0x08027F25
+    bl   bx_r3
+    sub  r7, #1
+    b    @@two
+@@x:
+    pop  {r4-r7}
+    pop  {r0}
+    bx   r0
+
+.pool
+
+; (replaces bl 0x0802F7C8 in state 303, r0 = the card that moves) "opponent's shield to the graveyard" of a new card
+; (actions 0x11 / 0x64: Core-Crash Lizard, Gajirabute, Ularus): state 303 moves the chosen shield by that shield's own
+; id, and only a spell's id takes it to the graveyard - a creature's id waits in state 304 for ever. -> r0 = a spell's
+; id (432) for any shield of that action, else the card's id as before
+nc_303id:
+    push {r4, lr}
+    mov  r4, r0
+    ldr  r3, =0x0802F7C9
+    bl   bx_r3
+    push {r0}
+    ldr  r1, =ACT_CARD
+    ldr  r1, [r1]
+    cmp  r1, #0
+    beq  @@x
+    ldrh r1, [r1, #0x18]
+    ldr  r2, =697
+    cmp  r1, r2
+    blo  @@x
+    ldr  r1, =ACT_NUM
+    ldrb r1, [r1]
+    cmp  r1, #0x11
+    beq  @@a
+    cmp  r1, #0x64
+    bne  @@x
+@@a:
+    ldrb r1, [r4, #2]
+    lsr  r1, r1, #1
+    cmp  r1, #8
+    bne  @@x
+    pop  {r0}
+    ldr  r0, =432
+    b    @@r
+@@x:
+    pop  {r0}
+@@r:
+    pop  {r4}
+    pop  {r1}
+    bx   r1
+
+.pool
+
+; -> r0 = 1 if a Meloppe (NC_STAT2 8) is on top in a battle zone
+nc_melany:
+    push {r4, r5, lr}
+    ldr  r4, =0x020113BC
+    mov  r5, #82
+@@l:
+    ldrb r1, [r4, #2]
+    lsr  r1, r1, #1
+    cmp  r1, #4
+    bne  @@n
+    ldrb r1, [r4, #0x1A]
+    cmp  r1, #0
+    bne  @@n
+    ldrh r0, [r4, #0x18]
+    bl   nc_stat2of
+    mov  r1, #8
+    tst  r0, r1
+    beq  @@n
+    mov  r0, #1
+    b    @@x
+@@n:
+    add  r4, #0x48
+    sub  r5, #1
+    bne  @@l
+    mov  r0, #0
+@@x:
+    pop  {r4, r5}
+    pop  {r1}
+    bx   r1
+
+; -> r0 = the computer's shield that it gives up for the player's effect (Meloppe): the first unmarked one without a
+; shield trigger, else the first unmarked one, else 0
+nc_melpick:
+    push {r4-r6, lr}
+    mov  r6, #0                           ; pass 0: no shield trigger, pass 1: the rest
+@@pass:
+    ldr  r4, =0x020113BC + 0x48 * 41
+    mov  r5, #40
+@@l:
+    ldrb r0, [r4, #2]
+    cmp  r0, #0x11
+    bne  @@n
+    ldrh r0, [r4, #0x18]                  ; (the spare record as "the player": no card)
+    cmp  r0, #0
+    beq  @@n
+    ldr  r0, [r4, #4]
+    mov  r1, #0x40
+    tst  r0, r1
+    bne  @@n
+    cmp  r6, #0
+    bne  @@got
+    mov  r0, r4
+    ldr  r3, =0x08030889
+    bl   bx_r3
+    lsl  r0, r0, #24
+    cmp  r0, #0
+    beq  @@got
+@@n:
+    add  r4, #0x48
+    sub  r5, #1
+    bne  @@l
+    add  r6, #1
+    cmp  r6, #2
+    bne  @@pass
+    mov  r4, #0
+@@got:
+    mov  r0, r4
+    pop  {r4-r6}
+    pop  {r1}
+    bx   r1
+
+.pool
+
+; state 160 (the computer's pick): while MEL_CPU is set (Meloppe: the player's effect, the computer's shields) the pick
+; is nc_melpick's and state 161 marks and shows it; as many as the action's limit (0x03000CD6, at least 1), then the
+; action's own end (state 223, or 224 for an action that looks at the cards; both restore: nc_melrest)
+nc_st160:
+    ldr  r0, =MEL_CPU
+    ldrb r0, [r0]
+    cmp  r0, #0
+    beq  @@orig
+    ldr  r0, =0x03000CD6
+    ldrb r0, [r0]
+    cmp  r0, #0
+    bne  @@lim
+    mov  r0, #1
+@@lim:
+    ldr  r1, =0x02010860 + 0x263
+    ldrb r1, [r1]
+    cmp  r1, r0
+    bhs  @@none
+    bl   nc_melpick
+    cmp  r0, #0
+    beq  @@none
+    ldr  r1, =0x02010860 + 0xB4
+    str  r0, [r1]
+    mov  r0, #161
+    b    @@set
+@@set:
+    ldr  r3, =0x080256D9
+    bl   bx_r3
+    ldr  r0, =0x08025216
+    mov  pc, r0
+@@none:
+    ldr  r0, =0x0801516A                  ; the picks are made: the native end of state 160 (223, or 224 for an
+    mov  pc, r0                           ; action that looks at the cards)
+@@orig:
+    ldr  r0, =0x08015120
+    mov  pc, r0
+
+.pool
+
+; (state 223, the choice is made) Meloppe's limit on the player's shield choice ends
+nc_melrest:
+    ldr  r1, =MEL_CPU
+    mov  r0, #0
+    strb r0, [r1]
+    ldr  r1, =MEL_SAVE
+    ldrb r2, [r1]
+    cmp  r2, #0
+    beq  @@x
+    strb r0, [r1]
+    ldrb r0, [r1, #1]
+    ldr  r2, =0x02010860 + 0xA1
+    strb r0, [r2]
+    ldrb r0, [r1, #2]
+    mov  r2, r9
+    add  r2, #0x33
+    strb r0, [r2]
+    sub  r2, #3
+    mov  r0, #8
+    strb r0, [r2]
+    ldr  r0, [r1, #4]
+    ldr  r2, =0x02010860 + 0xAC
+    str  r0, [r2]
+@@x:
+    bx   lr
+
+.pool
+
+; nc_evil(r0 = the player whose turn starts): per Evil Incarnate (NC_STAT2 32) in a battle zone he destroys one of
+; his creatures. The computer: its cheapest one, now. The player: he chooses at his turn start (EI_Q, nc_st40).
+nc_evil:
+    push {r4-r7, lr}
+    mov  r6, r0
+    ldr  r4, =0x020113BC
+    mov  r5, #82
+    mov  r7, #0                           ; the Evil Incarnates on top in both battle zones: one trigger each
+@@l:
+    ldrb r1, [r4, #2]
+    lsr  r1, r1, #1
+    cmp  r1, #4
+    bne  @@n
+    ldrb r1, [r4, #0x1A]
+    cmp  r1, #0
+    bne  @@n
+    ldrh r0, [r4, #0x18]
+    bl   nc_stat2of
+    mov  r1, #32
+    tst  r0, r1
+    beq  @@n
+    add  r7, #1
+    ldr  r0, =EI_Q
+    ldrh r1, [r4, #0x18]
+    strh r1, [r0, #4]
+@@n:
+    add  r4, #0x48
+    sub  r5, #1
+    bne  @@l
+    cmp  r6, #0
+    bne  @@cpu
+    ldr  r0, =EI_Q
+    str  r7, [r0]
+    b    @@x
+@@cpu:
+    cmp  r7, #0
+    beq  @@x
+    mov  r0, #9
+    mov  r1, #99
+    mov  r2, #9
+    bl   nc_pick
+    cmp  r0, #0
+    beq  @@x
+    bl   nc_kill
+    sub  r7, #1
+    b    @@cpu
+@@x:
+    pop  {r4-r7}
+    pop  {r0}
+    bx   r0
+
+.pool
+
+; state 301 (an effect ends): a block trigger (end codes 11 / 12) that did not come back through state 300 - the
+; computer chose (158 -> 224 -> 301) - ends here instead
+nc_st301:
+    ldr  r0, =0x02010918
+    ldr  r0, [r0]
+    cmp  r0, #0
+    beq  @@orig
+    ldr  r1, =RS_LAT                      ; Rise and Shine, after its cards were put back (state 355): the "blocker"
+    ldrb r2, [r1]                         ; card to the hand, the rest to the bottom
+    cmp  r2, #0
+    beq  @@nrs
+    mov  r2, #0
+    strb r2, [r1]
+    ldrh r1, [r0, #0x18]
+    ldr  r2, =867
+    cmp  r1, r2
+    bne  @@nrs
+    bl   nc_rstake
+    ldr  r0, =0x02010918
+    ldr  r0, [r0]
+@@nrs:
+    ldr  r1, =SP_RUN
+    ldr  r1, [r1]
+    cmp  r1, r0
+    bne  @@orig
+    bl   nc_end2of
+    cmp  r1, #11
+    beq  nc_blkfin
+    cmp  r1, #12
+    beq  nc_blkfin
+    cmp  r1, #14                          ; Glais Mejicula's 2 hand cards were chosen (158 -> 224 -> 301): they go
+    bne  @@orig
+    bl   nc_glaisend
+    mov  r2, #0
+    ldr  r1, =SP_RUN
+    str  r2, [r1]
+    ldr  r1, =EFF_OVR
+    str  r2, [r1]
+    ldr  r1, =ACT_CARD
+    str  r2, [r1]
+@@orig:
+    ldr  r0, =0x0801A1F4
+    mov  pc, r0
+
+; nc_blkfin(r0 = the blocker, r1 = code 11 / 12; from a state handler, does not return): the block trigger's own
+; execution, then back into the battle (state 293), or its "no battle" end (955) when the attacker left
+nc_blkfin:
+    push {r0, r1}
+    bl   nc_blkcpu
+    pop  {r0, r1}
+    bl   nc_blkend
+    ldr  r0, =0x02010918
+    ldr  r0, [r0]
+    ldr  r1, [r0, #4]
+    mov  r2, #0x80
+    bic  r1, r2
+    str  r1, [r0, #4]
+    mov  r2, #0
+    ldr  r1, =SP_RUN
+    str  r2, [r1]
+    ldr  r1, =EFF_OVR
+    str  r2, [r1]
+    ldr  r1, =ACT_CARD
+    str  r2, [r1]
+    ldr  r0, =BLK_GONE
+    ldrb r1, [r0]
+    strb r2, [r0]
+    ldr  r0, =293
+    cmp  r1, #0
+    beq  @@set
+    ldr  r3, =0x02010860                  ; the attacker left: as state 293 (flag 0x20 off, +0xAC = +0xCC, +0xCC =
+    ldr  r0, =0x25C                       ; 0), then the "no battle" end 955
+    add  r0, r3, r0
+    ldr  r1, [r0]
+    mov  r2, #0x20
+    bic  r1, r2
+    str  r1, [r0]
+    mov  r0, r3
+    add  r0, #0xCC
+    ldr  r1, [r0]
+    mov  r2, #0
+    str  r2, [r0]
+    sub  r0, #0x20
+    str  r1, [r0]
+    ldr  r0, =955
+@@set:
+    ldr  r3, =0x080256D9
+    bl   bx_r3
+    ldr  r0, =0x08025216
+    mov  pc, r0
+
+; nc_blkswap(r0 = the blocker with end code 11, Tropic Crawler) -> r0 = the card that runs its trigger: the attacker
+; (+0xA4), which runs the blocker's entry until the effect ends (EI_SWAP, nc_eirest) and becomes the effect card - "one
+; of your creatures" in the trigger's entry is then one of the attacker's owner. No attacker in a battle zone: r0 kept
+nc_blkswap:
+    push {r4, lr}
+    mov  r4, r0
+    ldr  r1, =0x02010860 + 0xA4
+    ldr  r1, [r1]
+    cmp  r1, #0
+    beq  @@x
+    ldrb r2, [r1, #2]
+    lsr  r2, r2, #1
+    cmp  r2, #4
+    bne  @@x
+    ldr  r2, =EI_SWAP
+    str  r1, [r2]
+    ldrh r3, [r1, #0x18]
+    strh r3, [r2, #4]
+    mov  r3, #0
+    strh r3, [r2, #6]
+    ldrh r3, [r4, #0x18]
+    strh r3, [r1, #0x18]
+    mov  r2, #0x80
+    ldr  r3, [r4, #4]
+    bic  r3, r2
+    str  r3, [r4, #4]
+    ldr  r3, [r1, #4]
+    orr  r3, r2
+    str  r3, [r1, #4]
+    ldr  r2, =0x02010918
+    str  r1, [r2]
+    mov  r4, r1
+@@x:
+    mov  r0, r4
+    pop  {r4}
+    pop  {r1}
+    bx   r1
+
+; nc_blkcpu(r0 = the blocker, r1 = code): the computer's choice for a block trigger.
+;   12 (Ikaz) of the computer: Ikaz itself (the only mark)
+;   11 (Tropic Crawler) run by the computer's attacker: the attacker if it would not win the battle, else the
+;      weakest other creature of the computer, else the attacker
+nc_blkcpu:
+    push {r4-r7, lr}
+    mov  r6, r0
+    mov  r7, r1
+    cmp  r7, #12
+    bne  @@any
+    ldrb r0, [r6, #2]
+    lsl  r0, r0, #31
+    beq  @@x
+    ldr  r4, =0x020113BC
+    mov  r5, #82
+@@u:
+    ldr  r0, [r4, #4]
+    mov  r1, #0x40
+    bic  r0, r1
+    str  r0, [r4, #4]
+    add  r4, #0x48
+    sub  r5, #1
+    bne  @@u
+    mov  r4, r6
+    b    @@mark
+@@any:
+    ldrb r0, [r6, #2]                     ; (the player's attacker ran it: the player chose)
+    lsl  r0, r0, #31
+    beq  @@x
+    ldr  r4, =0x020113BC
+    mov  r5, #82
+@@m:
+    ldr  r0, [r4, #4]
+    mov  r1, #0x40
+    bic  r0, r1
+    str  r0, [r4, #4]
+    add  r4, #0x48
+    sub  r5, #1
+    bne  @@m
+    ldr  r0, =0x02010860 + 0xCC           ; the blocker (saved there during its trigger)
+    ldr  r6, [r0]
+    ldr  r0, =0x02010860 + 0xA4
+    ldr  r4, [r0]
+    cmp  r4, #0
+    beq  @@x
+    mov  r0, r4
+    bl   nc_powof
+    mov  r5, r0
+    cmp  r6, #0
+    beq  @@mark
+    mov  r0, r6
+    bl   nc_powof
+    cmp  r5, r0
+    ble  @@mark
+    push {r4}                             ; [sp + 4] = the attacker
+    ldrb r7, [r4, #2]
+    mov  r6, #0
+    ldr  r5, =0x7FFFFFFF
+    ldr  r4, =0x020113BC
+    mov  r0, #82
+    push {r0}
+@@w:
+    ldrb r1, [r4, #2]
+    cmp  r1, r7
+    bne  @@wn
+    ldrb r1, [r4, #0x1A]
+    cmp  r1, #0
+    bne  @@wn
+    ldr  r1, [sp, #4]
+    cmp  r1, r4
+    beq  @@wn
+    mov  r0, r4
+    bl   nc_powof
+    cmp  r0, r5
+    bge  @@wn
+    mov  r5, r0
+    mov  r6, r4
+@@wn:
+    add  r4, #0x48
+    pop  {r0}
+    sub  r0, #1
+    push {r0}
+    bne  @@w
+    pop  {r0}
+    pop  {r4}
+    cmp  r6, #0
+    beq  @@mark
+    mov  r4, r6
+@@mark:
+    ldr  r0, [r4, #4]
+    mov  r1, #0x40
+    orr  r0, r1
+    str  r0, [r4, #4]
+@@x:
+    pop  {r4-r7}
+    pop  {r0}
+    bx   r0
+
+.pool
+
+; the card that ran another card's entry (EI_SWAP) is itself again (uses r0-r2)
+nc_eirest:
+    ldr  r1, =HOST_CARD                   ; (and no card runs a host entry any more)
+    mov  r0, #0
+    str  r0, [r1]
+    strb r0, [r1, #4]
+    ldr  r1, =EI_SWAP
+    ldr  r0, [r1]
+    cmp  r0, #0
+    beq  @@x
+    ldrh r2, [r1, #6]
+    cmp  r2, #0
+    bne  @@clr                            ; (it has its own id again since the choice began)
+    ldrh r2, [r1, #4]
+    strh r2, [r0, #0x18]
+@@clr:
+    mov  r2, #0
+    str  r2, [r1]
+    str  r2, [r1, #4]
+@@x:
+    bx   lr
+
+; r0 = a card, r1 = its id -> r1 = the id whose entry / rules it runs now (EI_SWAP + 6); uses r2
+nc_alias1:
+    ldr  r2, =EI_SWAP
+    ldr  r2, [r2]
+    cmp  r2, r0
+    bne  @@x
+    ldr  r2, =EI_SWAP
+    ldrh r2, [r2, #6]
+    cmp  r2, #0
+    beq  @@x
+    mov  r1, r2
+@@x:
+    bx   lr
+
+; (state 158, the choice begins) the player's card that runs another card's entry under that card's id gets its own
+; id back, so the choice shows it as itself; the other id stays at EI_SWAP + 6 (nc_alias1, nc_fxof, nc_end2of)
+nc_eishow:
+    ldr  r1, =EI_SWAP
+    ldr  r0, [r1]
+    cmp  r0, #0
+    beq  @@x
+    ldrb r2, [r0, #2]
+    lsl  r2, r2, #31
+    bne  @@x
+    ldrh r2, [r1, #6]
+    cmp  r2, #0
+    bne  @@x
+    ldrh r2, [r0, #0x18]
+    strh r2, [r1, #6]
+    ldrh r2, [r1, #4]
+    strh r2, [r0, #0x18]
+@@x:
+    bx   lr
+
+; nc_blkend(r0 = the blocker, r1 = code): the chosen (marked) creatures of a block trigger
+;   11 Tropic Crawler: into its owner's hand (the attacker: BLK_GONE, no battle)
+;   12 Ikaz: untapped after the battle (IKZ_PEND, nc_st138)
+;   13 Evil Incarnate: destroyed (from nc_fxend2)
+nc_blkend:
+    push {r4-r7, lr}
+    mov  r7, r1
+    bl   nc_eirest
+    ldr  r4, =0x020113BC
+    mov  r5, #82
+@@l:
+    ldr  r0, [r4, #4]
+    mov  r1, #0x40
+    tst  r0, r1
+    beq  @@n
+    bic  r0, r1
+    str  r0, [r4, #4]
+    ldrb r2, [r4, #2]
+    lsr  r3, r2, #1
+    cmp  r3, #4
+    bne  @@n
+    cmp  r7, #12
+    beq  @@untap
+    cmp  r7, #13
+    bne  @@hand
+    mov  r0, r4
+    bl   nc_kill
+    b    @@n
+@@hand:
+    ldr  r0, =0x02010860 + 0xA4
+    ldr  r0, [r0]
+    cmp  r0, r4
+    bne  @@mv
+    ldr  r0, =BLK_GONE
+    mov  r1, #1
+    strb r1, [r0]
+@@mv:
+    mov  r1, #1
+    and  r1, r2
+    mov  r0, #0x40
+    orr  r1, r0
+    mov  r0, r4
+    bl   nc_stackto
+    b    @@n
+@@untap:
+    ldr  r0, =IKZ_PEND                    ; (untapped after the battle: nc_st138)
+    str  r4, [r0]
+@@n:
+    add  r4, #0x48
+    sub  r5, #1
+    bne  @@l
+    pop  {r4-r7}
+    pop  {r0}
+    bx   r0
+
+.pool
+
+; r0 = a creature -> r0 = 1 if it is Bluum Erkis (NC_STAT2 64) and the shield it attacks (+0xA8, its opponent's) is
+; a spell with "shield trigger" (DB type 1, 28.0)
+nc_bluum:
+    push {r4, lr}
+    mov  r4, r0
+    ldrh r0, [r4, #0x18]
+    bl   nc_stat2of
+    mov  r1, #64
+    tst  r0, r1
+    beq  @@no
+    ldr  r0, =0x02010860 + 0xA8
+    ldr  r0, [r0]
+    cmp  r0, #0
+    beq  @@no
+    ldrb r1, [r0, #2]
+    lsr  r2, r1, #1
+    cmp  r2, #8
+    bne  @@no
+    ldrb r2, [r4, #2]
+    eor  r1, r2
+    lsl  r1, r1, #31
+    beq  @@no
+    ldrh r0, [r0, #0x18]
+    ldr  r3, =0x08038A69
+    bl   bx_r3
+    ldrb r1, [r0, #2]
+    cmp  r1, #1
+    bne  @@no
+    ldr  r1, [r0, #0x1C]
+    lsl  r1, r1, #31
+    beq  @@no
+    mov  r0, #1
+    b    @@x
+@@no:
+    mov  r0, #0
+@@x:
+    pop  {r4}
+    pop  {r1}
+    bx   r1
+
+; state 138 (an attack is over, after the battle and its destructions): the creature chosen for Ikaz' block is
+; untapped now, if it is still in a battle zone
+nc_st138:
+    ldr  r2, =IKZ_PEND
+    ldr  r0, [r2]
+    cmp  r0, #0
+    beq  @@orig
+    mov  r1, #0
+    str  r1, [r2]
+    ldrb r1, [r0, #2]
+    lsr  r1, r1, #1
+    cmp  r1, #4
+    bne  @@orig
+    mov  r1, #1
+    ldr  r3, =0x0802BD95
+    bl   bx_r3
+@@orig:
+    ldr  r0, =0x0800E83A
+    mov  pc, r0
+
+; states 45 / 205 (a turn's draw, after the untap: the start of the turn): the Evil Incarnates (nc_evil), once per turn
+; (EI_LAT, cleared at the mana step). The computer destroys its creature here. The player's choices run from the
+; idle task (EI_RES 1 -> nc_ss_tick: state 400 per queued Evil Incarnate, then EI_RES 2 and state 40 again).
+nc_st40:
+    ldr  r1, =EI_RES
+    ldrb r2, [r1]
+    cmp  r2, #2
+    bne  @@n2
+    mov  r2, #0
+    strb r2, [r1]
+    b    @@orig
+@@n2:
+    ldr  r1, =EI_LAT
+    ldrb r2, [r1]
+    cmp  r2, #0
+    bne  @@orig
+    mov  r2, #1
+    strb r2, [r1]
+    mov  r0, #0
+    bl   nc_evil
+    ldr  r1, =LN_Q                        ; (Warped Lunatron: after the Evil Incarnates)
+    mov  r2, #1
+    strb r2, [r1]
+    ldr  r1, =EI_Q
+    ldr  r1, [r1]
+    cmp  r1, #0
+    bne  @@has
+    bl   nc_lnxfer
+    cmp  r0, #0
+    beq  @@orig
+@@has:
+    ldr  r1, =EI_RES
+    mov  r2, #1
+    strb r2, [r1]
+    ldr  r1, =0x02010900                  ; (the step's mode, saved: an effect's end leaves mode 3, Main)
+    ldrh r2, [r1]
+    ldr  r3, =EI_RES
+    strh r2, [r3, #2]
+    mov  r0, #3
+    ldr  r3, =0x080256D9
+    bl   bx_r3
+    ldr  r0, =0x08025216
+    mov  pc, r0
+@@orig:
+    ldr  r0, =0x0800B392
+    mov  pc, r0
+nc_st200:
+    ldr  r1, =EI_LAT
+    ldrb r2, [r1]
+    cmp  r2, #0
+    bne  @@orig
+    mov  r2, #1
+    strb r2, [r1]
+    mov  r0, #1
+    bl   nc_evil
+    bl   nc_lncpu
+@@orig:
+    ldr  r0, =0x08015DAA
+    mov  pc, r0
+
+.pool
+
+; states 77 / 258 (the state after a broken shield left the shield zone; also the end of the shield trigger chain
+; 450..). The shield itself is in no zone during the cast (BLU_HIDE) and goes to the graveyard when it is over.
+; BLU_PEND 1 -> the spare record (index 40) of Bluum Erkis' owner becomes the spell, in his hand as a broken shield
+; is, and the game's own shield trigger chain (state 450) runs for it: he may cast it for no cost. BLU_PEND 2 (the
+; chain is over): the spare record is empty again.
+nc_st77:
+    ldr  r0, =0x0800CF50
+    b    nc_blucast
+nc_st258:
+    ldr  r0, =0x080184B6
+nc_blucast:
+    push {r0}
+    ldr  r1, =BLU_PEND
+    ldrb r2, [r1, #2]
+    cmp  r2, #1
+    beq  @@cast
+    bl   nc_bluclean
+    pop  {r0}
+    mov  pc, r0
+@@cast:
+    mov  r2, #2
+    strb r2, [r1, #2]
+    ldrb r3, [r1, #3]
+    ldr  r0, =0x020113BC + 0x48 * 40
+    cmp  r3, #0
+    beq  @@p
+    ldr  r2, =0xB88
+    add  r0, r0, r2
+@@p:
+    push {r1, r3}
+    ldr  r2, =BLU_SAVE                    ; the record as it is (DM3's "attack the player" target when he has no shield)
+    mov  r3, #0
+@@sv:
+    ldr  r1, [r0, r3]
+    str  r1, [r2, r3]
+    add  r3, #4
+    cmp  r3, #0x48
+    blo  @@sv
+    mov  r1, #0
+    mov  r3, #4
+@@cl:
+    str  r1, [r0, r3]
+    add  r3, #4
+    cmp  r3, #0x48
+    blo  @@cl
+    pop  {r1, r3}
+    ldrh r2, [r1]
+    strh r2, [r0, #0x18]
+    mov  r2, #0x40
+    orr  r2, r3
+    strb r2, [r0, #2]
+    mov  r2, #0
+    strb r2, [r0, #1]
+    ldr  r2, =0x02010860 + 0xA8
+    ldr  r3, [r2]
+    str  r3, [r1, #4]
+    str  r0, [r2]
+    cmp  r3, #0                           ; the shield itself is in no zone while its spell is cast ("cast it, then
+    beq  @@nz                             ; put it into the graveyard": it is not counted there - Cloned Deflector);
+    ldrb r2, [r3, #2]                     ; nc_bluclean puts it into the graveyard
+    lsr  r2, r2, #1
+    cmp  r2, #2
+    bne  @@nz
+    ldrh r2, [r3, #0x18]
+    ldrh r0, [r1]
+    cmp  r2, r0
+    bne  @@nz
+    ldr  r0, =BLU_HIDE
+    ldrb r2, [r3, #2]
+    strb r2, [r0, #4]
+    mov  r2, #0
+    strb r2, [r3, #2]
+    str  r3, [r0]
+@@nz:
+    pop  {r0}
+    ldr  r0, =450
+    ldr  r3, =0x080256D9
+    bl   bx_r3
+    ldr  r0, =0x08025216
+    mov  pc, r0
+
+; (tramp_bluai, state 450; no stack use: [sp + 0x20] is the caller's) the shield trigger decision, >= 0 = used:
+; always used for the spell that Bluum Erkis' owner casts (the computer would decide; "you cast it")
+nc_bluai:
+    ldr  r0, [sp, #0x20]
+    cmp  r0, #0
+    bge  @@k
+    ldr  r1, =BLU_PEND
+    ldrb r1, [r1, #2]
+    cmp  r1, #2
+    bne  @@k
+    mov  r0, #1
+@@k:
+    cmp  r0, #0
+    bx   lr
+
+; Bluum Erkis' cast is over (BLU_PEND 2): the spare record is empty again, +0xA8 as before (uses r0-r3)
+nc_bluclean:
+    ldr  r1, =BLU_PEND
+    ldrb r2, [r1, #2]
+    cmp  r2, #2
+    bne  @@x
+    mov  r2, #0
+    strb r2, [r1, #2]
+    ldrb r3, [r1, #3]
+    ldr  r0, =0x020113BC + 0x48 * 40
+    cmp  r3, #0
+    beq  @@p
+    ldr  r3, =0xB88
+    add  r0, r0, r3
+@@p:
+    push {r1}
+    ldr  r2, =BLU_SAVE
+    mov  r3, #0
+@@rs:
+    ldr  r1, [r2, r3]
+    str  r1, [r0, r3]
+    add  r3, #4
+    cmp  r3, #0x48
+    blo  @@rs
+    pop  {r1}
+    ldr  r3, [r1, #4]
+    ldr  r0, =0x02010860 + 0xA8
+    str  r3, [r0]
+    ldr  r1, =BLU_HIDE                    ; the shield: into the graveyard now
+    ldr  r3, [r1]
+    cmp  r3, #0
+    beq  @@x
+    mov  r0, #0
+    str  r0, [r1]
+    ldrb r0, [r3, #2]
+    cmp  r0, #0
+    bne  @@x
+    ldrb r0, [r1, #4]
+    strb r0, [r3, #2]
+@@x:
+    bx   lr
+
+.pool
+
+; (tramp_b87, states 87 / 253: r0 = the attacker that breaks the shield +0xA8) -> r0 = 0 if the shield does not go
+; to the hand: Bolmeteus Steel Dragon (434, as the original compare: the graveyard), or Bluum Erkis for a shield
+; trigger spell (out of every zone while it is cast, BLU_HIDE; then the graveyard); else 1
+nc_b87:
+    push {r4, lr}
+    mov  r4, r0
+    ldrh r1, [r4, #0x18]
+    ldr  r0, =434
+    cmp  r1, r0
+    beq  @@y
+    mov  r0, r4
+    bl   nc_bluum
+    cmp  r0, #0
+    beq  @@n
+    ldr  r1, =BLU_PEND                    ; its owner casts the spell once the shield is in the graveyard
+    ldr  r0, =0x02010860 + 0xA8
+    ldr  r0, [r0]
+    ldrh r0, [r0, #0x18]
+    strh r0, [r1]
+    mov  r0, #1
+    strb r0, [r1, #2]
+    ldrb r0, [r4, #2]
+    mov  r2, #1
+    and  r0, r2
+    strb r0, [r1, #3]
+    b    @@y
+@@n:
+    ldrb r0, [r4, #2]                     ; the player's Bluum Erkis, another shield: it is shown on its way to the
+    lsl  r0, r0, #31                      ; hand
+    bne  @@n1
+    ldrh r0, [r4, #0x18]
+    bl   nc_stat2of
+    mov  r1, #64
+    tst  r0, r1
+    beq  @@n1
+    ldr  r1, =BLU_SHOW
+    mov  r0, #1
+    strb r0, [r1]
+@@n1:
+    mov  r0, #1
+    b    @@x
+@@y:
+    mov  r0, #0
+@@x:
+    pop  {r4}
+    pop  {r1}
+    bx   r1
+
+; (tramp_blushow, state 450, the shield trigger is not used; no stack use) -> r0 = the address of the "computer's
+; shield" byte (r9 + 0x33; 0 = the player's: the message "<card> went from the shields to the hand") - of a zero
+; byte for the shield that the player's Bluum Erkis broke: his opponent shows it
+nc_blushow:
+    ldr  r1, =BLU_SHOW
+    ldrb r2, [r1]
+    cmp  r2, #0
+    beq  @@n
+    mov  r2, #0
+    strb r2, [r1]
+    mov  r0, r1
+    bx   lr
+@@n:
+    mov  r0, r9
+    add  r0, #0x33
+    bx   lr
+
+; (tramp_blumsg, state 450, the shield trigger is used: 0x0802C978(card, 4), "went from the shields to the hand")
+; not for the spell that Bluum Erkis' owner casts
+nc_blumsg:
+    ldr  r2, =BLU_SHOW                    ; (a used shield trigger: nothing is left to show)
+    mov  r3, #0
+    strb r3, [r2]
+    ldr  r2, =BLU_PEND
+    ldrb r2, [r2, #2]
+    cmp  r2, #2
+    beq  @@x
+    ldr  r3, =0x0802C979
+    bx   r3
+@@x:
+    bx   lr
+
+; state 451 ("use the shield trigger?"): no question for the spell that Bluum Erkis' owner casts ("you cast it") -
+; state 454, as for the computer
+nc_st451:
+    ldr  r1, =BLU_PEND
+    ldrb r2, [r1, #2]
+    cmp  r2, #2
+    beq  @@cast
+    ldr  r0, =0x08021080
+    mov  pc, r0
+@@cast:
+    ldr  r0, =454
+    ldr  r3, =0x080256D9
+    bl   bx_r3
+    ldr  r0, =0x08025216
+    mov  pc, r0
+
+
+.pool
+
+
 ; nc_kill(r0 = a battle zone creature): destroy it unless the native protection says no (0x080382F8: Mihail) ->
 ; r0 = 1 if it is in a graveyard afterwards (not when Mystic Magician sent it to the hand instead)
 nc_kill:
@@ -9533,6 +15655,1766 @@ nc_kill:
 
 .pool
 
+; ------------------------------------------------------------------ Dec 29: NC_STAT4 (spec "stat4"): 1 Zero Nemesis,
+; 2 Agira, 4 Nemonex, 8 Comet Eye, 16 Ryudmila, 32 Dolmarks, 64 Miraculous Rebirth
+; r0 = id -> r0 = its NC_STAT4 byte
+nc_stat4of:
+    ldr  r1, =697
+    sub  r0, r0, r1
+    bmi  @@no
+    ldr  r1, =NC_MAXID - 697
+    cmp  r0, r1
+    bhi  @@no
+    ldr  r1, =NC_STAT4
+    ldrb r0, [r1, r0]
+    bx   lr
+@@no:
+    mov  r0, #0
+    bx   lr
+
+; nc_stat4cnt(r0 = NC_STAT4 flag, r1 = a creature or 0, r2 = player) -> r0 = his creatures with the flag in his battle
+; zone (top cards); r1 != 0: only those whose race (or NC_EVO2 race) r1 has
+nc_stat4cnt:
+    push {r4-r7, lr}
+    mov  r6, r0
+    mov  r7, r2
+    mov  r5, #0
+    ldr  r4, =0x020113BC
+    mov  r0, #82
+    push {r0, r1}
+@@l:
+    ldrb r1, [r4, #2]
+    mov  r2, #8
+    orr  r2, r7
+    cmp  r1, r2
+    bne  @@n
+    ldrb r1, [r4, #0x1A]
+    cmp  r1, #0
+    bne  @@n
+    ldrh r0, [r4, #0x18]
+    bl   nc_stat4of
+    tst  r0, r6
+    beq  @@n
+    ldr  r1, [sp, #4]
+    cmp  r1, #0
+    beq  @@hit
+    mov  r0, r4
+    bl   nc_racematch
+    cmp  r0, #0
+    beq  @@n
+@@hit:
+    add  r5, #1
+@@n:
+    add  r4, #0x48
+    ldr  r0, [sp]
+    sub  r0, #1
+    str  r0, [sp]
+    bne  @@l
+    add  sp, #8
+    mov  r0, r5
+    pop  {r4-r7}
+    pop  {r1}
+    bx   r1
+
+.pool
+
+; (nc_atk, a new attack; r0 = the attacker) Zero Nemesis (NC_STAT4 1): "whenever one of your creatures attacks, your
+; opponent discards a card at random" - one per Zero Nemesis of the attacker's owner; an attacking Zero Nemesis does
+; its own with its DM3 effect (146)
+nc_zeronem:
+    push {r4-r6, lr}
+    mov  r4, r0
+    ldrb r5, [r4, #2]
+    mov  r0, #1
+    and  r5, r0
+    mov  r0, #1
+    mov  r1, #0
+    mov  r2, r5
+    bl   nc_stat4cnt
+    mov  r6, r0
+    ldrh r0, [r4, #0x18]
+    bl   nc_stat4of
+    mov  r1, #1
+    tst  r0, r1
+    beq  @@n
+    sub  r6, #1
+@@n:
+    cmp  r6, #0
+    ble  @@x
+    mov  r0, #1
+    eor  r0, r5
+    mov  r1, r6
+    bl   nc_rdiscard
+@@x:
+    pop  {r4-r6}
+    pop  {r0}
+    bx   r0
+
+; state 290 (a block; the blocker at +0xAC), once per block (BLKLAT): Agira (NC_STAT4 2) - "whenever one of your
+; Gladiators or Earth Eaters blocks, you may draw a card": the blocker's owner draws a card per Agira whose races the
+; blocker has, but not his last card
+nc_st290:
+    push {r4-r7, lr}
+    bl   nc_agira
+    pop  {r4-r7}
+    pop  {r3}
+    mov  lr, r3
+    ldr  r3, =ST290 + 1
+    bx   r3
+
+nc_agira:
+    push {r4-r7, lr}
+    ldr  r0, =0x02010860 + 0xAC
+    ldr  r4, [r0]
+    cmp  r4, #0
+    beq  @@x
+    ldr  r1, =BLKLAT
+    ldr  r2, [r1]
+    cmp  r2, r4
+    beq  @@x
+    str  r4, [r1]
+    bl   nc_grant_update                  ; (Jagraveen blocks)
+    ldrb r0, [r4, #2]
+    lsr  r1, r0, #1
+    cmp  r1, #4
+    bne  @@x
+    mov  r5, #1
+    and  r5, r0
+    mov  r0, #2
+    mov  r1, r4
+    mov  r2, r5
+    bl   nc_stat4cnt
+    mov  r6, r0
+@@d:
+    cmp  r6, #0
+    ble  @@x
+    sub  r6, #1
+    mov  r0, #0x80
+    orr  r0, r5
+    bl   nc_zcount
+    cmp  r0, #0
+    beq  @@x
+    cmp  r5, #0                           ; the player is asked at the next idle (host entry 26, run by the blocker,
+    beq  @@ask                            ; once per Agira) - for his last card too; the computer keeps its last
+    cmp  r0, #2
+    blt  @@x
+    b    @@adr
+@@ask:
+    ldr  r1, =DQ_REP
+    add  r2, r6, #1
+    strb r2, [r1]
+    ldr  r1, =DQ_RUN
+    ldr  r2, =0x401A
+    strh r2, [r1]
+    mov  r0, r4
+    mov  r1, #0
+    bl   nc_dqpush
+    cmp  r0, #0
+    bne  @@x
+@@adr:
+    mov  r7, #0x40
+    mov  r0, r5
+    bl   nc_topto
+    b    @@d
+@@x:
+    pop  {r4-r7}
+    pop  {r0}
+    bx   r0
+
+.pool
+
+; -> r0 = a card of the player that can run a host entry (in his graveyard, else a creature, mana card, hand card
+; or shield - a "Use / Don't use" question names it; 0 = none)
+nc_plhost:
+    push {r4, lr}
+    ldr  r4, =@@zt
+@@z:
+    ldrb r3, [r4]
+    cmp  r3, #0xFF
+    beq  @@no
+    ldr  r0, =0x020113BC
+    mov  r1, #41
+@@l:
+    ldrb r2, [r0, #2]
+    cmp  r2, r3
+    beq  @@x
+    add  r0, #0x48
+    sub  r1, #1
+    bne  @@l
+    add  r4, #1
+    b    @@z
+@@no:
+    mov  r0, #0
+@@x:
+    pop  {r4}
+    pop  {r1}
+    bx   r1
+@@zt:
+    .byte 4, 8, 0x20, 0x40, 0x10, 0xFF
+.align 4
+.pool
+
+; state 950 (an attack that was not blocked; attacker +0xA4, target +0xA8), once per attack (NEMLAT): Nemonex
+; (NC_STAT4 4) - "whenever any of your XenoParts or Giant Insects is attacking your opponent and isn't blocked, your
+; opponent chooses a card in his mana zone and puts it into his graveyard": per Nemonex whose races the attacker has,
+; the cheapest mana card of the attacked player goes
+nc_st950:
+    push {r4-r7, lr}
+    bl   nc_nemonex
+    pop  {r4-r7}
+    pop  {r3}
+    mov  lr, r3
+    ldr  r3, =ST950 + 1
+    bx   r3
+
+nc_nemonex:
+    push {r4-r7, lr}
+    ldr  r0, =0x02010860 + 0xA4
+    ldr  r4, [r0]
+    cmp  r4, #0
+    beq  @@x
+    ldr  r1, =BLKLAT + 4
+    ldr  r2, [r1]
+    cmp  r2, r4
+    beq  @@x
+    str  r4, [r1]
+    ldrb r0, [r4, #2]
+    lsr  r1, r0, #1
+    cmp  r1, #4
+    bne  @@x
+    mov  r5, #1
+    and  r5, r0
+    ldr  r0, =0x02010860 + 0xA8           ; the target: a shield or the player himself (not a creature)
+    ldr  r0, [r0]
+    cmp  r0, #0
+    beq  @@x
+    ldrb r0, [r0, #2]
+    lsr  r0, r0, #1
+    cmp  r0, #4
+    beq  @@x
+    mov  r0, #4
+    mov  r1, r4
+    mov  r2, r5
+    bl   nc_stat4cnt
+    mov  r6, r0
+    mov  r0, #1
+    eor  r5, r0                           ; the attacked player
+@@d:
+    cmp  r6, #0
+    ble  @@x
+    sub  r6, #1
+    cmp  r5, #0                           ; the player is attacked: he chooses the card at the next idle (host
+    bne  @@auto                           ; entry 2, Picora's case)
+    bl   nc_plhost
+    cmp  r0, #0
+    beq  @@auto
+    ldr  r1, =DQ_REP                      ; (once per Nemonex)
+    add  r2, r6, #1
+    strb r2, [r1]
+    ldr  r1, =DQ_RUN
+    ldr  r2, =0x4002
+    strh r2, [r1]
+    mov  r1, #87
+    bl   nc_dqpush
+    cmp  r0, #0
+    bne  @@x
+@@auto:
+    mov  r0, #0x20
+    orr  r0, r5
+    mov  r1, #99
+    mov  r2, #1
+    bl   nc_pick
+    cmp  r0, #0
+    beq  @@x
+    mov  r1, #4
+    orr  r1, r5
+    ldr  r3, =0x08027F25
+    bl   bx_r3
+    b    @@d
+@@x:
+    pop  {r4-r7}
+    pop  {r0}
+    bx   r0
+
+.pool
+
+; (nc_turnstart; r0 = the player whose turn has ended) Comet Eye (NC_STAT4 8) - "at the end of each of your turns, you
+; may untap any number of your Wild Veggies and Rainbow Phantoms": his tapped creatures whose races one of his Comet
+; Eyes has are untapped
+nc_comet:
+    push {r4-r7, lr}
+    mov  r7, r0
+    mov  r0, #8
+    mov  r1, #0
+    mov  r2, r7
+    bl   nc_stat4cnt
+    cmp  r0, #0
+    beq  @@x
+    cmp  r7, #0                           ; the player chooses them one by one at the next idle (host entry 29,
+    bne  @@auto                           ; nc_cometend)
+    bl   nc_cometcnt
+    cmp  r0, #0
+    beq  @@x
+    ldr  r4, =0x020113BC                  ; (run by his first Comet Eye)
+    mov  r5, #41
+@@fc:
+    ldrb r0, [r4, #2]
+    cmp  r0, #8
+    bne  @@fcn
+    ldrb r0, [r4, #0x1A]
+    cmp  r0, #0
+    bne  @@fcn
+    ldrh r0, [r4, #0x18]
+    bl   nc_stat4of
+    mov  r1, #8
+    tst  r0, r1
+    bne  @@fcd
+@@fcn:
+    add  r4, #0x48
+    sub  r5, #1
+    bne  @@fc
+    b    @@auto
+@@fcd:
+    mov  r0, r4
+    ldr  r1, =DQ_RUN
+    ldr  r2, =0x401D
+    strh r2, [r1]
+    mov  r1, #0
+    bl   nc_dqpush
+    cmp  r0, #0
+    bne  @@x
+@@auto:
+    ldr  r4, =0x020113BC
+    mov  r5, #82
+@@l:
+    ldrb r0, [r4, #2]
+    mov  r1, #8
+    orr  r1, r7
+    cmp  r0, r1
+    bne  @@n
+    ldrb r0, [r4, #0x1A]
+    cmp  r0, #0
+    bne  @@n
+    ldrb r0, [r4, #1]
+    mov  r1, #4
+    tst  r0, r1
+    beq  @@n
+    mov  r0, #8
+    mov  r1, r4
+    mov  r2, r7
+    bl   nc_stat4cnt
+    cmp  r0, #0
+    beq  @@n
+    mov  r0, r4
+    mov  r1, #1
+    ldr  r3, =0x0802BD95
+    bl   bx_r3
+@@n:
+    add  r4, #0x48
+    sub  r5, #1
+    bne  @@l
+@@x:
+    pop  {r4-r7}
+    pop  {r0}
+    bx   r0
+
+.pool
+
+; -> r0 = the player's tapped creatures that one of his Comet Eyes may untap
+nc_cometcnt:
+    push {r4-r6, lr}
+    ldr  r4, =0x020113BC
+    mov  r5, #41
+    mov  r6, #0
+@@l:
+    ldrb r0, [r4, #2]
+    cmp  r0, #8
+    bne  @@n
+    ldrb r0, [r4, #0x1A]
+    cmp  r0, #0
+    bne  @@n
+    ldrb r0, [r4, #1]
+    lsl  r0, r0, #29
+    bpl  @@n
+    mov  r0, #8
+    mov  r1, r4
+    mov  r2, #0
+    bl   nc_stat4cnt
+    cmp  r0, #0
+    beq  @@n
+    add  r6, #1
+@@n:
+    add  r4, #0x48
+    sub  r5, #1
+    bne  @@l
+    mov  r0, r6
+    pop  {r4-r6}
+    pop  {r1}
+    bx   r1
+
+; (end code 36, host entry 29; r0 = the card that ran it) the marked creature is untapped; he is asked again while
+; another one is left
+nc_cometend:
+    push {r4-r5, lr}
+    mov  r5, r0
+    bl   nc_takemarks
+    ldr  r4, =FX_BUF
+    ldr  r4, [r4]
+    cmp  r4, #0
+    beq  @@x
+    ldrb r0, [r4, #1]
+    lsl  r0, r0, #29
+    bpl  @@n
+    mov  r0, r4
+    mov  r1, #1
+    ldr  r3, =0x0802BD95
+    bl   bx_r3
+@@n:
+    bl   nc_cometcnt
+    cmp  r0, #0
+    beq  @@x
+    ldr  r1, =DQ_RUN
+    ldr  r2, =0x401D
+    strh r2, [r1]
+    mov  r0, r5
+    mov  r1, #0
+    bl   nc_dqpush
+@@x:
+    pop  {r4-r5}
+    pop  {r1}
+    bx   r1
+
+; -> r0 = the lowest power of the creatures in the battle zones, r1 = how many have it
+nc_minpow:
+    push {r4-r7, lr}
+    ldr  r4, =0x020113BC
+    mov  r5, #82
+    ldr  r6, =0x7FFFFFFF
+    mov  r7, #0
+@@l:
+    ldrb r0, [r4, #2]
+    lsr  r0, r0, #1
+    cmp  r0, #4
+    bne  @@n
+    ldrb r0, [r4, #0x1A]
+    cmp  r0, #0
+    bne  @@n
+    mov  r0, r4
+    bl   nc_powof
+    cmp  r0, r6
+    bgt  @@n
+    beq  @@same
+    mov  r6, r0
+    mov  r7, #0
+@@same:
+    add  r7, #1
+@@n:
+    add  r4, #0x48
+    sub  r5, #1
+    bne  @@l
+    mov  r0, r6
+    mov  r1, r7
+    pop  {r4-r7}
+    pop  {r2}
+    bx   r2
+
+; (end code 39: Ularus) the marked shields are turned face up (+1: 0x80, not 0x02) and stay so while they are shields
+nc_ulaend:
+    push {r4, r5, lr}
+    bl   nc_ulamel
+    ldr  r4, =0x020113BC
+    mov  r5, #82
+@@l:
+    ldrb r0, [r4, #2]
+    lsr  r0, r0, #1
+    cmp  r0, #8
+    bne  @@n
+    ldr  r0, [r4, #4]
+    mov  r1, #0x40
+    tst  r0, r1
+    beq  @@n
+    bic  r0, r1
+    str  r0, [r4, #4]
+    ldrb r0, [r4, #1]
+    mov  r1, #0x02
+    bic  r0, r1
+    mov  r1, #0x80
+    orr  r0, r1
+    strb r0, [r4, #1]
+@@n:
+    add  r4, #0x48
+    sub  r5, #1
+    bne  @@l
+    mov  r0, #0x10
+    bl   nc_zrepaint
+    mov  r0, #0x11
+    bl   nc_zrepaint
+    pop  {r4, r5}
+    pop  {r0}
+    bx   r0
+
+; (nc_ulaend; r0 = the Ularus) a Meloppe is out: its opponent chooses his shields himself - the marks on them are
+; dropped; the computer then marks as many of its own (nc_melpick), the player's shields stay as they are (the
+; computer's Ularus "may")
+nc_ulamel:
+    push {r4-r7, lr}
+    ldrb r6, [r0, #2]
+    mov  r0, #1
+    and  r6, r0
+    eor  r6, r0                           ; the opponent
+    bl   nc_melany
+    cmp  r0, #0
+    beq  @@x
+    mov  r7, #0                           ; marks dropped
+    ldr  r4, =0x020113BC
+    mov  r5, #82
+@@l:
+    ldrb r0, [r4, #2]
+    mov  r1, #0x10
+    orr  r1, r6
+    cmp  r0, r1
+    bne  @@n
+    ldr  r0, [r4, #4]
+    mov  r1, #0x40
+    tst  r0, r1
+    beq  @@n
+    bic  r0, r1
+    str  r0, [r4, #4]
+    add  r7, #1
+@@n:
+    add  r4, #0x48
+    sub  r5, #1
+    bne  @@l
+    cmp  r6, #0
+    beq  @@x
+@@p:
+    cmp  r7, #0
+    beq  @@x
+    sub  r7, #1
+    bl   nc_melpick
+    cmp  r0, #0
+    beq  @@x
+    ldr  r1, [r0, #4]
+    mov  r2, #0x40
+    orr  r1, r2
+    str  r1, [r0, #4]
+    b    @@p
+@@x:
+    pop  {r4-r7}
+    pop  {r0}
+    bx   r0
+
+; (end code 37, host entry 30: Punch Trooper Bronks' tie) the marked creature is destroyed
+nc_bronkend:
+    push {r4, lr}
+    bl   nc_takemarks
+    ldr  r0, =FX_BUF
+    ldr  r0, [r0]
+    cmp  r0, #0
+    beq  @@x
+    bl   nc_kill
+@@x:
+    pop  {r4}
+    pop  {r1}
+    bx   r1
+
+; (nc_ss_406) the player's Funky Wizard, "Don't use": the computer still draws its card
+nc_funkyno:
+    push {r4-r7, lr}
+    ldr  r0, =0x02010918
+    ldr  r4, [r0]
+    ldr  r1, =0x02000000
+    cmp  r4, r1
+    blo  @@x
+    ldr  r0, =HOST_CARD
+    ldr  r1, [r0]
+    cmp  r1, r4
+    bne  @@ok
+    ldrb r1, [r0, #4]
+    cmp  r1, #0
+    bne  @@x
+@@ok:
+    ldrh r0, [r4, #0x18]
+    ldr  r1, =831
+    cmp  r0, r1
+    bne  @@x
+    ldrb r0, [r4, #2]
+    lsl  r0, r0, #31
+    bne  @@x
+    mov  r0, #0x81
+    bl   nc_zcount
+    cmp  r0, #2
+    blt  @@x
+    mov  r7, #0x40
+    mov  r0, #1
+    bl   nc_topto
+@@x:
+    pop  {r4-r7}
+    pop  {r0}
+    bx   r0
+
+; (nc_ss_406) the player declined the Silent Skill of his Pinpoint Lunatron (876: a creature): he is asked whether
+; it returns a card of a mana zone instead (host entry 34, then 35)
+nc_pinno:
+    push {r4, lr}
+    ldr  r0, =0x02010918
+    ldr  r4, [r0]
+    ldr  r1, =0x02000000
+    cmp  r4, r1
+    blo  @@x
+    ldr  r0, =HOST_CARD
+    ldr  r1, [r0]
+    cmp  r1, r4
+    bne  @@ok
+    ldrb r1, [r0, #4]
+    cmp  r1, #0
+    bne  @@x
+@@ok:
+    ldrh r0, [r4, #0x18]
+    ldr  r1, =876
+    cmp  r0, r1
+    bne  @@x
+    ldrb r0, [r4, #2]
+    cmp  r0, #8
+    bne  @@x
+    ldr  r0, =SS_CUR
+    ldr  r0, [r0]
+    cmp  r0, r4
+    bne  @@x
+    ldr  r1, =DQ_RUN
+    ldr  r2, =0x4022
+    strh r2, [r1]
+    mov  r0, r4
+    mov  r1, #0
+    bl   nc_dqpush
+@@x:
+    pop  {r4}
+    pop  {r0}
+    bx   r0
+
+; (end code 41, host entry 35: Pinpoint Lunatron's mana card; r0 = the Lunatron) the marked card returns to its
+; owner's hand; the Lunatron is tapped again (its Silent Skill was used)
+nc_pinend:
+    push {r4, r5, lr}
+    mov  r4, r0
+    bl   nc_takemarks
+    ldr  r0, =FX_BUF
+    ldr  r5, [r0]
+    cmp  r5, #0
+    beq  @@x
+    ldrb r1, [r5, #2]
+    mov  r0, #1
+    and  r1, r0
+    mov  r0, #0x40
+    orr  r1, r0
+    mov  r0, r5
+    mov  r2, #0
+    bl   nc_fxmove
+    ldrb r0, [r4, #1]
+    mov  r1, #4
+    orr  r0, r1
+    strb r0, [r4, #1]
+    mov  r0, #8
+    bl   nc_zrepaint
+@@x:
+    pop  {r4, r5}
+    pop  {r0}
+    bx   r0
+
+; (FX code 23) the player said "Use" to the host entry HOST_K of HOST_CARD: 26 Agira / 27 Funky Wizard - he draws
+; a card (not his last one); 28 Live and Breathe - a card with the creature's id from his deck into his battle zone
+nc_hostfx:
+    push {r4-r7, lr}
+    ldr  r0, =HOST_CARD
+    ldr  r4, [r0]
+    ldrb r5, [r0, #4]
+    cmp  r5, #27
+    bhi  @@n27
+    mov  r0, #0x80                        ; (his last card too: his choice)
+    bl   nc_zcount
+    cmp  r0, #0
+    beq  @@x
+    mov  r7, #0x40
+    mov  r0, #0
+    bl   nc_topto
+    b    @@x
+@@n27:
+    cmp  r5, #28
+    bne  @@n28
+    ldrh r7, [r4, #0x18]
+    ldr  r0, =0x020113BC
+    mov  r1, #41
+@@ls:
+    ldrb r2, [r0, #2]
+    cmp  r2, #0x80
+    bne  @@lsn
+    ldrh r2, [r0, #0x18]
+    cmp  r2, r7
+    beq  @@lhit
+@@lsn:
+    add  r0, #0x48
+    sub  r1, #1
+    bne  @@ls
+    b    @@x
+@@lhit:
+    push {r0}
+    mov  r1, #0x40
+    bl   nc_fromdeck
+    pop  {r0}
+    bl   nc_putbz
+    mov  r0, #0x80                        ; "then shuffle your deck"
+    bl   nc_shuffle
+    b    @@x
+@@n28:
+    cmp  r5, #34                          ; 34 Pinpoint Lunatron: on to the mana card (host entry 35)
+    bne  @@x
+    ldr  r1, =DQ_RUN
+    ldr  r2, =0x4023
+    strh r2, [r1]
+    mov  r0, r4
+    mov  r1, #0
+    bl   nc_dqpush
+@@x:
+    pop  {r4-r7}
+    pop  {r0}
+    bx   r0
+
+; (end code 38, host entry 32: the player has looked at the computer's hand for his Deklowaz) the mark is dropped;
+; its creatures with power 3000 or less are discarded, the hand is face down again
+nc_dekend:
+    push {r4-r7, lr}
+    bl   nc_takemarks
+    mov  r6, #0
+    ldr  r5, =nc_dekfx
+    bl   nc_handpow
+    mov  r0, #0x02
+    bl   nc_handflip
+    pop  {r4-r7}
+    pop  {r0}
+    bx   r0
+
+.pool
+
+; (nc_two_end; r0 = the card whose two-step effect is over) Dolmarks (NC_STAT4 32): "... then your opponent ...
+; chooses a card in his mana zone and puts it into his graveyard" - the cheapest mana card of its owner's opponent
+; goes (the player chooses his own: host entry 2). Wily Carpenter: the cards he did not discard
+nc_dolend:
+    push {r4, r5, lr}
+    mov  r4, r0
+    ldrh r0, [r4, #0x18]                  ; the player's Wily Carpenter ("discard 2 cards"): he stopped after 1 and
+    ldr  r1, =851                         ; has a card left - 1 more (host entry 31)
+    cmp  r0, r1
+    bne  @@nw
+    ldrb r0, [r4, #2]
+    lsl  r0, r0, #31
+    bne  @@nw
+    ldr  r1, =WILY_H
+    ldrb r5, [r1]
+    mov  r0, #0
+    strb r0, [r1]
+    cmp  r5, #0
+    beq  @@nw
+    mov  r0, #0x40
+    bl   nc_zcount
+    cmp  r0, #0
+    beq  @@nw
+    sub  r0, r5, r0                       ; discarded
+    mov  r1, #2
+    cmp  r5, #2
+    bhs  @@w2
+    mov  r1, r5
+@@w2:
+    sub  r5, r1, r0                       ; still to discard
+    cmp  r5, #0
+    ble  @@nw
+    ldr  r1, =DQ_REP                      ; (as many runs)
+    strb r5, [r1]
+    ldr  r1, =DQ_RUN
+    ldr  r2, =0x401F
+    strh r2, [r1]
+    mov  r0, r4
+    mov  r1, #0
+    bl   nc_dqpush
+@@nw:
+    ldr  r1, =RR_OK                       ; (Rapid Reincarnation / Soulswap: the choice is closed)
+    mov  r0, #0
+    strb r0, [r1]
+    ldrh r0, [r4, #0x18]
+    bl   nc_stat4of
+    mov  r1, #64                          ; the player's Miraculous Rebirth is over: nothing of it is left (the
+    tst  r0, r1                           ; computer's: nc_mrcost)
+    beq  @@nmr
+    ldrb r0, [r4, #2]
+    lsl  r0, r0, #31
+    bne  @@x
+    ldr  r1, =MR_COST
+    mov  r0, #0
+    str  r0, [r1]
+    str  r0, [r1, #4]
+    b    @@x
+@@nmr:
+    mov  r1, #32
+    tst  r0, r1
+    beq  @@x
+    ldrb r5, [r4, #2]
+    mov  r0, #1
+    and  r5, r0
+    eor  r5, r0
+    bne  @@dauto                          ; the computer's Dolmarks: the player chooses his mana card at the next
+    bl   nc_plhost                        ; idle (host entry 2)
+    cmp  r0, #0
+    beq  @@dauto
+    ldr  r1, =DQ_RUN
+    ldr  r2, =0x4002
+    strh r2, [r1]
+    mov  r1, #87
+    bl   nc_dqpush
+    cmp  r0, #0
+    bne  @@x
+@@dauto:
+    mov  r0, #0x20
+    orr  r0, r5
+    bl   @@one
+@@x:
+    pop  {r4, r5}
+    pop  {r0}
+    bx   r0
+@@one:                                    ; r0 = a mana zone: its cheapest card -> that player's graveyard
+    push {r4, lr}
+    mov  r4, r0
+    mov  r1, #99
+    mov  r2, #1
+    bl   nc_pick
+    cmp  r0, #0
+    beq  @@ox
+    mov  r1, #1
+    and  r1, r4
+    mov  r2, #4
+    orr  r1, r2
+    ldr  r3, =0x08027F25
+    bl   bx_r3
+@@ox:
+    pop  {r4}
+    pop  {r0}
+    bx   r0
+
+.pool
+
+; state 214 (the computer's main step, between its actions; the idle task does not run in its turn): the "enters"
+; ability of a creature that a card put into play (PUT_Q) starts as a summon's effect does: mode 0x18, state 400
+; with the card at +0xB8; its end comes back here (state 85). Not in a link duel.
+nc_st214:
+    bl   nc_ulexfix
+    ldr  r0, =0x02010860 + 0x9E
+    ldrb r0, [r0]
+    cmp  r0, #0
+    bne  @@orig
+    ldr  r3, =0x0802BEA5                  ; (still busy: as the state itself checks)
+    bl   bx_r3
+    lsl  r0, r0, #24
+    bne  @@orig
+    bl   nc_cdcpu                         ; (Cosmic Darts: the computer casts its shield spell)
+    cmp  r0, #0
+    beq  @@ncd
+    ldr  r3, =0x080256D9
+    bl   bx_r3
+    ldr  r0, =0x08025216
+    mov  pc, r0
+@@ncd:
+    bl   nc_meltpop                       ; (Miraculous Meltdown: the player may use a shield's trigger)
+    cmp  r0, #0
+    beq  @@nml
+    ldr  r1, =0x02010901
+    mov  r2, #0x18
+    strb r2, [r1]
+    ldr  r0, =450
+    ldr  r3, =0x080256D9
+    bl   bx_r3
+    ldr  r0, =0x08025216
+    mov  pc, r0
+@@nml:
+    bl   nc_cpuidle
+    cmp  r0, #0
+    bne  @@eff
+    bl   nc_dqpop                         ; (a waiting choice of the player: now, in the computer's main step)
+    cmp  r0, #0
+    beq  @@brk
+@@eff:
+    ldr  r1, =0x02010918
+    str  r0, [r1]
+    ldr  r1, =0x02010901
+    mov  r2, #0x18
+    strb r2, [r1]
+    ldr  r0, =400
+    ldr  r3, =0x080256D9
+    bl   bx_r3
+    ldr  r0, =0x08025216
+    mov  pc, r0
+@@brk:                                    ; a queued Silent Skill shield break (CB_Q): its attack step starts with
+    bl   nc_cbpop                         ; it (mode 0x1D as state 214 sets for state 215), see nc_st215
+    cmp  r0, #0
+    beq  @@orig
+    ldr  r1, =0x02010901
+    mov  r2, #0x1D
+    strb r2, [r1]
+    mov  r0, #234
+    ldr  r3, =0x080256D9
+    bl   bx_r3
+    ldr  r0, =0x08025216
+    mov  pc, r0
+@@orig:
+    ldr  r0, =ST214
+    mov  pc, r0
+
+; -> r0 = the card whose effect starts now in the computer's main step (0 = none)
+nc_cpuidle:
+    push {lr}
+    bl   nc_putpop
+    pop  {r1}
+    bx   r1
+
+; nc_cpustep2(r0 = the computer's two-step card whose first step is over): its second step, done at once and
+; without a choice (the game's own flow for a second run hangs in the computer's turn). @@tab: id, what, n -
+; 1 the top card of its deck into its mana zone, 2 to its shields, 3 the player discards n at random, 4 n cards
+; (the most expensive) from its hand into its mana zone, 5 it discards n (the cheapest), 6 the most expensive
+; creature of its mana zone into its hand, 7 as many cards from its mana zone into its hand as its hand had when
+; the card was armed (CR_N), 8 its cheapest mana card into its graveyard. Not in a link duel.
+nc_cpustep2:
+    push {r4-r7, lr}
+    mov  r4, r0
+    ldr  r0, =0x02010860 + 0x9E
+    ldrb r0, [r0]
+    cmp  r0, #0
+    bne  @@x
+    ldrh r0, [r4, #0x18]
+    ldr  r1, =@@tab
+@@f:
+    ldrh r2, [r1]
+    cmp  r2, #0
+    beq  @@x
+    cmp  r2, r0
+    beq  @@hit
+    add  r1, #4
+    b    @@f
+@@hit:
+    ldrb r5, [r1, #2]
+    ldrb r6, [r1, #3]
+    cmp  r5, #7
+    bne  @@l
+    ldr  r0, =CR_N
+    ldrb r6, [r0]
+@@l:
+    cmp  r6, #0
+    beq  @@x
+    sub  r6, #1
+    cmp  r5, #1
+    bne  @@n1
+    mov  r7, #0x20
+    mov  r0, #1
+    bl   nc_topto
+    b    @@l
+@@n1:
+    cmp  r5, #2
+    bne  @@n2
+    mov  r0, #0x11
+    ldr  r3, =0x08027FBD
+    bl   bx_r3
+    b    @@l
+@@n2:
+    cmp  r5, #3
+    bne  @@n3
+    mov  r0, #0
+    mov  r1, #1
+    bl   nc_rdiscard
+    b    @@l
+@@n3:
+    cmp  r5, #4
+    bne  @@n4
+    mov  r0, #0x41
+    mov  r1, #99
+    mov  r2, #0
+    bl   nc_pick
+    cmp  r0, #0
+    beq  @@x
+    mov  r1, #0x21
+    mov  r2, #0
+    bl   nc_fxmove
+    b    @@l
+@@n4:
+    cmp  r5, #5
+    bne  @@n5
+    mov  r0, #0x41
+    b    @@gy
+@@n5:
+    cmp  r5, #8
+    bne  @@n6
+    mov  r0, #0x21
+@@gy:
+    mov  r1, #99
+    mov  r2, #1
+    bl   nc_pick
+    cmp  r0, #0
+    beq  @@x
+    mov  r1, #5
+    ldr  r3, =0x08027F25
+    bl   bx_r3
+    b    @@l
+@@n6:
+    mov  r2, #0                           ; 6 / 7: mana zone -> hand
+    cmp  r5, #6
+    bne  @@n7
+    mov  r2, #8
+@@n7:
+    mov  r0, #0x21
+    mov  r1, #99
+    bl   nc_pick
+    cmp  r0, #0
+    beq  @@x
+    mov  r1, #0x41
+    mov  r2, #0
+    bl   nc_fxmove
+    b    @@l
+@@x:
+    pop  {r4-r7}
+    pop  {r0}
+    bx   r0
+.align 4
+@@tab:
+    .halfword 789
+    .byte 2, 1
+    .halfword 790
+    .byte 1, 1
+    .halfword 848
+    .byte 1, 1
+    .halfword 791
+    .byte 3, 1
+    .halfword 792
+    .byte 3, 1
+    .halfword 864
+    .byte 3, 1
+    .halfword 849
+    .byte 4, 1
+    .halfword 850
+    .byte 5, 1
+    .halfword 851
+    .byte 5, 2
+    .halfword 894
+    .byte 6, 1
+    .halfword 895
+    .byte 7, 1
+    .halfword 896
+    .byte 8, 1
+    .halfword 0, 0
+
+.pool
+
+; nc_putq(r0 = a creature that a card put into a battle zone): if it has a "when you put this creature into the battle
+; zone" ability (0x080333F0) it waits in PUT_Q for the idle task (nc_ss_tick: the player's Main / attack step), which
+; starts it as after a summon (state 400). Not in a link duel.
+nc_putq:
+    push {r4, lr}
+    mov  r4, r0
+    ldr  r0, =0x02010860 + 0x9E
+    ldrb r0, [r0]
+    cmp  r0, #0
+    bne  @@x
+    mov  r0, r4
+    ldr  r3, =0x080333F1
+    bl   bx_r3
+    lsl  r0, r0, #24
+    beq  @@x
+    ldr  r1, =PUT_Q
+    mov  r2, #4
+@@l:
+    ldr  r0, [r1]
+    cmp  r0, r4
+    beq  @@x
+    cmp  r0, #0
+    beq  @@put
+    add  r1, #4
+    sub  r2, #1
+    bne  @@l
+    b    @@x
+@@put:
+    str  r4, [r1]
+@@x:
+    pop  {r4}
+    pop  {r0}
+    bx   r0
+
+; -> r0 = the first waiting creature of PUT_Q that is still on top in a battle zone (0 = none); the queue moves up
+nc_putpop:
+    push {r4, lr}
+@@again:
+    ldr  r1, =PUT_Q
+    ldr  r4, [r1]
+    cmp  r4, #0
+    beq  @@x
+    ldr  r0, [r1, #4]
+    str  r0, [r1]
+    ldr  r0, [r1, #8]
+    str  r0, [r1, #4]
+    ldr  r0, [r1, #12]
+    str  r0, [r1, #8]
+    mov  r0, #0
+    str  r0, [r1, #12]
+    ldrb r0, [r4, #2]
+    lsr  r0, r0, #1
+    cmp  r0, #4
+    bne  @@again
+    ldrb r0, [r4, #0x1A]
+    cmp  r0, #0
+    bne  @@again
+@@x:
+    mov  r0, r4
+    pop  {r4}
+    pop  {r1}
+    bx   r1
+
+.pool
+
+; (nc_st300; r0 = a 0x3F card back at state 300 after its target was chosen; keeps r0) Miraculous Rebirth (NC_STAT4
+; 64): MR_TGT = the chosen (marked) creature
+nc_mrtgt:
+    push {r0, r4, lr}
+    ldrh r0, [r0, #0x18]
+    bl   nc_stat4of
+    mov  r1, #64
+    tst  r0, r1
+    beq  @@x
+    ldr  r1, =MR_COST
+    mov  r0, #0
+    str  r0, [r1]
+    str  r0, [r1, #4]
+    ldr  r4, =0x020113BC
+    mov  r2, #82
+@@l:
+    ldr  r0, [r4, #4]
+    mov  r1, #0x40
+    tst  r0, r1
+    beq  @@n
+    ldrb r0, [r4, #2]
+    lsr  r0, r0, #1
+    cmp  r0, #4
+    bne  @@n
+    ldr  r1, =MR_COST
+    str  r4, [r1, #4]
+    b    @@x
+@@n:
+    add  r4, #0x48
+    sub  r2, #1
+    bne  @@l
+@@x:
+    pop  {r0, r4}
+    pop  {r1}
+    bx   r1
+
+; (nc_gyhook; r0 = a creature that goes from a battle zone to its graveyard) it is the creature Miraculous Rebirth
+; chose (MR_TGT): MR_COST = 1 + its cost
+nc_mrcost:
+    push {r4, lr}
+    mov  r4, r0
+    ldr  r1, =MR_COST
+    ldr  r0, [r1, #4]
+    cmp  r0, r4
+    bne  @@x
+    mov  r0, #0
+    str  r0, [r1, #4]
+    ldrh r0, [r4, #0x18]
+    bl   nc_dbrec
+    ldrb r0, [r0, #3]
+    add  r0, #1
+    ldr  r1, =MR_COST
+    strb r0, [r1]
+    ldrb r1, [r4, #2]                     ; the player's creature: the computer's Miraculous Rebirth (no second step
+    lsl  r1, r1, #31                      ; of its own) - the strongest non-evolution creature of its deck with that
+    bne  @@x                              ; cost goes into its battle zone now
+    push {r5-r7}
+    mov  r5, r0
+    mov  r6, #0                           ; r6 = the best one so far, r7 = its power + 1
+    ldr  r1, =MR_COST
+    mov  r0, #0
+    strb r0, [r1]
+    ldr  r4, =0x020113BC + 0x48 * 41
+@@ml:
+    ldrb r0, [r4, #2]
+    cmp  r0, #0x81
+    bne  @@mn
+    ldrh r0, [r4, #0x18]
+    bl   nc_dbrec
+    ldrb r1, [r0, #2]
+    cmp  r1, #0
+    bne  @@mn
+    ldrb r1, [r0, #3]
+    add  r1, #1
+    cmp  r1, r5
+    bne  @@mn
+    ldrh r1, [r0, #6]
+    add  r1, #1
+    cmp  r6, #0
+    beq  @@mb
+    cmp  r1, r7
+    bls  @@mn
+@@mb:
+    mov  r6, r4
+    mov  r7, r1
+@@mn:
+    add  r4, #0x48
+    ldr  r0, =0x020113BC + 0x48 * 82
+    cmp  r4, r0
+    blo  @@ml
+    cmp  r6, #0
+    beq  @@mx
+    mov  r0, r6
+    mov  r1, #0x41
+    bl   nc_fromdeck
+    mov  r0, r6
+    bl   nc_putbz
+    mov  r0, #0x81                        ; "then shuffle your deck"
+    bl   nc_shuffle
+@@mx:
+    pop  {r5-r7}
+@@x:
+    pop  {r4}
+    pop  {r0}
+    bx   r0
+
+.pool
+
+; (nc_tozone; r0 = a record, r1 = the zone it goes to) -> r0 = the zone: a card that goes from a deck to its owner's
+; hand in the second step of his Miraculous Rebirth (NC2_CARD, phase 2: the deck search) goes into his battle zone
+nc_mrdest:
+    push {r4, r5, lr}
+    mov  r4, r0
+    mov  r5, r1
+    ldrb r0, [r4, #2]
+    lsr  r0, r0, #1
+    cmp  r0, #0x40
+    bne  @@x
+    lsr  r0, r5, #1
+    cmp  r0, #0x20
+    bne  @@x
+    ldr  r1, =MR_COST
+    ldrb r0, [r1]
+    cmp  r0, #0
+    beq  @@x
+    ldr  r1, =NC2_CARD
+    ldr  r0, [r1]
+    cmp  r0, #0
+    beq  @@x
+    ldrb r2, [r1, #4]
+    cmp  r2, #2
+    bne  @@x
+    ldrb r2, [r0, #2]
+    eor  r2, r5
+    lsl  r2, r2, #31
+    bne  @@x                              ; (not its owner's hand)
+    ldrh r0, [r0, #0x18]
+    bl   nc_stat4of
+    mov  r1, #64
+    tst  r0, r1
+    beq  @@x
+    mov  r0, #1
+    and  r5, r0
+    mov  r0, #8
+    orr  r5, r0
+    ldr  r1, =MR_COST                     ; (one creature; +1: nc_mrput finishes the move)
+    mov  r0, #0xFF
+    strb r0, [r1]
+@@x:
+    mov  r0, r5
+    pop  {r4, r5}
+    pop  {r1}
+    bx   r1
+
+; nc_rrfit(r0 = a card) -> r0 = 1: Rapid Reincarnation may put it into the battle zone now (RR_OK, a non-evolution
+; creature that costs <= its owner's mana cards)
+nc_rrfit:
+    push {r4, lr}
+    mov  r4, r0
+    bl   nc_rrzone
+    cmp  r0, #0
+    beq  @@no
+    ldrb r1, [r4, #2]
+    cmp  r1, r0
+    bne  @@no
+    ldrh r0, [r4, #0x18]
+    bl   nc_dbrec
+    ldrb r1, [r0, #2]
+    cmp  r1, #0
+    bne  @@no
+    ldr  r1, =RR_OK
+    ldrb r1, [r1]
+    cmp  r1, #4
+    blo  @@cost
+    mov  r0, r4                           ; (Rollicking Totem: a Dragon, any cost)
+    bl   nc_isdragon
+    b    @@x
+@@cost:
+    ldrb r0, [r0, #3]
+    push {r0}
+    ldrb r0, [r4, #2]
+    mov  r1, #1
+    and  r0, r1
+    mov  r1, #0x20
+    orr  r0, r1
+    bl   nc_zcount
+    pop  {r1}
+    cmp  r1, r0
+    bhi  @@no
+    mov  r0, #1
+    b    @@x
+@@no:
+    mov  r0, #0
+@@x:
+    pop  {r4}
+    pop  {r1}
+    bx   r1
+
+; (an effect is over) Rollicking Totem's open choice is closed
+nc_rrclr:
+    ldr  r1, =RR_OK
+    ldrb r0, [r1]
+    cmp  r0, #4
+    blo  @@x
+    mov  r0, #0
+    strb r0, [r1]
+@@x:
+    bx   lr
+
+; -> r0 = the zone byte the player's open choice is in (RR_OK: 1 his hand, 2 his mana zone, 3 the computer's mana
+; zone; 0 = none)
+nc_rrzone:
+    ldr  r0, =RR_OK
+    ldrb r0, [r0]
+    cmp  r0, #1
+    bne  @@n1
+    mov  r0, #0x40
+    bx   lr
+@@n1:
+    cmp  r0, #2
+    bne  @@n2
+    mov  r0, #0x20
+    bx   lr
+@@n2:
+    cmp  r0, #3
+    bne  @@n3
+    mov  r0, #0x21
+    bx   lr
+@@n3:
+    cmp  r0, #4                           ; 4 / 5: Rollicking Totem of the player / the other side: his mana zone
+    blo  @@n4
+    sub  r0, #4
+    add  r0, #0x20
+    bx   lr
+@@n4:
+    mov  r0, #0
+    bx   lr
+
+; nc_rrgate(r0 = a card whose trigger is checked) -> r0 = 1: the second step of a NC_STAT4 128 card (Rapid
+; Reincarnation, Soulswap) that may not run: nothing was destroyed / moved, or no creature fits
+nc_rrgate:
+    push {r4, r5, lr}
+    mov  r4, r0
+    bl   nc_isph2
+    cmp  r1, #0
+    beq  @@go
+    ldrh r0, [r4, #0x18]
+    bl   nc_stat4of
+    lsr  r0, r0, #7
+    beq  @@go
+    ldr  r5, =0x020113BC
+@@l:
+    mov  r0, r5
+    bl   nc_rrfit
+    cmp  r0, #0
+    bne  @@go
+    add  r5, #0x48
+    ldr  r0, =0x020113BC + 0x48 * 82
+    cmp  r5, r0
+    blo  @@l
+    ldr  r0, =RR_OK
+    mov  r1, #0
+    strb r1, [r0]
+    mov  r0, #1
+    b    @@x
+@@go:
+    mov  r0, #0
+@@x:
+    pop  {r4, r5}
+    pop  {r1}
+    bx   r1
+
+; (nc_tozone; r0 = the record, r1 = the zone it goes to -> r0 = the zone) Rapid Reincarnation's second step (DM3's
+; "a card from your hand into your mana zone"): the chosen creature goes into the battle zone (nc_mrput finishes)
+nc_rrdest:
+    push {r4, r5, lr}
+    mov  r4, r0
+    mov  r5, r1
+    bl   nc_rrzone
+    cmp  r0, #0
+    beq  @@x
+    ldrb r1, [r4, #2]
+    cmp  r1, r0
+    bne  @@x
+    lsr  r0, r0, #1                       ; from a hand: DM3 moves it to the mana zone; from a mana zone: to a hand
+    mov  r1, #0x30
+    eor  r0, r1
+    lsr  r1, r5, #1
+    cmp  r0, r1
+    bne  @@x
+    ldr  r1, =RR_OK
+    ldrb r0, [r1]
+    cmp  r0, #4
+    bhs  @@do
+    ldr  r1, =NC2_CARD
+    ldr  r0, [r1]
+    cmp  r0, #0
+    beq  @@x
+    ldrb r2, [r1, #4]
+    cmp  r2, #2
+    bne  @@x
+    ldrh r0, [r0, #0x18]
+    bl   nc_stat4of
+    lsr  r0, r0, #7
+    beq  @@x
+@@do:
+    mov  r0, r4                           ; (the filter once more: DM3's own choices may have let another card by)
+    bl   nc_rrfit
+    cmp  r0, #0
+    beq  @@x
+    ldrb r5, [r4, #2]                     ; its owner's battle zone
+    mov  r0, #1
+    and  r5, r0
+    mov  r0, #8
+    orr  r5, r0
+    ldr  r1, =RR_OK
+    mov  r0, #0
+    strb r0, [r1]
+    ldr  r1, =MR_COST
+    mov  r0, #0xFF
+    strb r0, [r1]
+@@x:
+    mov  r0, r5
+    pop  {r4, r5}
+    pop  {r1}
+    bx   r1
+
+.pool
+
+; (nc_tozone, after the move; r0 = the record, r1 = its zone) the creature Miraculous Rebirth just put into the
+; battle zone (MR_COST = 0xFF): untapped, the "enters" bookkeeping (nc_entsick) and its "enters" ability (nc_putq)
+nc_mrput:
+    push {r4, lr}
+    mov  r4, r0
+    ldr  r1, =MR_COST
+    ldrb r0, [r1]
+    cmp  r0, #0xFF
+    bne  @@x
+    mov  r0, #0
+    strb r0, [r1]
+    ldrb r0, [r4, #2]
+    lsr  r0, r0, #1
+    cmp  r0, #4
+    bne  @@x
+    mov  r0, #0x40
+    strb r0, [r4, #1]
+    mov  r0, #0
+    strb r0, [r4, #0x1A]
+    ldr  r0, =PUTLAT
+    mov  r1, #1
+    strb r1, [r0]
+    mov  r0, r4
+    bl   nc_entsick
+    ldr  r0, =PUTLAT
+    mov  r1, #0
+    strb r1, [r0]
+    ldrh r0, [r4, #0x18]                  ; an evolution creature: on one of its owner's creatures (2 or more of
+    bl   nc_dbrec                         ; the player's fit: he chooses, host entry 36), no summoning sickness
+    ldrb r0, [r0, #2]
+    cmp  r0, #2
+    bne  @@put
+    ldr  r0, [r4, #4]
+    ldr  r1, =0x4000
+    bic  r0, r1
+    str  r0, [r4, #4]
+    ldrh r0, [r4, #0x18]
+    ldrb r1, [r4, #2]
+    mov  r2, r4
+    bl   nc_mrbase
+    cmp  r0, #0
+    beq  @@put
+    cmp  r1, #2
+    blo  @@one
+    ldrb r2, [r4, #2]
+    cmp  r2, #8
+    bne  @@one
+    ldr  r1, =DQ_RUN
+    ldr  r2, =0x4024
+    strh r2, [r1]
+    push {r0}
+    mov  r0, r4
+    mov  r1, #0
+    bl   nc_dqpush
+    mov  r1, r0
+    pop  {r0}
+    cmp  r1, #0
+    bne  @@x                              ; (its "enters" ability waits until it is on its base: nc_mrevend)
+@@one:
+    mov  r1, r4
+    bl   nc_evounder
+@@put:
+    mov  r0, r4
+    bl   nc_putq
+@@x:
+    pop  {r4}
+    pop  {r0}
+    bx   r0
+
+.pool
+
+; nc_mrbase(r0 = an evolution card's id, r1 = a battle zone, r2 = a record that does not count or 0) -> r0 = the
+; first creature of that zone it can be put on (nc_evocheck; 0 = none), r1 = how many there are
+nc_mrbase:
+    push {r4-r7, lr}
+    sub  sp, #0x20
+    mov  r3, sp
+    strh r0, [r3, #0x18]
+    mov  r7, r1
+    str  r2, [sp, #4]
+    mov  r5, #0
+    mov  r6, #0
+    ldr  r4, =0x020113BC
+@@l:
+    ldrb r0, [r4, #2]
+    cmp  r0, r7
+    bne  @@n
+    ldrb r0, [r4, #0x1A]
+    cmp  r0, #0
+    bne  @@n
+    ldr  r0, [sp, #4]
+    cmp  r0, r4
+    beq  @@n
+    mov  r0, r4
+    mov  r1, sp
+    bl   nc_evocheck
+    cmp  r0, #0
+    bne  @@n
+    add  r6, #1
+    cmp  r5, #0
+    bne  @@n
+    mov  r5, r4
+@@n:
+    add  r4, #0x48
+    ldr  r0, =0x020113BC + 0x48 * 82
+    cmp  r4, r0
+    blo  @@l
+    mov  r0, r5
+    mov  r1, r6
+    add  sp, #0x20
+    pop  {r4-r7}
+    pop  {r2}
+    bx   r2
+
+; nc_evounder(r0 = a creature, r1 = an evolution creature of the same battle zone): the creature and the cards
+; under it go under the evolution creature (as nc_vxmerge does; it keeps the creature's tapped state), then a
+; vortex evolution takes its second creature (nc_vxmerge)
+nc_evounder:
+    push {r4-r7, lr}
+    mov  r5, r0
+    mov  r4, r1
+    ldrb r0, [r5, #1]
+    mov  r1, #4
+    and  r0, r1
+    ldrb r1, [r4, #1]
+    orr  r1, r0
+    strb r1, [r4, #1]
+    ldr  r7, [r5, #0xC]
+    ldr  r5, [r5, #8]
+    str  r5, [r4, #8]                     ; (the evolution creature takes the creature's place)
+    str  r7, [r4, #0xC]
+    ldr  r6, =0x020113BC
+@@m:
+    cmp  r6, r4
+    beq  @@mn
+    ldrb r0, [r6, #2]
+    ldrb r1, [r4, #2]
+    cmp  r0, r1
+    bne  @@mn
+    ldr  r0, [r6, #8]
+    cmp  r0, r5
+    bne  @@mn
+    ldr  r0, [r6, #0xC]
+    cmp  r0, r7
+    bne  @@mn
+    ldrb r0, [r6, #0x1A]
+    add  r0, #1
+    strb r0, [r6, #0x1A]
+    ldrb r0, [r6, #1]
+    mov  r1, #0xF1
+    and  r0, r1
+    strb r0, [r6, #1]
+    ldr  r0, [r6, #4]
+    ldr  r1, =0xFFFE000F
+    and  r0, r1
+    mov  r1, #1
+    lsl  r1, r1, #24
+    orr  r0, r1
+    str  r0, [r6, #4]
+@@mn:
+    add  r6, #0x48
+    ldr  r0, =0x020113BC + 0x48 * 82
+    cmp  r6, r0
+    blo  @@m
+    ldrb r0, [r4, #2]
+    bl   nc_zrepaint
+    mov  r0, r4
+    bl   nc_vxmerge
+    pop  {r4-r7}
+    pop  {r0}
+    bx   r0
+
+; (end code 42, host entry 36; r0 = the evolution creature the player's Miraculous Rebirth put into his battle
+; zone) it goes on the marked creature (not one it can go on: on the first one that fits)
+nc_mrevend:
+    push {r4, r5, lr}
+    mov  r4, r0
+    bl   nc_takemarks
+    ldr  r0, =FX_BUF
+    ldr  r5, [r0]
+    cmp  r5, #0
+    beq  @@first
+    cmp  r5, r4
+    beq  @@first
+    ldrb r0, [r5, #2]
+    ldrb r1, [r4, #2]
+    cmp  r0, r1
+    bne  @@first
+    ldrb r0, [r5, #0x1A]
+    cmp  r0, #0
+    bne  @@first
+    mov  r0, r5
+    mov  r1, r4
+    bl   nc_evocheck
+    cmp  r0, #0
+    beq  @@go
+@@first:
+    ldrh r0, [r4, #0x18]
+    ldrb r1, [r4, #2]
+    mov  r2, r4
+    bl   nc_mrbase
+    mov  r5, r0
+    cmp  r5, #0
+    beq  @@pq
+@@go:
+    mov  r0, r5
+    mov  r1, r4
+    bl   nc_evounder
+@@pq:
+    mov  r0, r4                           ; now its "enters" ability
+    bl   nc_putq
+    pop  {r4, r5}
+    pop  {r0}
+    bx   r0
+
+.pool
+
+; nc_todeck(r0 = a creature in a battle zone): it alone goes into its owner's deck at a random place (the deck's order
+; +0x1A counts from 0; "shuffle it into your deck")
+nc_todeck:
+    push {r4-r7, lr}
+    mov  r4, r0
+    ldrb r5, [r4, #2]
+    mov  r0, #1
+    and  r5, r0
+    mov  r0, #0x80
+    orr  r5, r0                           ; his deck's zone byte
+    mov  r0, r5
+    bl   nc_zcount
+    mov  r6, r0                           ; cards in it
+    mov  r0, r4
+    mov  r1, r5
+    mov  r2, #0
+    bl   nc_fxmove
+    add  r0, r6, #1
+    bl   nc_rand
+    mov  r7, r0                           ; its place
+    ldr  r1, =0x020113BC
+    mov  r2, #82
+@@l:
+    cmp  r1, r4
+    beq  @@n
+    ldrb r0, [r1, #2]
+    cmp  r0, r5
+    bne  @@n
+    ldrb r0, [r1, #0x1A]
+    cmp  r0, r7
+    blo  @@n
+    add  r0, #1
+    strb r0, [r1, #0x1A]
+@@n:
+    add  r1, #0x48
+    sub  r2, #1
+    bne  @@l
+    strb r5, [r4, #2]
+    strb r7, [r4, #0x1A]
+    mov  r0, #0
+    strb r0, [r4, #1]
+    str  r0, [r4, #4]
+    str  r0, [r4, #8]
+    str  r0, [r4, #0xC]
+    mov  r0, r5
+    bl   nc_shuffle
+    pop  {r4-r7}
+    pop  {r0}
+    bx   r0
+
+; nc_shuffle(r0 = a deck's zone byte): the deck is shuffled (its cards' places +0x1A are dealt out again at random)
+nc_shuffle:
+    push {r4-r7, lr}
+    sub  sp, #168
+    mov  r5, r0
+    mov  r6, #0                           ; cards found
+    ldr  r4, =0x020113BC
+    mov  r7, #82
+@@c:
+    ldrb r0, [r4, #2]
+    cmp  r0, r5
+    bne  @@cn
+    cmp  r6, #41
+    bhs  @@cn
+    lsl  r0, r6, #2
+    mov  r1, sp
+    str  r4, [r1, r0]
+    add  r6, #1
+@@cn:
+    add  r4, #0x48
+    sub  r7, #1
+    bne  @@c
+@@s:
+    cmp  r6, #2                           ; (from the last card down: it swaps places with one at or before it)
+    blo  @@x
+    mov  r0, r6
+    bl   nc_rand
+    sub  r6, #1
+    lsl  r0, r0, #2
+    mov  r1, sp
+    ldr  r2, [r1, r0]
+    lsl  r0, r6, #2
+    ldr  r3, [r1, r0]
+    ldrb r0, [r2, #0x1A]
+    ldrb r1, [r3, #0x1A]
+    strb r1, [r2, #0x1A]
+    strb r0, [r3, #0x1A]
+    b    @@s
+@@x:
+    add  sp, #168
+    pop  {r4-r7}
+    pop  {r0}
+    bx   r0
+
+.pool
+
 ; ------------------------------------------------------------------ the graveyard hook (far_jump 0x08032FCC)
 ; r0 = a record going to its graveyard. From a battle zone (= destroyed):
 ;   Mystic Magician (NC_STAT3 8): its owner's Silent Skill creature goes to his hand instead
@@ -9552,8 +17434,34 @@ nc_gyhook:
     bl   @@orig
     b    @@ret
 @@bz:
+    push {r0}                             ; a vortex evolution that leaves the battle zone
+    mov  r0, r4
+    mov  r1, #0xFF
+    ldr  r3, =nc_vxpre + 1
+    bl   bx_r3
+    mov  r1, r0
+    pop  {r0}
+    cmp  r1, #0
+    beq  @@vgo
+    mov  r0, #0                           ; (a card under a Soul Phoenix: it stays)
+    b    @@ret
+@@vgo:
     mov  r5, #1
     and  r5, r0                           ; owner
+    ldrh r0, [r4, #0x18]                  ; Ryudmila (NC_STAT4 16): shuffled into its owner's deck instead (not in
+    bl   nc_stat4of                       ; a link duel: random)
+    mov  r1, #16
+    tst  r0, r1
+    beq  @@nry
+    ldr  r0, =0x02010860 + 0x9E
+    ldrb r0, [r0]
+    cmp  r0, #0
+    bne  @@nry
+    mov  r0, r4
+    bl   nc_todeck
+    mov  r0, #0
+    b    @@ret
+@@nry:
     ldrh r0, [r4, #0x18]
     bl   nc_ssid
     cmp  r0, #0
@@ -9570,6 +17478,8 @@ nc_gyhook:
     mov  r0, #0
     b    @@ret
 @@nmm:
+    mov  r0, r4                           ; Miraculous Rebirth: the cost of the creature it destroys
+    bl   nc_mrcost
     mov  r6, #0                           ; Lamiel: its count and the Wave Striker condition before the move
     bl   nc_turnp
     cmp  r0, r5
@@ -9590,6 +17500,9 @@ nc_gyhook:
     mov  r0, r4
     bl   @@orig
     push {r0}
+    mov  r0, r4
+    ldr  r3, =nc_vxpost + 1
+    bl   bx_r3
     ldrb r0, [r4, #2]                     ; (only if it was destroyed: now in a graveyard)
     lsr  r0, r0, #1
     cmp  r0, #2
@@ -9606,6 +17519,11 @@ nc_gyhook:
     mov  r1, #128
     tst  r0, r1
     beq  @@nph
+    mov  r0, r4                           ; (the player's: he chooses the spell at his next idle - Phal Eega's
+    mov  r1, #123                         ; case runs Pharzi's own entry)
+    bl   nc_dqpush
+    cmp  r0, #0
+    bne  @@nph
     mov  r0, #4
     orr  r0, r5
     mov  r1, #99
@@ -9639,6 +17557,26 @@ nc_gyhook:
 @@sbl:
     cmp  r6, #0
     beq  @@x
+    cmp  r5, #0                           ; the player chooses both cards at the next idle (host entries 2 and 3:
+    bne  @@sba                            ; Picora's and Dark Fiend's cases, run by the destroyed creature)
+    ldr  r1, =DQ_RUN
+    ldr  r2, =0x4002
+    strh r2, [r1]
+    mov  r0, r4
+    mov  r1, #87
+    bl   nc_dqpush
+    cmp  r0, #0
+    beq  @@sba
+    ldr  r1, =DQ_RUN
+    ldr  r2, =0x4003
+    strh r2, [r1]
+    mov  r0, r4
+    mov  r1, #147
+    bl   nc_dqpush
+    cmp  r0, #0
+    beq  @@sbs
+    b    @@sbn
+@@sba:
     mov  r0, #0x20
     orr  r0, r5
     mov  r1, #99
@@ -9717,6 +17655,20 @@ nc_enter2:
     cmp  r6, #0
     beq  @@nlb
     sub  r6, #1
+    cmp  r5, #0                           ; the player is asked at the next idle (host entry 28, run by the
+    bne  @@lbgo                           ; summoned creature)
+    ldr  r1, =DQ_REP                      ; (once per cast)
+    add  r2, r6, #1
+    strb r2, [r1]
+    ldr  r1, =DQ_RUN
+    ldr  r2, =0x401C
+    strh r2, [r1]
+    mov  r0, r4
+    mov  r1, #0
+    bl   nc_dqpush
+    cmp  r0, #0
+    bne  @@nlb
+@@lbgo:
     ldrh r7, [r4, #0x18]                  ; a card with its id in his deck
     ldr  r0, =0x020113BC
     mov  r1, #82
@@ -9741,6 +17693,9 @@ nc_enter2:
     bl   nc_fromdeck
     pop  {r0}
     bl   nc_putbz
+    mov  r0, #0x80                        ; "then shuffle your deck"
+    orr  r0, r5
+    bl   nc_shuffle
     b    @@lb
 @@nlb:
     mov  r0, r4
@@ -9765,6 +17720,38 @@ nc_zaltan:
     ldrb r0, [r0, #1]
     cmp  r0, #RACE_CV
     bne  @@x
+    cmp  r5, #0                           ; the player's: each of his Zaltans asks him at the next idle (host
+    bne  @@zau                            ; entry 9, nc_zalend)
+    ldr  r6, =0x020113BC
+    mov  r7, #41
+    mov  r4, #0
+@@zf:
+    ldrb r0, [r6, #2]
+    cmp  r0, #8
+    bne  @@zfn
+    ldrb r0, [r6, #0x1A]
+    cmp  r0, #0
+    bne  @@zfn
+    ldrh r0, [r6, #0x18]
+    ldr  r1, =925
+    cmp  r0, r1
+    bne  @@zfn
+    ldr  r1, =DQ_RUN
+    ldr  r2, =0x4009
+    strh r2, [r1]
+    mov  r0, r6
+    mov  r1, #0
+    bl   nc_dqpush
+    cmp  r0, #0
+    beq  @@zau
+    mov  r4, #1
+@@zfn:
+    add  r6, #0x48
+    sub  r7, #1
+    bne  @@zf
+    cmp  r4, #0
+    bne  @@x
+@@zau:
     mov  r0, #64
     mov  r2, r5
     bl   nc_stat3cnt
@@ -9899,6 +17886,10 @@ nc_turnclr:
     str  r2, [r1, #4]
     str  r2, [r1, #8]
     str  r2, [r1, #12]
+    ldr  r0, =CG_PEND                     ; (the computer's Silent Skill grant of its untap step: now)
+    ldr  r3, [r0]
+    str  r3, [r1]
+    str  r2, [r0]
     pop  {r4-r7}
     pop  {r0}
     bx   r0
@@ -9996,6 +17987,16 @@ nc_gigav:
 ; trigger was used; r1 = 8 | the user's opponent): DM3's Glena Vuele count, then per Turtle Horn (NC_STAT3 4) of the
 ; user's opponent the most expensive creature of his deck -> his hand
 nc_thorn:
+    ldr  r3, =BLU_PEND                    ; Bluum Erkis' cast is no use of a shield trigger: nothing counts it (this
+    ldrb r3, [r3, #2]                     ; count and DM3's first one, 2 bytes before it, stay 0)
+    cmp  r3, #2
+    bne  @@go
+    mov  r3, #0
+    strb r3, [r2]
+    sub  r2, #2
+    strb r3, [r2]
+    bx   lr
+@@go:
     push {r4, r5, lr}
     mov  r4, r1
     ldr  r3, =0x0803A70D
@@ -10003,6 +18004,36 @@ nc_thorn:
     push {r0}
     mov  r0, #1
     and  r4, r0
+    cmp  r4, #0                           ; the player's Turtle Horns: he searches his deck himself at his next
+    bne  @@cpu                            ; idle (Rumbling Terah's case runs Turtle Horn's own entry)
+    ldr  r0, =0x02010860 + 0x9E
+    ldrb r0, [r0]
+    cmp  r0, #0
+    bne  @@cpu
+    push {r6}
+    ldr  r5, =0x020113BC
+    mov  r6, #41
+@@pl:
+    ldrb r0, [r5, #2]
+    cmp  r0, #8
+    bne  @@pn
+    ldrb r0, [r5, #0x1A]
+    cmp  r0, #0
+    bne  @@pn
+    ldrh r0, [r5, #0x18]
+    ldr  r1, =928
+    cmp  r0, r1
+    bne  @@pn
+    mov  r0, r5
+    mov  r1, #172
+    bl   nc_dqpush
+@@pn:
+    add  r5, #0x48
+    sub  r6, #1
+    bne  @@pl
+    pop  {r6}
+    b    @@x
+@@cpu:
     mov  r0, #4
     mov  r2, r4
     bl   nc_stat3cnt
@@ -10037,6 +18068,339 @@ nc_thorn:
 ;   opponent's most powerful creature with power <= 5000 (not the attack's target) -> his mana zone
 ;   Bubble Scarab (NC_STAT3 16): the attacked creature's owner discards his cheapest cards (k, one per Scarab at
 ;   most) if +3000 * k makes it win the battle; it gets +3000 * k until the end of the turn (PW_TURN)
+; states 65 / 246 (an attack goes on after the attacker's own "whenever this creature attacks": the player's / the
+; computer's attack): first the player's questions of this attack (ATK_ASK), one per pass: a Dolzark of his (65,
+; host entry 17) / a Bubble Scarab of his (246, host entry 18) runs the entry as a triggered effect. +0x25C bit
+; 0x80 (as DM3 sets it for the attacker's own ability) brings state 85 back to 65 / 246 after it.
+nc_st65:
+    mov  r0, #0
+    bl   nc_atkask
+    cmp  r0, #0
+    bne  @@ret
+    ldr  r3, =ST65 + 1
+    bx   r3
+@@ret:
+    ldr  r0, =0x08025216
+    mov  pc, r0
+nc_st246:
+    ldr  r1, =ATK_SAVE                    ; (back from a Bubble Scarab's question: the attacker again)
+    ldr  r0, [r1]
+    cmp  r0, #0
+    beq  @@ns
+    ldr  r2, =0x02010860 + 0xA4
+    str  r0, [r2]
+    mov  r0, #0
+    str  r0, [r1]
+@@ns:
+    mov  r0, #1
+    bl   nc_atkask
+    cmp  r0, #0
+    bne  @@ret
+    ldr  r3, =ST246 + 1
+    bx   r3
+@@ret:
+    ldr  r0, =0x08025216
+    mov  pc, r0
+
+.pool
+nc_atkask:                                ; r0 = 0 Dolzark / 1 Bubble Scarab -> r0 = 1: state 400 is set
+    push {r4-r7, lr}
+    ldr  r4, =ATK_ASK
+    add  r4, r4, r0
+    mov  r5, #17
+    ldr  r6, =932
+    cmp  r0, #0
+    beq  @@k
+    mov  r5, #18
+    ldr  r6, =931
+@@k:
+    ldrb r0, [r4]
+    cmp  r0, #0
+    beq  @@no
+    sub  r0, #1
+    strb r0, [r4]
+    ldr  r2, =0x02010860 + 0xA4
+    ldr  r7, [r2]                         ; the attacker (a Dolzark does not ask for its own attack)
+    ldr  r1, =0x020113BC                  ; the n-th such creature of the player (n = the asks left)
+    mov  r3, #41
+@@f:
+    ldrb r2, [r1, #2]
+    cmp  r2, #8
+    bne  @@fn
+    ldrb r2, [r1, #0x1A]
+    cmp  r2, #0
+    bne  @@fn
+    ldrh r2, [r1, #0x18]
+    cmp  r2, r6
+    bne  @@fn
+    cmp  r1, r7
+    beq  @@fn
+    cmp  r0, #0
+    beq  @@got
+    sub  r0, #1
+@@fn:
+    add  r1, #0x48
+    sub  r3, #1
+    bne  @@f
+@@no:
+    mov  r0, #0
+    b    @@x
+@@got:
+    ldr  r2, =HOST_CARD
+    str  r1, [r2]
+    strb r5, [r2, #4]
+    ldr  r2, =0x02010860 + 0xB8
+    str  r1, [r2]
+    cmp  r5, #18                          ; (a Bubble Scarab's question: DM3 takes "your hand" from +0xA4's owner)
+    bne  @@nsv
+    ldr  r2, =ATK_SAVE
+    str  r7, [r2]
+    ldr  r2, =0x02010860 + 0xA4
+    str  r1, [r2]
+@@nsv:
+    ldr  r2, =0x02010860 + 0x25C
+    ldr  r0, [r2]
+    mov  r1, #0x80
+    orr  r0, r1
+    str  r0, [r2]
+    ldr  r0, =400
+    ldr  r3, =0x080256D9
+    bl   bx_r3
+    mov  r0, #1
+@@x:
+    pop  {r4-r7}
+    pop  {r1}
+    bx   r1
+
+.pool
+
+; (end codes 29 / 30, r0 = the Dolzark / Bubble Scarab that ran the host entry, r1 = code)
+;   29 the marked creature of the opponent -> his mana zone
+;   30 the marked hand card is discarded: the attacked creature (+0xA8) gets +3000 power until the end of the turn
+nc_atkend:
+    push {r4-r6, lr}
+    mov  r4, r0
+    cmp  r1, #29
+    bne  @@sc
+    bl   nc_takemarks
+    ldr  r0, =FX_BUF
+    ldr  r0, [r0]
+    cmp  r0, #0
+    beq  @@x
+    ldrb r1, [r0, #2]
+    cmp  r1, #9
+    bne  @@x
+    mov  r1, #0x21
+    bl   nc_stackto
+    b    @@x
+@@sc:
+    ldr  r2, =0x020113BC
+    mov  r3, #41
+    mov  r5, #0
+@@c:
+    ldrb r0, [r2, #2]
+    cmp  r0, #0x40
+    bne  @@cn
+    ldr  r0, [r2, #4]
+    lsl  r0, r0, #25
+    bpl  @@cn
+    add  r5, #1
+@@cn:
+    add  r2, #0x48
+    sub  r3, #1
+    bne  @@c
+    mov  r0, r4
+    mov  r1, #1
+    bl   nc_fxend2
+    cmp  r5, #0
+    beq  @@x
+    ldr  r0, =0x02010860 + 0xA8
+    ldr  r0, [r0]
+    cmp  r0, #0
+    beq  @@x
+    bl   nc_recidx
+    ldr  r1, =PW_TURN
+    ldrb r2, [r1, r0]
+    add  r2, #3
+    strb r2, [r1, r0]
+    mov  r0, #0x40
+    bl   nc_zrepaint
+@@x:
+    pop  {r4-r6}
+    pop  {r1}
+    bx   r1
+
+.pool
+
+nc_setlbl:
+    push {r4-r6}
+    ldr  r4, =0x0201D68E
+    ldrh r4, [r4]
+    ldr  r5, =697
+    sub  r4, r4, r5
+    bmi  @@go
+    ldr  r5, =NC_MAXID - 697
+    cmp  r4, r5
+    bhi  @@go
+    ldr  r5, =NC_SETNO
+    ldrb r4, [r5, r4]
+    cmp  r4, #0
+    beq  @@go
+    ldr  r5, =0x08046200                  ; the screen's table (10 x map, digits, rarity, set, survivor): the entry
+    ldr  r5, [r5]                         ; that holds r0 is the set map, 2 entries before it the digits
+    mov  r6, #12
+@@f:
+    ldr  r2, [r5, r6]
+    cmp  r2, r0
+    beq  @@h
+    add  r6, #20
+    cmp  r6, #200
+    blo  @@f
+    b    @@go
+@@h:
+    sub  r6, #8
+    ldr  r5, [r5, r6]
+    ldr  r6, =SETBUF
+    ldrh r2, [r0]
+    strh r2, [r6]
+    ldrh r2, [r0, #2]
+    strh r2, [r6, #2]
+    ldrh r2, [r0, #4]
+    strh r2, [r6, #4]
+    cmp  r4, #9
+    bne  @@ten
+    ldrh r2, [r0, #6]
+    strh r2, [r6, #6]
+    ldrh r2, [r5, #18]
+    strh r2, [r6, #8]
+    b    @@set
+@@ten:
+    ldrh r2, [r5, #2]
+    strh r2, [r6, #6]
+    sub  r4, #10
+    lsl  r4, r4, #1
+    ldrh r2, [r5, r4]
+    strh r2, [r6, #8]
+@@set:
+    mov  r0, r6
+    mov  r1, #0
+@@go:
+    pop  {r4-r6}
+    ldr  r3, =0x0803DC79
+    mov  r12, r3
+    ldr  r3, =0x08046229
+    mov  lr, r3
+    mov  r2, #5
+    mov  r3, #1
+    bx   r12
+
+.pool
+
+; nc_gianthit(r0 = a record) -> r0 = 1: it is a Bodacious Giant (909) that has been attacked this turn
+nc_gianthit:
+    push {r4, lr}
+    mov  r4, r0
+    ldrh r0, [r4, #0x18]
+    ldr  r1, =909
+    cmp  r0, r1
+    bne  @@no
+    mov  r0, r4
+    bl   nc_recidx
+    ldr  r1, =GIANT_HIT
+    lsr  r2, r0, #3
+    ldrb r1, [r1, r2]
+    mov  r2, #7
+    and  r2, r0
+    lsr  r1, r2
+    mov  r0, #1
+    and  r0, r1
+    b    @@x
+@@no:
+    mov  r0, #0
+@@x:
+    pop  {r4}
+    pop  {r1}
+    bx   r1
+
+; nc_giant(r0 = the attacker of a new attack, nc_atk): Bodacious Giant (909) - "while this creature is tapped during
+; your opponent's turn, if it hasn't been attacked that turn, your opponent's creatures must attack it if able": the
+; attack's target (+0xA8; +0x25C bit 0 = a shield / the player) becomes such a Giant of the attacker's opponent;
+; the attacked Giant is noted (GIANT_HIT)
+nc_giant:
+    push {r4-r7, lr}
+    mov  r4, r0
+    ldr  r0, =0x02010860 + 0xA8
+    ldr  r5, [r0]
+    ldr  r1, =0x02000000
+    cmp  r5, r1
+    blo  @@find
+    ldrh r0, [r5, #0x18]
+    ldr  r1, =909
+    cmp  r0, r1
+    bne  @@find
+    ldrb r0, [r5, #2]
+    lsr  r0, r0, #1
+    cmp  r0, #4
+    beq  @@mark                           ; (a Giant is attacked)
+@@find:
+    ldrb r7, [r4, #2]
+    mov  r0, #1
+    and  r7, r0
+    eor  r7, r0
+    mov  r0, #8
+    orr  r7, r0                           ; the other player's battle zone
+    ldr  r5, =0x020113BC
+    mov  r6, #82
+@@l:
+    ldrb r0, [r5, #2]
+    cmp  r0, r7
+    bne  @@n
+    ldrb r0, [r5, #0x1A]
+    cmp  r0, #0
+    bne  @@n
+    ldrb r0, [r5, #1]
+    lsl  r0, r0, #29
+    bpl  @@n                              ; (not tapped)
+    ldrh r0, [r5, #0x18]
+    ldr  r1, =909
+    cmp  r0, r1
+    bne  @@n
+    mov  r0, r5
+    bl   nc_gianthit
+    cmp  r0, #0
+    beq  @@got
+@@n:
+    add  r5, #0x48
+    sub  r6, #1
+    bne  @@l
+    b    @@x
+@@got:
+    ldr  r0, =0x02010860 + 0xA8
+    str  r5, [r0]
+    ldr  r1, =0x02010860 + 0x25C
+    ldr  r0, [r1]
+    mov  r2, #1
+    bic  r0, r2
+    str  r0, [r1]
+@@mark:
+    mov  r0, r5
+    bl   nc_recidx
+    ldr  r1, =GIANT_HIT
+    lsr  r2, r0, #3
+    mov  r3, #7
+    and  r3, r0
+    mov  r0, #1
+    lsl  r0, r3
+    ldrb r3, [r1, r2]
+    orr  r3, r0
+    strb r3, [r1, r2]
+@@x:
+    pop  {r4-r7}
+    pop  {r0}
+    bx   r0
+
+.pool
+
 nc_st63:
     push {r4-r7, lr}
     bl   nc_atk
@@ -10061,6 +18425,15 @@ nc_atk:
     b    @@x
 @@new:
     str  r4, [r1]
+    ldr  r1, =BLKLAT
+    mov  r0, #0
+    str  r0, [r1]
+    str  r0, [r1, #4]
+    mov  r0, r4
+    bl   nc_giant
+    bl   nc_grant_update
+    mov  r0, r4
+    bl   nc_zeronem
     ldrb r5, [r4, #2]
     mov  r0, #1
     and  r5, r0                           ; the attacker's owner
@@ -10076,8 +18449,22 @@ nc_atk:
     bl   nc_stat3of
     mov  r1, #32
     tst  r0, r1
-    beq  @@dl
+    beq  @@dl0
     sub  r6, #1
+@@dl0:
+    ldr  r1, =ATK_ASK
+    mov  r0, #0
+    strh r0, [r1]
+    cmp  r5, #0                           ; the player's attack (not a link duel): his Dolzarks ask him at state 64
+    bne  @@dl                             ; (nc_st64, host entry 17)
+    ldr  r0, =0x02010860 + 0x9E
+    ldrb r0, [r0]
+    cmp  r0, #0
+    bne  @@dl
+    cmp  r6, #0
+    ble  @@nd
+    strb r6, [r1]
+    b    @@nd
 @@dl:
     cmp  r6, #0
     ble  @@nd
@@ -10119,6 +18506,16 @@ nc_atk:
     bge  @@hk
     mov  r5, r0                           ; k <= hand cards
 @@hk:
+    cmp  r7, #0                           ; the player's creature is attacked (not a link duel): his Bubble Scarabs
+    bne  @@hka                            ; ask him at state 64 (nc_st64, host entry 18)
+    ldr  r0, =0x02010860 + 0x9E
+    ldrb r0, [r0]
+    cmp  r0, #0
+    bne  @@hka
+    ldr  r1, =ATK_ASK
+    strb r5, [r1, #1]
+    b    @@x
+@@hka:
     ldr  r0, [r4, #4]                     ; the attacker's power as attacking (+4 bit 17: power attacker), as the
     push {r0}                             ; native attack start (0x08032614) sets it after this hook; then restored
     mov  r1, #0x80
