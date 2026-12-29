@@ -55,7 +55,7 @@
     "now_save": "<strong>Do you have a saved game from an older English ROM?</strong> It works in this ROM too, but not if that ROM had more cards than this one. Use the save file (.sav), not a quick save (save state) of the emulator: first save in the game itself. Then copy the .sav file and give the copy the same name as the new ROM.",
     "foot": "This page does not offer ROMs and cannot help you find one.",
     "too_old": "This page cannot create the ROM here. Open it in a current Chrome, Edge, Firefox or Safari (2023 or later).",
-    "version": "Version: 28 December 2026",
+    "version": "Version: 29 December 2026",
     "now_password": "Get the added cards in the game:",
     "now_password_1": "Open DM Center &gt; Password.",
     "now_password_2": "Press the R button of the Game Boy Advance twice, until the ABC tab (capital letters) is lit. On a computer, the settings of the emulator show which key that is.",
