@@ -22,19 +22,19 @@
 3 #236  Mana Nexus
 
 == 2 Hakuoh | Whiteout
-# light / nature: mana boost, Larba Geer, then Angel Commands and Alcadeias, Lord of Spirits (his trump).
-# The finished form of his own deck "Angel Road".
+# light / darkness: cheap blockers and Horrid Worm early, Larba Geer taps the opponent's blockers, then his Angel Commands and
+# Alcadeias, Lord of Spirits (his trump). Measured computer against computer, all 20 rivals' 4th decks, both seats: 46 of 80
+# (the light / nature list with mana boost before it: 35 of 80).
 4 #22  La Ura Giga
+4 #67  Bloody Squito
+4 #610  Jil Warka
 4 #126  Larba Geer
-4 #480  Faerie Life
-4 #116  Bronze-Arm Tribe
-3 #243  Aeris
+4 #154  Horrid Worm
+4 #243  Aeris
 4 #2  Urth
 4 #481  Siri
-2 #1  Hanusa
 3 #242  Alcadeias
-4 #9  Holy Awe
-3 #105  Natural Snare
+4 #57  Terror Pit
 1 #301  Syrius
 
 == 3 Kokujo | Grim Reaper
@@ -54,21 +54,21 @@
 3 #266  Ballom
 
 == 4 Mimi | Fairy Reef
-# water / nature Astral Reef deck, after the most common build of the top deck of 2003 ("Trigger Turbo":
-# Reef, Emeral, Cyber Brain, Crow Winger, Barkwhip, Mana Nexus), with her Giants in place of its two Holy Awe.
+# water / nature Astral Reef: Cyber Virus creatures for the Reef (3 cards), cheap Beast Folk with Dual Fang as the finisher;
+# Unicorn Fish, Corile and Aqua Surfer keep the opponent's table empty.
+# Measured computer against computer, the other 19 rivals' 4th decks, both seats: 36 of 38.
+4 #264  Marine Flower
 4 #257  Astral Reef
 4 #405  Steam Star
-4 #203  Emeral
-4 #264  Marine Flower
-4 #40  Cyber Brain
-3 #408  Spiral Gate
-2 #105  Natural Snare
-4 #116  Bronze-Arm Tribe
-3 #360  Crow Winger
-3 #174  Barkwhip
-3 #236  Mana Nexus
-1 #529  Headlong Giant
-1 #467  Cantanker. Giant
+4 #600  Swine Snout
+4 #300  Torcon
+2 #118  Burning Mane
+2 #116  Bronze-Arm Tribe
+4 #32  Unicorn Fish
+4 #141  Corile
+4 #318  Aqua Surfer
+3 #169  Dual Fang
+1 #42  Aqua Hulcus
 
 == 5 Gyujiro | Mastermind
 # mono-water Astral Reef, the 2003 national champion list (Open class) card for card: Reef, Emeral, Streaming
@@ -87,35 +87,36 @@
 2 #9  Holy Awe
 
 == 6 Jamira | King Cobra
-# darkness / fire rush with discard, the finished form of his decks 3 and 4; Snake Attack as the finisher.
+# darkness / fire rush: Braid Claw, Propeller Mutant, Magnus and Gachack, blockers removed by Comet Missile and Rikabu's
+# Screwdriver, Snake Attack as the finisher.
+# Measured computer against computer, the other 19 rivals' 4th decks, both seats: 28 of 38.
 4 #94  Braid Claw
+4 #448  Comet Missile
 4 #515  Propeller Mutant
-3 #431  Lone Tear
+4 #441  Rikabu's Screwdr.
 4 #571  Gachack
 4 #452  Magnus
-4 #346  Rikabu
-3 #441  Rikabu's Screwdr.
-4 #569  Skeleton Vice
-3 #156  Critical Blade
-3 #448  Comet Missile
+2 #587  Ultimo
+4 #424  Death Proclaim.
 2 #216  Snake Attack
-2 #429  Grinning Axe
+4 #57  Terror Pit
+2 #345  Javelin Wyvern
+2 #574  Giland
 
 == 7 Toru | Last Slash
-# light / darkness Nariel lock: Nariel stops every creature with 3000 power or more, his own small attackers and
-# discard go on. (Deck destruction, which players rate strongest in this game, is not used: the computer does
-# not cast Slash Charger and rarely Hell Slash.)
-4 #431  Lone Tear
-4 #515  Propeller Mutant
-4 #154  Horrid Worm
-4 #571  Gachack
-3 #19  Miele
-4 #545  Nariel
+# light / darkness deck destruction: cheap blockers hold the line, Kazamira gives both players two more shields from the
+# top of their decks, then Slash Charger and Hell Slash empty the opponent's deck. The plan of his own 4th deck.
+# Measured computer against computer, all 20 rivals' 4th decks, both seats: 59 of 80 (the Nariel list before it: 24 of 58).
+4 #22  La Ura Giga
 4 #67  Bloody Squito
-3 #610  Jil Warka
+4 #254  Sarius
+4 #677  Kazamira
+4 #610  Jil Warka
+4 #424  Death Proclaim.
+4 #629  Slash Charger
 4 #569  Skeleton Vice
-3 #57  Terror Pit
-3 #9  Holy Awe
+4 #57  Terror Pit
+4 #423  Hell Slash
 
 == 8 Rekuta | Rekuta Max
 # nature / fire Earth Dragons around his favourite Terradragon Gamiratar, with Bailas Gale.
@@ -133,36 +134,36 @@
 3 #465  Charmilia
 
 == 9 George | Aqua Dandy
-# water / darkness Liquid People: Crystal Paladin, Lancer and Jouster, Cyber Brain, discard and removal.
+# water / darkness Liquid People: Aqua Hulcus draws, Unicorn Fish and Aqua Surfer clear the way, Crystal Lancer can't be
+# blocked; Terror Pit and Critical Blade as shield triggers.
+# Measured computer against computer, the other 19 rivals' 4th decks, both seats: 29 of 38.
 4 #46  Aqua Guard
-3 #45  Aqua Vehicle
+4 #45  Aqua Vehicle
+3 #515  Propeller Mutant
+3 #156  Critical Blade
 4 #42  Aqua Hulcus
 3 #263  Aqua Jolter
-4 #133  Crystal Paladin
-4 #138  Crystal Lancer
-2 #386  Crystal Jouster
+4 #32  Unicorn Fish
+2 #133  Crystal Paladin
+3 #138  Crystal Lancer
+2 #40  Cyber Brain
 4 #318  Aqua Surfer
-3 #40  Cyber Brain
 4 #57  Terror Pit
-4 #569  Skeleton Vice
-1 #26  King Depthcon
 
 == 10 Bucketman | Indra
-# darkness / fire dragons after the "removal dragon" deck that won a 2004 spring tournament: discard and burn,
-# Cocco Lupia, then Bolmeteus and Velyrika; Yu's Abzo Dolba.
+# darkness / fire control: Horrid Worm and Skeleton Vice discard, cheap removal clears the table, Javelin Wyvern, Galberius
+# Dragon and Bolmeteus Steel Dragon attack. Measured computer against computer, all 20 rivals' 4th decks, both seats:
+# 55 of 80 (the dragon list with Abzo Dolba before it: 32 of 80, its expensive dragons mostly became mana).
 4 #67  Bloody Squito
+4 #154  Horrid Worm
+4 #345  Javelin Wyvern
+4 #424  Death Proclaim.
+4 #88  Tornado Flame
 4 #569  Skeleton Vice
 4 #57  Terror Pit
 4 #456  Phantom D. Flame
-4 #446  Cocco Lupia
-3 #452  Magnus
 4 #434  Bolmeteus Steel D.
-3 #666  Velyrika Dragon
-2 #439  Bazagazeal Drgn
-2 #577  Bajula
-2 #565  Abzo Dolba
-2 #584  Volcano Charger
-2 #578  Jagalzor
+4 #683  Galberius Dragon
 
 == 11 Nana | Fly Agaric
 # nature / water Beast Folk: Barkwhip, Dual Fang, Vreemah, with her mushroom.
@@ -256,65 +257,60 @@
 1 #448  Comet Missile
 
 == 17 Root | Empedocles
-# Survivors in fire, nature and water (his deck in the anime; a top deck of 2003-2004).
-4 #348  Blazosaur Q
-4 #359  Smash Horn Q
-3 #355  Balloonshroom Q
-3 #443  Rumblesaur Q
-2 #338  Bladerush Skyt. Q
-3 #463  Factory Shell Q
-3 #437  Q-tronic Gargant.
-3 #319  Hydroturtle Q
-4 #116  Bronze-Arm Tribe
-4 #480  Faerie Life
-4 #105  Natural Snare
-3 #236  Mana Nexus
+# light / fire / darkness control, a stronger form of his own 4th deck: blockers and Horrid Worm early, removal, then
+# Aeris and Bolmeteus Steel Dragon. Measured: 15 of 20 (the survivor list before it: 5 of 20).
+4 #67  Bloody Squito
+4 #22  La Ura Giga
+4 #610  Jil Warka
+4 #154  Horrid Worm
+4 #345  Javelin Wyvern
+4 #243  Aeris
+4 #434  Bolmeteus Steel D.
+4 #456  Phantom D. Flame
+4 #569  Skeleton Vice
+4 #57  Terror Pit
 
 == 18 Sign | Fourier
-# mono-darkness Ghosts with the game's own promo cards (Aioria, Twilight Terror, Hakanage, Dark Hydra).
-2 #626  Azaghast
+# mono-darkness Ghosts with the game's own promo cards (Hakanage, Twilight Terror, Aioria, Dark Hydra): Shadow Moon makes the
+# others stronger, Aioria destroys a creature every turn, Dark Hydra brings creatures back.
+# Measured computer against computer, the other 19 rivals' 4th decks, both seats: 27 of 38.
+4 #691  Hakanage
+4 #635  Bat Doctor
+4 #680  Twilight Terror
 4 #277  Shadow Moon
 4 #690  Aioria
-4 #413  Frost Specter
-3 #635  Bat Doctor
-4 #680  Twilight Terror
-3 #67  Bloody Squito
-4 #691  Hakanage
-4 #431  Lone Tear
-4 #155  Marrow Ooze
-2 #671  Dark Hydra
-2 #426  Grim Soul
+3 #671  Dark Hydra
+4 #424  Death Proclaim.
+4 #57  Terror Pit
+4 #67  Bloody Squito
+3 #413  Frost Specter
+2 #634  Trixo
 
 == 19 Ota Q | (TーT)
-# darkness / fire Armorloids: Grash and Rothus destroy mana; his Fists of Forever and Relentless Blitz.
-4 #640  Grash
-3 #80  Rothus
-3 #647  Kooza
-4 #451  Machai
-4 #94  Braid Claw
-2 #522  Naglu
-2 #671  Dark Hydra
-3 #57  Terror Pit
-4 #569  Skeleton Vice
-3 #441  Rikabu's Screwdr.
-3 #448  Comet Missile
-2 #644  Fists of Forever
-2 #648  Relentless Blitz
-1 #161  Dogarn
+# water Liquid People: Crystal Paladin and Crystal Lancer on cheap creatures, Energy Stream and Aqua Hulcus draw, Aqua
+# Surfer and Spiral Gate return blockers. Measured: 16 of 20 (the Armorloid list before it: 8 of 19).
+4 #46  Aqua Guard
+4 #406  Zepimeteus
+4 #405  Steam Star
+4 #42  Aqua Hulcus
+4 #202  Angler Cluster
+4 #133  Crystal Paladin
+4 #138  Crystal Lancer
+4 #318  Aqua Surfer
+4 #408  Spiral Gate
+4 #407  Energy Stream
 
 == 20 P-chan | Parfait
-# water / darkness "Aquan Black" with his Death Puppets, after the winner of a 2004 spring tournament.
-4 #259  Aquan
-3 #40  Cyber Brain
-4 #154  Horrid Worm
-2 #150  Chaos Worm
+# water / darkness "Aquan Black" with his Death Puppets: the plan of his 4th deck (Aquan, Corile, Trixo, Gachack) with more
+# discard and 16 shield triggers.
+# Measured computer against computer, the other 19 rivals' 4th decks, both seats: 32 of 38.
+4 #430  Junkatz
+4 #515  Propeller Mutant
+4 #156  Critical Blade
 4 #571  Gachack
-3 #634  Trixo
-2 #430  Junkatz
-3 #277  Shadow Moon
-4 #67  Bloody Squito
-3 #515  Propeller Mutant
-3 #57  Terror Pit
-4 #569  Skeleton Vice
-1 #72  Ghost Touch
-
+4 #634  Trixo
+4 #259  Aquan
+4 #273  Locomotiver
+4 #141  Corile
+4 #318  Aqua Surfer
+4 #57  Terror Pit

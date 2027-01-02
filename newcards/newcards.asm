@@ -142,6 +142,9 @@ EI_Q     equ 0x02039F20        ; word: how many Evil Incarnate triggers of the p
 ; ------------------------------------------------------------------ Link Trade: "does a 40-card deck remain?"
 ; 0x0806B9F4 (card trade) and 0x08067F64 (deck trade) fill a u16 array of free copies per id, sized for 696 ids. Now
 ; in LT_CNT with room for ids 0-NC_MAXID.
+R2_REC   equ 0x0203AA00        ; 32 bytes: a card record with the second race in +1 (nc_dbrec)
+VAL_MASK equ 0x0203AA22        ; byte: Miraculous Truce's picked card has several civilizations: host entry 25 asks only for these
+R2_PASS  equ 0x0203AA20        ; u16: the id whose second race's lord case runs in the power sum (nc_dbrec kind 4)
 LT_CNT   equ 0x0203A200        ; 2 * (NC_MAXID + 1) bytes
 .if readu32(IN, 0x0006BAC0) != 0x0201F8A4 || readu32(IN, 0x0006BAC8) != 0x2B7 || readu32(IN, 0x00068048) != 0x0201F0CA || readu32(IN, 0x000680A8) != 0x0201F0CA || readu32(IN, 0x00068050) != 0x2B7
 .error "Link Trade array literals"
@@ -263,16 +266,24 @@ TRIG_OFF equ TRIG_IX - 0x02010860
 ; Repeatable (no used flag): 4 more copies of every new card each time (counts stay capped at 9).
 PW_INDEX  equ readu32(IN, 0x0004CF74)   ; the English build's pw_index (+1)
 OLD_CARDS equ readu32(IN, 0x0004D164)   ; the English build's old_cards (+1)
-.if readu32(IN, 0x007BB4C4) != 0 || readu32(IN, 0x007BB4C8) != 0
+; The password table and the card file's page routine behind it are data of the build (tools/oldcards_p2.asm) and lie a
+; few bytes higher or lower in a build of another language: NC_SHIFT, from the page routine's address (English 0x087BB550).
+NC_SHIFT  equ readu32(IN, 0x00057188) - 0x087BB551
+.if NC_HIDE == 0
+.if NC_SHIFT < 0 - 0x400 || NC_SHIFT > 0x400 || (NC_SHIFT & 3) != 0
+.error "card file: unexpected word at 0x08057188"
+.endif
+.if readu32(IN, 0x007BB4C4 + NC_SHIFT) != 0 || readu32(IN, 0x007BB4C8 + NC_SHIFT) != 0
 .error "password table entry 89 is not empty"
 .endif
-.org 0x087BB4C4                          ; entry 89: "NEWCARDS " + c (byte 0x13), chars at c & 7
+.org 0x087BB4C4 + NC_SHIFT               ; entry 89: "NEWCARDS " + c (byte 0x13), chars at c & 7
     .byte 0x4E + 0x70, 0x45 + 0x70, 0x57 + 0x70, 0x43 + 0x70, 0x41 + 0x70, 0x52 + 0x70, 0x44 + 0x70, 0x53 + 0x70
     .byte 0x20 + 0x70, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0x70
 .org 0x0804CF74
     .word nc_pw_index + 1
 .org 0x0804D164
     .word nc_reward + 1
+.endif                                   ; NC_HIDE
 
 ; ------------------------------------------------------------------ effect ids (new cards reuse DM3 effect code)
 ; 0x0802F7C8 = the engine's effect-id routine (record -> card id; card 668 copies another creature's id), called by
@@ -1064,6 +1075,9 @@ NCF_COL equ 0x1522
 NCF_ROW equ 0x1524
 NCF_RET equ 0x1526
 NCF_LABELMAP equ 0x1528
+; NC_HIDE = 1 (build_new.py, env NC_HIDE): the ROM for players who add the old cards only. The new cards are in it,
+; but the card file keeps its 10 pages and the password NEWCARDS is not there, so they are never seen or got.
+.if NC_HIDE == 0
 .if readu32(IN, 0x000573A0) != 0x00000E1A
 .error "card file: unexpected word at 0x080573A0"
 .endif
@@ -1254,12 +1268,10 @@ NCF_LABELMAP equ 0x1528
 .endif
 .org 0x08057B96
     .halfword 0x310E
-.if readu32(IN, 0x00057188) != 0x087BB551
-.error "card file: unexpected word at 0x08057188"
-.endif
 .org 0x08057188
     .word nc_cf_page_hook + 1
 
+.endif                                   ; NC_HIDE
 ; ------------------------------------------------------------------ multicolor: two colours on the small duel cards
 ; 0x08038B84(card record, buffer) builds a card's map entries for the duel (2 x 4 x 4 u16: frame from a template per
 ; civilization, 0x08259A90 creatures / 0x08259D10 spells, cost / power digits with palette bank civilization + 6;
@@ -2592,8 +2604,195 @@ nc_tozone:
 .pool
 
 
-; r0 = id -> r0 = card record (Wave Striker cards: the upgraded record while active). Fast path keeps r2, r3.
+; r0 = id -> r0 = card record (far_jump from 0x08038A68). A creature with a second race (NC_RACE2) has both races:
+; DM3's own race checks call this and then read DB +1, so for the calls listed in @@tab (their return addresses)
+; a copy of the record with the second race in +1 is returned (R2_REC) when that is the race the caller asks for:
+;   kind 0: the caller compares with the constant in +5     1: with the register +5 (5, 7, 8, 9)
+;        2: with the byte at [r7]    3: with that byte & 0x7F
+;        4: the join after the race switch of the power sum (0x08031404: lords of Demon Commands, Angel Commands,
+;           Armored Dragons, Humans, Beast Folk): the case of the second race runs too, once (R2_PASS = the id)
+; Everything else gets nc_dbrec0's record. Fast path keeps r2, r3.
 nc_dbrec:
+    lsl  r0, r0, #16
+    lsr  r0, r0, #16
+    ldr  r1, =697
+    sub  r1, r0, r1
+    bmi  @@go0
+    push {r2}
+    ldr  r2, =NC_MAXID - 697
+    cmp  r1, r2
+    bhi  @@go
+    ldr  r2, =NC_RACE2
+    ldrb r1, [r2, r1]
+    cmp  r1, #0
+    bne  @@r2
+@@go:
+    pop  {r2}
+@@go0:
+    b    nc_dbrec0
+@@r2:                                     ; r0 = id, r1 = its second race
+    pop  {r2}
+    push {r0-r5, lr}
+    mov  r5, lr
+    ldr  r4, =@@tab
+@@s:
+    ldr  r0, [r4]
+    cmp  r0, #0
+    beq  @@none
+    cmp  r0, r5
+    bne  @@nx
+    ldrb r0, [r4, #4]
+    ldrb r2, [r4, #5]
+    cmp  r0, #0
+    beq  @@have
+    cmp  r0, #4
+    beq  @@lord
+    cmp  r0, #1
+    bne  @@mem
+    cmp  r2, #5
+    bne  @@k7
+    ldr  r2, [sp, #20]
+    b    @@have
+@@k7:
+    cmp  r2, #7
+    bne  @@k8
+    mov  r2, r7
+    b    @@have
+@@k8:
+    cmp  r2, #8
+    bne  @@k9
+    mov  r2, r8
+    b    @@have
+@@k9:
+    mov  r2, r9
+    b    @@have
+@@mem:
+    ldrb r2, [r7]
+    cmp  r0, #3
+    bne  @@have
+    mov  r0, #0x7F
+    and  r2, r0
+@@have:                                   ; r2 = the race the caller asks for
+    lsl  r2, r2, #24
+    lsr  r2, r2, #24
+    ldr  r1, [sp, #4]
+    cmp  r2, r1
+    beq  @@swap
+@@nx:
+    add  r4, #8
+    b    @@s
+@@none:
+    pop  {r0-r5}
+    pop  {r1}
+    mov  lr, r1
+    b    nc_dbrec0
+@@swap:
+    ldr  r0, [sp]
+    bl   nc_dbrec0
+    ldr  r1, =R2_REC
+    mov  r2, #0
+@@cp:
+    ldr  r3, [r0, r2]
+    str  r3, [r1, r2]
+    add  r2, #4
+    cmp  r2, #32
+    blt  @@cp
+    ldr  r0, [sp, #4]
+    strb r0, [r1, #1]
+    mov  r0, r1
+    add  sp, #8
+    pop  {r2-r5}
+    pop  {r1}
+    bx   r1
+@@lord:
+    ldr  r0, [sp]
+    ldr  r3, =R2_PASS
+    ldrh r2, [r3]
+    cmp  r2, r0
+    bne  @@l1
+    mov  r2, #0                           ; the second race's case has run
+    strh r2, [r3]
+    b    @@none
+@@l1:
+    ldr  r1, [sp, #4]
+    sub  r1, #1
+    cmp  r1, #0x20
+    bhi  @@none
+    lsl  r1, r1, #2
+    ldr  r2, =0x08031420                  ; the switch's jump table (races 1-33)
+    ldr  r1, [r2, r1]
+    ldr  r2, =0x08031536                  ; (the join: that race has no lord)
+    cmp  r1, r2
+    beq  @@none
+    strh r0, [r3]
+    add  r1, #1
+    str  r1, [sp, #24]                    ; return into the case of the second race
+    pop  {r0-r5}
+    pop  {r1}
+    bx   r1
+.pool
+.align 4
+@@tab:                                    ; return address + 1, kind, value
+    .dw 0x08022063 :: .db 0, 23, 0, 0
+    .dw 0x08026969 :: .db 0, 16, 0, 0
+    .dw 0x0802698D :: .db 0, 32, 0, 0
+    .dw 0x080269AD :: .db 0, 23, 0, 0
+    .dw 0x080269DB :: .db 3, 0, 0, 0
+    .dw 0x08026A0B :: .db 2, 0, 0, 0
+    .dw 0x08030049 :: .db 0, 46, 0, 0
+    .dw 0x080300E5 :: .db 0, 46, 0, 0
+    .dw 0x08030379 :: .db 0, 10, 0, 0
+    .dw 0x08030DFF :: .db 0, 1, 0, 0
+    .dw 0x08030DFF :: .db 0, 15, 0, 0
+    .dw 0x0803153F :: .db 4, 0, 0, 0
+    .dw 0x08031881 :: .db 0, 15, 0, 0
+    .dw 0x08031A1B :: .db 0, 15, 0, 0
+    .dw 0x08031B45 :: .db 0, 25, 0, 0
+    .dw 0x08031C45 :: .db 0, 1, 0, 0
+    .dw 0x08031C45 :: .db 0, 15, 0, 0
+    .dw 0x08031EBD :: .db 0, 17, 0, 0
+    .dw 0x08031F63 :: .db 0, 10, 0, 0
+    .dw 0x08032A45 :: .db 0, 27, 0, 0
+    .dw 0x08033F2D :: .db 0, 5, 0, 0
+    .dw 0x0803401D :: .db 0, 9, 0, 0
+    .dw 0x0803401D :: .db 0, 13, 0, 0
+    .dw 0x0803401D :: .db 0, 14, 0, 0
+    .dw 0x080340F7 :: .db 0, 17, 0, 0
+    .dw 0x080344CD :: .db 0, 33, 0, 0
+    .dw 0x08037EAD :: .db 0, 23, 0, 0
+    .dw 0x08038A57 :: .db 1, 5, 0, 0
+    .dw 0x08039A23 :: .db 1, 8, 0, 0
+    .dw 0x08039ABB :: .db 1, 8, 0, 0
+    .dw 0x08039D87 :: .db 1, 9, 0, 0
+    .dw 0x08039DB1 :: .db 1, 5, 0, 0
+    .dw 0x08039E0B :: .db 1, 8, 0, 0
+    .dw 0x0803AFCF :: .db 1, 7, 0, 0
+    .dw 0, 0
+
+; r0 = id, r1 = race -> r0 = 1 if the card has it (its race or its second race, NC_RACE2). Uses r1-r3.
+nc_israce:
+    push {r4, r5, lr}
+    mov  r4, r0
+    mov  r5, r1
+    bl   nc_dbrec0
+    ldrb r0, [r0, #1]
+    cmp  r0, r5
+    beq  @@y
+    mov  r0, r4
+    bl   nc_race2of
+    cmp  r0, r5
+    beq  @@y
+    mov  r0, #0
+    b    @@x
+@@y:
+    mov  r0, #1
+@@x:
+    pop  {r4, r5}
+    pop  {r1}
+    bx   r1
+
+; r0 = id -> r0 = card record (Wave Striker cards: the upgraded record while active). Fast path keeps r2, r3.
+nc_dbrec0:
     lsl  r0, r0, #16
     lsr  r0, r0, #16
     ldr  r1, =GR_N                        ; a record with granted abilities (nc_grant_update)?
@@ -2663,23 +2862,18 @@ nc_dbrec:
     bx   r1
 
 .pool
-; r0 = id -> 1 if a player has a card with this id in the battle zone and 3+ Wave Strikers there
+; r0 = id -> 1 if a player has a card with this id in the battle zone and 3+ Wave Strikers are there (both
+; players' count: "while 2 or more other creatures in the battle zone have wave striker")
 nc_ws_id_active:
     push {r4, r6, r7, lr}
-    mov  r6, r0
-    mov  r7, #0                           ; owner
-@@o:
-    mov  r0, r7
-    mov  r1, r6
-    bl   nc_ws_count                      ; r0 = Wave Strikers of owner r7, r1 = 1 if id r6 is among them
+    mov  r1, r0
+    mov  r0, #2                           ; either owner
+    bl   nc_ws_total                      ; r0 = Wave Strikers in the battle zone, r1 = 1 if the id is there
     cmp  r1, #0
-    beq  @@next
+    beq  @@no
     cmp  r0, #3
     bge  @@yes
-@@next:
-    add  r7, #1
-    cmp  r7, #2
-    blt  @@o
+@@no:
     mov  r0, #0
     b    @@ret
 @@yes:
@@ -2734,8 +2928,57 @@ nc_ws_count:
     pop  {r2}
     bx   r2
 
+; r0 = owner (2 = either), r1 = id -> r0 = number of Wave Striker creatures in the battle zone (both players'),
+; r1 = 1 if a card with this id is in the owner's battle zone (one pass: the card record getter calls it; uses r2, r3)
+nc_ws_total:
+    push {r4-r7, lr}
+    mov  r6, r0
+    mov  r7, r1
+    ldr  r4, =0x020113BC
+    mov  r0, #0                           ; count
+    mov  r1, #0                           ; id seen
+    mov  r5, #82
+@@l:
+    ldrb r2, [r4, #2]
+    mov  r3, #0xFE
+    and  r3, r2
+    cmp  r3, #8
+    bne  @@n
+    ldrb r3, [r4, #0x1A]                  ; (a card under an evolution is no creature)
+    cmp  r3, #0
+    bne  @@n
+    ldrh r3, [r4, #0x18]
+    cmp  r3, r7
+    bne  @@ws
+    cmp  r6, #2
+    beq  @@seen
+    sub  r2, #8
+    cmp  r2, r6
+    bne  @@ws
+@@seen:
+    mov  r1, #1
+@@ws:
+    ldr  r2, =697
+    sub  r3, r3, r2
+    bmi  @@n
+    ldr  r2, =NC_MAXID - 697
+    cmp  r3, r2
+    bhi  @@n
+    ldr  r2, =NC_WS
+    ldrb r2, [r2, r3]
+    cmp  r2, #0
+    beq  @@n
+    add  r0, #1
+@@n:
+    add  r4, #0x48
+    sub  r5, #1
+    bne  @@l
+    pop  {r4-r7}
+    pop  {r2}
+    bx   r2
+
 .pool
-; (wraps 0x0802DF90) r0 = record: a Wave Striker card's triggered effect runs only while its owner has 3+ of them
+; (wraps 0x0802DF90) r0 = record: a Wave Striker card's triggered effect runs only while 3+ of them are in the battle zone
 nc_trigchk:
     push {r4, lr}
     mov  r4, r0
@@ -2786,7 +3029,7 @@ nc_trigchk:
     ldrb r0, [r4, #2]
     mov  r2, #1
     and  r0, r2
-    bl   nc_ws_count
+    bl   nc_ws_total
     cmp  r0, #3
     bge  @@orig
     mov  r0, #0
@@ -4802,6 +5045,19 @@ nc_two_end:
 ; 0x03000CD0 / CD5 / CD6) runs the original, then for a new card with NC_MAXN sets the limit 0x03000CD6 (actions
 ; 0x11 / 0x64, "opponent's shield to the graveyard", allow up to 3: Invincible Cataclysm's)
 nc_actset:
+    ldr  r2, =0x08019CCD                  ; the cast executor's action of a spell that runs a host entry just now
+    cmp  lr, r2                           ; (Miraculous Truce's creature pick came back there: its base effect's
+    bne  @@go                             ; "card in the opponent's hand" would open as a second pick): no target
+    ldr  r2, =HOST_CARD
+    ldr  r3, [r2]
+    cmp  r3, r0
+    bne  @@go
+    ldrb r2, [r2, #4]
+    cmp  r2, #0
+    beq  @@go
+    mov  r0, #0
+    bx   lr
+@@go:
     push {r0, r1, lr}
     ldr  r2, =@@back + 1
     mov  lr, r2
@@ -5336,7 +5592,7 @@ nc_grant_update:
     beq  @@wsok
     mov  r1, #0
     and  r0, r2
-    bl   nc_ws_count
+    bl   nc_ws_total
     cmp  r0, #3
     blt  @@gn
 @@wsok:
@@ -5922,7 +6178,7 @@ nc_auraof:
     mov  r1, #1
     and  r0, r1
     mov  r1, #0
-    bl   nc_ws_count
+    bl   nc_ws_total
     pop  {r3}
     cmp  r0, #3
     blt  @@n
@@ -7371,11 +7627,9 @@ nc_markp:
     bne  @@no
 @@rc:
     ldrh r0, [r7, #0x18]
-    ldr  r3, =0x08038A69
-    bl   bx_r3
-    ldrb r0, [r0, #1]
     ldrb r1, [r5, #1]
-    cmp  r0, r1
+    bl   nc_israce                        ; (its race or its second race)
+    cmp  r0, #1
     bne  @@no
 @@yes:
     mov  r0, #1
@@ -9204,6 +9458,8 @@ nc_valno:
     bne  @@n15
     mov  r5, #24
     strb r6, [r7]
+    ldr  r0, =VAL_MASK                    ; (all five are asked)
+    strb r6, [r0]
     b    @@next
 @@n15:
     cmp  r5, #24                          ; (not this number: the next one, after 10 the automatic choice)
@@ -9219,6 +9475,32 @@ nc_valno:
 @@n24:
     cmp  r5, #25                          ; (not this civilization: the next one, after the 5th the automatic one)
     bne  @@n25
+    ldr  r1, =VAL_MASK                    ; the picked card's civilizations only: the next one of them, and the
+    ldrb r1, [r1]                         ; last one without a question
+    cmp  r1, #0
+    beq  @@all5
+    ldrb r0, [r7]
+@@vm:
+    add  r0, #1
+    cmp  r0, #5
+    bhs  @@all5
+    mov  r2, #1
+    lsl  r2, r0
+    tst  r1, r2
+    beq  @@vm
+    strb r0, [r7]
+    mov  r3, r1
+    add  r0, #1
+    lsr  r3, r0
+    mov  r5, #24
+    cmp  r3, #0
+    bne  @@next
+    ldr  r1, =TRUCE
+    strb r2, [r1]
+    ldr  r1, =VAL_MASK
+    strb r3, [r1]
+    b    @@x
+@@all5:
     ldrb r0, [r7]
     add  r0, #1
     strb r0, [r7]
@@ -9330,7 +9612,7 @@ nc_discost:
 ; (end codes 25-27, r0 = the spell that ran the host entry, r1 = code; the marked card shows the value)
 ;   25 Roulette of Ruin: each player discards every card of that card's cost from his hand
 ;   26 Mechadragon's Breath: every creature that has that creature's power is destroyed
-;   27 Miraculous Truce: that card's (first) civilization -> TRUCE[0]
+;   27 Miraculous Truce: that card's civilization -> TRUCE[0]; a card with several: he is asked which (VAL_MASK)
 nc_valend:
     push {r4-r7, lr}
     mov  r6, r1
@@ -9411,9 +9693,37 @@ nc_valend:
     ldrh r0, [r4, #0x18]
     bl   nc_civmask
     neg  r1, r0
-    and  r0, r1
-    ldr  r1, =TRUCE
-    strb r0, [r1]
+    and  r1, r0                           ; r1 = its first civilization
+    cmp  r1, r0
+    beq  @@tr1
+    ldr  r2, =VAL_MASK                    ; several: he is asked for them in turn (host entry 25, nc_valno), the
+    strb r0, [r2]                         ; last one is taken without a question
+    mov  r3, #0
+    mov  r2, r1
+@@ti:
+    lsr  r2, r2, #1
+    beq  @@tq
+    add  r3, #1
+    b    @@ti
+@@tq:
+    ldr  r2, =VAL_STEP
+    strb r3, [r2]
+    push {r1}
+    ldr  r1, =DQ_RUN
+    ldr  r2, =0x4019
+    strh r2, [r1]
+    ldr  r0, =HOST_CARD
+    ldr  r0, [r0]
+    mov  r1, #0
+    bl   nc_dqpush
+    pop  {r1}
+    cmp  r0, #0
+    bne  @@x
+    ldr  r2, =VAL_MASK                    ; (not queued: its first civilization)
+    strb r0, [r2]
+@@tr1:
+    ldr  r2, =TRUCE
+    strb r1, [r2]
 @@x:
     pop  {r4-r7}
     pop  {r0}
@@ -11739,6 +12049,7 @@ nc_duelinit:
     .dw EI_LAT, 2
     .dw BLKLAT, 8
     .dw ATKLAT, 4
+    .dw R2_PASS, 3
     .dw 0, 0
 
 ; nc_turnstart(r0 = the player whose turn starts; once, at his mana step): his Miraculous Truce ends; his NC_STAT2 4
@@ -12399,11 +12710,9 @@ nc_racehand:
     bne  @@n
 @@z:
     ldrh r0, [r4, #0x18]
-    ldr  r3, =0x08038A69
-    bl   bx_r3
-    ldrb r0, [r0, #1]
     ldrb r1, [r5, #1]
-    cmp  r0, r1
+    bl   nc_israce                        ; (its race or its second race)
+    cmp  r0, #1
     bne  @@n
     mov  r0, r4
     mov  r1, #0x40
@@ -13852,6 +14161,9 @@ nc_fxrun2:
     mov  r0, #1
     lsl  r0, r5
     ldr  r1, =TRUCE
+    strb r0, [r1]
+    ldr  r1, =VAL_MASK
+    mov  r0, #0
     strb r0, [r1]
     b    @@x21
 @@n22:
@@ -17492,7 +17804,7 @@ nc_gyhook:
     mov  r6, r0
     mov  r0, r5
     mov  r1, #0
-    bl   nc_ws_count
+    bl   nc_ws_total
     cmp  r0, #3
     bge  @@lm0
     mov  r6, #0
@@ -17716,9 +18028,9 @@ nc_zaltan:
     mov  r0, #1
     and  r5, r0
     ldrh r0, [r4, #0x18]                  ; Zaltan: a Cyber Virus
-    bl   nc_dbrec
-    ldrb r0, [r0, #1]
-    cmp  r0, #RACE_CV
+    mov  r1, #RACE_CV
+    bl   nc_israce
+    cmp  r0, #1
     bne  @@x
     cmp  r5, #0                           ; the player's: each of his Zaltans asks him at the next idle (host
     bne  @@zau                            ; entry 9, nc_zalend)

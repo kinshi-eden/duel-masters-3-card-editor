@@ -1,0 +1,331 @@
+# The sixth deck of each Free Duel rival in the ROM with the new cards (ult_nc.py). Same format as translation/ultimate_decks.txt.
+
+== 1 Shobu | Dragon Soul
+3 #804  Hearty Cap'n Polligon
+4 #300  Torcon
+3 #716  Brad's Cutter
+3 #441  Rikabu's Screwdr.
+3 #600  Swine Snout
+3 #733  Gonta, the Warrior Savage
+1 #528  Kooc Pollon
+1 #166  Gett
+4 #116  Bronze-Arm Tribe
+2 #721  Hypersprint Warrior Uzesol
+1 #591  Gamiratar
+4 #683  Galberius Dragon
+2 #76  Bolshack Dragon
+3 #105  Natural Snare
+2 #434  Bolmeteus Steel D.
+1 #666  Velyrika Dragon
+
+== 2 Hakuoh | Snowblind
+3 #22  La Ura Giga
+4 #782  Spinning Terror, the Wretched
+3 #788  Pierr, Psycho Doll
+2 #691  Hakanage
+3 #823  Belmol, the Explorer
+3 #154  Horrid Worm
+2 #370  Bonds of Justice
+4 #690  Aioria
+4 #243  Aeris
+3 #2  Urth
+3 #242  Alcadeias
+3 #57  Terror Pit
+3 #877  Necrodragon Jagraveen
+
+== 3 Kokujo | Doomsday
+4 #600  Swine Snout
+4 #782  Spinning Terror, the Wretched
+1 #691  Hakanage
+3 #714  Adventure Boar
+1 #515  Propeller Mutant
+2 #705  Radioactive Horn, the Strange
+4 #913  Copper Locust
+1 #591  Gamiratar
+3 #690  Aioria
+3 #273  Locomotiver
+3 #425  Zorvaz
+1 #597  Regarion
+3 #801  Gajirabute, Vile Centurion
+4 #57  Terror Pit
+3 #266  Ballom
+
+== 4 Mimi | Fairy Tide
+4 #264  Marine Flower
+4 #257  Astral Reef
+4 #600  Swine Snout
+4 #405  Steam Star
+4 #300  Torcon
+2 #116  Bronze-Arm Tribe
+3 #705  Radioactive Horn, the Strange
+4 #32  Unicorn Fish
+4 #141  Corile
+4 #318  Aqua Surfer
+3 #169  Dual Fang
+
+== 5 Gyujiro | Deep Mind
+4 #264  Marine Flower
+3 #405  Steam Star
+4 #257  Astral Reef
+4 #734  Melnia, the Aqua Shadow
+1 #788  Pierr, Psycho Doll
+2 #782  Spinning Terror, the Wretched
+2 #42  Aqua Hulcus
+1 #712  Windmill Mutant
+4 #32  Unicorn Fish
+1 #424  Death Proclaim.
+1 #831  Funky Wizard
+2 #719  Gigabalza
+2 #141  Corile
+3 #57  Terror Pit
+2 #801  Gajirabute, Vile Centurion
+4 #318  Aqua Surfer
+
+== 6 Jamira | Black Mamba
+3 #94  Braid Claw
+3 #448  Comet Missile
+2 #515  Propeller Mutant
+3 #441  Rikabu's Screwdr.
+3 #166  Gett
+4 #782  Spinning Terror, the Wretched
+4 #769  Vorg's Engine
+4 #571  Gachack
+1 #587  Ultimo
+3 #693  Gett's Sling
+1 #161  Dogarn
+2 #216  Snake Attack
+3 #721  Hypersprint Warrior Uzesol
+3 #424  Death Proclaim.
+1 #719  Gigabalza
+
+== 7 Toru | Final Slash
+2 #22  La Ura Giga
+2 #72  Ghost Touch
+4 #677  Kazamira
+3 #610  Jil Warka
+4 #629  Slash Charger
+2 #17  Senatine J. Tree
+3 #720  Gigaslug
+3 #424  Death Proclaim.
+4 #729  Engbelt, the Spydroid
+2 #269  Photocide
+4 #57  Terror Pit
+4 #423  Hell Slash
+3 #715  Balza, Seeker of Hyperpearls
+
+== 8 Rekuta | Rekuta Zero
+4 #733  Gonta, the Warrior Savage
+3 #600  Swine Snout
+4 #166  Gett
+1 #116  Bronze-Arm Tribe
+3 #456  Phantom D. Flame
+3 #913  Copper Locust
+2 #705  Radioactive Horn, the Strange
+4 #591  Gamiratar
+4 #586  Melgars
+1 #345  Javelin Wyvern
+3 #597  Regarion
+1 #589  Bailas Gale
+2 #683  Galberius Dragon
+4 #164  Burst Shot
+1 #784  Terradragon Dakma Balgarow
+
+== 9 George | Aqua Baron
+4 #782  Spinning Terror, the Wretched
+4 #734  Melnia, the Aqua Shadow
+1 #701  Mikay, Rattling Doll
+1 #788  Pierr, Psycho Doll
+1 #203  Emeral
+3 #42  Aqua Hulcus
+3 #263  Aqua Jolter
+1 #133  Crystal Paladin
+2 #273  Locomotiver
+4 #690  Aioria
+2 #719  Gigabalza
+3 #141  Corile
+3 #138  Crystal Lancer
+4 #318  Aqua Surfer
+4 #57  Terror Pit
+
+== 10 Bucketman | Varuna
+4 #691  Hakanage
+1 #788  Pierr, Psycho Doll
+4 #782  Spinning Terror, the Wretched
+3 #154  Horrid Worm
+2 #875  Ulex, the Dauntless
+2 #345  Javelin Wyvern
+3 #424  Death Proclaim.
+3 #273  Locomotiver
+1 #690  Aioria
+4 #277  Shadow Moon
+3 #57  Terror Pit
+4 #683  Galberius Dragon
+3 #434  Bolmeteus Steel D.
+1 #891  Heavyweight Dragon
+2 #800  Core-Crash Lizard
+
+== 11 Nana | Cordyceps
+2 #804  Hearty Cap'n Polligon
+4 #600  Swine Snout
+3 #300  Torcon
+4 #118  Burning Mane
+3 #174  Barkwhip
+2 #725  Scowling Tomato
+3 #116  Bronze-Arm Tribe
+4 #913  Copper Locust
+2 #705  Radioactive Horn, the Strange
+3 #32  Unicorn Fish
+4 #141  Corile
+2 #169  Dual Fang
+4 #318  Aqua Surfer
+
+== 12 Pokunen | Nalanda
+4 #600  Swine Snout
+1 #300  Torcon
+4 #118  Burning Mane
+3 #156  Critical Blade
+1 #691  Hakanage
+3 #782  Spinning Terror, the Wretched
+1 #788  Pierr, Psycho Doll
+4 #705  Radioactive Horn, the Strange
+2 #913  Copper Locust
+1 #473  Trench Scarab
+4 #690  Aioria
+4 #273  Locomotiver
+1 #728  Beratcha, the Hidden Glutton
+3 #532  Curse Totem
+1 #801  Gajirabute, Vile Centurion
+3 #57  Terror Pit
+
+== 13 Megakichi | Aurelius
+1 #22  La Ura Giga
+3 #264  Marine Flower
+4 #710  Tulk, the Oracle
+1 #383  Vess
+2 #823  Belmol, the Explorer
+1 #786  Ardent Lunatron
+2 #704  Nial, Vizier of Dexterity
+3 #42  Aqua Hulcus
+2 #259  Aquan
+1 #370  Bonds of Justice
+4 #243  Aeris
+3 #141  Corile
+3 #2  Urth
+3 #242  Alcadeias
+3 #9  Holy Awe
+4 #318  Aqua Surfer
+
+== 14 Yuki | Thunder
+4 #22  La Ura Giga
+4 #804  Hearty Cap'n Polligon
+1 #676  Pearl Carras
+4 #300  Torcon
+3 #600  Swine Snout
+1 #725  Scowling Tomato
+3 #610  Jil Warka
+3 #126  Larba Geer
+1 #705  Radioactive Horn, the Strange
+4 #767  Lukia Lex, Pinnacle Guardian
+1 #19  Miele
+4 #818  Pincer Scarab
+4 #370  Bonds of Justice
+2 #591  Gamiratar
+1 #123  Phal Eega
+
+== 15 Mikuni | Guandu
+4 #94  Braid Claw
+2 #448  Comet Missile
+4 #455  Choya
+3 #166  Gett
+3 #441  Rikabu's Screwdr.
+4 #769  Vorg's Engine
+2 #528  Kooc Pollon
+1 #682  Ganzo
+2 #95  Crimson Hammer
+4 #693  Gett's Sling
+1 #743  Sapian Tark, Flame Dervish
+3 #721  Hypersprint Warrior Uzesol
+4 #703  Mezger, Commando Leader
+3 #88  Tornado Flame
+
+== 16 Aizen | Templar
+4 #94  Braid Claw
+2 #22  La Ura Giga
+2 #528  Kooc Pollon
+4 #166  Gett
+3 #441  Rikabu's Screwdr.
+4 #19  Miele
+4 #693  Gett's Sling
+4 #704  Nial, Vizier of Dexterity
+2 #742  Mizoy, the Oracle
+3 #721  Hypersprint Warrior Uzesol
+2 #88  Tornado Flame
+1 #884  Ryudmila, Channeler of Suns
+3 #361  Craze Valkyrie
+2 #824  Hurlosaur
+
+== 17 Root | Aristotle
+3 #67  Bloody Squito
+2 #788  Pierr, Psycho Doll
+1 #610  Jil Warka
+4 #787  Messa Bahna, Expanse Guardian
+1 #17  Senatine J. Tree
+2 #764  Phantom Dragon's Flame
+3 #677  Kazamira
+2 #345  Javelin Wyvern
+1 #569  Skeleton Vice
+4 #840  Morbid Medicine
+4 #243  Aeris
+1 #509  Hopeless Vortex
+4 #57  Terror Pit
+2 #164  Burst Shot
+3 #435  Exorious
+3 #434  Bolmeteus Steel D.
+
+== 18 Sign | Riemann
+4 #691  Hakanage
+4 #782  Spinning Terror, the Wretched
+3 #788  Pierr, Psycho Doll
+2 #156  Critical Blade
+4 #635  Bat Doctor
+2 #680  Twilight Terror
+4 #277  Shadow Moon
+2 #690  Aioria
+4 #719  Gigabalza
+4 #273  Locomotiver
+1 #269  Photocide
+3 #57  Terror Pit
+3 #801  Gajirabute, Vile Centurion
+
+== 19 Ota Q | (*o*)
+2 #46  Aqua Guard
+2 #406  Zepimeteus
+1 #405  Steam Star
+4 #408  Spiral Gate
+4 #749  Aqua Trickster
+3 #42  Aqua Hulcus
+4 #197  Streaming Shaper
+3 #746  Revival Soldier
+1 #786  Ardent Lunatron
+4 #32  Unicorn Fish
+4 #141  Corile
+3 #138  Crystal Lancer
+4 #318  Aqua Surfer
+1 #739  Hawkeye Lunatron
+
+== 20 P-chan | Sundae
+2 #155  Marrow Ooze
+4 #430  Junkatz
+1 #156  Critical Blade
+2 #782  Spinning Terror, the Wretched
+3 #691  Hakanage
+4 #734  Melnia, the Aqua Shadow
+4 #788  Pierr, Psycho Doll
+2 #634  Trixo
+3 #259  Aquan
+3 #719  Gigabalza
+2 #690  Aioria
+4 #141  Corile
+4 #318  Aqua Surfer
+1 #57  Terror Pit
+1 #717  Fantasy Fish

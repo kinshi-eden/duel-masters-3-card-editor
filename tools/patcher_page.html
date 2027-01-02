@@ -1,7 +1,10 @@
 <!doctype html>
 <!-- The patcher page. tools/make_patcher_html.py puts in the texts ({{name}}, from tools/patcher_text.json) and the
      data (__DATA__, __NEWCARDS__, __TEXT__). Parts between "nc" marks stay only in a page with the new cards, parts
-     between "plain" marks only in a page without them. -->
+     between "plain" marks only in a page without them. Parts between "langs" marks stay only in a page that holds
+     several languages (make_patcher_html.py ... LANGS.json): there the page parts of every language are kept in
+     <template> elements, and a short script that the build writes puts the chosen language's part into the page
+     before the script below runs (LANGS, LANG). The script then works with that language's data and texts. -->
 <html lang="{{lang}}">
 <head>
 <meta charset="utf-8">
@@ -84,6 +87,13 @@ h2:focus { outline:none; }
 .top h1 { min-width:0; }
 .theme { flex:none; display:inline-flex; align-items:center; justify-content:center; gap:8px; min-width:44px; min-height:44px; margin-top:-4px; padding:8px; border:1px solid var(--edge); border-radius:8px; background:transparent; color:var(--on); font:inherit; font-weight:600; line-height:1.25; cursor:pointer; }
 .theme:hover { background:var(--panel); border-color:var(--on-2); }
+/* the language step of a page with several languages: always open, one flag button per language */
+.step.langstep[data-s=done] { display:block; }
+.flags { display:flex; flex-wrap:wrap; gap:6px; margin-top:12px; }
+.flag { display:inline-flex; align-items:center; gap:6px; min-height:44px; padding:6px 10px 6px 6px; border:2px solid var(--on-line); border-radius:8px; background:transparent; color:var(--on); font:inherit; cursor:pointer; }
+.flag svg { flex:none; width:30px; height:20px; border-radius:3px; box-shadow:0 0 0 1px rgb(0 0 0 / .25); }
+.flag:hover { border-color:var(--on-2); }
+.flag[aria-pressed=true] { border-color:var(--good); background:var(--work); color:var(--ink); font-weight:700; cursor:default; }
 .theme:active { background:var(--field); }
 [data-theme=dark] .to-dark, :root:not([data-theme=dark]) .to-light { display:none; }
 h1 { font-size:1.75rem; font-weight:700; letter-spacing:-.01em; }
@@ -255,8 +265,9 @@ input[type=file] { position:absolute; width:1px; height:1px; opacity:0; overflow
 @media (min-width:40em) { .only .ways { grid-template-columns:minmax(0,1fr); } .only .way { padding-right:0; } }
 
 /* ---- the new cards */
-.tick { display:flex; gap:12px; align-items:center; margin-top:14px; padding:12px 14px; min-height:52px; background:var(--field); border:2px solid var(--edge); border-radius:8px; font-weight:600; cursor:pointer; }
-[data-nc=on] .tick { background:var(--pick); border-color:var(--link); }
+.tick { display:flex; gap:12px; align-items:flex-start; margin-top:12px; padding:12px 14px; min-height:52px; background:var(--field); border:2px solid var(--edge); border-radius:8px; font-weight:600; cursor:pointer; }
+.tick:has(input:checked) { background:var(--pick); border-color:var(--link); }
+.tick:has(input:disabled) { cursor:default; }
 /* five drawn cards: only the picture while the box is not ticked, whole cards when it is */
 .five { width:12.5rem; max-width:100%; height:auto; margin-top:14px; }
 .five .frame { fill:none; stroke:var(--edge); stroke-width:1.5; stroke-dasharray:3.5 3; transition:fill .18s; }
@@ -266,16 +277,21 @@ input[type=file] { position:absolute; width:1px; height:1px; opacity:0; overflow
   #p3[data-s=done]:not(.skipped) { grid-template-columns:auto minmax(0,1fr) auto; grid-template-areas:"five head act" "five text act"; }
   #p3[data-s=done]:not(.skipped) .five { display:block; grid-area:five; width:7.75rem; margin:0; }
 }
-.tick input { width:1.375rem; height:1.375rem; margin:0; flex:none; accent-color:var(--link); }
-.own { margin-top:8px; }
-.own > div { padding-left:0 !important; }
+.tick input { width:1.375rem; height:1.375rem; margin:1px 0 0; flex:none; accent-color:var(--link); }
+.tick .tx { display:grid; gap:4px; min-width:0; }
+.tick .d { color:var(--ink-2); font-weight:400; font-size:.9375rem; }
 #x3 { margin-top:12px; min-height:44px; padding:8px 16px; }
 .own .row { display:flex; flex-wrap:wrap; gap:10px; margin-top:12px; position:relative; }
 .own .row .btn { flex:1 1 11rem; }
 #dir { position:relative; display:flex; flex:1 1 11rem; }
 .own .st { margin-top:12px; }
-.off .own, .has .not-has, .step:not(.has) .only-has, [data-nc=off] .with-nc, [data-old=off] .with-old { display:none; }
-#d3 { margin-top:10px; }
+.net { margin-top:14px; }
+.net .btn:disabled { opacity:.55; cursor:default; }
+.net .btn { width:100%; }
+.net .hint { margin-top:8px; font-size:.9375rem; }
+.or { margin-top:16px; font-weight:600; }
+.has .not-has, .step:not(.has) .only-has, [data-nc=off] .with-nc, [data-old=off] .with-old { display:none; }
+
 .names { max-height:240px; overflow:auto; padding:10px 12px !important; background:var(--field); border-radius:6px; scrollbar-color:var(--edge) transparent; }
 #ncn { display:block; columns:2 11em; column-gap:20px; }
 #ncn li { break-inside:avoid; padding:2px 0 2px 1em; text-indent:-1em; }
@@ -474,6 +490,13 @@ progress { display:none; }
 </header>
 
 <ol class="steps" role="list">
+<!--langs-->
+
+<li class="step langstep" id="p0" data-s="done">
+  <div class="head"><span class="num" aria-hidden="true"><svg class="ico tickmark"><use href="#i-check"/></svg></span><h2 id="h0">{{lang_label}}</h2></div>
+  <div class="flags" id="flags" role="group" aria-labelledby="h0">{{lang_options}}</div>
+</li>
+<!--/langs-->
 
 <li class="step" id="p1" data-s="due" data-pick="yes">
   <div class="head"><span class="num" aria-hidden="true"><svg class="ico tickmark"><use href="#i-check"/></svg></span><h2 id="h1" tabindex="-1">{{h1}}</h2></div>
@@ -497,43 +520,8 @@ progress { display:none; }
         <li>{{help1_crc}}
           <span class="crc"><span>{{rev1}}</span><strong>D2B9CFB6</strong><span>{{rev0}}</span><strong>D65E3E03</strong></span></li>
         <li>{{help1_made}}</li>
-        <li>{{help1_both_games}}</li>
       </ul>
     </details>
-  </div>
-</li>
-
-<li class="step" id="p2" data-s="later" data-pick="yes">
-  <div class="head"><span class="num" aria-hidden="true"><svg class="ico tickmark"><use href="#i-check"/></svg><svg class="ico dash"><use href="#i-dash"/></svg></span><h2 id="h2" tabindex="-1">{{h2}} <span class="opt">{{optional}}</span></h2></div>
-  <p class="later-only">{{later2}}</p>
-  <div class="body">
-    <p class="ask due-only" id="ask2"></p>
-    <div class="ways">
-      <div class="way way-yes" id="w2">
-        <h3 class="due-only">{{yes2}}</h3>
-        <ul class="due-only dots">
-          <li>{{yes2_cards}}</li>
-          <li>{{yes2_packs}}</li>
-          <li>{{yes2_decks}}</li>
-        </ul>
-        <p class="hint due-only" id="d2">{{facts2}}</p>
-        <span class="cart two done-only" aria-hidden="true"><svg class="full"><use href="#cart"/></svg><span class="lbl"><b>Duel Masters 2</b><i>{{label_dm2}}</i></span></span>
-        <p class="fname" id="n2"></p>
-        <div class="st" id="s2" role="status"></div>
-        <div class="push due-only">
-          <input type="file" id="f2" aria-describedby="s2 n2 d2">
-          <label class="btn wide" for="f2" id="b2"><svg class="ico" aria-hidden="true"><use href="#i-file"/></svg><span id="t2">{{choose}}</span><span class="vh">: {{h2}}</span></label>
-        </div>
-        <button type="button" class="btn act done-only" id="x2" hidden>{{remove}}<span class="vh">: {{h2}}</span></button>
-      </div>
-      <div class="way way-no due-only">
-        <h3>{{no2}}</h3>
-        <p>{{no2_get}} {{no2_later}}</p>
-        <div class="push"><button type="button" class="btn wide" id="skip">{{no2_button}}</button></div>
-      </div>
-    </div>
-    <p class="said done-only" id="no2"></p>
-    <button type="button" class="btn act done-only" id="again2" hidden>{{add}}<span class="vh">: {{h2}}</span></button>
   </div>
 </li>
 
@@ -544,12 +532,29 @@ progress { display:none; }
   <div class="body">
     <p class="ask due-only not-has">{{ask3}}</p>
     <svg class="five" viewBox="0 0 168 44" aria-hidden="true" focusable="false"><rect class="frame" x="2" y="2" width="28" height="40" rx="3.5"/><rect class="k0" x="6" y="9" width="20" height="23" rx="1.5"/><path fill="none" stroke-linecap="round" stroke-linejoin="round" d="M12 17.2a4.3 4.3 0 1 1 6.1 3.9c-1.3.6-1.8 1.3-1.8 2.6M16.3 27.6v.1" class="q1"/><path fill="none" stroke-linecap="round" stroke-linejoin="round" d="M12 17.2a4.3 4.3 0 1 1 6.1 3.9c-1.3.6-1.8 1.3-1.8 2.6M16.3 27.6v.1" class="q2"/><rect class="frame" x="36" y="2" width="28" height="40" rx="3.5"/><rect class="k1" x="40" y="9" width="20" height="23" rx="1.5"/><path fill="none" stroke-linecap="round" stroke-linejoin="round" d="M46 17.2a4.3 4.3 0 1 1 6.1 3.9c-1.3.6-1.8 1.3-1.8 2.6M50.3 27.6v.1" class="q1"/><path fill="none" stroke-linecap="round" stroke-linejoin="round" d="M46 17.2a4.3 4.3 0 1 1 6.1 3.9c-1.3.6-1.8 1.3-1.8 2.6M50.3 27.6v.1" class="q2"/><rect class="frame" x="70" y="2" width="28" height="40" rx="3.5"/><rect class="k2" x="74" y="9" width="20" height="23" rx="1.5"/><path fill="none" stroke-linecap="round" stroke-linejoin="round" d="M80 17.2a4.3 4.3 0 1 1 6.1 3.9c-1.3.6-1.8 1.3-1.8 2.6M84.3 27.6v.1" class="q1"/><path fill="none" stroke-linecap="round" stroke-linejoin="round" d="M80 17.2a4.3 4.3 0 1 1 6.1 3.9c-1.3.6-1.8 1.3-1.8 2.6M84.3 27.6v.1" class="q2"/><rect class="frame" x="104" y="2" width="28" height="40" rx="3.5"/><rect class="k3" x="108" y="9" width="20" height="23" rx="1.5"/><path fill="none" stroke-linecap="round" stroke-linejoin="round" d="M114 17.2a4.3 4.3 0 1 1 6.1 3.9c-1.3.6-1.8 1.3-1.8 2.6M118.3 27.6v.1" class="q1"/><path fill="none" stroke-linecap="round" stroke-linejoin="round" d="M114 17.2a4.3 4.3 0 1 1 6.1 3.9c-1.3.6-1.8 1.3-1.8 2.6M118.3 27.6v.1" class="q2"/><rect class="frame" x="138" y="2" width="28" height="40" rx="3.5"/><rect class="k4" x="142" y="9" width="20" height="23" rx="1.5"/><path fill="none" stroke-linecap="round" stroke-linejoin="round" d="M148 17.2a4.3 4.3 0 1 1 6.1 3.9c-1.3.6-1.8 1.3-1.8 2.6M152.3 27.6v.1" class="q1"/><path fill="none" stroke-linecap="round" stroke-linejoin="round" d="M148 17.2a4.3 4.3 0 1 1 6.1 3.9c-1.3.6-1.8 1.3-1.8 2.6M152.3 27.6v.1" class="q2"/></svg>
-    <label class="tick due-only not-has"><input type="checkbox" id="nc" aria-describedby="d3" autocomplete="off">{{tick3}}</label>
-    <p class="hint due-only not-has" id="d3">{{password3}}</p>
+    <label class="tick due-only not-has"><input type="checkbox" id="old" aria-describedby="d3o" autocomplete="off"><span class="tx"><span>{{tick_old}}</span><span class="d" id="d3o">{{old_note}}</span></span></label>
+    <label class="tick due-only not-has"><input type="checkbox" id="nc" aria-describedby="d3" autocomplete="off"><span class="tx"><span>{{tick3}}</span><span class="d" id="d3">{{password3}}</span></span></label>
     <p class="ask due-only only-has">{{has3}}</p>
-    <details class="help own due-only" id="own">
-      <summary><svg class="ico" aria-hidden="true"><use href="#i-more"/></svg>{{own3}}</summary>
-      <div>
+    <details class="help due-only">
+      <summary><svg class="ico" aria-hidden="true"><use href="#i-more"/></svg>{{names3}}</summary>
+      <div class="names" tabindex="0" role="region" aria-label="{{names3}}"><ul id="ncn"></ul></div>
+    </details>
+    <p class="said done-only" id="said3"></p>
+    <button type="button" class="btn act done-only" id="again3">{{change}}<span class="vh">: {{h3}}</span></button>
+  </div>
+</li>
+
+<li class="step" id="p5" data-s="later">
+  <div class="head"><span class="num" aria-hidden="true"><svg class="ico tickmark"><use href="#i-check"/></svg><svg class="ico dash"><use href="#i-dash"/></svg></span><h2 id="h5" tabindex="-1">{{h5}} <span class="opt">{{optional}}</span></h2></div>
+  <p class="later-only">{{later5}}</p>
+  <div class="body">
+    <p class="ask due-only">{{ask5}}</p>
+    <div class="own due-only" id="own">
+        <div class="net" id="net">
+          <button type="button" class="btn" id="net3" aria-describedby="dn3 s4">{{net3}}</button>
+          <p class="hint" id="dn3">{{net3_note}}</p>
+        </div>
+        <p class="or" id="or3">{{own3_or}}</p>
         <ul class="dots" id="d4">
           <li>{{own3_name}}</li>
           <li>{{own3_type}}</li>
@@ -561,14 +566,8 @@ progress { display:none; }
         </div>
         <div class="st" id="s4" role="status"></div>
         <button type="button" class="btn plain" id="x3" hidden>{{own3_remove}}</button>
-      </div>
-    </details>
-    <details class="help due-only">
-      <summary><svg class="ico" aria-hidden="true"><use href="#i-more"/></svg>{{names3}}</summary>
-      <div class="names" tabindex="0" role="region" aria-label="{{names3}}"><ul id="ncn"></ul></div>
-    </details>
-    <p class="said done-only" id="said3"></p>
-    <button type="button" class="btn act done-only" id="again3">{{change}}<span class="vh">: {{h3}}</span></button>
+    </div>
+    <p class="said done-only" id="said5"></p>
   </div>
 </li>
 
@@ -657,13 +656,16 @@ const N = __NEWCARDS__;               // the new cards (null on a page without t
 const T = __TEXT__;
 const $ = id => document.getElementById(id);
 const OLD = typeof DecompressionStream === "undefined";
-// State. rom3 / kind / rom2 = the usable files of step 1 / step 2 (null while a box is empty, being read or holds a
-// file that was refused), pics = the player's pictures of the new cards (card id -> File), skip2 = "go on without
-// it". seq = number of the latest pick per box (a read that is no longer the latest is dropped), reading = the latest
+// State. rom3 / kind = the usable file of the ROM step (null while the box is empty, being read or holds a file that
+// was refused), pics = the pictures for the added cards (card id -> File; old cards have ids below 697). Box 2 (the
+// Duel Masters 2 ROM of earlier versions) is not used. seq = number of the latest pick per box (a read that is no longer the latest is dropped), reading = the latest
 // file of a box is still being read, held = the settled content of a box, odd = the sign on a refused file, picks =
 // number of all picks (tells a running job that the boxes changed), busy / run = the job: idle, busy, done, fail.
 // ready() is called after every change: plan() decides what the button would make, view() shows it.
-let rom3 = null, kind = null, rom2 = null, skip2 = false, busy = false, run = "idle", picks = 0;
+let rom3 = null, kind = null, rom2 = null, skip2 = false, busy = false, run = "idle", picks = 0, netBusy = false;
+const packs = new Map();              // the pictures of the added booster packs (number in N.net.packs.files -> Blob): 0-4 the old ones, then those of the new cards
+const packCount = nc => !N || !N.net.packs ? 0 : nc ? N.net.packs.files.length : 5;      // (used only when all of this ROM are there)
+const packsIn = nc => packCount(nc) > 0 && Array.from({ length: packCount(nc) }, (_, n) => packs.has(n)).every(Boolean);
 const seq = [0, 0, 0], reading = [false, false, false], held = [null, {}, {}], odd = ["", "", ""], pics = new Map();
 
 const CRCT = new Uint32Array(256);
@@ -677,12 +679,13 @@ const b64 = s => Uint8Array.from(atob(s), ch => ch.charCodeAt(0));
 async function gunzip(s) { return new Uint8Array(await new Response(new Blob([b64(s)]).stream().pipeThrough(new DecompressionStream("gzip"))).arrayBuffer()); }
 
 // BPS patch decoder (all four commands; checks the source, target and patch checksums)
-function bpsApply(src, p) {
+// loose: the patch was made for another ROM (the English one); what comes out is only the source of a second patch
+function bpsApply(src, p, loose) {
   let i = 4;
   const num = () => { let d = 0, s = 1; for (;;) { const x = p[i++]; d += (x & 0x7f) * s; if (x & 0x80) return d; s *= 128; d += s; } };
   if (String.fromCharCode(p[0], p[1], p[2], p[3]) !== "BPS1") throw new Error("not a BPS patch");
   if (crcN(p.subarray(0, p.length - 4)) !== u32(p, p.length - 4)) throw new Error("the patch data is damaged");
-  if (crcN(src) !== u32(p, p.length - 12)) throw new Error("this patch does not fit the ROM");
+  if (!loose && crcN(src) !== u32(p, p.length - 12)) throw new Error("this patch does not fit the ROM");
   const ss = num(), ts = num(), ms = num(); i += ms;
   const out = new Uint8Array(ts); let o = 0, sr = 0, tr = 0; const end = p.length - 12;
   while (i < end) {
@@ -695,7 +698,7 @@ function bpsApply(src, p) {
       else { tr += off; for (let k = 0; k < len; k++) out[o++] = out[tr++]; }
     }
   }
-  if (crcN(out) !== u32(p, p.length - 8)) throw new Error("the patched result does not match");
+  if (!loose && crcN(out) !== u32(p, p.length - 8)) throw new Error("the patched result does not match");
   return out;
 }
 
@@ -748,168 +751,27 @@ function lzEncode(data) {
   return Uint8Array.from(out);
 }
 
-// the old card pictures from Duel Masters 2 (redoes oldart_gfx.py)
-// palette entry 1-111 of the 112-colour palette at p nearest to the 15-bit colour k; ties: the lowest index
-// (the same as cardface_gfx.py nearest_index)
-function nearestIndex(d, p, k) {
-  let best = 1, bd = 1e9;
-  for (let v = 1; v < 112; v++) {
-    const c = (d[p + 2 * v] | d[p + 2 * v + 1] << 8) & 0x7FFF;
-    const dist = Math.abs((c & 31) - (k & 31)) + Math.abs((c >> 5 & 31) - (k >> 5 & 31)) + Math.abs((c >> 10 & 31) - (k >> 10 & 31));
-    if (dist < bd) { bd = dist; best = v; }
-  }
-  return best;
-}
-async function addOldCards(rom, d2, tick) {
-  const ed = b64(A.edits);
-  let p = 0, q = A.base, done = 0;
-  while (p < ed.length) {
-    const id = ed[p] | ed[p + 1] << 8, nr = ed[p + 2] | ed[p + 3] << 8; p += 4;
-    const img2 = u32(d2, A.dm2_table + 8 * (id - 1)) - 0x08000000, pal2 = u32(d2, A.dm2_table + 8 * (id - 1) + 4) - 0x08000000;
-    const pic = lzDecode(d2, img2);
-    // each changed pixel is a code, resolved against this ROM's own picture (oldart_gfx.py): 0x8000 | S = the byte
-    // at offset S of the unchanged picture, else the palette entry nearest to that 15-bit colour
-    const src = pic.slice(), near = new Map();
-    for (let r = 0; r < nr; r++) {
-      const off = ed[p] | ed[p + 1] << 8, len = ed[p + 2]; p += 3;
-      for (let k = 0; k < len; k++, p += 2) {
-        const code = ed[p] | ed[p + 1] << 8;
-        if (code & 0x8000) pic[off + k] = src[code & 0x3FFF];
-        else { if (!near.has(code)) near.set(code, nearestIndex(d2, pal2, code)); pic[off + k] = near.get(code); }
-      }
-    }
-    const c = lzEncode(pic);
-    rom.set(c, q); const qp = (q + c.length + 3) & ~3;
-    rom.set(d2.subarray(pal2, pal2 + 512), qp);
-    put32(rom, A.table + 8 * (id - 1), 0x08000000 + q); put32(rom, A.table + 8 * (id - 1) + 4, 0x08000000 + qp);
-    q = qp + 512;
-    const mp = u32(d2, A.dm2_mini_table + 4 * (id - 1)) - 0x08000000;   // small duel picture, stored as is in DM2
-    const mc = lzEncode(d2.slice(mp, mp + A.mini_size));
-    rom.set(mc, q); put32(rom, A.mini_table + 4 * id, 0x08000000 + q); q += mc.length;
-    if (++done % 10 === 0) await tick(0.9 * done / A.cards);
-  }
-  // list thumbnails (oldart_gfx.py thumb_templates): a frame template taken from Duel Masters 3 + the art pixels of
-  // piece 0 of the card's small duel picture, stored after the pictures in card order
-  const tt = b64(A.thumb_templates), tc = b64(A.thumb_cards), n = A.thumb_size;
-  for (let k = 0; k < tc.length; k += 4) {
-    const id = tc[k] | tc[k + 1] << 8, map = A.thumb_maps[tc[k + 3]];
-    const t = tt.slice(tc[k + 2] * n, tc[k + 2] * n + n);
-    const mp = u32(d2, A.dm2_mini_table + 4 * (id - 1)) - 0x08000000;
-    for (let j = 0; j < map.length; j += 2) t[map[j]] = d2[mp + map[j + 1]];
-    const c = lzEncode(t);
-    rom.set(c, q); put32(rom, A.thumb_table + 4 * (id - 1), 0x08000000 + q); q += c.length;
-    if (k % 160 === 0) await tick(0.9 + 0.1 * k / tc.length);
-  }
-  return done;
-}
-
-// the old booster packs' pictures from Duel Masters 2 (redoes oldpacks_art.py, same integer formulas)
-function addOldPacks(rom, d2) {
-  const P = A.packs, PW = 40, PH = 88;
-  const g16 = (d, a) => d[a] | d[a + 1] << 8, p16 = (d, a, v) => { d[a] = v & 255; d[a + 1] = v >> 8 & 255; };
-  const sheetXY = (x, y) => y < 32 ? [x, y] : y < 64 ? [48 + x, y - 32] : x < 32 ? [96 + x, y - 64] : [96 + x - 32, 16 + y - 64];
-  const lum = c => (c & 31) * 3 + (c >> 5 & 31) * 6 + (c >> 10 & 31);
-  const sheet2 = lzDecode(d2, P.d2_sheet);
-  for (let a = P.art; a < P.art_end; a++) if (rom[a] !== 0xFF) throw new Error("the area for the pack pictures is not empty");
-  let q = P.art;
-  const icons = [];                   // per pack 72 x 32 15-bit colours, -1 = clear (the grey icons, below)
-  for (let n = 0; n < 5; n++) {
-    const m = P.d2_maps + n * P.d2_map_step, src = new Uint8Array(PW * PH);
-    for (let ty = 0; ty < 11; ty++) for (let tx = 0; tx < 5; tx++) {
-      const t = g16(d2, m + 2 * (ty * 5 + tx)) & 1023;
-      for (let y = 0; y < 8; y++) for (let x = 0; x < 8; x++) src[(ty * 8 + y) * PW + tx * 8 + x] = sheet2[t * 64 + y * 8 + x];
-    }
-    const remap = new Map([[0, 0]]), cols = [];
-    for (let i = 0; i < PW * PH; i++) { const v = src[i]; if (!remap.has(v)) { cols.push(g16(d2, P.d2_pal + 2 * v) & 0x7FFF); remap.set(v, cols.length); } }
-    if (cols.length > 63) throw new Error("a pack picture has too many colours");
-    // opening screen
-    const img = new Uint8Array(80 * 64);
-    for (let y = 0; y < PH; y++) for (let x = 0; x < PW; x++) {
-      const X = 4 + x, t = 1 + (y >> 3) * 6 + (X >> 3);
-      img[t * 64 + (y & 7) * 8 + (X & 7)] = remap.get(src[y * PW + x]);
-    }
-    const op = u32(rom, P.pk_art + 8 * (5 + n) + 4) - 0x08000000, pal = rom.slice(op, op + 128);
-    cols.forEach((c, i) => p16(pal, 2 * (i + 1), c));
-    let c = lzEncode(img); rom.set(c, q); let gp = q; q = (q + c.length + 3) & ~3;
-    rom.set(pal, q); put32(rom, P.pk_art + 8 * (5 + n), 0x08000000 + gp); put32(rom, P.pk_art + 8 * (5 + n) + 4, 0x08000000 + q); q += 128;
-    // the selected pack's sprite
-    const rec = P.set4 + 12 * (P.frame + n), sg = u32(rom, rec) - 0x08000000, sp = u32(rom, rec + 4) - 0x08000000;
-    const sh = lzDecode(rom, sg), spal = rom.slice(sp, sp + 160);
-    for (let y = 0; y < 72; y++) for (let x = 0; x < 32; x++) {
-      const [sx, sy] = sheetXY(8 + x, 4 + y);
-      sh[(sy >> 3) * 1024 + (sx >> 3) * 64 + (sy & 7) * 8 + (sx & 7)] = remap.get(src[Math.floor(y * 11 / 9) * PW + Math.floor(x * 5 / 4)]);
-    }
-    cols.forEach((c, i) => p16(spal, 2 * (i + 1), c));
-    const ic = new Int32Array(72 * 32);
-    for (let y = 0; y < 72; y++) for (let x = 0; x < 32; x++) {
-      const v = remap.get(src[Math.floor(y * 11 / 9) * PW + Math.floor(x * 5 / 4)]); ic[y * 32 + x] = v ? cols[v - 1] : -1;
-    }
-    icons.push(ic);
-    c = lzEncode(sh); rom.set(c, q); gp = q; q = (q + c.length + 3) & ~3;
-    rom.set(spal, q); put32(rom, rec, 0x08000000 + gp); put32(rom, rec + 4, 0x08000000 + q); q += 160;
-    // the strip's colours
-    const s = [0, 0, 0]; let cnt = 0;
-    for (let y = 0; y < 8; y++) for (let x = 0; x < PW; x++) {
-      const v = remap.get(src[y * PW + x]);
-      if (v) { const k = cols[v - 1]; s[0] += k & 31; s[1] += k >> 5 & 31; s[2] += k >> 10 & 31; cnt++; }
-    }
-    const body = cnt ? s.map(v => Math.floor(v / cnt)) : [16, 16, 16];
-    const light = body.map(v => v + Math.floor((31 - v) / 2)), dark = body.map(v => Math.floor(v / 2));
-    const bp = u32(rom, P.set4 + 12 * P.strip_src + 4) - 0x08000000 + 32;
-    for (let k = 1; k < 16; k++) {
-      const L = lum(g16(rom, bp + 2 * k));
-      const [a, b, u] = 2 * L < 310 ? [dark, body, 2 * L] : [body, light, 2 * L - 310];
-      const ch = [0, 1, 2].map(i => a[i] + Math.floor((b[i] - a[i]) * u / 310));
-      p16(rom, P.strip_pal + 32 * n + 2 * k, ch[0] | ch[1] << 5 | ch[2] << 10);
-    }
-    if (q > P.art_end) throw new Error("the area for the pack pictures is full");
-  }
-  // the grey icons of the packs that are not selected (oldpacks_art.py grey_icons): palette 1 of the select screen
-  const gp = []; for (let k = 0; k < 16; k++) gp.push(g16(rom, P.sel_pal + 32 + 2 * k));
-  const cache = new Map(), tiles = [], index = new Map();
-  const grey = c => { const L = lum(c); let best = 1, bd = 1 << 30; for (let k = 1; k < 16; k++) { const d = Math.abs(lum(gp[k]) - L); if (d < bd) { best = k; bd = d; } } return best; };
-  if (u32(rom, P.grey_art) !== 0) throw new Error("the grey icon pointer is already set");
-  icons.forEach((ic, n) => {
-    for (let ty = 0; ty < 9; ty++) for (let tx = 0; tx < 4; tx++) {
-      const t = new Uint8Array(32);
-      for (let y = 0; y < 8; y++) for (let x = 0; x < 8; x++) {
-        const c = ic[(ty * 8 + y) * 32 + tx * 8 + x];
-        let v = 0;
-        if (c >= 0) { if (!cache.has(c)) cache.set(c, grey(c)); v = cache.get(c); }
-        t[y * 4 + (x >> 1)] |= v << (4 * (x & 1));
-      }
-      const key = Array.from(t).join(",");
-      if (!index.has(key)) { index.set(key, tiles.length); tiles.push(t); }
-      p16(rom, P.row2 + 2 * (ty * 28 + 3 + 5 * n + tx), 0x1000 | (P.grey_tile + index.get(key)));
-    }
-  });
-  if (P.grey_tile + tiles.length > 1024) throw new Error("the grey icons do not fit");
-  const all = new Uint8Array(tiles.length * 32); tiles.forEach((t, i) => all.set(t, 32 * i));
-  const gc = lzEncode(all); rom.set(gc, q); put32(rom, P.grey_art, 0x08000000 + q); q = (q + gc.length + 3) & ~3;
-  if (q > P.art_end) throw new Error("the area for the pack pictures is full");
-  if (g16(rom, P.strip_hide) !== 0 || g16(rom, P.strip_hide + 2) === 0) throw new Error("no strip tile list in this ROM");
-  p16(rom, P.strip_hide, 1);
-}
-
 /*nc*/
-// ---- the new cards: the player's pictures (file name = card name), composed as build_new.py does it
+// ---- the added cards: the player's pictures (file name = card name), composed as build_new.py does it. CARDS = the
+// cards that can get a picture: the 300 old cards (N.old, ids below 697) and the new ones (N.cards)
+const CARDS = N ? N.old.concat(N.cards) : [];
 const ncName = s => s.toLowerCase().normalize("NFKD").replace(/[^a-z0-9]/g, "");
 const NCID = new Map(), NCSHORT = new Map();
-for (const c of N.cards) { NCID.set(ncName(c[1]), c[0]); const k = ncName(c[2]); NCSHORT.set(k, NCSHORT.has(k) ? 0 : c[0]); }
+for (const c of CARDS) { NCID.set(ncName(c[1]), c[0]); const k = ncName(c[2]); NCSHORT.set(k, NCSHORT.has(k) ? 0 : c[0]); }
 function ncMatch(file) {
   let s = file.name.replace(/\.[a-z0-9]+$/i, "");
   for (let k = 0; k < 2; k++) {
     const n = ncName(s);
     if (NCID.has(n)) return NCID.get(n);
     if (NCSHORT.get(n)) return NCSHORT.get(n);
-    if (/^\d{3}$/.test(s) && N.cards.some(c => c[0] === +s)) return +s;
+    if (/^\d{3}$/.test(s) && CARDS.some(c => c[0] === +s)) return +s;
     s = s.replace(/\s*[\(\[].*?[\)\]]\s*$/, "").replace(/[ _-]*(?:card|art|artwork|dm-?\d+.*)$/i, "");    // "Name (DM-09)", "Name_card"
   }
   return 0;
 }
 const isPicture = f => /\.(png|jpe?g|webp|gif|bmp)$/i.test(f.name) || /^image\//.test(f.type || "");
 function ncPick(files) {               // more pictures are added to those chosen before; [] = remove all
-  if (!files.length) pics.clear();
+  if (!files.length) { pics.clear(); packs.clear(); }
   const other = [];
   for (const f of files) {
     if (!isPicture(f)) continue;
@@ -918,14 +780,55 @@ function ncPick(files) {               // more pictures are added to those chose
   }
   const names = other.slice(0, 8).join(", ") + (other.length > 8 ? fill(T.nc_pics_more, other.length - 8) : "");
   say("s4", !files.length ? "" : pics.size ? "ok" : "bad", !files.length ? "" :
-      (pics.size ? fill(T.nc_pics_ok, pics.size, N.cards.length) : T.nc_pics_none) + (other.length ? "\n" + fill(T.nc_pics_other, names) : ""));
-  if (pics.size) $("nc").checked = true;      // the pictures are only used together with the new cards
+      (pics.size ? fill(T.nc_pics_ok, pics.size, CARDS.length) : T.nc_pics_none) + (other.length ? "\n" + fill(T.nc_pics_other, names) : ""));
+  // a picture is only used together with its cards (and the new cards need the old ones)
+  for (const id of pics.keys()) { if (id >= 697) $("nc").checked = true; $("old").checked = true; }
+  changed(); ready();
+}
+
+// ---- pictures from the internet: N.net (newcards/make_net_pics.py) names one picture per card on a host that lets
+// a page read it. Nothing is asked for until the player presses the button. A card that has a picture keeps it, so
+// the player's own files win and a second press only fetches what failed. Only the cards that are ticked are
+// loaded, and the covers of the booster packs that come with them (N.net.packs). Each picture carries its card name and .trim, the place of the printed card in it (artPixels). "Remove
+// pictures" ends a running load (netRun).
+let netRun = 0;
+async function ncNet() {
+  if (netBusy || busy) return;
+  const q = plan(), wanted = id => id < 697 ? q.old : q.nc;
+  const my = ++netRun, name = new Map(CARDS.map(c => [c[0], c[1]]));
+  const list = N.net.cards.filter(c => wanted(c[0]) && !pics.has(c[0])).map(c => ({ id: c[0], url: N.net.base + c[1], trim: c[2] }));
+  if (q.old && N.net.packs) N.net.packs.files.forEach((f, n) => { if (n < packCount(q.nc) && !packs.has(n)) list.push({ pack: n, url: N.net.packs.base + f }); });
+  let at = 0, got = 0, bad = 0;
+  netBusy = true; $("net3").disabled = true;
+  say("s4", "", fill(T.nc_net_busy, 0, list.length)); ready();
+  const work = async () => {
+    while (at < list.length && my === netRun) {
+      const c = list[at++];
+      try {
+        const r = await fetch(c.url, { credentials: "omit", referrerPolicy: "no-referrer" });
+        if (!r.ok) throw new Error("HTTP " + r.status);
+        const b = await r.blob();
+        if (!/^image\//.test(b.type)) throw new Error("not a picture");
+        if (my !== netRun) return;
+        if (c.id === undefined) { packs.set(c.pack, b); got++; }
+        else if (!pics.has(c.id)) { pics.set(c.id, Object.assign(b, { name: name.get(c.id), trim: c.trim })); got++; }
+      } catch (e) { bad++; }
+      if (my === netRun) say("s4", "", fill(T.nc_net_busy, got + bad, list.length));
+    }
+  };
+  await Promise.all(Array.from({ length: 6 }, work));
+  if (my !== netRun) return;
+  netBusy = false; $("net3").disabled = false;
+  const has = new Set(N.net.cards.map(c => c[0])), all = CARDS.filter(c => wanted(c[0])), none = all.filter(c => !has.has(c[0])).map(c => c[1]);
+  if (list.length && !got) say("s4", "bad", T.nc_net_fail);
+  else say("s4", "ok", fill(T.nc_pics_ok, all.filter(c => pics.has(c[0])).length, all.length) + "\n" + fill(T.nc_net_ok, got) + (q.old && packsIn(q.nc) ? " " + T.nc_net_packs : "") + (bad ? " " + fill(T.nc_net_bad, bad) : "") +
+           (none.length ? " " + fill(T.nc_net_none, none.join(", ")) : ""));
   changed(); ready();
 }
 
 // 80 x 67 RGB (card face window) and 26 x 16 RGB (small duel picture) from an image file: a whole card scan (the
 // shape of a card) is cut to its picture window as build_new.py WIKI_BOX does it, other pictures are used whole
-// (cut to the window's shape)
+// (cut to the window's shape). A picture from the internet says where the card is in it (.trim, fractions).
 function ncDraw(img, sx, sy, sw, sh, w, h) {
   const mk = (W, H) => { const c = typeof OffscreenCanvas !== "undefined" ? new OffscreenCanvas(W, H) : Object.assign(document.createElement("canvas"), { width: W, height: H }); return c; };
   let cur = img, cx = sx, cy = sy, cw = sw, ch = sh;
@@ -944,7 +847,8 @@ const ncSpell = (rom, card) => rom[N.db + 32 * card[0] + 2] === 1;      // (a sp
 async function artPixels(file, card, spell) {
   const img = await createImageBitmap(file), W = img.width, H = img.height, [a0, b0, a1, b1] = spell ? N.wiki_box_sp : N.wiki_box;
   let sx, sy, sw, sh;
-  if (Math.abs(W / H - 735 / 1037) < 0.03) { sx = a0 * W / 735; sy = b0 * H / 1037; sw = (a1 - a0) * W / 735; sh = (b1 - b0) * H / 1037; }
+  if (file.trim) { const [tx, ty, tw, th] = file.trim; sx = (tx + tw * a0 / 735) * W; sy = (ty + th * b0 / 1037) * H; sw = tw * (a1 - a0) / 735 * W; sh = th * (b1 - b0) / 1037 * H; }
+  else if (Math.abs(W / H - 735 / 1037) < 0.03) { sx = a0 * W / 735; sy = b0 * H / 1037; sw = (a1 - a0) * W / 735; sh = (b1 - b0) * H / 1037; }
   else { const r = (a1 - a0) / (b1 - b0); if (W / H > r) { sh = H; sw = H * r; sx = (W - sw) / 2; sy = 0; } else { sw = W; sh = W / r; sx = 0; sy = (H - sh) / 2; } }
   const face = ncDraw(img, sx, sy, sw, sh, N.art_box[2], N.art_box[3]);
   const [fl, ft, fw] = card.slice(4), w_ = sw * fw, h_ = w_ * 16 / 26;
@@ -1034,12 +938,12 @@ function ncSmall(src) {
   return o;
 }
 async function ncPictures(rom, files, tick) {
-  const FR = crc32(rom) === N.fill.crc ? N.fill.free : N.free;     // (called on the verified ROM, before any picture)
+  const FR = N.free;                  // (called on the verified ROM, before any picture)
   let q = FR[0], n = 0, k = 0; const bad = [];
   const room = (len) => { const a = q; q = (q + len + 3) & ~3; if (q > FR[1]) throw new Error("no room for more pictures"); return a; };
   for (let a = FR[0]; a < FR[1]; a += 4096) if (rom[a] !== 0xFF) throw new Error("the area for the pictures is not empty");
   for (const [id, f] of files) {
-    const card = N.cards.find(c => c[0] === id);
+    const card = CARDS.find(c => c[0] === id);
     let px;
     try { px = await artPixels(f, card, ncSpell(rom, card)); } catch (e) { bad.push(f.name); continue; }
     const { d, pal } = ncFace(rom, card, Float64Array.from(px.face));
@@ -1054,6 +958,70 @@ async function ncPictures(rom, files, tick) {
     if (++k % 4 === 0) await tick(k / files.size);
   }
   return { n, bad };
+}
+
+// ---- the pictures of the added booster packs (the steps of tools/oldpacks_art.py, which takes them from a Duel
+// Masters 2 ROM for a local build). N.packs = the addresses (newcards/packs_nc.py). Without pictures the packs keep their plain design.
+const PACK_W = 40, PACK_H = 88, ICON_W = 32, ICON_H = 72, PACK_COLOURS = 63;
+async function packPixels(file) {     // the pack as RGB in both sizes: opening screen, select screen
+  const img = await createImageBitmap(file), d = (w, h) => ncDraw(img, 0, 0, img.width, img.height, w, h);
+  const r = { big: d(PACK_W, PACK_H), icon: d(ICON_W, ICON_H) };
+  if (img.close) img.close();
+  return r;
+}
+function ncPacks(rom, art) {          // art: a result of packPixels per pack (five, or eight with the packs of the new cards)
+  const P = N.packs, g16 = (d, a) => d[a] | d[a + 1] << 8, p16 = (d, a, v) => { d[a] = v & 255; d[a + 1] = v >> 8 & 255; };
+  const sheetXY = (x, y) => y < 32 ? [x, y] : y < 64 ? [48 + x, y - 32] : x < 32 ? [96 + x, y - 64] : [96 + x - 32, 16 + y - 64];
+  const lum = c => (c & 31) * 3 + (c >> 5 & 31) * 6 + (c >> 10 & 31);
+  for (let a = P.art; a < P.art_end; a++) if (rom[a] !== 0xFF) throw new Error("the area for the pack pictures is not empty");
+  if (art.length !== 5 && art.length !== 5 + P.new || u32(rom, P.grey_art) !== 0 || g16(rom, P.strip_hide) !== 0 || g16(rom, P.strip_hide + 2) === 0) throw new Error("this ROM has other pack pictures");
+  let q = P.art;
+  const store = b => { const a = q; if (q + b.length > P.art_end) throw new Error("the area for the pack pictures is full"); rom.set(b, a); q = (q + b.length + 3) & ~3; return 0x08000000 + a; };
+  const icons = art.map(({ big, icon }, n) => {
+    // the same colours (entries 1-63) for both sizes
+    const nb = PACK_W * PACK_H, ni = ICON_W * ICON_H, X = new Float64Array(3 * (nb + ni)); X.set(big); X.set(icon, 3 * nb);
+    const { C, lab } = kmeans(X, nb + ni, [], PACK_COLOURS, 20), cols = [];
+    for (let j = 0; j < PACK_COLOURS; j++) cols.push(c15(C[3 * j], C[3 * j + 1], C[3 * j + 2]));
+    // opening screen: 48 x 88, the pack in the middle
+    const img = new Uint8Array(80 * 64);
+    for (let y = 0; y < PACK_H; y++) for (let x = 0; x < PACK_W; x++) {
+      const t = 1 + (y >> 3) * 6 + (4 + x >> 3);
+      img[t * 64 + (y & 7) * 8 + (4 + x & 7)] = 1 + lab[y * PACK_W + x];
+    }
+    const at = P.pk_art + 8 * (5 + n), op = u32(rom, at + 4) - 0x08000000, pal = rom.slice(op, op + 128);
+    cols.forEach((c, i) => p16(pal, 2 * (i + 1), c));
+    put32(rom, at, store(lzEncode(img))); put32(rom, at + 4, store(pal));
+    // the selected pack's sprite
+    const rec = P.set4 + 12 * (P.frame + n), sh = lzDecode(rom, u32(rom, rec) - 0x08000000), sp = u32(rom, rec + 4) - 0x08000000, spal = rom.slice(sp, sp + 160);
+    const ic = new Uint16Array(ni);
+    for (let y = 0; y < ICON_H; y++) for (let x = 0; x < ICON_W; x++) {
+      const [sx, sy] = sheetXY(8 + x, 4 + y), v = lab[nb + y * ICON_W + x];
+      sh[(sy >> 3) * 1024 + (sx >> 3) * 64 + (sy & 7) * 8 + (sx & 7)] = 1 + v; ic[y * ICON_W + x] = cols[v];
+    }
+    cols.forEach((c, i) => p16(spal, 2 * (i + 1), c));
+    put32(rom, rec, store(lzEncode(sh))); put32(rom, rec + 4, store(spal));
+    return ic;
+  });
+  p16(rom, P.strip_hide, 1);          // the torn-off strip does not fit these packs: the game hides it
+  // the grey icons of the packs that are not selected: the nearest grey of palette 1 of the select screen
+  const greys = []; for (let k = 0; k < 16; k++) greys.push(lum(g16(rom, P.sel_pal + 32 + 2 * k)));
+  const grey = c => { const L = lum(c); let best = 1, bd = Infinity; for (let k = 1; k < 16; k++) { const d = Math.abs(greys[k] - L); if (d < bd) { best = k; bd = d; } } return best; };
+  for (const [list, map, col, at] of [[icons.slice(0, 5), P.row2, 3, P.grey_art], [icons.slice(5), P.row3, P.col3, P.grey3]]) {      // (two pages of the screen)
+  if (!list.length) continue;
+  const tiles = [], index = new Map();
+  list.forEach((ic, n) => {
+    for (let ty = 0; ty < 9; ty++) for (let tx = 0; tx < 4; tx++) {
+      const t = new Uint8Array(32);
+      for (let y = 0; y < 8; y++) for (let x = 0; x < 8; x++) t[y * 4 + (x >> 1)] |= grey(ic[(ty * 8 + y) * ICON_W + tx * 8 + x]) << 4 * (x & 1);
+      const key = t.join();
+      if (!index.has(key)) { index.set(key, tiles.length); tiles.push(t); }
+      p16(rom, map + 2 * (ty * 28 + col + 5 * n + tx), 0x1000 | P.grey_tile + index.get(key));
+    }
+  });
+  if (P.grey_tile + tiles.length > 1024) throw new Error("the grey pack pictures do not fit");
+  const all = new Uint8Array(32 * tiles.length); tiles.forEach((t, i) => all.set(t, 32 * i));
+  put32(rom, at, store(lzEncode(all)));
+  }
 }
 
 /*/nc*/
@@ -1072,28 +1040,29 @@ function say(id, cls, text) {
 
 // what the button would make now: the only place that decides it
 function plan() {
-  const has = kind === "nc" || kind === "ncf";           // the ROM of step 1 already holds the new cards (then only pictures can be added)
-  const old = has || kind === "full";                    // ... already holds the old cards
-  const nc = !!N && (has || $("nc").checked);
-  const p = { has, old, nc, file: nc ? T.file_nc : T.file, mb: nc ? 32 : 16, ok: false, text: "" };
+  const has = kind === "ncf" || kind === "of";           // the ROM of step 1 already holds added cards (then only pictures can be added)
+  const nc = !!N && (kind === "ncf" || !has && $("nc").checked);
+  const old = !!N && (has || nc || $("old").checked);    // (the new cards need the old ones)
+  const use = [...pics.keys()].filter(id => id < 697 ? old : nc).length;      // the pictures that go into this ROM
+  const pack = old && packsIn(nc);                       // (and the covers of the booster packs)
+  const p = { has, old, nc, use, pack, file: nc ? T.file_nc : old ? T.file_nc_old : T.file, mb: old ? 32 : 16, ok: false, text: "" };
   if (!rom3) return p;
-  if (has) { p.ok = pics.size > 0; p.text = p.ok ? fill(T.nc_pics_only, pics.size) : T.has_nc; return p; }
-  if (old) { p.ok = nc; p.text = nc ? T.get_nc_only : N ? T.full_nc : T.full; }
-  else if (kind === "patched" && !rom2 && !nc) p.text = N ? T.patched_nc : T.patched;
-  else { p.ok = true; p.text = nc ? (rom2 ? T.get_nc_dm2 : T.get_nc) : rom2 ? T.get_dm2 : T.get; }
-  if (nc && pics.size) p.text += " " + fill(T.nc_own, pics.size);
+  if (has) { p.ok = use > 0 || pack; p.text = use ? fill(T.nc_pics_only, use) : pack ? T.nc_net_packs : kind === "of" ? T.has_nc_of : T.has_nc; return p; }
+  if (kind === "patched" && !old) p.text = N ? T.patched_nc : T.patched;
+  else { p.ok = true; p.text = nc ? T.get_nc : old ? T.get_nc_old : T.get; }
+  if (use) p.text += " " + fill(T.nc_own, use);
   return p;
 }
 function ready() {
   const p = plan();
-  $("go").disabled = OLD || busy || reading[1] || reading[2] || !p.ok;
+  $("go").disabled = OLD || busy || reading[1] || reading[2] || netBusy || !p.ok;
   if (OLD) say("s3", "bad", T.too_old);
-  else if (!busy) say("s3", rom3 && !p.ok && p.old && !N ? "ok" : "", reading[1] || reading[2] ? T.wait : p.text);     // (a running job writes this line itself)
+  else if (!busy) say("s3", rom3 && !p.ok && p.old && !N ? "ok" : "", reading[1] || reading[2] ? T.wait : netBusy ? T.nc_net_wait : p.text);     // (a running job writes this line itself)
   view(p);
 }
 
 // Number of cards by civilization: light, water, darkness, fire, nature, more than one (counted in the finished ROMs).
-// base = the game's own 395 cards, old = the 300 that come with Duel Masters 2, new = the new ones. A wall = one small
+// base = the game's own 395 cards, old = the 300 of sets 1-5, new = the new ones. A wall = one small
 // tile per card.
 const CIV = { base: [79, 77, 79, 83, 77, 0], old: [63, 58, 63, 58, 58, 0], new: [37, 37, 38, 39, 39, 46] }, ACROSS = 40;
 for (const g in CIV) if ($("w_" + g)) {
@@ -1106,39 +1075,35 @@ for (const g in CIV) if ($("w_" + g)) {
 // The new cards and the button are due together: the tick is optional.
 let shown = "";
 function view(p) {
-  const fin1 = !!rom3, fin2 = !!rom2 || p.old || skip2, open = fin1 && fin2, over = busy || run === "done";
+  const fin1 = !!rom3, fin2 = true, open = fin1, over = busy || run === "done";      // (p2 was the Duel Masters 2 ROM: no such step now)
   const last = OLD ? "old" : busy ? "busy" : run !== "idle" ? run : fin1 && p.old && !N ? "none" : "idle";
   const s = [fin1 ? "done" : "due", fin2 ? "done" : fin1 ? "due" : "later", !open ? "later" : over ? "done" : "due", open || last !== "idle" ? "due" : "later"];
   s.forEach((v, i) => { const li = $("p" + (i + 1)); if (!li) return; li.dataset.s = v; li.inert = busy && i < 3; if (v === "due") li.setAttribute("aria-current", "step"); else li.removeAttribute("aria-current"); });
-  $("app").dataset.run = last; $("app").dataset.nc = p.nc ? "on" : "off"; $("app").dataset.old = p.nc || p.old || rom2 ? "on" : "off";
+  $("app").dataset.run = last; $("app").dataset.nc = p.nc ? "on" : "off"; $("app").dataset.old = p.old ? "on" : "off";
   // the panel beside the steps: what goes into the ROM
-  $("app").dataset.pix = rom2 || kind === "full" || kind === "nc" ? "on" : "off";
-  const inside = [CIV.base, ...(p.nc || p.old || rom2 ? [CIV.old] : []), ...(p.nc ? [CIV.new] : [])], sum = i => inside.reduce((t, g) => t + g[i], 0);
+  $("app").dataset.pix = p.old && [...pics.keys()].some(id => id < 697 || p.nc) ? "on" : "off";
+  const inside = [CIV.base, ...(p.old ? [CIV.old] : []), ...(p.nc ? [CIV.new] : [])], sum = i => inside.reduce((t, g) => t + g[i], 0);
   $("total").textContent = [0, 1, 2, 3, 4, 5].reduce((t, i) => t + sum(i), 0);
   for (let i = 0; i < 6; i++) if ($("v" + i)) $("v" + i).textContent = sum(i);
   // step 1
-  $("w1").classList.toggle("refused", !!odd[1]); $("w1").classList.toggle("reading", reading[1]); $("w2").classList.toggle("reading", reading[2]);
+  $("w1").classList.toggle("refused", !!odd[1]); $("w1").classList.toggle("reading", reading[1]);
   $("c1").className = "cart" + (fin1 ? "" : odd[1] ? " odd" : " want");
   $("c1a").textContent = odd[1] || T.dm3; $("c1b").textContent = fin1 ? T["label_" + kind] : T.label_want;
   $("p1").classList.toggle("zip", odd[1][0] === ".");
   $("f1").setAttribute("aria-describedby", fin1 || odd[1][0] === "." ? "s1 n1" : "s1 n1 d1");
   $("t1").textContent = fin1 ? T.change : odd[1] ? T.choose_other : T.choose;
-  // step 2
-  const add = !!rom2 && !p.old;                          // (its pictures cannot be added to a ROM that has the old cards)
-  $("p2").dataset.pick = add || !fin2 ? "yes" : "no";
-  $("p2").classList.toggle("skipped", skip2 && !rom2 && !p.old);
-  $("p2").classList.toggle("only", !N && kind === "patched");
-  $("ask2").textContent = kind !== "patched" ? T.ask : N ? T.ask_patched_nc : T.ask_patched;
-  $("t2").textContent = odd[2] ? T.choose_other : T.choose;
-  $("no2").textContent = kind === "ncf" ? T.old_in_ncf : p.old ? T.old_in : T.without;
-  $("again2").hidden = p.old || !!rom2; $("x2").hidden = !add;
-  // step 3: the new cards
+  // the cards to add
   if (N) {
     const told = /bad/.test($("s4").className);          // a message about pictures must be seen, ticked or not
-    $("p3").classList.toggle("off", !p.nc && !told); $("p3").classList.toggle("skipped", !p.nc); $("p3").classList.toggle("has", p.has);
-    $("x3").hidden = !pics.size && !$("s4").textContent;
-    if (pics.size || p.has || told) $("own").open = true;
-    $("said3").textContent = !p.nc ? T.nc_said_none : pics.size ? fill(T.nc_said_pics, pics.size) : p.has ? T.nc_said_has : T.nc_said_all;
+    if (p.nc && !p.has) $("old").checked = true;
+    $("old").disabled = p.nc; $("net3").disabled = netBusy || !p.old;
+    $("p3").classList.toggle("skipped", !p.old); $("p3").classList.toggle("has", p.has);
+    $("x3").hidden = !pics.size && !packs.size && !$("s4").textContent;
+    $("said3").textContent = !p.old ? T.nc_said_none : p.has ? T.nc_said_has : p.nc ? T.nc_said_both : T.nc_said_old;
+    // the pictures: a step of their own, due with the cards; without cards there is nothing to put them on
+    const li = $("p5"), s5 = !open || (!p.old && !told) ? "later" : over ? "done" : "due";
+    li.dataset.s = s5; li.inert = busy; li.classList.toggle("skipped", !p.use);
+    $("said5").textContent = p.use ? fill(T.nc_said_pics, p.use) : T.nc_said_nopics;
   }
   // last step
   for (const e of document.querySelectorAll(".out")) e.textContent = p.file;
@@ -1152,15 +1117,16 @@ function view(p) {
   if (first) return;
   $("app").classList.add("moved");
   // (the step before stays in view: it says whether the file was right)
-  const li = $("p" + at) || $("p4"), from = at === 2 ? $("p1") : at === 3 ? $("p2") : li, a = document.activeElement;
+  const li = $("p" + at) || $("p4"), from = at === 3 ? $("p1") : li, a = document.activeElement;
   if (from.getBoundingClientRect().top < 0 || li.getBoundingClientRect().bottom > innerHeight) from.scrollIntoView({ block: "start", behavior: matchMedia("(prefers-reduced-motion: reduce)").matches ? "auto" : "smooth" });
   if (!a || a === document.body || !a.offsetParent || /^h\d$/.test(a.id)) $("h" + li.id[1]).focus({ preventScroll: true });
 }
 const changed = () => { if (!busy) { run = "idle"; say("r3", "", ""); } };       // the last result was for other files
 
 // a file is identified by its CRC32, whichever step it was picked in
-const KINDS = { [A.rev1_crc]: "rev1", [A.rev0_crc]: "rev0", [A.base_crc]: "patched", [A.full_crc]: "full" };
-if (N) { KINDS[N.crc] = "nc"; KINDS[N.fill.crc] = "ncf"; }
+// (legacy: the ROM with the pictures of Duel Masters 2 that earlier versions of this page made)
+const KINDS = { [A.rev1_crc]: "rev1", [A.rev0_crc]: "rev0", [A.base_crc]: "patched", [A.full_crc]: "legacy" };
+if (N) { KINDS[N.crc] = "ncf"; KINDS[N.of_crc] = "of"; }
 // put(): the settled content of a box. It is kept in held[], so that a file picked in the wrong step can go to its own
 // step and leave the box as it was
 function put(box, st) {
@@ -1191,62 +1157,55 @@ async function pick(file, box, loose) {
   if (!b) return refuse(bad(fill(T.unreadable, err && err.message || "?")));
   const c = crc32(b), size = b.length.toLocaleString(T.lang), k = KINDS[c];
   const gc = b.length > 0xC0 ? String.fromCharCode(...b.subarray(0xAC, 0xB0)) : "";      // the game code in the ROM header
-  const need = "\n\n" + fill(box === 1 ? T.need1 : T.need2, c, size, A.rev1_crc, A.rev0_crc, A.dm2_crc);
-  const dm3 = k && { rom: b, kind: k, cls: "ok", text: T["ok_" + k], name }, dm2 = c === A.dm2_crc && { rom: b, cls: "ok", text: T.ok_dm2, name };
+  const need = "\n\n" + fill(T.need1, c, size, A.rev1_crc, A.rev0_crc);
   const pack = b.length > 3 && { 0x04034B50: ".zip", 0xAFBC7A37: ".7z", 0x21726152: ".rar" }[u32(b, 0)];
-  let st, to = box;
-  if (box === 1 && dm2) {             // Duel Masters 2 in step 1: it goes to step 2
-    to = 2;
-    put(2, dm2); $("f1").value = "";
-    st = held[1].rom ? held[1] : { text: T.moved2 };
-  } else if (box === 2 && dm3 && (loose ? k !== kind : !rom3 && !reading[1])) {      // Duel Masters 3 in step 2: while step 1 is empty, or a loose file that is another ROM than the one there
-    to = 1;
-    put(1, dm3); $("f2").value = "";
-    st = held[2];
-  }
-  else if (box === 1 ? dm3 : dm2) st = box === 1 ? dm3 : dm2;
+  let st; const to = box;
+  if (k === "legacy") st = bad(T.old_page);
+  else if (k) st = { rom: b, kind: k, cls: "ok", text: T["ok_" + k], name };
   else if (pack) st = bad(pack === ".zip" ? T.zip : T.packed, pack);
-  else if (box === 2 && (dm3 || gc === "BDUJ")) st = bad(T.is_dm3);
-  else if (box === 1 && gc === "BDUJ" && b.length >= 0x800000) st = bad(T.changed3 + need);
-  else if (gc === "BD5J") st = bad((box === 1 ? T.changed2_in1 : T.changed2) + need);
-  else if (gc === "AA9J") st = bad(box === 1 ? T.is_dm1 : T.is_dm1_in2);
-  else st = bad((box === 1 ? T.unknown3 : T.unknown2) + need);
+  else if (c === A.dm2_crc || gc === "BD5J") st = bad(T.is_dm2);
+  else if (gc === "BDUJ" && b.length >= 0x800000) st = bad(T.changed3 + need);
+  else if (gc === "AA9J") st = bad(T.is_dm1);
+  else st = bad(T.unknown3 + need);
   if (st.odd) return refuse(st);
   put(box, st); ready();
-  if (box === 1 && dm2 && plan().old) say("r3", "", N && kind === "ncf" ? T.old_in_ncf : T.old_in);      // (step 2 is closed for this ROM)
   return to;
 }
 // a box is emptied by its Remove button (step 2) or by a change event without a file (some browsers send one when
 // the file dialog is cancelled): its file no longer counts, and a read still running for it is dropped
 function clear(box) {
   picks++; put(box, {}); $("f" + box).value = "";
-  if (box === 2 && $("f1").files.length > 1) $("f1").value = "";      // (both files were chosen in step 1: the browser would bring this one back, see pageshow)
   changed(); ready();
 }
 
-// several files at once (chosen together or dropped): one after the other, each goes to the step it belongs to, until
-// both ROMs are found. Save files and pictures often lie next to the ROMs: they only count if there is nothing else.
+// several files at once (chosen together or dropped): one after the other, until the ROM is found. Save files and
+// pictures often lie next to the ROM: they only count if there is nothing else.
 async function take(files) {
-  const roms = files.filter(f => f.size >= 0x800000 || /\.(zip|7z|rar)$/i.test(f.name)), found = new Set();
-  for (const f of (roms.length ? roms : files).slice(0, 12)) {
-    found.add(await pick(f, rom3 && !rom2 && !plan().old ? 2 : 1, true));
-    if (found.has(1) && found.has(2)) break;
-  }
+  const roms = files.filter(f => f.size >= 0x800000 || /\.(zip|7z|rar)$/i.test(f.name));
+  for (const f of (roms.length ? roms : files).slice(0, 12)) if (await pick(f, 1, true)) break;
 }
+/*langs*/
+// the language: the choice is kept in this browser and in the address (a page opened from a file may have no storage),
+// and the page is loaded again in that language
+for (const b of document.querySelectorAll("#flags .flag")) b.setAttribute("aria-pressed", String(b.dataset.lang === LANG));
+$("flags").onclick = e => {
+  const b = e.target.closest ? e.target.closest(".flag") : null, v = b && b.dataset.lang;
+  if (!v || !LANGS[v] || v === LANG || busy) return;
+  try { localStorage.setItem(LANG_KEY, v); } catch (x) {}
+  location.hash = "lang=" + v; location.reload();
+};
+/*/langs*/
 $("f1").onchange = e => { const l = [...e.target.files]; return l.length > 1 ? take(l) : l.length ? pick(l[0], 1) : clear(1); };
-$("f2").onchange = e => e.target.files[0] ? pick(e.target.files[0], 2) : clear(2);
 // the same file chosen again (repaired, unpacked again) must count: without this the browser reports no change
-for (const id of ["f1", "f2", "f3", "f3d"]) if ($(id)) $(id).onclick = e => { e.target.value = ""; };
+for (const id of ["f1", "f3", "f3d"]) if ($(id)) $(id).onclick = e => { e.target.value = ""; };
 $("b1").onclick = e => { if (e.detail > 1) e.preventDefault(); };      // (the second click of a double click on a button that just moved away)
-$("x2").onclick = () => clear(2);
-$("skip").onclick = () => { skip2 = true; clear(2); };
-$("again2").onclick = () => { skip2 = false; clear(2); };
 if (N) {
   $("ncn").append(...N.cards.map(c => tag("li", c[1])));
-  $("nc").onchange = () => { changed(); ready(); };
+  $("nc").onchange = $("old").onchange = () => { changed(); ready(); };
   $("again3").onclick = () => { changed(); ready(); };
   $("f3").onchange = $("f3d").onchange = e => { if (e.target.files.length) ncPick([...e.target.files]); };
-  $("x3").onclick = () => { $("f3").focus(); $("f3").value = ""; $("f3d").value = ""; ncPick([]); };
+  $("x3").onclick = () => { $("f3").focus(); $("f3").value = ""; $("f3d").value = ""; netRun++; netBusy = false; $("net3").disabled = false; ncPick([]); };
+  if (N.net && typeof fetch === "function") $("net3").onclick = ncNet; else $("net").hidden = $("or3").hidden = true;
   if (!("webkitdirectory" in $("f3d"))) $("dir").hidden = true;      // (a browser that cannot choose folders)
 }
 // files may be dropped anywhere on the page: each goes to the step it belongs to
@@ -1270,7 +1229,7 @@ addEventListener("drop", async e => {
 // browsers keep the chosen files (Firefox also the tick and the button's state) when the page is reloaded or shown again
 addEventListener("pageshow", () => {
   if (!rom3 && !reading[1] && $("f1").files.length > 1) take([...$("f1").files]);
-  else for (const n of [1, 2]) { const f = $("f" + n).files[0]; if (f && !reading[n] && !(n === 1 ? rom3 : rom2)) pick(f, n); }
+  else { const f = $("f1").files[0]; if (f && !reading[1] && !rom3) pick(f, 1); }
   if (N) { const l = [...$("f3").files, ...$("f3d").files]; if (l.length && !pics.size) ncPick(l); }
   ready();
 });
@@ -1280,7 +1239,7 @@ let lastUrl = null;
 $("go").onclick = async () => {
   if (busy || $("go").disabled) return;
   // the job works on the files that are in the boxes now, whatever is picked while it runs
-  const p = plan(), src2 = p.old ? null : rom2, was = kind, at = picks, files = new Map(p.nc ? pics : []);
+  const p = plan(), was = kind, at = picks, files = new Map([...pics].filter(([id]) => id < 697 ? p.old : p.nc));
   let rom = rom3;
   busy = true; run = "busy"; say("r3", "", ""); $("pg").value = 0; say("s3", "", T.do_start); ready();
   if (lastUrl) { URL.revokeObjectURL(lastUrl); lastUrl = null; }     // the ROM of the run before
@@ -1288,37 +1247,40 @@ $("go").onclick = async () => {
   const check = (want, text) => { const c = crc32(rom); if (c !== want) throw new Error(fill(text, c)); };
   try {
     if (was === "rev0") { say("s3", "", T.do_rev0); await tick(0.05); rom = bpsApply(rom, await gunzip(A.rev0_bps)); }
-    if (was === "rev0" || was === "rev1") { say("s3", "", T.do_main); await tick(0.15); rom = bpsApply(rom, await gunzip(A.main_bps)); }
+    if (was === "rev0" || was === "rev1") { say("s3", "", T.do_main); await tick(0.15); rom = bpsApply(rom, await gunzip(A.main_bps));
+      if (A.lang_bps) rom = bpsApply(rom, await gunzip(A.lang_bps)); }     // (another language: the English ROM -> that language's ROM)
     else rom = rom.slice();
-    if (!p.old) check(A.base_crc, T.err_main);
-    if (!p.old && (src2 || p.nc)) {
-      // the old cards, old booster packs and ultimate decks
+    if (!p.has) check(A.base_crc, T.err_main);
+    if (p.old && !p.has) {
+      // the old cards, old booster packs and ultimate decks ...
       say("s3", "", T.do_old); await tick(0.25);
       rom = bpsApply(rom, await gunzip(A.extras_bps)); check(A.main_crc, T.err_old);
-      if (src2) {                     // ... with the pictures of the player's Duel Masters 2 ROM
-        say("s3", "", T.do_art);
-        await addOldCards(rom, src2, v => tick(0.3 + (p.nc ? 0.2 : 0.7) * v));
-        if (A.packs) addOldPacks(rom, src2);
-        check(A.full_crc, T.err_art);
-      }
-    }
-    if (p.nc && !p.has) {
-      // the new cards; without Duel Masters 2 this patch also holds the placeholder pictures of the old cards
-      const part = src2 || p.old ? N : N.fill;
-      say("s3", "", T.do_nc); await tick(0.5);
-      rom = bpsApply(rom, await gunzip(part.bps)); check(part.crc, T.err_nc);
+      // ... then one patch for the faces of the old cards (a "?" as picture) and the new cards. (Another language:
+      // the English patch first, without its checks, then the small patch from its result to that language's ROM.)
+      say("s3", "", p.nc ? T.do_nc : T.do_old); await tick(0.4);
+      if (N.pre) rom = bpsApply(rom, await gunzip(N.pre), true);
+      rom = bpsApply(rom, await gunzip(N.bps)); check(N.crc, T.err_nc);
+      // only the old cards: the same ROM with the new cards switched off
+      if (!p.nc) { rom = bpsApply(rom, await gunzip(N.hide)); check(N.of_crc, T.err_nc); }
     }
     const sum = crc32(rom);
     let text = fill(T.saved, p.file, p.mb), detail = fill(T.sum, sum);
-    if (files.size) {
+    if (files.size || p.pack) {
       say("s3", "", T.nc_do_pics);
+      let packed = false;
+      if (p.pack) {                   // (a pack picture that cannot be read: the packs keep their plain design)
+        let art = null; try { art = await Promise.all(Array.from({ length: packCount(p.nc) }, (_, n) => packPixels(packs.get(n)))); } catch (e) { packs.clear(); }
+        if (art) { ncPacks(rom, art); packed = true; }
+      }
       const r = await ncPictures(rom, files, v => tick(0.55 + 0.45 * v));
       if (r.bad.length) {             // (step 3 counts only the pictures that are in the ROM)
         for (const [id, f] of files) if (r.bad.includes(f.name)) pics.delete(id);
         say("s4", "bad", fill(T.nc_pics_bad, r.bad.length, r.bad.slice(0, 5).join(", ") + (r.bad.length > 5 ? ", ..." : "")));
       }
       detail = fill(T.nc_sum_pics, sum);
-      text += "\n" + fill(T.nc_pics_done, r.n) + (r.bad.length ? "\n" + fill(T.nc_pics_bad, r.bad.length, r.bad.slice(0, 5).join(", ") + (r.bad.length > 5 ? ", ..." : "")) : "");
+      if (files.size) text += "\n" + fill(T.nc_pics_done, r.n);
+      if (packed) text += (files.size ? " " : "\n") + T.nc_net_packs;
+      text += (r.bad.length ? "\n" + fill(T.nc_pics_bad, r.bad.length, r.bad.slice(0, 5).join(", ") + (r.bad.length > 5 ? ", ..." : "")) : "");
     }
     if (at !== picks) text += "\n" + T.at_start;
     $("pg").value = 1;

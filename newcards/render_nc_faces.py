@@ -7,7 +7,7 @@ from lzscan import lz77
 from face import pix, rgb
 from PIL import Image
 rom = open(sys.argv[1], "rb").read()
-J = json.load(open(os.path.join(P, "build", "nc", "DM3_NC.gba.json")))
+J = json.load(open(os.path.join(P, "build", "nc", "DM3_NCF.gba.json")))
 ids = [int(v) for v in sys.argv[3:]] or [c[0] for c in J["cards"][:12]]
 DUELPAL = bytearray(512)
 for _k, _v in json.load(open(os.path.join(D, "duel_colours.json"))).items(): struct.pack_into("<H", DUELPAL, 2 * int(_k), _v)

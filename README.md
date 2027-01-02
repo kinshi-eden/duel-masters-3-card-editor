@@ -10,9 +10,15 @@ a desktop editor for changing those cards or making your own.
   the English ROM; `newcards/newcards.asm` is the game code for them.
 - `newcards/make_share.py` – makes the patcher page `Duel Masters 3 English Patcher.html` that is published in
   [duel-masters-3-english](https://github.com/kinshi-eden/duel-masters-3-english) under `release/`: the English patch
-  with the new cards as an optional step. `node newcards/test_nc_page.js` tests it.
+  with the old and new cards as an optional step. `node tools/test_patcher_page.js` tests it.
   It needs an English ROM that was built with your Duel Masters 2 ROM and your Rev 0 ROM of Duel Masters 3 (CRC32
-  `D65E3E03`, any file name) in the repository root.
+  `D65E3E03`, any file name) in the repository root. No picture of Duel Masters 2 goes into the page.
+- `newcards/ultimate_decks_nc.txt` – the sixth decks of the 20 Free Duel rivals, which use the new cards; `newcards/ult_nc.py`
+  puts them into the ROM.
+- `newcards/net_pics.json` – addresses of fan-made card pictures, and of booster pack covers, that the page loads from
+  [DM API](https://github.com/SeanBrown156/dm-api) when the player asks for them (no picture is in this repository).
+- `newcards/packs_nc.py`, `newcards/packs_nc.asm` – the booster packs DM-10 to DM-12 in the card shop.
+- `tools/make_lang_data.py`, `tools/lang/` – several languages in one page.
 
 Just want to play with the new cards? Use that patcher page; you don't need this repository.
 
@@ -109,6 +115,10 @@ full list is in `newcards/share_readme.txt` under "Differences from the printed 
 
 - Card names and rules text follow the official English Duel Masters cards. Not every card does all of its text (see
   "Differences from the printed cards").
+- The list of picture addresses (`newcards/net_pics.json`) and the second races of the new cards come from DM API: card data from
+  DM API by Duel Surfer (api.duelsurfer.com), based on the Duel Masters, Kaijudo and Duel Masters Play's wikis,
+  [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). That list is under the same licence. The pictures
+  themselves are not in this repository; they belong to their makers and the rights holders.
 - This is a non-commercial fan project and is not affiliated with Takara Tomy, Shogakukan or Wizards of the Coast.
   Please don't share ROMs or patched ROMs.
 

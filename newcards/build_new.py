@@ -54,6 +54,13 @@ def check_letters(cards):
             try: insert.encode(s)
             except ValueError as e: raise SystemExit("card %d %s: %s in %r" % (c["id"], c["name"], e, s))
 check_letters(CARDS)
+# NC_TEXT (a build in another language): a JSON file {English text: translated text} for the messages written in this
+# script (the host entries' messages, the extra turn's last message, the gift message). A text it lacks stops the build.
+_TEXT = json.load(open(os.environ["NC_TEXT"], encoding="utf-8")) if os.environ.get("NC_TEXT") else None
+def tr(s):
+    if _TEXT is None: return s
+    if s not in _TEXT: raise SystemExit("NC_TEXT has no translation of %r" % s)
+    return _TEXT[s]
 # ------------------------------------------------------------------ races
 # DM3 races 1-52 (script_en/bank_1EB6D4.txt 000-051); new races from 53: (name, Type-field text (12 glyph codes,
 # capitals), list code (3 cells of 2 letters))
@@ -207,7 +214,7 @@ for c in CARDS:
 # the duel's last message after Bombazar's extra turn (newcards.asm nc_lookmsg shows it instead of 0819, "Attack on
 # X! Y wins!"; <CMD 0B> = the winner's name)
 assert _k < 250
-m_ = insert.encode("The extra turn is over.\n<CMD 0B> wins!") + b"\xF8"
+m_ = insert.encode(tr("The extra turn is over.\n<CMD 0B> wins!")) + b"\xF8"
 q_ = alloc(len(m_), 1); rom[q_:q_ + len(m_)] = m_
 struct.pack_into("<I", rom, OWN + 4 * _k, 0x08000000 + q_)
 XTMSG = 0x4C00 + _k; _k += 1
@@ -261,13 +268,13 @@ HOST_T = []
 for hk_, htrig_, htext_, hend_, *hmore_ in HOSTS:
     if htext_:
         assert _k < 250
-        m_ = own_msg({"id": 0, "full": "host entry %d" % hk_}, htext_)
+        m_ = own_msg({"id": 0, "full": "host entry %d" % hk_}, tr(htext_))
         q_ = alloc(len(m_), 1); rom[q_:q_ + len(m_)] = m_
         struct.pack_into("<I", rom, OWN + 4 * _k, 0x08000000 + q_)
         htrig_ = "%02x %02x " % ((0x4C00 + _k) & 0xFF, 0x4C) + htrig_[6:]; _k += 1
         for t_ in (hmore_[0] if hmore_ else []):
             assert _k < 250
-            m_ = own_msg({"id": 0, "full": "host entry %d" % hk_}, t_)
+            m_ = own_msg({"id": 0, "full": "host entry %d" % hk_}, tr(t_))
             q_ = alloc(len(m_), 1); rom[q_:q_ + len(m_)] = m_
             struct.pack_into("<I", rom, OWN + 4 * _k, 0x08000000 + q_); _k += 1
     HOST_T.append((hk_, htrig_, hend_))
@@ -1409,7 +1416,7 @@ for k in range(10, 15):
     q_ = alloc(120, 4); rom[q_:q_ + 120] = struct.pack("<60H", *maps[k - 10]); struct.pack_into("<I", rom, CFS + 4 * k, 0x08000000 + q_)
 
 # NEWCARDS message: message 0x4C00 (our bank)
-msg = insert.encode("<CMD 0A> got the\nnew cards!!") + b"\xF8"
+msg = insert.encode(tr("<CMD 0A> got the\nnew cards!!")) + b"\xF8"
 q = alloc(len(msg), 1); rom[q:q + len(msg)] = msg
 struct.pack_into("<I", rom, OWN, 0x08000000 + q)
 
@@ -1418,7 +1425,7 @@ tmp = OUT + ".tmp"; new_ = OUT + ".new"
 if os.path.exists(new_): os.remove(new_)
 open(tmp, "wb").write(rom)
 r = subprocess.run([os.path.join(T, "armips", "armips.exe"), os.path.join(D, "newcards.asm"), "-strequ", "IN", tmp,
-                    "-strequ", "OUT", new_, "-equ", "NC_LAST", str(NC_LAST), "-equ", "NC_MSG", "0x4C00",
+                    "-strequ", "OUT", new_, "-equ", "NC_HIDE", "1" if os.environ.get("NC_HIDE") == "1" else "0", "-equ", "NC_LAST", str(NC_LAST), "-equ", "NC_MSG", "0x4C00",
                     "-equ", "NC_SEEN", str(NSEEN), "-equ", "NC_COUNT", str(NCOUNT), "-equ", "NC_EXTTMP", str(EXTTMP),
                     "-equ", "NC_MASTER", str(0x08000000 + MASTER),
                     "-equ", "NC_MULTI", str(0x08000000 + MULTI),
@@ -1439,10 +1446,20 @@ except OSError:
         os.remove(new_)
         raise SystemExit("%s was NOT written (%s): it is open in another program. Close the emulator and build again." % (OUT, e.strerror))
     os.remove(new_)
+_np = None
+if os.path.exists(os.path.join(D, "packs_nc.py")):     # booster packs of the new cards (in both ROMs; not reachable in the one without the new cards)
+    import packs_nc
+    _b = bytearray(open(OUT, "rb").read()); _np = packs_nc.apply(_b, {c["id"]: SETOF[c["full"]] for c in CARDS}, 697, NSEEN, os.environ.get("NC_HIDE") == "1"); open(OUT, "wb").write(_b)
+if os.environ.get("NC_HIDE") != "1":     # the rivals' sixth decks, with the new cards (ult_nc.py); five decks in the other ROM
+    import ult_nc
+    if os.path.exists(ult_nc.DECKS):
+        _b = bytearray(open(OUT, "rb").read()); _u = ult_nc.patch6(_b, DB, NC_LAST); open(OUT, "wb").write(_b)
+        print("sixth decks at 0x%X-0x%X" % _u)
+    else: print("no %s: this ROM has no sixth decks" % os.path.basename(ult_nc.DECKS))
 print("DB %X NUM %X SCR %X PAIRS %X SMALL %X THUMB %X FLAG %X heap %X art %X" % (DB, NUM, SCR, PAIRS, SMALL, THUMB, FLAG, HEAP[0], ART[0]))
 print("written", OUT)
 if SHARE:   # what the patcher page needs to put the player's own pictures on the faces (make_share.py)
-    json.dump({"db": DB, "pairs": PAIRS, "small": SMALL, "thumb": THUMB, "heap": HEAP[0], "art_end": ART[0],
+    json.dump({"packs": _np, "db": DB, "pairs": PAIRS, "small": SMALL, "thumb": THUMB, "heap": HEAP[0], "art_end": ART[0],
                "lay": [v for e_ in LAY for v in e_], "art_box": list(ART_BOX), "wiki_box": list(WIKI_BOX),
                "art_box_sp": list(ART_BOX_SP), "wiki_box_sp": list(WIKI_BOX_SP), "arch": list(ARCH),
                "small_idx": [int(v) for v in SMALL_IDX], "small_rgb": [int(v) for r_ in SMALL_RGB for v in r_],

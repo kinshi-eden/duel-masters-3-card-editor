@@ -12,35 +12,45 @@ English names and abilities.
 
 How to patch
   1. Open the page in your browser (on GitHub: click the file, then "Download raw file", and open the downloaded file).
-     It works offline; nothing is uploaded.
+     It works offline; nothing is uploaded. Only the button "Load pictures from the internet" (step 4) goes online.
   2. Follow the steps on the page:
-     Step 1: your Japanese Duel Masters 3 ROM (either release).
-     Step 2 (optional): your Duel Masters 2 ROM (Duel Masters 2 - Kirifuda Shoubu Ver. (Japan), CRC32 4D6A5E1D).
-             With it the old cards (sets 1-5) get their original pictures. Without it 300 of them show a "?" like
-             the new cards. With the new cards, the old booster packs and the ultimate decks are in the game either
-             way.
-     Step 3: tick "Add the 236 new cards". If you like, choose your own pictures of them (see below).
-     Step 4: click "Create English ROM". The page saves "Duel Masters 3 (English) (New Cards).gba".
-  An English ROM that you made with this version of the page can be chosen in step 1 instead of the Japanese one.
+     Step 1: pick your language (English, German, French, Italian or Spanish).
+     Step 2: your Japanese Duel Masters 3 ROM (either release).
+     Step 3: tick "Add the 236 new cards". They need the 300 old cards (sets 1-5), so those are added too, with eight
+             more booster packs and two ultimate decks for every Free Duel rival.
+     Step 4 (optional): pictures for the added cards (see below).
+     Step 5: create the ROM. In English it is saved as "Duel Masters 3 (English) (New Cards).gba".
+  A ROM that you made with this version of the page can be chosen in step 2 instead of the Japanese one.
+  You no longer need a Duel Masters 2 ROM, and the page no longer takes one.
   Android: open the page with Chrome or Firefox, not with "HTML Viewer". iPhone / iPad: the Files preview cannot run
   it; use a computer, or an app that runs local web pages (for example Documents by Readdle).
 
-The ROM with the new cards has CRC32 __NC__ (32 MB) when made with the Duel Masters 2 ROM and __NCF__ when made
-without it. With your own pictures the CRC differs.
-A ROM made without the Duel Masters 2 ROM cannot be given the original old-card pictures later: start again from
-your Japanese ROM and choose both ROMs.
+The English ROM with the new cards has CRC32 __NCF__ (32 MB), the one with the old cards only __OF__ (32 MB). With
+pictures on the cards the CRC differs.
 
-The new cards' pictures
-  This patch contains no card artwork. Every new card shows a placeholder: its civilization's colour and a "?".
-  If you have pictures of these cards yourself, choose them in step 3 (open "Use your own card pictures"), one file
-  per card, named after the card's English name (for example "__EXAMPLE__.png"; case, spaces and punctuation do not
-  matter, "(DM-09)" and the like at the end are ignored). A whole card scan is cut to its picture window; any other
-  picture is cut to the shape of that window (about 6:5). JPG, PNG and WebP work. The page tells you how many cards it
-  matched; the list of names is on the page.
+Pictures for the added cards
+  This patch contains no card artwork. Every new card, and every old card that has no picture in Duel Masters 3,
+  shows a placeholder: its civilization's colour and a "?". There are two ways to give them pictures in step 4:
+
+  Load pictures from the internet
+  The button loads pictures for the cards you ticked (all 300 old and all 236 new cards, about 9 MB) and puts them on
+  the cards when you create the ROM. They are fan-made English cards by Raz (English proxies, MakePlayingCards upscale
+  by spectralpumpkin12), loaded from DM API (https://duelsurfer.com/tools, https://github.com/SeanBrown156/dm-api).
+  The pictures are not part of this patch. (The list of addresses: card data from DM API by Duel Surfer,
+  api.duelsurfer.com, based on the Duel Masters, Kaijudo and Duel Masters Play's wikis, CC BY-SA 4.0.)
+  The added booster packs get their official covers from there too (credit: Takara Tomy); without them they have
+  a plain design. The page needs the internet for this button only, and it sends none of your files. If some pictures fail to load, press the button again: it loads only those that are missing. A card that
+  already has your own picture keeps it.
+
+  Your own pictures
+  Choose them with "Choose pictures" or "Choose a folder", one file per card, named after the card's English name (for
+  example "__EXAMPLE__.png"; case, spaces and punctuation do not matter, "(DM-09)" and the like at the end are ignored).
+  A whole card scan is cut to its picture window; any other picture is cut to the shape of that window (about 6:5).
+  JPG, PNG and WebP work. The page tells you how many cards it matched; the list of names is on the page.
   On a phone choose the pictures from Files / Downloads, not from the photo gallery (it can hide the file names).
 
-  You can also put pictures on later: choose the ROM with the new cards (CRC32 __NC__ or __NCF__) in step 1, then the
-  pictures in step 3.
+  You can also put pictures on later: choose the ROM with the added cards in step 2, then the pictures in
+  step 4.
 
 Save files
   A save of the regular English ROM works in the ROM with the new cards. Give the save file the same name as the new
@@ -53,14 +63,37 @@ Save files
   Trade new cards only with someone who also plays the ROM with the new cards.
 
 Get the new cards in the game
-  In the game go to DM Center > Password, press the R button twice until the ABC tab (capital letters) is lit, and enter NEWCARDS:
-  you get four of every new card. You can enter it again for more (up to 9 of each card).
+  In the game go to DM Center > Password, press the R button twice until the ABC tab (capital letters) is lit, and
+  enter NEWCARDS: you get four of every new card. You can enter it again for more (up to 9 of each card).
   The password OLDCARDS gives four of every old and new card, but only once. If you already used it in an earlier
   version, use NEWCARDS.
+  Or buy them: the card shop has three more booster packs, DM-10, DM-11 and DM-12 (150 DP for five cards). On the pack
+  screen press DOWN once for the old packs and again for the new ones. DM-09 is a pack the game sells already,
+  Invincible Blood; the two new cards of that set are in it now.
   The card file has five more pages for the new cards.
 
-Changes since the version of 28 December 2026
+Changes since the version of 29 December 2026
   Saves keep working.
+  - Every Free Duel rival has a sixth deck. It uses the new cards and is the last entry in the list. 10 of the
+    20 fifth decks were improved as well.
+  - Booster packs for the new cards in the card shop: DM-10, DM-11 and DM-12.
+  - No Duel Masters 2 ROM any more. The old cards are a box to tick, and the page can load pictures for the old and the
+    new cards from the internet. If you want the old cards with the pictures of Duel Masters 2 instead, keep the ROM you
+    have or use the release of 29 December 2026.
+  - The new cards are also in German, French, Italian and Spanish (not proofread yet).
+  - No more freeze when the computer casts Snake Attack.
+  - Creatures with two races now count as both: Gonta, Melnia, Syrion, Dormel, Gigappi Ponto, Buzz Betocchi,
+    Glitalis, Skysword, Wind Axe, Galek, Pointa, Estol, Tajimal, Sanfist, Agira, Hydrooze, Nemonex, Phantomach,
+    Comet Eye, Dolmarks and Bombazar (Dolzark already did). An evolution creature of the second race can go on
+    them, and cards that name a race (for example Valdios for Humans) count them. The card screen still shows
+    only the first race.
+  - Wave Striker now counts every creature with Wave Striker in the battle zone, your opponent's too, as the cards
+    say. Before, only your own counted.
+  - Miraculous Truce: if the card you pick has two civilizations, the game asks which of the two you choose.
+  - Miraculous Truce: after you picked a creature in the battle zone, the game no longer opens a second pick in
+    your opponent's hand (that second card could set the civilization).
+
+Changes from 28 to 29 December 2026
   - No more freeze with Core-Crash Lizard, Gajirabute and Ularus: the game stopped when the shield you chose was a
     creature.
   - Six cards have their ability now: Meloppe, Bluum Erkis, Glais Mejicula, Evil Incarnate, Tropic Crawler and Ikaz.
@@ -174,11 +207,11 @@ Differences from the printed cards
   - A number or civilization is chosen by picking a card: Mechadragon's Breath - a creature in the battle zone
     with power 6000 or less (all creatures with its power are destroyed); Roulette of Ruin - a card in your
     opponent's mana zone or, if you answer "Don't use", a card in your hand (its cost is the number); Miraculous
-    Truce - a card in your opponent's mana zone or a creature in the battle zone (its first civilization). If you
-    answer "Don't use" to all of them, Roulette of Ruin asks "is the number 1?", then 2, up to 10, and Miraculous
-    Truce asks for Light, Water, Darkness, Fire and Nature in turn: "Use" takes that one. If you decline them
-    all, the game chooses. Mechadragon's Breath has no such questions (a power that no creature has would destroy
-    nothing).
+    Truce - a card in your opponent's mana zone or a creature in the battle zone (a card with two civilizations:
+    the game asks which one). If you answer "Don't use" to all of them, Roulette of Ruin asks "is the number
+    1?", then 2, up to 10, and Miraculous Truce asks for Light, Water, Darkness, Fire and Nature in turn: "Use"
+    takes that one. If you decline them all, the game chooses. Mechadragon's Breath has no such questions (a
+    power that no creature has would destroy nothing).
   - Bubble Scarab asks once per Bubble Scarab you have. Spinal Parasite asks you only if 2 or more of your
     creatures can attack. Miraculous Plague cast by the computer: of your mana cards you may return any that costs
     at least as much as its second pick.
