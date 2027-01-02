@@ -8,7 +8,7 @@ sys.path.insert(0, T); sys.path.insert(0, D)
 from panel_gfx import compress
 import insert
 if not os.path.exists(os.path.join(T, "armips", "armips.exe")): raise SystemExit("tools/armips/armips.exe is missing: download armips v0.11 (README.md, Setting up)")
-from face import raw, pix, rgb, LAY, plus_face
+from face import raw, pix, rgb, LAY, LAY_SP, layout, plus_face
 from PIL import Image
 import numpy as np
 
@@ -362,7 +362,7 @@ def drawn_number(d, used, pal_rgb, box, what, e, power, plus):
     tx = (w - (bb[2] - bb[0])) // 2 - bb[0] if what == "cost" else 2 - bb[0]
     dr.text((tx, (h - (bb[3] - bb[1])) // 2 - bb[1]), text, font=font, fill=(255, 255, 255), stroke_width=1, stroke_fill=(20, 20, 20))
     res = np.array(im, float)
-    for t, sx_, sy_ in LAY:
+    for t, sx_, sy_ in layout(d):
         for y_ in range(8):
             for x_ in range(8):
                 k = (sx_ - 128 + x_, sy_ + y_)
@@ -431,7 +431,7 @@ def patch_digits(d, pal, frame, e, plus=None):
             for j_, (i_, s_) in enumerate(cols):
                 dd, dp = raw(EN, i_ - 1); DP = pix(dd)
                 x0, y0, x1, y1 = box
-                for t, sx_, sy_ in LAY:
+                for t, sx_, sy_ in layout(d):
                     for yy in range(8):
                         for xx in range(8):
                             k = (sx_ - 128 + xx, sy_ + yy)
@@ -449,7 +449,7 @@ def patch_digits(d, pal, frame, e, plus=None):
         if not donors: raise SystemExit("no DM3 card face of civilization %d with this %s" % (e[0], what))
         dd, dp = raw(EN, donors[0] - 1); DP = pix(dd)
         x0, y0, x1, y1 = box
-        for t, sx_, sy_ in LAY:
+        for t, sx_, sy_ in layout(d):
             for yy in range(8):
                 for xx in range(8):
                     k = (sx_ - 128 + xx, sy_ + yy)
@@ -465,7 +465,7 @@ def patch_digits(d, pal, frame, e, plus=None):
                    and len(str(EPOW(i))) == 4 and EREC(i)[0] == e[0]]
             if src:
                 sd, sp = raw(EN, src[0] - 1); SP = pix(sd)
-                for t, sx_, sy_ in LAY:
+                for t, sx_, sy_ in layout(d):
                     for yy in range(8):
                         for xx in range(8):
                             k = (sx_ - 128 + xx, sy_ + yy)
@@ -545,7 +545,7 @@ def copy_pixels(d, pal, donor, box, inside, dx=0, mark=False):
     icon = acc(dark, 0) & acc(dark[::-1], 0)[::-1] & acc(dark, 1) & acc(dark[:, ::-1], 1)[:, ::-1]
     pal_rgb = {v: rgb(pal, v) for v in {v for k, v in pix(d).items() if not inside(k)} - {0}}
     free = [v for v in range(1, 112) if v not in pal_rgb]
-    for t, sx_, sy_ in LAY:
+    for t, sx_, sy_ in layout(d):
         for yy in range(8):
             for xx in range(8):
                 x, y = sx_ - 128 + xx - dx, sy_ + yy
@@ -618,7 +618,7 @@ def face_for(c):
         r, g, b = (int(round(x / 8)) for x in np.clip(cc, 0, 255)); r, g, b = min(r, 31), min(g, 31), min(b, 31)
         struct.pack_into("<H", newpal, 2 * v, r | g << 5 | b << 10)
     # pixels of the window
-    for t, sx_, sy_ in LAY:
+    for t, sx_, sy_ in layout(d):
         for yy in range(8):
             for xx in range(8):
                 k = (sx_ - 128 + xx, sy_ + yy)
@@ -669,7 +669,7 @@ def multi_face(c):
         r, g, b = (min(31, int(round(x / 8))) for x in np.clip(C[j], 0, 255))
         struct.pack_into("<H", newpal, 2 * (j + 1), r | g << 5 | b << 10)
     val = {k: (0 if z else 1 + int(l)) for k, z, l in zip(keys, zero, lab)}
-    for t, sx_, sy_ in LAY:
+    for t, sx_, sy_ in layout(d):
         for yy in range(8):
             for xx in range(8):
                 k = (sx_ - 128 + xx, sy_ + yy)
@@ -1460,7 +1460,7 @@ print("DB %X NUM %X SCR %X PAIRS %X SMALL %X THUMB %X FLAG %X heap %X art %X" % 
 print("written", OUT)
 if SHARE:   # what the patcher page needs to put the player's own pictures on the faces (make_share.py)
     json.dump({"packs": _np, "db": DB, "pairs": PAIRS, "small": SMALL, "thumb": THUMB, "heap": HEAP[0], "art_end": ART[0],
-               "lay": [v for e_ in LAY for v in e_], "art_box": list(ART_BOX), "wiki_box": list(WIKI_BOX),
+               "lay": [v for e_ in LAY for v in e_], "lay_sp": [v for e_ in LAY_SP for v in e_], "art_box": list(ART_BOX), "wiki_box": list(WIKI_BOX),
                "art_box_sp": list(ART_BOX_SP), "wiki_box_sp": list(WIKI_BOX_SP), "arch": list(ARCH),
                "small_idx": [int(v) for v in SMALL_IDX], "small_rgb": [int(v) for r_ in SMALL_RGB for v in r_],
                "small_clear": [int(v) for v in SMALL_CLEAR], "art_map": [[v for pr in m for v in pr] for m in oa.ART_MAP],

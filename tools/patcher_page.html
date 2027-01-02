@@ -642,6 +642,9 @@ progress { display:none; }
     <ul class="extra" role="list">
       <li data-g="base"><svg class="ico in" aria-hidden="true"><use href="#i-check"/></svg><svg class="ico no" aria-hidden="true"><use href="#i-dash"/></svg><span>{{rom_text}}</span><span class="is"><span class="in">{{rom_in}}</span><span class="no">{{rom_out}}</span></span></li>
       <li data-g="old"><svg class="ico in" aria-hidden="true"><use href="#i-check"/></svg><svg class="ico no" aria-hidden="true"><use href="#i-dash"/></svg><span>{{rom_packs}}</span><span class="is"><span class="in">{{rom_in}}</span><span class="no">{{rom_out}}</span></span></li>
+<!--nc-->
+      <li data-g="new"><svg class="ico in" aria-hidden="true"><use href="#i-check"/></svg><svg class="ico no" aria-hidden="true"><use href="#i-dash"/></svg><span>{{rom_packs_nc}}</span><span class="is"><span class="in">{{rom_in}}</span><span class="no">{{rom_out}}</span></span></li>
+<!--/nc-->
       <li data-g="old"><svg class="ico in" aria-hidden="true"><use href="#i-check"/></svg><svg class="ico no" aria-hidden="true"><use href="#i-dash"/></svg><span>{{rom_decks}}</span><span class="is"><span class="in">{{rom_in}}</span><span class="no">{{rom_out}}</span></span></li>
       <li data-g="pix"><svg class="ico in" aria-hidden="true"><use href="#i-check"/></svg><svg class="ico no" aria-hidden="true"><use href="#i-dash"/></svg><span>{{rom_pics}}</span><span class="is"><span class="in">{{rom_in}}</span><span class="no">{{rom_out}}</span></span></li>
     </ul>
@@ -878,7 +881,7 @@ const c15 = (r, g, b) => Math.min(31, Math.round(Math.max(0, Math.min(255, r)) /
 function ncFace(rom, card, art) {
   const id = card[0], e = N.pairs + 8 * (id - 1);
   const d = lzDecode(rom, u32(rom, e) - 0x08000000), pp = u32(rom, e + 4) - 0x08000000, pal = rom.slice(pp, pp + 224);
-  const sp = ncSpell(rom, card), [x0, y0, w, h] = sp ? N.art_box_sp : N.art_box, L = N.lay, px = [];         // [byte, x, y] of every card pixel
+  const sp = ncSpell(rom, card), [x0, y0, w, h] = sp ? N.art_box_sp : N.art_box, L = sp ? N.lay_sp : N.lay, px = [];         // [byte, x, y] of every card pixel
   for (let j = 0; j < L.length; j += 3) for (let yy = 0; yy < 8; yy++) for (let xx = 0; xx < 8; xx++) px.push([L[j] * 32 + yy * 8 + xx, L[j + 1] - 128 + xx, L[j + 2] + yy]);
   const left = y => sp && y - y0 < N.arch.length ? N.arch[y - y0] : x0;                            // (build_new.py art_window)
   const inside = (x, y) => y >= y0 && y < y0 + h && x >= left(y) && x < x0 + w - (left(y) - x0);

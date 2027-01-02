@@ -2,7 +2,15 @@
 import sys, os, struct, json
 P = os.path.dirname(os.path.dirname(os.path.abspath(__file__))); sys.path.insert(0, os.path.join(P, "tools"))
 from lzscan import lz77
-LAY = json.load(open(os.path.join(P, "tools", "cardface_layout.json")))
+# (tile 0, always empty, lies over the real tile 222 at the left edge: without it here, or that cell reads as empty)
+LAY = [c for c in json.load(open(os.path.join(P, "tools", "cardface_layout.json"))) if c[0] != 0]
+# the game draws the faces of spells with other tiles at the right edge (and at (0, 19)): (x, y) on the card -> tile
+SPELL_TILES = {(0, 19): 458, (96, 35): 220, (96, 43): 252, (96, 51): 222, (96, 59): 254, (96, 67): 448, (96, 75): 480, (96, 83): 450, (96, 91): 482,
+               (96, 99): 452, (96, 107): 484, (96, 115): 454, (96, 123): 486, (96, 131): 456, (96, 139): 488}
+LAY_SP = [[SPELL_TILES.get((x - 128, y), t), x, y] for t, x, y in LAY]
+def layout(d):
+    """the tiles of the face d: only the faces of spells have something in tile 458"""
+    return LAY_SP if any(d[458 * 32:458 * 32 + 64]) else LAY
 W, H = 104, 147
 _RAW = {}                            # pictures already unpacked: (id of the ROM, j) -> (the ROM, picture, palette)
 def raw(rom, j):
@@ -15,7 +23,7 @@ def raw(rom, j):
 def pix(d):
     """{(x, y): palette index} of the card"""
     out = {}
-    for t, x, y in LAY:
+    for t, x, y in layout(d):
         for yy in range(8):
             for xx in range(8): out[x - 128 + xx, y + yy] = d[t * 32 + yy * 8 + xx]
     return out

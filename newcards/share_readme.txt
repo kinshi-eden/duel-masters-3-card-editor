@@ -82,6 +82,7 @@ Changes since the version of 29 December 2026
     have or use the release of 29 December 2026.
   - The new cards are also in German, French, Italian and Spanish (not proofread yet).
   - No more freeze when the computer casts Snake Attack.
+  - Cards with two civilizations no longer have small faults at their edges (a blue square, wrong pixels).
   - Creatures with two races now count as both: Gonta, Melnia, Syrion, Dormel, Gigappi Ponto, Buzz Betocchi,
     Glitalis, Skysword, Wind Axe, Galek, Pointa, Estol, Tajimal, Sanfist, Agira, Hydrooze, Nemonex, Phantomach,
     Comet Eye, Dolmarks and Bombazar (Dolzark already did). An evolution creature of the second race can go on
